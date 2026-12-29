@@ -1,0 +1,650 @@
+Quick Start Guide
+
+
+
+
+962 SEQUENTIAL SWITCH
+Legendary Analog CV Multiplexer Module for Eurorack
+
+
+
+
+V 3.0
+2     962 SEQUENTIAL SWITCH                                                                                                                                                                                                           Quick Start Guide       3
+
+(EN) Safety Instruction                      LIMITED WARRANTY                           contenidas en este documento están          8. Évitez l'installation dans             Sie gemäß den Anweisungen                gewährten beschränkten Garantie
+1. Please read and follow all                For the applicable warranty terms          sujetas a modificaciones sin previo         des espaces confinés comme les            des Herstellers.                         finden Sie online unter community.
+instructions.                                and conditions and additional              aviso. Todas las marcas comerciales         bibliothèques.                            5. Installieren Sie nicht in der Nähe    musictribe.com/support.
+2. Keep the apparatus away from              information regarding Music Tribe’s        que aparecen aquí son propiedad             9. Ne pas placer près de sources          von Wärmequellen wie Heizkörpern,
+water, except for outdoor products..         Limited Warranty, please see               de sus respectivos dueños. Midas,           de flamme nue, telles que des             Heizregistern, Öfen oder anderen
+3. Clean only with a dry cloth.              complete details online at community.      Klark Teknik, Lab Gruppen, Lake,            bougies allumées.                         Geräten (einschließlich Verstärkern),
+                                             musictribe.com/support.                    Tannoy, Turbosound, TC Electronic,          10. Plage de température de               die Wärme erzeugen.                      (PT) Instruções de
+4. Do not block any ventilation                                                                                                                                                                                        Seguranç Importantes
+                                                                                        TC Helicon, Behringer, Bugera, Aston        fonctionnement de 5° à 45° C              6. Verwenden Sie nur Zubehörteile,
+openings. Install in accordance with the                                                                                                                                                                               1. Por favor, leia e siga todas as
+                                                                                        Microphones y Coolaudio son marcas          (41° à 113)                               die vom Hersteller angegeben sind.
+manufacturer’s instructions.                                                                                                                                                                                           instruções.
+                                                                                        comerciales o marcas registradas                                                                            7. Verwenden
+5. Do not install near any heat                                                         de Music Tribe Global Brands Ltd.                                                                                              2. Mantenha o aparelho longe da
+sources such as radiators, heat              (ES) Instrucción de seguridad                                                                                                                          Sie nur
+                                             1. Por favor, lea y siga todas las         © Music Tribe Global Brands Ltd.            DÉNI LÉGAL                                                      spezifizierte      água, exceto para produtos destinados
+registers, stoves or other apparatus                                                    2024 Reservados todos los derechos.                                                                                            ao uso externo.
+(including amplifiers) that                  instrucciones.                                                                         Music Tribe ne peut être tenu pour                              Wagen, Ständer,
+produce heat.                                2. Mantenga el aparato alejado                                                         responsable pour toute perte pouvant                            Stative,           3. Limpe apenas com um pano seco.
+6. Use only attachments/accessories          del agua, excepto para productos           GARANTÍA LIMITADA                           être subie par toute personne se                                Halterungen oder   4. Não bloqueie nenhuma abertura
+specified by the manufacturer.               destinados al uso en exteriores.                                                       fiant en partie ou en totalité à          Tische. Achten Sie darauf, beim          de ventilação. Instale de acordo com as
+                                                                                        Si quiere conocer los detalles y            toute description, photographie           Bewegen der Wagen-Geräte-                instruções do fabricante.
+                      7. Use only            3. Limpie solo con un paño seco.
+                                                                                        condiciones aplicables de la garantía       ou affirmation contenue dans ce           Kombination ein Umkippen
+                      specified carts,       4. No bloquee ninguna abertura de                                                                                                                                         5. Não instale próximo a fontes
+                                                                                        así como información adicional sobre        document. Les caractéristiques,           zu vermeiden.
+                      stands, tripods,       ventilación. Instale de acuerdo con las                                                                                                                                   de calor, como radiadores, grelhas
+                                                                                        la Garantía limitada de Music Tribe,        l’apparence et d’autres informations
+                      brackets, or tables.   instrucciones del fabricante.              consulte online toda la información                                                   8. Vermeiden Sie die Installation in     de calor, fogões ou outros aparelhos
+                      Use caution to         5. No instale cerca de fuentes de                                                      peuvent faire l’objet de modifications    beengten Räumen wie Bücherregalen.       (incluindo amplificadores) que
+                                                                                        en la web community.musictribe.             sans notification. Toutes les marques
+                      prevent tip-over       calor como radiadores, registros                                                                                                 9. Nicht in der Nähe von offenen         gerem calor.
+                                                                                        com/support.                                appartiennent à leurs propriétaires
+when moving the cart/apparatus               de calor, estufas u otros aparatos                                                                                               Flammenquellen platzieren,               6. Use apenas acessórios
+combination.                                 (incluyendo amplificadores) que                                                        respectifs. Midas, Klark Teknik,          wie brennende Kerzen.                    especificados pelo fabricante.
+                                             generen calor.                                                                         Lab Gruppen, Lake, Tannoy,                10. Betriebstemperaturbereich von 5°                          7. Use apenas
+8. Avoid installing in confined spaces                                                                                              Turbosound, TC Electronic, TC Helicon,
+like bookcases.                              6. Utilice solo accesorios                 (FR) Consignes de sécurité                                                            bis 45°C (41° bis 113°F).                                     carrinhos,
+                                                                                                                                    Behringer, Bugera, Aston Microphones                                                                    suportes, tripés,
+9. Do not place near naked flame             especificados por el fabricante.           1. Veuillez lire et suivre toutes les       et Coolaudio sont des marques ou
+sources, such as lighted candles.                                  7. Use solo          instructions.                                                                                                                                       suportes ou mesas
+                                                                                                                                    marques déposées de Music Tribe           HAFTUNGSAUSSCHLUSS                                            especificados.
+10. Operating temperature range 5°                                 carros, soportes,    2. Gardez l'appareil éloigné de l'eau,      Global Brands Ltd. © Music Tribe Global
+                                                                   trípodes, soportes   sauf pour les produits destinés à une                                                 Music Tribe übernimmt keine Haftung                           Tenha cuidado
+to 45°C (41° to 113°F).                                                                                                             Brands Ltd. 2024 Tous droits réservés.                                             para evitar tombamentos ao mover a
+                                                                   o mesas              utilisation en extérieur.                                                             für Verluste, die Personen entstanden
+                                                                   especificados.       3. Nettoyez uniquement avec un                                                        sind, die sich ganz oder teilweise auf   combinação carrinho/aparelho.
+LEGAL DISCLAIMER                                                   Tenga precaución     chiffon sec.                                GARANTIE LIMITÉE                          hier enthaltene Beschreibungen,          8. Evite instalar em espaços
+                                             para evitar el vuelco al mover la          4. Ne bloquez aucune ouverture de                                                     Fotos oder Aussagen verlassen haben.     confinados, como estantes.
+Music Tribe accepts no liability for                                                                                                Pour connaître les termes et conditions
+                                             combinación carro/aparato.                 ventilation. Installez conformément         de garantie applicables, ainsi que        Technische Daten, Erscheinungsbild       9. Não coloque perto de fontes de
+any loss which may be suffered by
+                                             8. Evite la instalación en espacios        aux instructions du fabricant.              les informations supplémentaires et       und andere Informationen können          chama nua, como velas acesas.
+any person who relies either wholly
+                                             confinados como estanterías.                                                           détaillées sur la Garantie Limitée de     ohne vorherige Ankündigung               10. Intervalo de temperatura de
+or in part upon any description,                                                        5. N'installez pas près de sources de                                                 geändert werden. Alle Warenzeichen
+photograph, or statement contained           9. No colocar cerca de fuentes de          chaleur telles que radiateurs, grilles de   Music Tribe, consultez le site Internet                                            operação de 5° a 45° C (41° a 113° F).
+                                             llama desnuda, como velas encendidas.                                                  community.musictribe.com/support.         sind Eigentum der jeweiligen
+herein. Technical specifications,                                                       chaleur, cuisinières ou autres appareils                                              Inhaber. Midas, Klark Teknik, Lab
+appearances and other information            10. Rango de temperatura de                (y compris les amplificateurs) qui                                                    Gruppen, Lake, Tannoy, Turbosound,       LEGAL RENUNCIANTE
+are subject to change without notice.        funcionamiento de 5° a 45° C               produisent de la chaleur.                                                             TC Electronic, TC Helicon, Behringer,    O Music Tribe não se responsabiliza
+All trademarks are the property              (41° a 113° F).                            6. Utilisez uniquement les
+                                                                                                                                    (DE) Wichtige                             Bugera, Aston Microphones und            por perda alguma que possa ser
+of their respective owners. Midas,                                                      accessoires spécifiés par le fabricant.
+                                                                                                                                    Sicherheitshinweise                       Coolaudio sind Warenzeichen oder         sofrida por qualquer pessoa que
+Klark Teknik, Lab Gruppen, Lake,                                                                              7. Utilisez
+                                             NEGACIÓN LEGAL                                                                         1. Bitte lesen Sie alle Anweisungen       eingetragene Warenzeichen der            dependa, seja de maneira completa
+Tannoy, Turbosound, TC Electronic,                                                                            uniquement des
+                                                                                                                                    sorgfältig durch und befolgen             Music Tribe Global Brands Ltd.           ou parcial, de qualquer descrição,
+TC Helicon, Behringer, Bugera, Aston         Music Tribe no admite ningún tipo                                chariots, des
+                                                                                                                                    Sie diese.                                © Music Tribe Global Brands Ltd.         fotografia, ou declaração aqui
+Microphones and Coolaudio are                de responsabilidad por cualquier                                 supports, des                                                   2024 Alle Rechte vorbehalten.            contidas. Dados técnicos, aparências
+trademarks or registered trademarks          daño o pérdida que pudiera sufrir                                trépieds, des         2. Halten Sie das Gerät von Wasser
+of Music Tribe Global Brands Ltd.            cualquier persona por confiar total                              supports ou des       fern, außer für Produkte, die für den                                              e outras informações estão sujeitas
+© Music Tribe Global Brands Ltd.             o parcialmente en la descripciones,        tables spécifiés. Faites attention pour     Außeneinsatz vorgesehen sind.             BESCHRÄNKTE GARANTIE                     a modificações sem aviso prévio.
+2024 All rights reserved.                    fotografías o afirmaciones                 éviter le renversement lors du              3. Reinigen Sie es nur mit einem                                                   Todas as marcas são propriedade
+                                                                                                                                                                              Die geltenden Garantiebedingungen        de seus respectivos donos. Midas,
+                                             contenidas en este documento.              déplacement de la combinaison               trockenen Tuch.                           und zusätzliche Informationen
+                                             Las especificaciones técnicas,             chariot/appareil.                           4. Blockieren Sie keine                                                            Klark Teknik, Lab Gruppen, Lake,
+                                                                                                                                                                              bezüglich der von Music Tribe            Tannoy, Turbosound, TC Electronic,
+                                             imágenes y otras informaciones                                                         Belüftungsöffnungen. Installieren
+4     962 SEQUENTIAL SWITCH                                                                                                                                                                                                                     Quick Start Guide     5
+
+TC Helicon, Behringer, Bugera,               DISCLAIMER LEGALE                           voorzichtig om kantelen te voorkomen       5. Installera inte nära några                    (PL) Ważne informacje o                      znakami towarowymi firmy Music
+Aston Microphones e Coolaudio
+                                             Music Tribe non si assume alcuna
+                                                                                         bij het verplaatsen van de kar/            värmekällor som element,                         bezpieczeństwie                              Tribe Global Brands Ltd. © Music Tribe
+são marcas ou marcas registradas                                                         apparaatcombinatie.                        värmeregistrar, spisar eller andra               1. Proszę przeczytać i ścisłe                Global Brands Ltd. 2024 Wszystkie
+do Music Tribe Global Brands Ltd.            responsabilità per eventuali danni che                                                 apparater (inklusive förstärkare) som                                                         prawa zastrzeżone.
+                                                                                         8. Vermijd installatie in afgesloten                                                        przestrzegać wszystkich instrukcji.
+© Music Tribe Global Brands Ltd.             possono essere subiti da chiunque si                                                   genererar värme.
+                                             affidi in tutto o in parte a qualsiasi      ruimtes zoals boekenkasten.                                                                 2. Trzymaj urządzenie z dala
+2024 Todos direitos reservados.                                                          9. Plaats niet in de buurt                 6. Använd endast tillbehör som                   od wody, z wyjątkiem produktów
+                                             descrizione, fotografia o dichiarazione                                                                                                                                              OGRANICZONA GWARANCJA
+                                             contenuta qui. Specifiche tecniche,         van naakte vlambronnen,                    anges av tillverkaren.                           przeznaczonych do użytku na
+                                             aspetti e altre informazioni sono           zoals brandende kaarsen.                                           7. Använd                zewnątrz.                                    Aby zapoznać się z obowiązującymi
+GARANTIA LIMITADA
+                                             soggette a modifiche senza preavviso.       10. Bedrijfstemperatuurbereik van 5°                               endast                   3. Czyść tylko suchą szmatką.                warunkami gwarancji i dodatkowymi
+Para obter os termos de garantia                                                         tot 45°C (41° tot 113°F).                                          specificerade            4. Nie blokuj żadnych otworów                informacjami dotyczącymi
+aplicáveis e condições e informações         Tutti i marchi sono di proprietà
+                                             dei rispettivi titolari. Midas, Klark                                                                          vagnar, ställ, stativ,   wentylacyjnych. Instaluj zgodnie z           ograniczonej gwarancji Music Tribe,
+adicionais a respeito da garantia                                                                                                                           fästen eller bord.       instrukcjami producenta.                     zapoznaj się ze wszystkimi szczegółami
+limitada do Music Tribe, favor verificar     Teknik, Lab Gruppen, Lake, Tannoy,
+                                             Turbosound, TC Electronic, TC Helicon,      WETTELIJKE ONTKENNING                                              Var försiktig för att    5. Nie instaluj w pobliżu źródeł             w trybie online pod adresem
+detalhes na íntegra através do website                                                                                              undvika att vagnen/                                                                           community.musictribe.com/support.
+community.musictribe.com/support.            Behringer, Bugera, Aston Microphones        Music Tribe aanvaardt geen                                                                  ciepła, takich jak grzejniki, rejestratory
+                                             e Coolaudio sono marchi o marchi            aansprakelijkheid voor enig verlies        apparatkombinationen tippar när                  ciepła, kuchenki lub inne urządzenia
+                                             registrati di Music Tribe Global Brands     dat kan worden geleden door een            den flyttas.                                     (w tym wzmacniacze), które generują
+                                             Ltd. © Music Tribe Global Brands Ltd.       persoon die geheel of gedeeltelijk         8. Undvik installation i trånga                  ciepło.
+(IT) Istruzioni di sicurezza                 2024 Tutti i diritti riservati.             vertrouwt op enige beschrijving,           utrymmen som bokhyllor.                          6. Używaj tylko akcesoriów                   (JP) 安全指示
+importanti                                                                               foto of verklaring hierin. Technische      9. Placera inte nära öppen låga,                 określonych przez producenta.                1. すべての指示を読んで、
+1. Per favore, leggere e seguire tutte                                                   specificaties, verschijningen en andere    såsom tända ljus.                                                      7. Używaj tylko        従ってください。
+                                             GARANZIA LIMITATA                           informatie kunnen zonder voorafgaande      10. Driftstemperaturområde 5° till
+le istruzioni.
+                                             Per i termini e le condizioni di garanzia   kennisgeving worden gewijzigd. Alle
+                                                                                                                                                                                                           określonych            2. 屋外の製品を除き、機器
+                                                                                                                                    45° C (41° till 113° F).
+2. Mantenere l'apparecchio lontano           applicabili e le informazioni aggiuntive    handelsmerken zijn eigendom van hun
+                                                                                                                                                                                                           wózków, stojaków,      を水から遠ざけてください。
+dall'acqua, tranne per i prodotti                                                                                                                                                                          statywów,
+                                             relative alla garanzia limitata di Music    respectievelijke eigenaren. Midas, Klark                                                                          uchwytów lub           3. 乾いた布でのみ清掃して
+destinati all'uso all'aperto.                Tribe, consultare online i dettagli         Teknik, Lab Gruppen, Lake, Tannoy,         FRISKRIVNINGSKLAUSUL                                                                          ください。
+3. Pulire solo con un panno asciutto.                                                                                                                                                                      stołów. Uważaj,
+                                             completi su community.musictribe.           Turbosound, TC Electronic, TC Helicon,     Music Tribe tar inget ansvar för                 aby zapobiec przewróceniu się wózka/         4. 通気口を塞がないでくだ
+4. Non ostruire alcuna apertura di           com/support.                                Behringer, Bugera, Aston Microphones
+ventilazione. Installare in conformità
+                                                                                                                                    någon förlust som kan drabbas av                 aparatu podczas przemieszczania.             さい。メーカーの指示に従っ
+                                                                                         en Coolaudio zijn handelsmerken of         någon person som helt eller delvis                                                            てインストールしてください。
+alle istruzioni del produttore.                                                                                                                                                      8. Unikaj instalacji w ciasnych
+                                                                                         gedeponeerde handelsmerken van             förlitar sig på någon beskrivning,               miejscach, takich jak regały na książki.     5. 暖房器、ヒートレジスタ
+5. Non installare vicino a fonti di                                                      Music Tribe Global Brands Ltd. © Music     fotografi eller uttalande som finns här.
+calore come termosifoni, bocchette           (NL) Belangrijke                            Tribe Global Brands Ltd. 2024 Alle         Tekniska specifikationer, utseenden
+                                                                                                                                                                                     9. Nie umieszczaj w pobliżu                  ー、ストーブなどの発熱機器
+di calore, fornelli o altri apparecchi       veiligheidsvoorschriften                    rechten voorbehouden.                      och annan information kan ändras
+                                                                                                                                                                                     źródeł otwartego ognia, takich jak           （アンプを含む）の近くには
+(compresi gli amplificatori) che                                                                                                                                                     zapalone świeczki.                           取り付けないでください。
+                                             1. Lees alsjeblieft alle instructies en                                                utan föregående meddelande. Alla
+producono calore.                                                                                                                                                                    10. Zakres temperatury pracy od 5°
+                                             volg deze op.
+                                                                                         BEPERKTE GARANTIE                          varumärken tillhör respektive ägare.
+                                                                                                                                                                                     do 45°C (41° do 113°F).                      6. メーカーが指定したアタ
+6. Utilizzare solo accessori specificati     2. Houd het apparaat uit de buurt                                                      Midas, Klark Teknik, Lab Gruppen, Lake,                                                       ッチメント/アクセサリーのみ
+dal produttore.                              van water, behalve voor producten die       Voor de toepasselijke                      Tannoy, Turbosound, TC Electronic,                                                            使用してください。
+                       7. Usare solo         bedoeld zijn voor buitengebruik.            garantievoorwaarden en aanvullende         TC Helicon, Behringer, Bugera,
+                                                                                         informatie met betrekking tot de                                                            ZASTRZEŻENIA PRAWNE                                    指定され     7.
+                       carrelli, supporti,                                                                                          Aston Microphones och Coolaudio
+                                             3. Reinig alleen met een droge doek.
+                                                                                         beperkte garantie van Music Tribe,                                                          Music Tribe nie ponosi                               たカート、スタ
+                       treppiedi, staffe o                                                                                          är varumärken eller registrerade
+                       tavoli specificati.
+                                             4. Blokker geen ventilatieopeningen.        zie de volledige details online op         varumärken som tillhör Music Tribe Global        odpowiedzialności za jakiekolwiek                    ンド、三脚、ブ
+                       Prestare
+                                             Installeer volgens de instructies van de    community.musictribe.com/support.          Brands Ltd. © Music Tribe Global Brands          straty, które mogą ponieść osoby,                    ラケット、また
+                       attenzione per
+                                             fabrikant.
+                                                                                                                                    Ltd. 2024 Alla Rättigheter reserverade.          które polegają w całości lub w                       はテーブルの
+evitare il ribaltamento durante lo           5. Installeer niet in de buurt van                                                                                                      części na jakimkolwiek opisie,                       み使用してく
+spostamento della combinazione               warmtebronnen zoals radiatoren,                                                                                                         fotografii lub oświadczeniu                  ださい。カート/機器の組み合
+carrello/apparecchio.                        warmte registers, fornuizen of andere       (SE) Viktiga                               BEGRÄNSAD GARANTI                                zawartym w niniejszym dokumencie.            わせを移動する際には、転倒
+                                             apparaten (inclusief versterkers) die       säkerhetsanvisningar                                                                        Specyfikacje techniczne, wygląd i            を防ぐよう注意してくだ
+8. Evitare l'installazione in spazi                                                                                                 För tillämpliga garantivillkor och
+                                             warmte produceren.                                                                                                                      inne informacje mogą ulec zmianie            さい。
+confinati come librerie.                                                                 1. Vänligen läs och följ alla              ytterligare information om Music Tribes
+                                             6. Gebruik alleen accessoires die                                                                                                       bez powiadomienia. Wszystkie
+9. Non posizionare vicino a fonti di         door de fabrikant zijn gespecificeerd.      instruktioner noggrant.                    begränsade garanti, se fullständig
+                                                                                                                                                                                     znaki towarowe są własnością ich             8. 書棚などの密閉された
+fiamma nude, come candele accese.                                                        2. Håll apparaten borta från vatten,       information online på community.
+                                                                                                                                                                                     odpowiednich właścicieli. Midas,             空間には設置しないでくだ
+                                                                  7. Gebruik                                                        musictribe.com/support.
+10. Intervallo di temperatura                                                            förutom för utomhusprodukter.                                                               Klark Teknik, Lab Gruppen, Lake,             さい。
+                                                                  alleen
+di funzionamento da 5° a 45° C                                    gespecificeerde        3. Rengör endast med en torr trasa.                                                         Tannoy, Turbosound, TC Electronic,           9. 裸火のような火の元の近
+(41° a 113° F)                                                    karren, standaards,    4. Blockera inte några                                                                      TC Helicon, Behringer, Bugera, Aston         くに置かないでください。
+                                                                  statieven, beugels     ventilationsöppningar. Installera enligt                                                    Microphones i Coolaudio są znakami
+                                                                  of tafels. Wees        tillverkarens anvisningar.                                                                  towarowymi lub zastrzeżonymi
+6    962 SEQUENTIAL SWITCH                                                    Quick Start Guide   7
+
+10. 動作温度範囲は摂氏 5                      子等。 若使用手推车来搬运设
+度から 45 度 (華氏 41 度から                  备, 请注意安全放置设备, 以
+113 度) です。                           避免手推车和设备倾倒而
+                                     受伤。
+                                     6. 请勿安装在密闭空间, 如书
+法的放棄                                 柜或类似装置。
+ここに含まれる記述、
+                                     7. 请勿将本产品安装在热源
+写真、意見の全体または一
+                                     附近, 如暖气片, 炉子或其它产
+部に依拠して､いかなる人
+                                     生热量的设备 (包括功放器)
+が損害を生じさせた場合に
+                                     。 产品上不要放置裸露的火焰
+も､MUSIC Tribe は一切の賠償
+                                     源, 如点燃的蜡烛。
+責任を負いません。技術仕
+様､外観およびその他の情報                        8. 如果液体流入或异物落入
+は予告なく変更になる場合                         设备内, 设备遭雨淋或受潮, 设
+があります。商標はすべて､                        备不 能正常运作或被摔坏等,
+それぞれの所有者に帰属し                         设备受损需进行维修时, 所有
+ます。Midas､Klark Teknik､               维修均须由 合格的维修人员
+Lab Gruppen､Lake､Tannoy､             进行维修。
+Turbosound､TC Electronic､
+TC Helicon､Behringer､Bugera､Aston    法律声明
+Microphones および Coolaudio は
+Music Tribe Global Brands Ltd. の商標   对于任何因在此说明书提到
+または登録商標です。© Music                    的全部或部份描述、 图片或
+Tribe Global Brands Ltd. 2024 無断転    声明而造成的损失, Music Tribe
+用禁止。                                 不负任何责任。 技术参数和
+                                     外观若有更改, 恕不另行通
+                                     知。 所有的商标均为其各自所
+限定保証                                 有者的财产。 Midas, Klark Teknik,
+                                     Lab Gruppen, Lake, Tannoy,
+適用される保証条件と
+                                     Turbosound, TC Electronic, TC Helicon,
+Music Tribe の限定保証に関
+する概要については、オン                         Behringer, Bugera, Aston Microphones
+ライン上 community.musictribe.           和 Coolaudio 是 Music Tribe Global
+com/support にて詳細をご確認                 Brands Ltd. 公司的商标或注册
+ください。                                商标。 © Music Tribe Global Brands
+                                     Ltd. 2024 版权所有。
+
+
+(CN) 安全须知                            保修条款
+1.请阅读, 保存, 遵守所有
+                                     有关音乐集团保修的适用条
+的说明, 注意所有的警示。
+                                     款及其它相关信息, 请登陆
+2. 请勿在靠近水的地方使用                       community.musictribe.com/support
+本产品。                                 网站查看完整的详细信息。
+3. 请用干布清洁本产品。
+4. 请只使用厂家指定的附属
+设备和配件。 不要堵塞任何
+通风口。按照制造商的说明进
+行安装。
+                 5. 请只使用厂
+                  家指定的或随
+                  货销售的手推
+                  车, 架子, 三角
+                  架, 支架和桌
+8   962 SEQUENTIAL SWITCH                                                                                                                           Quick Start Guide         9
+
+
+962 SEQUENTIAL SWITCH Controls          (EN) Controls                                                         (FR) Réglages
+                                        (1)   TRIGGER OUTPUTS – Sends a trigger output via 3.5 mm             (1)   TRIGGER OUTPUTS – Envoie une sortie de déclenchement
+                                              TS cable whenever the respective stage is active.                     via un câble TS de 3,5 mm chaque fois que l’étage
+                                              The adjacent LED will light to indicate an active stage.              correspondant est actif. La LED adjacente s’allumera pour
+                                                                                                                    indiquer une étape active.
+                                        (2)   TRIGGER BUTTON – Allows a stage to be
+                                              manually selected.                                              (2)   TRIGGER BUTTON – Permet à une scène d’être
+                                                                                                                    sélectionné manuellement.
+                                        (3)   TRIGGER INPUTS – Triggers from other modules can be
+                                              connected via 3.5 mm TS cable to activate specific stages.      (3)   TRIGGER INPUTS – Les déclencheurs d’autres modules
+                                                                                                                    peuvent être connectés via un câble TS de 3,5 mm pour
+                                        (4)   SHIFT – A trigger can be connected via 3.5 mm TS cable                activer des étapes spécifiques.
+                                              to activate the next stage in the sequence. When using
+                                              the 962 to create a 16 or 24-step sequencer with the 960,       (4)   SHIFT – Un déclencheur peut être connecté via un câble
+                                              this jack is usually connected to the OUT jack of the 960’s           TS de 3,5 mm pour activer l’étape suivante de la séquence.
+                                              first stage.                                                          Lorsque vous utilisez le 962 pour créer un séquenceur à
+                                                                                                                    16 ou 24 pas avec le 960, cette prise est généralement
+                                        (5)   SIG IN – One of the inputs is routed to the OUTPUT jacks              connectée à la prise OUT du premier étage du 960.
+                                              depending on which stage is active. If all 3 inputs are used,
+                                              the module will shift in 3 stages. If only the first 2 inputs   (5)   SIG IN – L’une des entrées est acheminée vers les prises
+                                              are used, the shift will alternate between stages 1 and 2.            OUTPUT en fonction de l’étage actif. Si les 3 entrées sont
+                                              These inputs are usually connected to the 960’s output                utilisées, le module se déplacera en 3 étapes. Si seulement
+                                              section.                                                              le premier 2 entrées sont utilisées, le décalage alternera
+                                                                                                                    entre les étages 1 et 2. Ces entrées sont généralement
+                                        (6)   OUTPUT – Send the output to another module via 3.5 mm                 connectées à la section de sortie du 960.
+                                              TS cable.
+                            (1)                                                                               (6)   OUTPUT – Envoyez la sortie à un autre module via un
+                                                                                                                    câble TS de 3,5 mm.
+                                        (ES) Controles
+                            (2)         (1)   TRIGGER OUTPUTS – Envía una salida de disparo a                 (DE) Bedienelemente
+                                              través de un cable TS de 3,5 mm siempre que la etapa
+                                              correspondiente esté activa. El LED adyacente se iluminará      (1)   TRIGGER OUTPUTS – Sendet einen Triggerausgang
+                            (3)               para indicar una etapa activa.                                        über ein 3,5 mm TS-Kabel, wenn die jeweilige Stufe
+                                                                                                                    aktiv ist. Die benachbarte LED leuchtet, um eine aktive
+                                        (2)   TRIGGER BUTTON – Permite que un escenario sea                         Stufe anzuzeigen.
+                                              seleccionado manualmente.
+                            (4)         (3)   TRIGGER INPUTS – Los disparadores de otros módulos se
+                                                                                                              (2)   TRIGGER BUTTON – Ermöglicht eine Bühne zu sein
+                                                                                                                    manuell ausgewählt.
+                                              pueden conectar a través de un cable TS de 3,5 mm para
+                                              activar etapas específicas.                                     (3)   TRIGGER INPUTS – Trigger von anderen Modulen können
+                                                                                                                    über ein 3,5-mm-TS-Kabel angeschlossen werden, um
+                                        (4)   SHIFT – Se puede conectar un disparador a través de                   bestimmte Stufen zu aktivieren.
+                            (5)   (6)         un cable TS de 3,5 mm para activar la siguiente etapa
+                                              de la secuencia. Cuando se usa el 962 para crear un             (4)   SHIFT – Ein Trigger kann über ein 3,5 mm TS-Kabel
+                                              secuenciador de 16 o 24 pasos con el 960, este jack                   angeschlossen werden, um die nächste Stufe der Sequenz
+                                              normalmente se conecta al jack OUT de la primera etapa                zu aktivieren. Wenn Sie mit dem 962 einen 16- oder
+                                              del 960.                                                              24-Stufen-Sequenzer mit dem 960 erstellen, wird diese
+                                                                                                                    Buchse normalerweise mit der OUT-Buchse der ersten
+                                        (5)   SIG IN – Una de las entradas se enruta a los jacks OUTPUT             Stufe des 960 verbunden.
+                                              dependiendo de la etapa que esté activa. Si se utilizan
+                                              las 3 entradas, el módulo cambiará en 3 etapas. Si solo el      (5)   SIG IN – Einer der Eingänge wird zu den OUTPUT-Buchsen
+                                              primero Se utilizan 2 entradas, el cambio alternará entre             geleitet, je nachdem, welche Stufe aktiv ist. Wenn alle 3
+                                              las etapas 1 y 2. Estas entradas generalmente se conectan             Eingänge verwendet werden, verschiebt sich das Modul in
+                                              a la sección de salida del 960.                                       3 Stufen. Wenn nur der erste Wenn 2 Eingänge verwendet
+                                                                                                                    werden, wechselt die Verschiebung zwischen den Stufen
+                                        (6)   OUTPUT – Envíe la salida a otro módulo mediante cable                 1 und 2. Diese Eingänge sind normalerweise mit dem
+                                              TS de 3,5 mm.                                                         Ausgangsabschnitt des 960 verbunden.
+                                                                                                              (6)   OUTPUT – Senden Sie den Ausgang über ein 3,5 mm
+                                                                                                                    TS-Kabel an ein anderes Modul.
+10    962 SEQUENTIAL SWITCH                                                                                                                                                                                                            Quick Start Guide   11
+
+(PT) Controles                                                         (NL) Bediening                                                      (PL) Sterowanica                                                  (CN) 控制
+(1)    TRIGGER OUTPUTS – Envia uma saída de trigger via                (1)   TRIGGER OUTPUTS – Stuurt een triggeruitgang via een           (1)   TRIGGER OUTPUTS – Wysyła wyjście wyzwalające przez          (1)   TRIGGER OUTPUTS – 只要相应的平台处于活动状
+       cabo TS de 3,5 mm sempre que o respectivo estágio                     3,5 mm TS-kabel wanneer de betreffende trap actief is.              kabel TS 3,5 mm, gdy odpowiedni stopień jest aktywny.             态, 就通过 3.5 mm TS 电缆发送触发输出。 相邻的
+       estiver ativo. O LED adjacente acenderá para indicar um               De aangrenzende LED gaat branden om een ​​actieve fase              Znajdująca się obok dioda LED zaświeci się, wskazując             LED 指示灯将亮起, 表示处于活动状态。
+       estágio ativo.                                                        aan te geven.                                                       aktywny etap.
+                                                                                                                                                                                                             (2)   TRIGGER BUTTON – 允许一个阶段 手动选择。
+(2)    TRIGGER BUTTON – Permite que um palco seja                      (2)   TRIGGER BUTTON – Maakt het mogelijk dat er een                (2)   TRIGGER BUTTON – Pozwala zaistnieć scenie
+       selecionado manualmente.                                              podium is handmatig geselecteerd.                                   wybrany ręcznie.                                            (3)   TRIGGER INPUTS – 可以通过 3.5 mm TS 电缆连接来
+                                                                                                                                                                                                                   自其他模块的触发器, 以激活特定平台。
+(3)    TRIGGER INPUTS – Gatilhos de outros módulos podem               (3)   TRIGGER INPUTS – Triggers van andere modules kunnen           (3)   TRIGGER INPUTS – Wyzwalacze z innych modułów
+       ser conectados via cabo TS de 3,5 mm para ativar estágios             worden aangesloten via 3,5 mm TS-kabel om specifieke                można podłączyć kablem TS 3,5 mm, aby aktywować             (4)   SHIFT – 可以通过 3.5 mm TS 电缆连接触发器, 以
+                                                                                                                                                                                                                   激活序列中的下一个阶段。 当使用 962 与 960 创
+       específicos.                                                          fasen te activeren.                                                 określone stopnie.
+                                                                                                                                                                                                                   建 16 步或 24 步音序器时, 此插孔通常连接到 960
+(4)    SHIFT – Um gatilho pode ser conectado via cabo TS de            (4)   SHIFT – Een trigger kan worden aangesloten via een            (4)   SHIFT – Wyzwalacz można podłączyć kablem TS 3,5 mm,               的第一级的 OUT 插孔。
+       3,5 mm para ativar o próximo estágio na sequência. Ao                 3,5 mm TS-kabel om de volgende fase in de reeks te                  aby aktywować następny etap sekwencji. Kiedy używasz
+       usar o 962 para criar um sequenciador de 16 ou 24 passos              activeren. Als je de 962 gebruikt om een ​​16- of 24-staps          962 do tworzenia 16- lub 24-krokowego sekwencera z          (5)   SIG IN – 根据激活的阶段, 将输入之一路由到
+       com o 960, este conector é normalmente conectado ao                   sequencer met de 960 te creëren, wordt deze aansluiting             960, to gniazdo jest zwykle połączone z gniazdem OUT              OUTPUT 插孔。 如果全部使用了 3 个输入, 则模块
+                                                                                                                                                                                                                   将分 3 个阶段进行转换。如果只有第一个 使用 2
+       conector OUT do primeiro estágio do 960.                              meestal op de OUT-aansluiting van de eerste trap van de             pierwszego stopnia 960.
+                                                                                                                                                                                                                   个输入, 移位将在第1阶段和第 2 阶段之间交替。
+                                                                             960 aangesloten.
+(5)    SIG IN – Uma das entradas é roteada para os conectores                                                                              (5)   SIG IN – Jedno z wejść jest kierowane do gniazd OUTPUT            这些输入通常连接到 960 的输出部分。
+       OUTPUT dependendo de qual estágio está ativo. Se todas          (5)   SIG IN – Een van de ingangen wordt naar de OUTPUT-                  w zależności od tego, który stopień jest aktywny. Jeśli
+       as 3 entradas forem usadas, o módulo mudará em 3                      aansluitingen geleid, afhankelijk van welke fase actief is.         wszystkie 3 wejścia są używane, moduł przesunie się w       (6)   OUTPUT – 通过 3.5 mm TS 电缆将输出发送到另一
+                                                                                                                                                                                                                   个模块。
+       estágios. Se apenas o primeiro 2 entradas são usadas,                 Als alle 3 de ingangen worden gebruikt, zal de module in 3          3 etapach. Gdyby tylko pierwszy Używane są 2 wejścia,
+       a mudança alternará entre os estágios 1 e 2. Essas                    fasen verschuiven. Al was het maar de eerste                        przesunięcie będzie się zmieniać między stopniami 1 i 2.
+       entradas são geralmente conectadas à seção de saída                   Er worden 2 ingangen gebruikt, de verschuiving wisselt              Wejścia te są zwykle podłączone do sekcji wyjściowej 960.
+       do 960.                                                               tussen trappen 1 en 2. Deze ingangen zijn meestal
+                                                                             verbonden met het uitgangsgedeelte van de 960.                (6)   OUTPUT – Wyślij wyjście do innego modułu za pomocą
+(6)    OUTPUT – Envie a saída para outro módulo via cabo TS                                                                                      kabla TS 3,5 mm.
+       de 3,5 mm.                                                      (6)   OUTPUT – Stuur de output naar een andere module via
+                                                                             een 3,5 mm TS-kabel.
+
+(IT) Controlli                                                                                                                             (JP) コントロール
+                                                                       (SE) Kontroller
+(1)    TRIGGER OUTPUTS – Invia un’uscita trigger tramite                                                                                   (1)   TRIGGER OUTPUTS – それぞれのステージがアクテ
+       cavo TS da 3,5 mm ogni volta che il rispettivo stadio è         (1)   TRIGGER OUTPUTS – Skickar en triggerutgång via                      ィブなときはいつでも､ 3.5 mm TS ケーブルを介し
+       attivo. Il LED adiacente si accenderà per indicare uno                3,5 mm TS-kabel när respektive steg är aktivt. Den                  てトリガー出力を送信します｡ 隣接する LED が点
+       stadio attivo.                                                        intilliggande lysdioden tänds för att indikera ett                  灯して、アクティブなステージを示します。
+(2)    TRIGGER BUTTON – Permette di essere un palcoscenico                   aktivt steg.                                                  (2)   TRIGGER BUTTON – ステージを可能にします手動
+       selezionato manualmente.                                        (2)   TRIGGER BUTTON – Tillåter ett stadium att vara                      で選択。
+(3)    TRIGGER INPUTS – I trigger di altri moduli possono                    manuellt valt.                                                (3)   TRIGGER INPUTS – 他のモジュールからのトリガー
+       essere collegati tramite cavo TS da 3,5 mm per attivare         (3)   TRIGGER INPUTS – Utlösare från andra moduler                        を3.5 mm TS ケーブルで接続して、 特定のステー
+       fasi specifiche.                                                      kan anslutas via 3,5 mm TS-kabel för att aktivera                   ジをアクティブにすることができます。
+(4)    SHIFT – Un trigger può essere collegato tramite cavo TS               specifika steg.                                               (4)   SHIFT – トリガーを 3.5 mm TS ケーブルを介して
+       da 3,5 mm per attivare la fase successiva nella sequenza.       (4)   SHIFT – En trigger kan anslutas via 3,5 mm TS-kabel för             接続して、シーケンスの次のステージをアクティ
+       Quando si usa il 962 per creare un sequencer a 16 o 24                att aktivera nästa steg i sekvensen. När du använder 962            ブにすることができます｡ 962 を使用して 960 で
+       passi con il 960, questo jack è solitamente collegato al jack         för att skapa en 16 eller 24-stegs sequencer med 960 är             16 または 24 ステップのシーケンサーを作成する
+       OUT del primo stadio del 960.                                         denna jack vanligtvis ansluten till OUT-uttaget på 960: s           場合､ このジャックは通常､ 960 の最初のステー
+                                                                             första steg.                                                        ジの OUT ジャックに接続されます。
+(5)    SIG IN- Uno degli ingressi viene indirizzato alle prese
+       OUTPUT a seconda di quale stadio è attivo. Se vengono           (5)   SIG IN – En av ingångarna dirigeras till OUTPUT-              (5)   SIG IN – アクティブなステージに応じて､ 入力
+       utilizzati tutti e 3 gli ingressi, il modulo si sposterà in           uttagen beroende på vilket steg som är aktivt. Om alla              の 1 つが OUTPUT ジャックにルーティングされま
+       3 fasi. Se solo il primo Vengono utilizzati 2 ingressi, lo            3 ingångarna används kommer modulen att växlas i tre                す｡ 3 つの入力すべてが使用される場合､ モジュ
+       spostamento si alternerà tra gli stadi 1 e 2. Questi ingressi         steg. Om bara den första 2 ingångar används, växlingen              ールは 3 段階でシフトします｡ 最初の場合のみ
+       sono solitamente collegati alla sezione di uscita del 960.            växlar mellan steg 1 och 2. Dessa ingångar är vanligtvis            2 つの入力が使用され､ シフトはステージ 1 と
+                                                                             anslutna till 960: s utgångssektion.                                2 の間で交互になります｡ これらの入力は通常､
+(6)    OUTPUT – Inviare l’uscita a un altro modulo tramite cavo                                                                                  960 の出力セクションに接続されます。
+       TS da 3,5 mm.                                                   (6)   OUTPUT – Skicka utgången till en annan modul via
+                                                                             3,5 mm TS-kabel.                                              (6)   OUTPUT – 3.5 mm TS ケーブルを介して出力を別の
+                                                                                                                                                 モジュールに送信します。
+12    962 SEQUENTIAL SWITCH                                                                                                                                                                                                                                      Quick Start Guide         13
+
+Power Connection                                                                                                                               Conexión Eléctrica
+
+
+
+
+The 962 SEQUENTIAL SWITCH module comes with the required power cable for connecting to a standard Eurorack power supply system.                El módulo 962 SEQUENTIAL SWITCH viene con el cable de alimentación necesario para conectarse a un sistema de suministro de energía
+Follow these steps to connect power to the module. It is easier to make these connections before the module has been mounted into a            Eurorack estándar. Siga estos pasos para conectar la alimentación al módulo. Es más fácil realizar estas conexiones antes de que el
+rack case.                                                                                                                                     módulo se haya montado en una caja de rack.
+1.    Turn the power supply or rack case power off and disconnect the power cable.                                                             1.    Apague la fuente de alimentación o la caja del bastidor y desconecte el cable de alimentación.
+2.    Insert the 16-pin connector on the power cable into the socket on the power supply or rack case. The connector has a tab that will       2.    Inserte el conector de 16 clavijas del cable de alimentación en la toma de la fuente de alimentación o en la caja del bastidor. El
+      align with the gap in the socket, so it cannot be inserted incorrectly. If the power supply does not have a keyed socket, be sure to           conector tiene una pestaña que se alineará con el espacio en el zócalo, por lo que no se puede insertar incorrectamente. Si la fuente
+      orient pin 1 (-12 V) with the red stripe on the cable.                                                                                         de alimentación no tiene un enchufe con llave, asegúrese de orientar el pin 1 (-12 V) con la raya roja en el cable.
+3.    Insert the 10-pin connector into the socket on the back of the module. The connector has a tab that will align with the socket for       3.    Inserte el conector de 10 pines en el zócalo en la parte posterior del módulo. El conector tiene una pestaña que se alineará con el
+      correct orientation.                                                                                                                           enchufe para una orientación correcta.
+4.    After both ends of the power cable have been securely attached, you may mount the module in a case and                                   4.    Una vez conectados firmemente ambos extremos del cable de alimentación, puede montar el módulo en una caja y
+      turn on the power supply.                                                                                                                      Encienda la fuente de alimentación.
+
+
+Installation                                                                                                                                   Instalación
+The necessary screws are included with the module for mounting in a Eurorack case. Connect the power cable before mounting.                    Los tornillos necesarios se incluyen con el módulo para su montaje en una caja Eurorack. Conecte el cable de alimentación antes
+                                                                                                                                               del montaje.
+Depending on the rack case, there may be a series of fixed holes spaced 2 HP apart along the length of the case, or a track that allows
+individual threaded plates to slide along the length of the case. The free-moving threaded plates allow precise positioning of the module,     Dependiendo de la caja del bastidor, puede haber una serie de orificios fijos separados 2 HP a lo largo de la caja, o una pista que permita
+but each plate should be positioned in the approximate relation to the mounting holes in your module before attaching the screws.              que las placas roscadas individuales se deslicen a lo largo de la caja. Las placas roscadas de movimiento libre permiten un posicionamiento
+                                                                                                                                               preciso del módulo, pero cada placa debe colocarse en una relación aproximada a los orificios de montaje en su módulo antes de colocar
+Hold the module against the Eurorack rails so that each of the mounting holes are aligned with a threaded rail or threaded plate. Attach       los tornillos.
+the screws part way to start, which will allow small adjustments to the positioning while you get them all aligned. After the final position
+has been established, tighten the screws down.                                                                                                 Sostenga el módulo contra los rieles Eurorack de modo que cada uno de los orificios de montaje esté alineado con un riel o placa roscada.
+                                                                                                                                               Coloque los tornillos parcialmente para comenzar, lo que permitirá pequeños ajustes en la posición mientras los alinea todos. Una vez
+                                                                                                                                               establecida la posición final, apriete el tornillos hacia abajo.
+14    962 SEQUENTIAL SWITCH                                                                                                                                                                                                                                Quick Start Guide        15
+
+Connexion Électrique                                                                                                                         Netzanschluss
+
+
+
+
+Le module 962 SEQUENTIAL SWITCH est livré avec le câble d’alimentation requis pour la connexion à un système d’alimentation standard         Das 962 SEQUENTIAL SWITCH Modul wird mit dem erforderlichen Stromkabel für den Anschluss an ein Standard-Eurorack-
+Eurorack. Suivez ces étapes pour connecter l’alimentation au module. Il est plus facile d’effectuer ces connexions avant que le module       Stromversorgungssystem geliefert. Befolgen Sie diese Schritte, um das Modul mit Strom zu versorgen. Es ist einfacher, diese
+n’ait été monté dans un boîtier en rack.                                                                                                     Verbindungen herzustellen, bevor das Modul in ein Rackgehäuse eingebaut wurde.
+1.    Mettez le bloc d’alimentation ou le boîtier de rack hors tension et débranchez le câble d’alimentation.                                1.    Schalten Sie das Netzteil oder das Rackgehäuse aus und ziehen Sie das Netzkabel ab.
+2.    Insérez le connecteur à 16 broches du câble d’alimentation dans la prise du bloc d’alimentation ou du boîtier du rack. Le connecteur   2.    Stecken Sie den 16-poligen Stecker am Netzkabel in die Buchse am Netzteil oder im Rack-Gehäuse. Der Anschluss verfügt über eine
+      a une languette qui s’alignera avec l’espace dans la prise, afin qu’il ne puisse pas être inséré de manière incorrecte. Si le bloc           Lasche, die an der Lücke in der Buchse ausgerichtet ist, sodass sie nicht falsch eingesetzt werden kann. Wenn das Netzteil keine
+      d’alimentation n’a pas de prise à clé, veillez à orienter la broche 1 (-12 V) avec la bande rouge sur le câble.                              Schlüsselbuchse hat, achten Sie darauf, Pin 1 (-12 V) mit dem roten Streifen am Kabel auszurichten.
+3.    Insérez le connecteur à 10 broches dans la prise à l’arrière du module. Le connecteur a une languette qui s’alignera avec la prise     3.    Stecken Sie den 10-poligen Stecker in die Buchse auf der Rückseite des Moduls. Der Anschluss verfügt über eine Lasche, die zur
+      pour une orientation correcte.                                                                                                               korrekten Ausrichtung an der Buchse ausgerichtet wird.
+4.    Une fois que les deux extrémités du câble d’alimentation ont été solidement fixées, vous pouvez monter le module dans un boîtier       4.    Nachdem beide Enden des Netzkabels fest angeschlossen wurden, können Sie das Modul in einem Gehäuse und montieren
+      et allumez l’alimentation.                                                                                                                   Schalten Sie die Stromversorgung ein.
+
+
+Installation                                                                                                                                 Installation
+Les vis nécessaires sont incluses avec le module pour le montage dans un boîtier Eurorack. Connectez le câble d’alimentation avant le        Die erforderlichen Schrauben sind im Lieferumfang des Moduls für die Montage in einem Eurorack-Gehäuse enthalten. Schließen Sie das
+montage.                                                                                                                                     Netzkabel vor der Montage an.
+Selon le cas de rack, il peut y avoir une série de trous fixes espacés de 2 HP sur la longueur du cas, ou une piste qui permet aux plaques   Abhängig vom Rack-Gehäuse kann es eine Reihe von festen Löchern geben, die entlang der Länge des Gehäuses 2 PS voneinander
+filetées individuelles de glisser le long de la longueur du cas. Les plaques filetées à mouvement libre permettent un positionnement         entfernt sind, oder eine Schiene, mit der einzelne Gewindeplatten entlang der Länge des Gehäuses gleiten können. Die frei beweglichen
+précis du module, mais chaque plaque doit être positionnée approximativement par rapport aux trous de montage de votre module avant          Gewindeplatten ermöglichen eine präzise Positionierung des Moduls. Jede Platte sollte jedoch in ungefährer Beziehung zu den
+de fixer les vis.                                                                                                                            Befestigungslöchern in Ihrem Modul positioniert werden vor dem Anbringen der Schrauben.
+Maintenez le module contre les rails Eurorack de sorte que chacun des trous de montage soit aligné avec un rail fileté ou une plaque         Halten Sie das Modul so gegen die Eurorack-Schienen, dass jedes der Befestigungslöcher mit einer Gewindeschiene oder einer
+filetée. Fixez les vis partiellement pour commencer, ce qui permettra de petits ajustements au positionnement pendant que vous les           Gewindeplatte ausgerichtet ist. Bringen Sie die Schrauben teilweise an, um zu beginnen. Dadurch können Sie die Position geringfügig
+alignerez tous. Une fois la position finale établie, resserrez le vis vers le bas.                                                           anpassen, während Sie alle ausrichten. Nachdem die endgültige Position festgelegt wurde, ziehen Sie die fest Schrauben fest.
+16    962 SEQUENTIAL SWITCH                                                                                                                                                                                                                                    Quick Start Guide         17
+
+Conexão de Força                                                                                                                          Connessione di Alimentazione
+
+
+
+
+O módulo 962 SEQUENTIAL SWITCH vem com o cabo de alimentação necessário para conectar a um sistema de fonte de alimentação                Il modulo 962 SEQUENTIAL SWITCH viene fornito con il cavo di alimentazione necessario per il collegamento a un sistema di alimentazione
+Eurorack padrão. Siga estas etapas para conectar a alimentação ao módulo. É mais fácil fazer essas conexões antes que o módulo seja       Eurorack standard. Seguire questi passaggi per collegare l’alimentazione al modulo. È più facile effettuare questi collegamenti prima che
+montado em um gabinete de rack.                                                                                                           il modulo sia stato montato in un case rack.
+1.    Desligue a fonte de alimentação ou o gabinete do rack e desconecte o cabo de alimentação.                                           1.     Spegnere l’alimentatore o il case del rack e scollegare il cavo di alimentazione.
+2.    Insira o conector de 16 pinos do cabo de alimentação no soquete da fonte de alimentação ou no gabinete do rack. O conector possui   2.     Inserire il connettore a 16 pin del cavo di alimentazione nella presa sull’alimentatore o sulla custodia del rack. Il connettore ha una
+      uma aba que se alinhará com a lacuna no soquete, de forma que não pode ser inserido incorretamente. Se a fonte de alimentação              linguetta che si allineerà con lo spazio nella presa, quindi non può essere inserito in modo errato. Se l’alimentatore non dispone di
+      não tiver um soquete chaveado, certifique-se de orientar o pino 1 (-12 V) com a faixa vermelha no cabo.                                    una presa con chiave, assicurarsi di orientare il pin 1 (-12 V) con la striscia rossa sul cavo.
+3.    Insira o conector de 10 pinos no soquete na parte traseira do módulo. O conector tem uma guia que se alinha ao soquete para         3.     Inserire il connettore a 10 pin nella presa sul retro del modulo. Il connettore ha una linguetta che si allineerà con la presa per un
+      orientação correta.                                                                                                                        corretto orientamento.
+4.    Depois que ambas as extremidades do cabo de alimentação forem firmemente conectadas, você pode montar o módulo em uma               4.     Dopo che entrambe le estremità del cavo di alimentazione sono state fissate saldamente, è possibile montare il modulo in una
+      caixa e Ligue a fonte de energia.                                                                                                          custodia e accendere l’alimentazione.
+
+
+Instalação                                                                                                                                Installazione
+Os parafusos necessários estão incluídos com o módulo para montagem em uma caixa Eurorack. Conecte o cabo de alimentação antes da         Le viti necessarie sono incluse con il modulo per il montaggio in una custodia Eurorack. Collegare il cavo di alimentazione prima del
+montagem.                                                                                                                                 montaggio.
+Dependendo da caixa do rack, pode haver uma série de orifícios fixos espaçados de 2 HP ao longo do comprimento da caixa, ou um            A seconda del case del rack, potrebbero esserci una serie di fori fissi distanziati di 2 HP l’uno dall’altro lungo la lunghezza del case, o
+trilho que permite que placas roscadas individuais deslizem ao longo do comprimento da caixa. As placas roscadas de movimento livre       un binario che consente alle singole piastre filettate di scorrere lungo la lunghezza del case. Le piastre filettate a movimento libero
+permitem o posicionamento preciso do módulo, mas cada placa deve ser posicionada em relação aproximada aos orifícios de montagem          consentono un posizionamento preciso del modulo, ma ciascuna piastra deve essere posizionata in relazione approssimativa con i fori di
+em seu módulo antes de colocar os parafusos.                                                                                              montaggio nel modulo prima di fissare le viti.
+Segure o módulo contra os trilhos Eurorack de forma que cada um dos orifícios de montagem fiquem alinhados com um trilho ou placa         Tenere il modulo contro le guide Eurorack in modo che ciascuno dei fori di montaggio sia allineato con una guida filettata o una piastra
+rosqueada. Prenda os parafusos parcialmente para começar, o que permitirá pequenos ajustes no posicionamento enquanto você os             filettata. Attacca le viti in parte per iniziare, il che consentirà piccoli aggiustamenti al posizionamento mentre le fai allineare tutte. Dopo
+alinha. Depois que a posição final for estabelecida, aperte o parafusos para baixo.                                                       aver stabilito la posizione finale, stringere il viti verso il basso.
+18    962 SEQUENTIAL SWITCH                                                                                                                                                                                                                                Quick Start Guide          19
+
+Stroomaansluiting                                                                                                                        Strömanslutning
+
+
+
+
+De 962 SEQUENTIAL SWITCH module wordt geleverd met de benodigde voedingskabel voor aansluiting op een standaard Eurorack-                962 SEQUENTIAL SWITCH-modulen levereras med den nödvändiga strömkabeln för anslutning till ett vanligt Eurorack-nätaggregat. Följ
+voedingssysteem. Volg deze stappen om de module van stroom te voorzien. Het is gemakkelijker om deze aansluitingen te maken              dessa steg för att ansluta ström till modulen. Det är lättare att göra dessa anslutningar innan modulen har monterats i ett rackfodral.
+voordat de module in een rekbehuizing is gemonteerd.
+                                                                                                                                         1.    Stäng av strömmen eller rackhöljet och koppla bort strömkabeln.
+1.    Schakel de voeding of de rekbehuizing uit en koppel de voedingskabel los.
+                                                                                                                                         2.    Sätt i den 16-poliga kontakten på strömkabeln i uttaget på strömförsörjningen eller rackfodralet. Kontaktdonet har en flik som
+2.    Steek de 16-pins connector van de voedingskabel in de aansluiting op de voedingseenheid of rekbehuizing. De connector heeft              kommer i linje med springan i uttaget så att den inte kan sättas in felaktigt. Om strömförsörjningen inte har ett nyckeluttag, se till
+      een lipje dat wordt uitgelijnd met de opening in de socket, zodat deze niet verkeerd kan worden geplaatst. Als de voeding geen           att orientera stift 1 (-12 V) med den röda remsan på kabeln.
+      contactdoos met sleutel heeft, zorg er dan voor dat pen 1 (-12 V) met de rode streep op de kabel wordt georiënteerd.
+                                                                                                                                         3.    Sätt i 10-polig kontakt i uttaget på modulens baksida. Kontaktdonet har en flik som kommer i linje med uttaget för
+3.    Steek de 10-pins connector in de aansluiting aan de achterkant van de module. De connector heeft een lipje dat uitgelijnd is met         korrekt orientering.
+      de aansluiting voor de juiste oriëntatie.
+                                                                                                                                         4.    Efter att båda ändarna av strömkabeln har anslutits ordentligt kan du montera modulen i ett fodral och
+4.    Nadat beide uiteinden van de voedingskabel stevig zijn bevestigd, kunt u de module in een hoesje monteren en                             slå på strömförsörjningen.
+      schakel de stroomtoevoer in.
+
+                                                                                                                                         Installation
+Installatie
+                                                                                                                                         De nödvändiga skruvarna ingår i modulen för montering i ett Eurorack-fodral. Anslut strömkabeln före montering.
+De benodigde schroeven worden bij de module geleverd voor montage in een Eurorack-koffer. Sluit de voedingskabel aan voor montage.       Beroende på rackfodralet kan det finnas en serie fasta hål som är åtskilda 2 hk längs höljets längd eller ett spår som gör att enskilda
+Afhankelijk van de rackbehuizing kan er een reeks vaste gaten zijn die 2 HP uit elkaar liggen over de lengte van de behuizing, of een    gängade plattor kan glida längs höljets längd. De fritt rörliga gängade plattorna möjliggör exakt positionering av modulen, men varje
+rail waardoor individuele platen met schroefdraad langs de lengte van de behuizing kunnen schuiven. De vrij bewegende plaatjes met       platta bör placeras i ungefärlig relation till monteringshålen i din modul innan du skruvar fast.
+schroefdraad maken een nauwkeurige positionering van de module mogelijk, maar elke plaat moet ongeveer in verhouding tot de              Håll modulen mot Eurorack-skenorna så att var och en av monteringshålen är inriktade mot en gängad skena eller gängad platta. Fäst
+montagegaten in uw module worden geplaatst                                                                                               skruvarna delvis för att börja, vilket gör det möjligt för små justeringar av positioneringen medan du justerar dem alla. När den slutliga
+voordat u de schroeven bevestigt.                                                                                                        positionen har fastställts, dra åt skruvarna..
+Houd de module tegen de Eurorack-rails zodat elk van de montagegaten is uitgelijnd met een rail met schroefdraad of een plaat met
+schroefdraad. Bevestig de schroeven halverwege om te beginnen, waardoor kleine aanpassingen aan de positionering mogelijk zijn
+terwijl u ze allemaal uitgelijnd krijgt. Nadat de definitieve positie is bepaald, draait u de schroeven vast.
+20    962 SEQUENTIAL SWITCH                                                                                                                                                                   Quick Start Guide   21
+
+Podłączenie Zasilania                                                                                                                電源接続
+
+
+
+
+Moduł 962 SEQUENTIAL SWITCH jest wymagany kabel zasilający do podłączenia do standardowego systemu zasilania Eurorack.               962 SEQUENTIAL SWITCH モジュールには､ 標準の Eurorack 電源システムに接続するために必要な電源ケーブルが付属
+Wykonaj poniższe czynności, aby podłączyć zasilanie do modułu. Łatwiej jest wykonać te połączenia przed zamontowaniem modułu         しています。次の手順に従って､ モジュールに電源を接続します。モジュールをラックケースに取り付ける前に、これ
+w obudowie rack.                                                                                                                     らの接続を行う方が簡単です。
+1.    Wyłącz zasilacz lub obudowę szafy i odłącz kabel zasilający.                                                                   1.   電源装置またはラックケースの電源を切り、電源ケーブルを外します。
+2.    Włóż 16-stykowe złącze przewodu zasilającego do gniazda w zasilaczu lub w szafie typu Rack. Złącze ma wypustkę, która będzie   2.   電源ケーブルの 16 ピンコネクタを電源装置またはラックケースのソケットに挿入します。コネクタにはソケッ
+      wyrównana ze szczeliną w gnieździe, więc nie można jej nieprawidłowo włożyć. Jeśli zasilacz nie ma gniazda z kluczem, należy        トの隙間に合うタブが付いているので、間違って挿入することはできません。電源装置にキー付きソケットが
+      zorientować styk 1 (-12 V) z czerwonym paskiem na kablu.                                                                            ない場合は、必ずピン 1 (-12 V ) をケーブルの赤いストライプに向けてください。
+3.    Włóż 10-pinowe złącze do gniazda z tyłu modułu. Złącze ma wypustkę, która będzie wyrównana z gniazdem, aby zapewnić            3.   モジュールの背面にあるソケットに 10 ピンコネクタを挿入します。コネクタには、正しい方向に向けてソケッ
+      prawidłową orientację.                                                                                                              トと位置合わせするタブがあります。
+4.    Po solidnym zamocowaniu obu końców kabla zasilającego można zamontować moduł w obudowie i włącz zasilanie.                     4.   電源ケーブルの両端がしっかりと取り付けられたら、モジュールをケースに取り付けて､ 電源を入れます。
+
+
+Instalacja                                                                                                                           インストール
+Do modułu dołączone są niezbędne śruby do montażu w skrzynce Eurorack. Podłącz kabel zasilający przed montażem.                      必要なネジは、ユーロラックケースに取り付けるためのモジュールに含まれています｡ 取り付ける前に電源ケーブル
+W zależności od obudowy szafy może występować szereg stałych otworów rozmieszczonych w odstępach 2 HP na całej długości              を接続してください。
+obudowy lub prowadnica, która umożliwia przesuwanie pojedynczych gwintowanych płyt wzdłuż całej obudowy. Swobodnie                   ラックケースによっては、ケースの長さに沿って 2 HP 間隔で配置された一連の固定穴､ または個々のネジ付きプレ
+poruszające się płytki gwintowane umożliwiają precyzyjne ustawienie modułu, ale każda płyta powinna być umieszczona w przybliżeniu   ートをケースの長さに沿ってスライドできるトラックが存在する場合があります｡ 自由に動くネジ付きプレートによ
+w stosunku do otworów montażowych w module przed wkręceniem śrub.                                                                    り､ モジュールを正確に配置できますが､ 各プレートは､ モジュールの取り付け穴とほぼの関係で配置する必要が
+Przytrzymaj moduł na szynach Eurorack, tak aby każdy z otworów montażowych był wyrównany z szyną gwintowaną lub płytą                あります。ネジを取り付ける前に。
+gwintowaną. Wkręć śruby częściowo, aby rozpocząć, co pozwoli na drobne korekty położenia, gdy wszystkie zostaną wyrównane.           モジュールをユーロラックレールに押し付けて､ 各取り付け穴がネジ付きレールまたはネジ付きプレートと揃うよう
+Po ustaleniu ostatecznej pozycji dokręć przykręcić.                                                                                  にします。開始の途中でネジを取り付けます。これにより､ すべてのネジを揃えながら､ 位置を微調整できます。最
+                                                                                                                                     終的な位置が確立されたら､ 締めますネジを締めます。
+22   962 SEQUENTIAL SWITCH                                                                                                      Quick Start Guide   23
+
+电源连接                                                                      Specification
+                                                                          Inputs
+                                                                          Signal inputs
+                                                                             Type                     3.5 mm jack, DC coupled
+                                                                             Impedance                > 50 kΩ, unbalanced
+                                                                             Maximum input level      +10 V
+                                                                          Trigger inputs
+                                                                             Type                     3.5 mm jack, AC coupled
+                                                                             Impedance                > 3 kΩ, unbalanced
+                                                                             Maximum input level      +5 V
+962 SEQUENTIAL SWITCH 该模块随附所需的电源线, 用于连接到标准 Eurorack 电源系统。 请按照以下步骤将电源连接到
+模块。 在将模块安装到机架盒中之前, 进行这些连接会更容易。                                               Minimum switching        +3.5 V trigger
+                                                                             threshold
+1.   关闭电源或机架式机箱的电源, 然后断开电源线的连接。
+2.   将电源线上的 16 针连接器插入电源或机架盒上的插座。 该连接器具有一个卡舌, 该卡舌将与插槽中的间隙对
+                                                                          Shift input
+     齐, 因此不会被错误地插入。 如果电源没有键控插座, 请确保将插针 1 (-12 V) 的方向与电缆上的红色条纹对准。             Type                     3.5 mm jack, DC coupled
+3.   将 10 针连接器插入模块背面的插槽中。 连接器具有一个卡舌, 该卡舌将与插座对齐以正确定向。
+                                                                             Impedance                10 kΩ, unbalanced
+4.   在牢固连接电源线的两端之后, 您可以将模块安装在盒中, 然后打开电源。
+                                                                             Maximum input level      +5 V
+                                                                             Minimum switching        +1.5 V
+安装                                                                           threshold
+模块随附了必要的螺钉, 用于将其安装在 Eurorack 箱中。 安装前, 请先连接电源线。                            Outputs
+根据机架机箱的不同, 可能会有一系列沿机箱长度方向相距 2 HP 的固定孔, 或者是一条允许单个螺纹板沿机箱长度                  Signal outputs
+方向滑动的导轨。 可以自由移动的螺纹板可以精确定位模块, 但每个板的位置应与模块中的安装孔大致成正比 装上
+螺丝之前。                                                                        Type                     3.5 mm jack, DC coupled
+将模块靠在 Eurorack 导轨上, 以使每个安装孔都与螺纹导轨或螺纹板对齐。 从头开始固定螺丝, 在对齐时可以对位                  Impedance                < 1 kΩ, unbalanced
+置进行细微调整。 确定最终位置后, 拧紧 拧紧。
+                                                                             Maximum output level     +10 V
+                                                                          Trigger outputs
+                                                                             Type                     3.5 mm jack, DC coupled
+                                                                             Impedance                < 2.5 kΩ, unbalanced
+                                                                             Maximum output level     +5 V, active high
+                                                                          Controls
+                                                                             Channel trigger button   Manually select a stage
+                                                                          Power
+                                                                             Power supply             Eurorack
+                                                                             Current draw             40 mA (+12 V),
+                                                                                                      20 mA (-12 V)
+                                                                          Physical
+                                                                             Dimensions               31 x 40 x 129 mm
+                                                                                                      (1.2 x 1.6 x 5.1")
+                                                                             Rack units               8 HP
+                                                                             Weight                   0.09 kg (0.2 lbs)
+24   962 SEQUENTIAL SWITCH                                                                                                                                               Quick Start Guide        25
+
+
+技术参数                                              FEDERAL COMMUNICATIONS
+                                                  COMMISSION COMPLIANCE
+ 输入项                                              INFORMATION                                                                Hereby, Music Tribe declares that this product is in compliance
+                                                                                                                             with Directive 2014/30/EU, Directive 2011/65/EU and Amendment
+ 信号输入                                                                                                                        2015/863/EU, Directive 2012/19/EU, Regulation 519/2012 REACH
+                             3.5 mm 插孔,              Behringer                                                               SVHC and Directive 1907/2006/EC.
+     类型
+                             直流耦合                                                                                            Full text of EU DoC is available at https://community.musictribe.com/
+                                                     962 SEQUENTIAL SWITCH
+     阻抗                      > 50 kΩ, 不平衡                                                                                    EU Representative: Music Tribe Brands DK A/S
+     最大输入电平                  +10 V                                                                                           Address: Gammel Strand 44, DK-1202 København K, Denmark
+                                                  Responsible Party Name:           Music Tribe Commercial NV Inc.
+ 触发输入                                             Address:                          122 E. 42nd St.1,                        UK Representative: Music Tribe Brands UK Ltd.
+                                                                                    8th Floor NY, NY 10168,                  Address: 8th Floor, 20 Farringdon Street London EC4A 4AB,
+     类型                      3.5 mm 插孔,                                                                                      United Kingdom
+                             交流耦合                                                   United States
+                                                  Email Address:                    legal@musictribe.com                                       Correct disposal of this product: This symbol
+     阻抗                      > 3 kΩ, 不平衡                                                                                                       indicates that this product must not be disposed
+     最大输入电平                  +5 V                 962 SEQUENTIAL SWITCH                                                                        of with household waste, according to the WEEE
+                                                                                                                                               Directive (2012/19/EU) and your national law.
+     最小开关阈值                  +3.5 V 触发            This equipment has been tested and found to comply with                                      This product should be taken to a collection center
+                                                  the limits for a Class B digital device, pursuant to part                                    licensed for the recycling of waste electrical and
+ 移位输入                                             15 of the FCC Rules. These limits are designed to provide                  electronic equipment (EEE). The mishandling of this type of waste
+     类型                      3.5 mm 插孔,           reasonable protection against harmful interference in                      could have a possible negative impact on the environment and
+                             直流耦合                 a residential installation. This equipment generates,                      human health due to potentially hazardous substances that are
+                                                  uses and can radiate radio frequency energy and, if not installed          generally associated with EEE. At the same time, your cooperation
+     阻抗                      10 kΩ, 不平衡           and used in accordance with the instructions, may cause harmful            in the correct disposal of this product will contribute to the efficient
+     最大输入电平
+                                                  interference to radio communications. However, there is no                 use of natural resources. For more information about where you can
+                             +5 V                 guarantee that interference will not occur in a particular installation.   take your waste equipment for recycling, please contact your local
+     最小开关阈值                  +1.5 V               If this equipment does cause harmful interference to radio or              city office, or your household waste collection service.
+                                                  television reception, which can be determined by turning the
+ 输出                                               equipment off and on, the user is encouraged to try to correct the         型号: 962 SEQUENTIAL SWITCH 合成器与采样器
+                                                  interference by one or more of the following measures:                     制造商: Music Tribe Commercial FZE –
+ 信号输出
+                                                                                                                             Made in China 中国制造
+     类型                      3.5 mm 插孔,           • Reorient or relocate the receiving antenna.
+                                                                                                                             CAN ICES–003 (B)/NMB–003 (B)
+                             直流耦合                 • Increase the separation between the equipment and receiver.
+     阻抗                      < 1 kΩ, 不平衡          • Connect the equipment into an outlet on a circuit different
+                                                     from that to which the receiver is connected.
+     最大输出电平                  +10 V
+                                                  • Consult the dealer or an experienced radio/TV
+ 触发输出                                                technician for help.
+     类型                      3.5 mm 插孔,           This equipment complies with Part 15 of the FCC rules. Operation
+                             直流耦合                 is subject to the following two conditions:
+     阻抗                      < 2.5 kΩ, 不平衡        (1) this device may not cause harmful interference, and
+                                                  (2) this device must accept any interference received, including
+     最大输出电平                  +5 V, 主动高电平          interference that may cause undesired operation.
+ 控制                                               Important information:
+     通道触发按钮                  手动选择一个阶段             Changes or modifications to the equipment not expressly
+ 电源                                               approved by Music Tribe can void the user’s authority to
+                                                  use the equipment.
+     电源供应                    Eurorack
+     电流消耗                    40 mA (+12 V),
+                             20 mA (-12 V)
+ 物理
+
+     尺寸                      31 x 40 x 129 mm
+                             (1.2 x 1.6 x 5.1")
+     机架单元                    8 HP
+     重量                      0.09 kg (0.2 lbs)
+We Hear You
+

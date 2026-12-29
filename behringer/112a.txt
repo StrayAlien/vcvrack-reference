@@ -1,0 +1,105 @@
+Quick Start Guide
+112 DUAL VCO                                                       (9)     WEAK/STRONG – Determines the accuracy
+                                                                           of synchronization.
+
+Legendary Analog Dual VCO                                          (10)    PITCH – Fine tunes the pitch.
+Module for Eurorack                                                (11)    MOD LEVEL – Adjusts the level of the signal connected
+                                                                           to the associated MOD IN jack.
+Controls                                                           (12)    MOD IN – Accepts voltages that control or modulate
+                                                                           the VCO pitch.
+           (1)         (2)
+                                                                   Power Connection
+
+
+
+ (3)
+ (4)
+ (5)
+ (6)
+ (7)                                                               The module comes with the required power cable for connecting
+ (8)                                                               to a standard Eurorack power supply system. Follow these
+                                                                   steps to connect power to the module. It is easier to make
+ (9)                                                               these connections before the module has been mounted into
+ (10)                                                              a rack case.
+                                                                   1.     Turn the power supply or rack case power off and
+                                                                          disconnect the power cable.
+ (11)
+                                                                   2.     Insert the 16-pin connector on the power cable into the
+                                                                          socket on the power supply or rack case. The connector has
+                                                                          a tab that will align with the gap in the socket, so it cannot
+ (12)                                                                     be inserted incorrectly. If the power supply does not have
+                                                                          a keyed socket, be sure to orient pin 1 (-12 V) with the red
+                                                                          stripe on the cable.
+(1)     PW MOD IN – Accepts a voltage from another module to       3.     Insert the 10-pin connector into the socket on the back of
+        control the pulse width.                                          the module. The connector has a tab that will align with the
+                                                                          socket for correct orientation.
+(2)     VCO OUT – Send the VCO signal to one or two sources via
+        3.5 mm TS cables.                                          4.     After both ends of the power cable have been securely
+                                                                          attached, you may mount the module in a case and turn on
+(3)     WAVEFORM – Select pulse, triangle or sawtooth                     the power supply.
+        waveforms for the VCO.
+(4)     PULSE WIDTH – Adjusts the pulse width modulation
+        based on the voltage received at the PW MOD IN jack.
+(5)     MOD MANUAL – Sets the ratio between the upper and
+        lower portions of the pulse wave.
+(6)     SYNC OUT – Sends a synchronization signal via 3.5 mm
+        TS cable.
+(7)     RANGE – Sets the pitch range of the VCO in octave steps.
+(8)     SYNC IN – Accepts a synchronization signal via 3.5 mm
+        TS cable.
+
+
+
+
+V 1.0
+Installation                                                            Control Inputs
+                                                                          Type                                   6 x 3.5 mm TS jacks,
+The necessary screws are included with the module for mounting                                                   summed
+in a Eurorack case. Connect the power cable before mounting.
+Depending on the rack case, there may be a series of fixed holes          Impedance                              50 kΩ, unbalanced
+spaced 2 HP apart along the length of the case, or a track that           CV range                               ±10 V, 1 V/oct
+allows individual threaded plates to slide along the length
+of the case. The free-moving threaded plates allow precise              Controls
+positioning of the module, but each plate should be positioned in         PW level                               -∞ to unity gain
+the approximate relation to the mounting holes in your module
+before attaching the screws.                                              PW manual                              50% to min
+Hold the module against the Eurorack rails so that each of the            Waveform                               Triangle, sawtooth, pulse
+mounting holes are aligned with a threaded rail or threaded
+plate. Attach the screws part way to start, which will allow              Range                                  32', 16', 8', 4', 2'
+small adjustments to the positioning while you get them all               Pitch                                  ±1 octave
+aligned. After the final position has been established, tighten the
+screws down.                                                              Weak/strong                            Sync mode select
+                                                                          Mod level                              -∞ to unity gain
+Specifications                                                          Power
+  Pulse Width Input                                                       Power supply                           Eurorack
+   Type                              2 x 3.5 mm TS jacks,                 Current draw                           90 mA (+12 V),
+                                     DC coupled                                                                  70 mA (-12 V)
+   Impedance                         70 kΩ, unbalanced                  Physical
+   Maximum input level               ±10 V, 4% per volt                   Dimensions                             81 x 129 x 46 mm
+                                                                                                                 (3.2 x 5.1 x 1.8")
+  VCO Output
+   Type                              4 x 3.5 mm TS jacks,                 Rack units                             16 HP
+                                     DC coupled                           Weight                                 0.2 kg (0.44 lbs)
+   Impedance                         1 kΩ, unbalanced
+   Maximum output level              10 V p-p                         LEGAL DISCLAIMER
+   Frequency range with no           10 Hz to 500 Hz                  Music Tribe accepts no liability for any loss which may be suffered by any
+   external CV                                                        person who relies either wholly or in part upon any description, photograph,
+                                                                      or statement contained herein. Technical specifications, appearances and
+   Frequency range using             1 Hz to 30 kHz                   other information are subject to change without notice. All trademarks are the
+   external CV                                                        property of their respective owners. Midas, Klark Teknik, Lab Gruppen, Lake,
+  Sync Input                                                          Tannoy, Turbosound, TC Electronic, TC Helicon, Behringer, Bugera, Auratone
+                                                                      and Coolaudio are trademarks or registered trademarks of Music Tribe
+   Type                              2 x 3.5 mm TS jacks,             Global Brands Ltd. © Music Tribe Global Brands Ltd. 2020 All rights reserved.
+                                     DC coupled
+   Impedance                         100 kΩ, unbalanced
+                                                                      LIMITED WARRANTY
+   Maximum input level               10 V p-p
+                                                                      For the applicable warranty terms and conditions and additional information
+   Minimum input to trigger          2.5 V p-p                        regarding Music Tribe’s Limited Warranty, please see complete details online
+                                                                      at musictribe.com/warranty.
+  Sync Output
+   Type                              2 x 3.5 mm TS jacks,
+                                     DC coupled
+   Impedance                         1 kΩ, unbalanced
+   Maximum output level              10 V p-p
+

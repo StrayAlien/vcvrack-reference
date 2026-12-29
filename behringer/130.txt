@@ -1,0 +1,767 @@
+Quick Start Guide
+
+
+
+
+SYSTEM 100 Series
+130 DUAL VCA
+Legendary Analog Dual VCA Module for Eurorack
+
+
+
+
+V 3.0
+2       130 DUAL VCA                                                                                                                                                                                                                                                                                                                                      Quick Start Guide               3
+
+(EN) Safety Instruction                                        6. Utilice solo accesorios especificados por el fabricante.                                    7. Utilisez uniquement                                       7. Verwenden Sie nur           9. Não coloque perto de fontes de chama nua,                       si affidi in tutto o in parte a qualsiasi descrizione,
+                                                                                               7. Use solo carros,                                           des chariots, des supports,                                   spezifizierte Wagen,           como velas acesas.                                                 fotografia o dichiarazione contenuta qui. Specifiche
+1. Please read and follow all instructions.
+                                                                                               soportes, trípodes,                                           des trépieds, des supports                                    Ständer, Stative,              10. Intervalo de temperatura de operação de 5° a 45°C              tecniche, aspetti e altre informazioni sono soggette
+2. Keep the apparatus away from water, except for                                                                                                            ou des tables spécifiés.                                      Halterungen oder Tische.                                                                          a modifiche senza preavviso. Tutti i marchi sono di
+                                                                                               soportes o mesas                                                                                                                                           (41° a 113° F).
+outdoor products.                                                                                                                                            Faites attention pour éviter                                  Achten Sie darauf, beim
+                                                                                               especificados. Tenga                                                                                                                                                                                                          proprietà dei rispettivi titolari. Midas, Klark Teknik,
+3. Clean only with a dry cloth.                                                                precaución para evitar el                                     le renversement lors du                                       Bewegen der Wagen-                                                                                Lab Gruppen, Lake, Tannoy, Turbosound, TC Electronic,
+4. Do not block any ventilation openings. Install in                                           vuelco al mover la                                            déplacement de la                                             Geräte-Kombination ein                                                                            TC Helicon, Behringer, Bugera, Aston Microphones e
+accordance with the manufacturer’s instructions.                                               combinación carro/                                            combinaison chariot/                                          Umkippen zu vermeiden.         LEGAL RENUNCIANTE                                                  Coolaudio sono marchi o marchi registrati di Music Tribe
+                                                                                               aparato.                                                      appareil.                      8. Vermeiden Sie die Installation in beengten Räumen                                                                             Global Brands Ltd. © Music Tribe Global Brands Ltd.
+5. Do not install near any heat sources such as radiators,                                                                                                                                                                                                O Music Tribe não se responsabiliza por perda
+heat registers, stoves or other apparatus (including           8. Evite la instalación en espacios confinados                8. Évitez l'installation dans des espaces confinés comme       wie Bücherregalen.                                                                                                               2024 Tutti i diritti riservati.
+                                                                                                                             les bibliothèques.                                                                                                           alguma que possa ser sofrida por qualquer pessoa
+amplifiers) that produce heat.                                 como estanterías.                                                                                                            9. Nicht in der Nähe von offenen Flammenquellen
+                                                                                                                                                                                                                                                          que dependa, seja de maneira completa ou parcial,
+6. Use only attachments/accessories specified by               9. No colocar cerca de fuentes de llama desnuda,              9. Ne pas placer près de sources de flamme nue,                platzieren, wie brennende Kerzen.
+                                                                                                                                                                                                                                                          de qualquer descrição, fotografia, ou declaração                   GARANZIA LIMITATA
+the manufacturer.                                              como velas encendidas.                                        telles que des bougies allumées.                               10. Betriebstemperaturbereich von 5° bis 45°C                 aqui contidas. Dados técnicos, aparências e outras
+                                 7. Use only specified         10. Rango de temperatura de funcionamiento de                 10. Plage de température de fonctionnement de                  (41° bis 113°F).                                              informações estão sujeitas a modificações sem aviso                Per i termini e le condizioni di garanzia applicabili e le
+                                 carts, stands, tripods,       5° a 45°C (41° a 113° F).                                     5° à 45°C (41° à 113°F)                                                                                                      prévio. Todas as marcas são propriedade de seus                    informazioni aggiuntive relative alla garanzia limitata
+                                 brackets, or tables. Use                                                                                                                                                                                                 respectivos donos. Midas, Klark Teknik, Lab Gruppen,               di Music Tribe, consultare online i dettagli completi su
+                                                                                                                                                                                            HAFTUNGSAUSSCHLUSS                                                                                                               community.musictribe.com/support.
+                                 caution to prevent tip-over                                                                                                                                                                                              Lake, Tannoy, Turbosound, TC Electronic, TC Helicon,
+                                 when moving the cart/         NEGACIÓN LEGAL                                                                                                               Music Tribe übernimmt keine Haftung für Verluste,             Behringer, Bugera, Aston Microphones e Coolaudio
+                                 apparatus combination.                                                                      DÉNI LÉGAL
+                                                               Music Tribe no admite ningún tipo de responsabilidad                                                                         die Personen entstanden sind, die sich ganz oder              são marcas ou marcas registradas do Music Tribe
+                                                               por cualquier daño o pérdida que pudiera sufrir               Music Tribe ne peut être tenu pour responsable pour            teilweise auf hier enthaltene Beschreibungen,                 Global Brands Ltd. © Music Tribe Global Brands Ltd.
+                                                                                                                             toute perte pouvant être subie par toute personne              Fotos oder Aussagen verlassen haben. Technische Daten,        2024 Todos direitos reservados.                                    (NL) Belangrijke
+8. Avoid installing in confined spaces like bookcases.         cualquier persona por confiar total o parcialmente en la
+                                                                                                                             se fiant en partie ou en totalité à toute description,         Erscheinungsbild und andere Informationen können                                                                                 veiligheidsvoorschriften
+9. Do not place near naked flame sources, such as              descripciones, fotografías o afirmaciones contenidas en
+                                                               este documento. Las especificaciones técnicas, imágenes       photographie ou affirmation contenue dans ce                   ohne vorherige Ankündigung geändert werden. Alle                                                                                 1. Lees alsjeblieft alle instructies en volg deze op.
+lighted candles.                                                                                                                                                                                                                                          GARANTIA LIMITADA
+                                                               y otras informaciones contenidas en este documento            document. Les caractéristiques, l’apparence et d’autres        Warenzeichen sind Eigentum der jeweiligen Inhaber.                                                                               2. Houd het apparaat uit de buurt van water, behalve
+10. Operating temperature range 5° to 45°C                                                                                   informations peuvent faire l’objet de modifications            Midas, Klark Teknik, Lab Gruppen, Lake, Tannoy,                                                                                  voor producten die bedoeld zijn voor buitengebruik.
+                                                               están sujetas a modificaciones sin previo aviso. Todas las                                                                                                                                 Para obter os termos de garantia aplicáveis e condições e
+(41° to 113°F).                                                                                                              sans notification. Toutes les marques appartiennent            Turbosound, TC Electronic, TC Helicon, Behringer, Bugera,
+                                                               marcas comerciales que aparecen aquí son propiedad                                                                                                                                         informações adicionais a respeito da garantia limitada do          3. Reinig alleen met een droge doek.
+                                                               de sus respectivos dueños. Midas, Klark Teknik,               à leurs propriétaires respectifs. Midas, Klark Teknik,         Aston Microphones und Coolaudio sind Warenzeichen             Music Tribe, favor verificar detalhes na íntegra através do
+                                                                                                                             Lab Gruppen, Lake, Tannoy, Turbosound, TC Electronic,          oder eingetragene Warenzeichen der Music Tribe Global                                                                            4. Blokker geen ventilatieopeningen. Installeer volgens
+                                                               Lab Gruppen, Lake, Tannoy, Turbosound, TC Electronic,                                                                                                                                      website community.musictribe.com/support.                          de instructies van de fabrikant.
+                                                               TC Helicon, Behringer, Bugera, Aston Microphones y            TC Helicon, Behringer, Bugera, Aston Microphones et            Brands Ltd. © Music Tribe Global Brands Ltd. 2024 Alle
+LEGAL DISCLAIMER                                                                                                                                                                                                                                                                                                             5. Installeer niet in de buurt van warmtebronnen
+                                                               Coolaudio son marcas comerciales o marcas registradas         Coolaudio sont des marques ou marques déposées de              Rechte vorbehalten.
+Music Tribe accepts no liability for any loss which may                                                                      Music Tribe Global Brands Ltd. © Music Tribe Global                                                                                                                                             zoals radiatoren, warmte registers, fornuizen of andere
+                                                               de Music Tribe Global Brands Ltd. © Music Tribe Global
+be suffered by any person who relies either wholly or in                                                                     Brands Ltd. 2024 Tous droits réservés.                                                                                                                                                          apparaten (inclusief versterkers) die warmte produceren.
+                                                               Brands Ltd. 2024 Reservados todos los derechos.
+part upon any description, photograph, or statement                                                                                                                                         BESCHRÄNKTE GARANTIE                                          (IT) Istruzioni di sicurezza importanti                            6. Gebruik alleen accessoires die door de fabrikant
+contained herein. Technical specifications, appearances                                                                                                                                     Die geltenden Garantiebedingungen und zusätzliche             1. Per favore, leggere e seguire tutte le istruzioni.              zijn gespecificeerd.
+and other information are subject to change without            GARANTÍA LIMITADA                                             GARANTIE LIMITÉE                                                                                                                                                                                                                  7. Gebruik alleen
+                                                                                                                                                                                            Informationen bezüglich der von Music Tribe gewährten         2. Mantenere l'apparecchio lontano dall'acqua, tranne
+notice. All trademarks are the property of their                                                                             Pour connaître les termes et conditions de                     beschränkten Garantie finden Sie online unter                 per i prodotti destinati all'uso all'aperto.                                                         gespecificeerde karren,
+                                                               Si quiere conocer los detalles y condiciones aplicables
+respective owners. Midas, Klark Teknik, Lab Gruppen,                                                                         garantie applicables, ainsi que les informations               community.musictribe.com/support.                                                                                                                                  standaards, statieven,
+                                                               de la garantía así como información adicional sobre                                                                                                                                        3. Pulire solo con un panno asciutto.
+Lake, Tannoy, Turbosound, TC Electronic, TC Helicon,                                                                         supplémentaires et détaillées sur la Garantie                                                                                                                                                                                     beugels of tafels. Wees
+                                                               la Garantía limitada de Music Tribe, consulte online                                                                                                                                       4. Non ostruire alcuna apertura di ventilazione. Installare
+Behringer, Bugera, Aston Microphones and Coolaudio                                                                           Limitée de Music Tribe, consultez le site Internet                                                                                                                                                                                voorzichtig om kantelen te
+                                                               toda la información en la web community.musictribe.                                                                                                                                        in conformità alle istruzioni del produttore.
+are trademarks or registered trademarks of Music                                                                             community.musictribe.com/support.                                                                                                                                                                                                 voorkomen bij het
+                                                               com/support.
+Tribe Global Brands Ltd. © Music Tribe Global Brands                                                                                                                                        (PT) Instruções de Seguranç                                   5. Non installare vicino a fonti di calore come                                                      verplaatsen van de kar/
+Ltd. 2024 All rights reserved.                                                                                                                                                              Importantes                                                   termosifoni, bocchette di calore, fornelli o altri apparecchi                                        apparaatcombinatie.
+                                                                                                                                                                                                                                                          (compresi gli amplificatori) che producono calore.                 8. Vermijd installatie in afgesloten ruimtes
+                                                                                                                                                                                            1. Por favor, leia e siga todas as instruções.
+                                                                                                                                                                                                                                                          6. Utilizzare solo accessori specificati dal produttore.           zoals boekenkasten.
+LIMITED WARRANTY                                               (FR) Consignes de sécurité                                    (DE) Wichtige Sicherheitshinweise                              2. Mantenha o aparelho longe da água, exceto para
+                                                                                                                                                                                            produtos destinados ao uso externo.                                                              7. Usare solo carrelli,         9. Plaats niet in de buurt van naakte vlambronnen,
+For the applicable warranty terms and conditions               1. Veuillez lire et suivre toutes les instructions.           1. Bitte lesen Sie alle Anweisungen sorgfältig durch und                                                                                                       supporti, treppiedi, staffe      zoals brandende kaarsen.
+and additional information regarding Music Tribe’s                                                                           befolgen Sie diese.                                            3. Limpe apenas com um pano seco.
+                                                               2. Gardez l'appareil éloigné de l'eau, sauf pour les                                                                                                                                                                         o tavoli specificati. Prestare   10. Bedrijfstemperatuurbereik
+Limited Warranty, please see complete details online at        produits destinés à une utilisation en extérieur.             2. Halten Sie das Gerät von Wasser fern, außer für             4. Não bloqueie nenhuma abertura de ventilação. Instale                                         attenzione per evitare il        van 5° tot 45°C (41° tot 113°F).
+community.musictribe.com/support.                                                                                            Produkte, die für den Außeneinsatz vorgesehen sind.            de acordo com as instruções do fabricante.                                                      ribaltamento durante lo
+                                                               3. Nettoyez uniquement avec un chiffon sec.
+                                                                                                                             3. Reinigen Sie es nur mit einem trockenen Tuch.               5. Não instale próximo a fontes de calor, como                                                  spostamento della
+                                                               4. Ne bloquez aucune ouverture de ventilation. Installez                                                                     radiadores, grelhas de calor, fogões ou outros aparelhos                                        combinazione carrello/
+                                                               conformément aux instructions du fabricant.                   4. Blockieren Sie keine Belüftungsöffnungen. Installieren                                                                                                      apparecchio.
+                                                                                                                                                                                            (incluindo amplificadores) que gerem calor.                                                                                      WETTELIJKE ONTKENNING
+                                                               5. N'installez pas près de sources de chaleur telles          Sie gemäß den Anweisungen des Herstellers.
+(ES) Instrucción de seguridad                                                                                                                                                               6. Use apenas acessórios especificados pelo fabricante.       8. Evitare l'installazione in spazi confinati come librerie.
+                                                               que radiateurs, grilles de chaleur, cuisinières ou autres     5. Installieren Sie nicht in der Nähe von Wärmequellen                                                                                                                                          Music Tribe aanvaardt geen aansprakelijkheid voor enig
+1. Por favor, lea y siga todas las instrucciones.                                                                                                                                                                            7. Use apenas carrinhos,     9. Non posizionare vicino a fonti di fiamma nude,                  verlies dat kan worden geleden door een persoon die
+                                                               appareils (y compris les amplificateurs) qui produisent de    wie Heizkörpern, Heizregistern, Öfen oder anderen
+2. Mantenga el aparato alejado del agua, excepto para          la chaleur.                                                   Geräten (einschließlich Verstärkern), die Wärme erzeugen.                                       suportes, tripés, suportes   come candele accese.                                               geheel of gedeeltelijk vertrouwt op enige beschrijving,
+productos destinados al uso en exteriores.                                                                                                                                                                                   ou mesas especificados.      10. Intervallo di temperatura di funzionamento da                  foto of verklaring hierin. Technische specificaties,
+                                                               6. Utilisez uniquement les accessoires spécifiés par          6. Verwenden Sie nur Zubehörteile, die vom Hersteller
+3. Limpie solo con un paño seco.                                                                                                                                                                                             Tenha cuidado para evitar    5° a 45°C (41° a 113°F).                                           verschijningen en andere informatie kunnen zonder
+                                                               le fabricant.                                                 angegeben sind.
+                                                                                                                                                                                                                             tombamentos ao mover a                                                                          voorafgaande kennisgeving worden gewijzigd. Alle
+4. No bloquee ninguna abertura de ventilación. Instale                                                                                                                                                                       combinação carrinho/
+de acuerdo con las instrucciones del fabricante.                                                                                                                                                                                                                                                                             handelsmerken zijn eigendom van hun respectievelijke
+                                                                                                                                                                                                                             aparelho.                    DISCLAIMER LEGALE                                                  eigenaren. Midas, Klark Teknik, Lab Gruppen, Lake,
+5. No instale cerca de fuentes de calor como radiadores,
+                                                                                                                                                                                            8. Evite instalar em espaços confinados, como estantes.                                                                          Tannoy, Turbosound, TC Electronic, TC Helicon,
+registros de calor, estufas u otros aparatos (incluyendo                                                                                                                                                                                                  Music Tribe non si assume alcuna responsabilità per
+                                                                                                                                                                                                                                                                                                                             Behringer, Bugera, Aston Microphones en Coolaudio
+amplificadores) que generen calor.                                                                                                                                                                                                                        eventuali danni che possono essere subiti da chiunque
+4       130 DUAL VCA                                                                                                                                                                                                                     Quick Start Guide   5
+
+zijn handelsmerken of gedeponeerde handelsmerken                   (PL) Ważne informacje o                                        (JP) 安全指示                                       (CN) 安全须知
+van Music Tribe Global Brands Ltd. © Music Tribe Global            bezpieczeństwie
+Brands Ltd. 2024 Alle rechten voorbehouden.                                                                                       1. すべての指示を読んで、従ってくだ                             1. 请阅读, 保存, 遵守所有的说明, 注意所
+                                                                   1. Proszę przeczytać i ścisłe przestrzegać                     さい。                                             有的警示。
+                                                                   wszystkich instrukcji.
+                                                                                                                                  2. 屋外の製品を除き、機器を水から遠ざ                            2. 请勿在靠近水的地方使用本产品。
+BEPERKTE GARANTIE                                                  2. Trzymaj urządzenie z dala od wody, z wyjątkiem              けてください。                                         3. 请用干布清洁本产品。
+                                                                   produktów przeznaczonych do użytku na zewnątrz.
+Voor de toepasselijke garantievoorwaarden en                                                                                      3. 乾いた布でのみ清掃してください。                             4. 请只使用厂家指定的附属设备和配件。
+                                                                   3. Czyść tylko suchą szmatką.
+aanvullende informatie met betrekking tot de beperkte                                                                             4. 通気口を塞がないでください。                               不要堵塞任何通风口。按照制造商的说明
+garantie van Music Tribe, zie de volledige details online          4. Nie blokuj żadnych otworów wentylacyjnych.                  メーカーの指示に従ってインストールして                             进行安装。
+op community.musictribe.com/support.                               Instaluj zgodnie z instrukcjami producenta.                    ください。                                                                      5. 请只使用厂家指
+                                                                   5. Nie instaluj w pobliżu źródeł ciepła, takich jak            5. 暖房器、ヒートレジスター、ストーブな                                                      定的或随货销售的
+                                                                   grzejniki, rejestratory ciepła, kuchenki lub inne urządzenia   どの発熱機器（アンプを含む）の近くには                                                        手推车, 架子, 三角
+                                                                   (w tym wzmacniacze), które generują ciepło.                    取り付けないでください。                                                               架, 支架和桌子等。
+(SE) Viktiga säkerhetsanvisningar                                  6. Używaj tylko akcesoriów określonych                         6. メーカーが指定したアタッチメント/                                                       若使用手推车来搬
+1. Vänligen läs och följ alla instruktioner noggrant.              przez producenta.                                              アクセサリーのみ使用してください。                                                          运设备, 请注意安
+                                                                                                     7. Używaj tylko                                                                                         全放置设备, 以避
+2. Håll apparaten borta från vatten, förutom                                                                                                 7. 指定されたカー
+                                                                                                                                                                                                             免手推车和设备倾
+för utomhusprodukter.                                                                                określonych wózków,                     ト、スタンド、三
+                                                                                                                                                                                  倒而受伤。
+3. Rengör endast med en torr trasa.
+                                                                                                     stojaków, statywów,                     脚、ブラケット、ま
+                                                                                                     uchwytów lub stołów.                    たはテーブルのみ                             6. 请勿安装在密闭空间, 如书柜或类似
+4. Blockera inte några ventilationsöppningar.                                                        Uważaj, aby zapobiec                    使用してください。                            装置。
+Installera enligt tillverkarens anvisningar.                                                         przewróceniu się wózka/                 カート/機器の組み                            7. 请勿将本产品安装在热源附近, 如暖气
+5. Installera inte nära några värmekällor som element,                                               aparatu podczas                         合わせを移動する                             片, 炉子或其它产生热量的设备 (包括功放
+värmeregistrar, spisar eller andra apparater (inklusive                                              przemieszczania.                        際には、転倒を防ぐ                            器)。 产品上不要放置裸露的火焰源, 如点
+förstärkare) som genererar värme.                                  8. Unikaj instalacji w ciasnych miejscach, takich jak          よう注意してください。                                     燃的蜡烛。
+6. Använd endast tillbehör som anges av tillverkaren.              regały na książki.                                             8. 書棚などの密閉された空間には設置し                            8. 如果液体流入或异物落入设备内,
+                                  7. Använd endast                 9. Nie umieszczaj w pobliżu źródeł otwartego ognia,            ないでください。                                        设备遭雨淋或受潮, 设备不 能正常运作或
+                                  specificerade vagnar, ställ,     takich jak zapalone świeczki.                                  9. 裸火のような火の元の近くに置かない                            被摔坏等, 设备受损需进行维修时, 所有维
+                                  stativ, fästen eller bord. Var   10. Zakres temperatury pracy od 5° do 45°C                     でください。                                          修均须由 合格的维修人员进行维修。
+                                  försiktig för att undvika att    (41° do 113°F).                                                10. 動作温度範囲は摂氏 5 度から 45
+                                  vagnen/
+                                                                                                                                  度 (華氏 41 度から 113 度) です。                         法律声明
+                                  apparatkombinationen
+                                  tippar när den flyttas.                                                                                                                         对于任何因在此说明书提到的全部或部份
+                                  8. Undvik installation i         ZASTRZEŻENIA PRAWNE                                            法的放棄                                            描述、 图片或声明而造成的损失, Music Tribe
+trånga utrymmen som bokhyllor.                                                                                                                                                    不负任何责任。 技术参数和外观若有更改,
+                                                                   Music Tribe nie ponosi odpowiedzialności za                    ここに含まれる記述、写真、意見の全                               恕不另行通知。 所有的商标均为其各自所
+9. Placera inte nära öppen låga, såsom tända ljus.                 jakiekolwiek straty, które mogą ponieść osoby, które           体または一部に依拠して、いかなる人が                              有者的财产。 Midas, Klark Teknik, Lab Gruppen,
+10. Driftstemperaturområde 5° till 45°C (41° till 113°F).          polegają w całości lub w części na jakimkolwiek opisie,        損害を生じさせた場合にも、Music Tribe                        Lake, Tannoy, Turbosound, TC Electronic, TC Helicon,
+                                                                   fotografii lub oświadczeniu zawartym w niniejszym              は一切の賠償責任を負いません。技術                               Behringer, Bugera, Aston Microphones 和 Coolaudio
+                                                                   dokumencie. Specyfikacje techniczne, wygląd i inne             仕様、外観およびその他の情報は予告                               是 Music Tribe Global Brands Ltd. 公司的商标
+FRISKRIVNINGSKLAUSUL                                               informacje mogą ulec zmianie bez powiadomienia.                なく変更になる場合があります。商標                               或注册商标。 © Music Tribe Global Brands Ltd.
+Music Tribe tar inget ansvar för någon förlust som kan             Wszystkie znaki towarowe są własnością ich                     はすべて、それぞれの所有者に帰属し                               2024 版权所有。
+drabbas av någon person som helt eller delvis förlitar             odpowiednich właścicieli. Midas, Klark Teknik,                 ます。Midas、Klark Teknik、Lab Gruppen、
+sig på någon beskrivning, fotografi eller uttalande som            Lab Gruppen, Lake, Tannoy, Turbosound, TC Electronic,          Lake、Tannoy、Turbosound、TC Electronic、
+finns här. Tekniska specifikationer, utseenden och annan           TC Helicon, Behringer, Bugera, Aston Microphones i             TC Helicon、Behringer、Bugera、Aston Microphones   保修条款
+information kan ändras utan föregående meddelande.                 Coolaudio są znakami towarowymi lub zastrzeżonymi              および Coolaudio は Music Tribe Global Brands       有关音乐集团保修的适用条款及其它相关
+Alla varumärken tillhör respektive ägare. Midas,                   znakami towarowymi firmy Music Tribe Global Brands             Ltd. の商標または登録商標です。© Music                       信息, 请登陆 community.musictribe.com/support
+Klark Teknik, Lab Gruppen, Lake, Tannoy, Turbosound,               Ltd. © Music Tribe Global Brands Ltd. 2024 Wszystkie           Tribe Global Brands Ltd. 2024 無断転用禁止。           网站查看完整的详细信息。
+TC Electronic, TC Helicon, Behringer, Bugera, Aston                prawa zastrzeżone.
+Microphones och Coolaudio är varumärken eller
+registrerade varumärken som tillhör Music Tribe Global                                                                            限定保証
+                                                                   OGRANICZONA GWARANCJA
+Brands Ltd. © Music Tribe Global Brands Ltd. 2024 Alla                                                                            適用される保証条件と Music Tribe の限定
+Rättigheter reserverade.                                           Aby zapoznać się z obowiązującymi warunkami                    保証に関する概要については、オンライ
+                                                                   gwarancji i dodatkowymi informacjami dotyczącymi               ン上 community.musictribe.com/support にて詳
+                                                                   ograniczonej gwarancji Music Tribe, zapoznaj się ze            細をご確認ください。
+BEGRÄNSAD GARANTI                                                  wszystkimi szczegółami w trybie online pod adresem
+För tillämpliga garantivillkor och ytterligare information         community.musictribe.com/support.
+om Music Tribes begränsade garanti, se fullständig
+information online på community.musictribe.
+com/support.
+6      130 DUAL VCA                                                                                                                                                                                                                                                                                                     Quick Start Guide           7
+
+
+130 DUAL VCA Controls                                                                                                                                                     Power Connection
+(EN) Controls
+
+
+
+                                                                                                                   (1)
+
+                                                                                                                   (2)
+
+                                                                                                                                                                          The 130 DUAL VCA comes with the required power cable for connecting to a                  socket, so it cannot be inserted incorrectly. If the power supply does not have
+                                                                                                                                                                                                                                                                    a keyed socket, be sure to orient pin 1 (-12 V) with the red stripe on the cable.
+                                                                                                                   (3)                                                    standard Eurorack power supply system. Follow these steps to connect power to
+                                                                                                                                                                          the module. It is easier to make these connections before the module has been         3. Insert the 10-pin connector into the socket on the back of the module.
+                                                                                                                                                                          mounted into a rack case.                                                                The connector has a tab that will align with the socket for correct orientation.
+                                                                                                                                                                          1. Turn the power supply or rack case power off and disconnect the power cable.       4. After both ends of the power cable have been securely attached, you may
+                                                                                                                                                                                                                                                                   mount the module in a case and turn on the power supply.
+                                                                                                                   (4)                                                    2. Insert the 16-pin connector on the power cable into the socket on the power
+                                                                                                                                                                             supply or rack case. The connector has a tab that will align with the gap in the
+                                                                                                                   (5)
+                                                                                                                   (6)                                                    Installation
+                                                                                                                                                                          The necessary screws are included with the module for mounting in a Eurorack          Hold the module against the Eurorack rails so that each of the mounting holes
+                                                                                                                                                                          case. Connect the power cable before mounting.                                        are aligned with a threaded rail or threaded plate. Attach the screws part way
+                                                                                                                   (7)                                                    Depending on the rack case, there may be a series of fixed holes spaced 2 HP          to start, which will allow small adjustments to the positioning while you get
+                                                                                                                                                                          apart along the length of the case, or a track that allows individual threaded        them all aligned. After the final position has been established, tighten the
+                                                                                                                                                                          plates to slide along the length of the case. The free-moving threaded plates         screws down.
+                                                                                                                                                                          allow precise positioning of the module, but each plate should be positioned in
+                                                                                                                                                                          the approximate relation to the mounting holes in your module before attaching
+1. SIG IN – input jacks accept audio signals over cables with 3.5 mm                  4. LINEAR/EXPONENTIAL – switch toggles between linear and exponential               the screws.
+   TS connectors.                                                                        output modes.
+2. SIG IN – knobs control the gain level at the SIG IN inputs.                        5. INITIAL GAIN – knob controls the gain level at the VCA OUT jacks.
+3. VCA OUT (HIGH/LOW) – outputs connect to the inputs of external equipment           6. MOD IN – knobs control the amount of carrier signal allowed through from the
+   over cables with 3.5 mm TRS connectors. (Note that these connections are              MOD IN jacks.
+   both mono and not left/right). The HIGH mono output can be connected to the        7. MOD IN – jacks accept carrier signals from other modules (e.g., a sine wave at
+   line-level inputs of mixers, keyboard amplifiers or powered speakers. The LOW         500 Hz) to shape the volume envelopes and waveforms of the SIG IN signals.
+   output is an instrument-level signal that can be connected to the HI-Z inputs of      For these jacks, use cables with 3.5 mm TS connectors.
+   equipment such as guitar amplifiers or mixers.
+8      130 DUAL VCA                                                                                                                                                                                                                                                                                               Quick Start Guide            9
+
+
+130 DUAL VCA Controles                                                                                                                                                Conexión Eléctrica
+(ES) Controles
+
+
+
+                                                                                                                 (1)
+
+                                                                                                                 (2)
+
+                                                                                                                                                                      El 130 DUAL VCA viene con el cable de alimentación necesario para conectarse             que se alineará con el espacio en el zócalo, por lo que no se puede insertar
+                                                                                                                                                                                                                                                               incorrectamente. Si la fuente de alimentación no tiene un enchufe con llave,
+                                                                                                                 (3)                                                  a un sistema de alimentación estándar Eurorack. Siga estos pasos para conectar
+                                                                                                                                                                      la alimentación al módulo. Es más fácil realizar estas conexiones antes de que el        asegúrese de orientar el pin 1 (-12 V) con la raya roja en el cable.
+                                                                                                                                                                      módulo se haya montado en una caja de rack.                                          3. Inserte el conector de 10 pines en el zócalo en la parte posterior del módulo.
+                                                                                                                                                                      1. Apague la fuente de alimentación o la caja del bastidor y desconecte el cable        El conector tiene una pestaña que se alineará con el enchufe para una
+                                                                                                                                                                         de alimentación.                                                                     orientación correcta.
+                                                                                                                 (4)                                                  2. Inserte el conector de 16 clavijas del cable de alimentación en la toma de la     4. Una vez que ambos extremos del cable de alimentación se hayan conectado
+                                                                                                                                                                                                                                                              de forma segura, puede montar el módulo en una caja y encender la fuente
+                                                                                                                 (5)                                                     fuente de alimentación o en la caja del bastidor. El conector tiene una pestaña
+                                                                                                                                                                                                                                                              de alimentación.
+                                                                                                                 (6)
+                                                                                                                                                                      Instalación
+                                                                                                                 (7)                                                  Los tornillos necesarios se incluyen con el módulo para el montaje en una caja       Sostenga el módulo contra los rieles Eurorack de modo que cada uno de los
+                                                                                                                                                                      Eurorack. Conecte el cable de alimentación antes del montaje.                        orificios de montaje esté alineado con un riel o placa roscada. Coloque los
+                                                                                                                                                                                                                                                           tornillos parcialmente para comenzar, lo que permitirá pequeños ajustes en
+                                                                                                                                                                      Dependiendo de la caja del bastidor, puede haber una serie de orificios fijos
+                                                                                                                                                                                                                                                           la posición mientras los alinea todos. Una vez establecida la posición final,
+                                                                                                                                                                      separados 2 HP a lo largo de la caja, o una pista que permita que las placas
+                                                                                                                                                                                                                                                           apriete los tornillos.
+                                                                                                                                                                      roscadas individuales se deslicen a lo largo de la caja. Las placas roscadas de
+1. SIG IN – Las tomas de entrada aceptan señales de audio a través de cables con   4. LINEAR/EXPONENTIAL – El interruptor alterna entre los modos de salida           movimiento libre permiten un posicionamiento preciso del módulo, pero cada
+   conectores TS de 3,5 mm.                                                           lineal y exponencial.                                                           placa debe colocarse en una relación aproximada con los orificios de montaje en
+2. SIG IN – Las perillas controlan el nivel de ganancia en las entradas SIG IN.    5. INITIAL GAIN – La perilla controla el nivel de ganancia en las tomas VCA OUT.   su módulo antes de colocar los tornillos.
+3. VCA OUT (HIGH/LOW) – Las salidas se conectan a las entradas de equipos          6. MOD IN – Las perillas controlan la cantidad de señal portadora permitida a
+   externos a través de cables con conectores TRS de 3,5 mm. (Tenga en cuenta         través de las tomas MOD IN.
+   que estas conexiones son mono y no izquierda / derecha). La salida mono         7. MOD IN – Los conectores aceptan señales portadoras de otros módulos
+   HIGH se puede conectar a las entradas de nivel de línea de mezcladores,            (por ejemplo, una onda sinusoidal a 500 Hz) para dar forma a las envolventes
+   amplificadores de teclado o altavoces autoamplificados. La salida LOW es una       de volumen y las formas de onda de las señales SIG IN. Para estas tomas,
+   señal de nivel de instrumento que se puede conectar a las entradas HI-Z de         utilice cables con conectores TS de 3,5 mm.
+   equipos como amplificadores de guitarra o mezcladores.
+10     130 DUAL VCA                                                                                                                                                                                                                                                                                                         Quick Start Guide            11
+
+
+130 DUAL VCA Réglages                                                                                                                                                       Connexion Électrique
+(FR) Réglages
+
+
+
+                                                                                                                     (1)
+
+                                                                                                                     (2)
+
+                                                                                                                                                                            Le 130 DUAL VCA est livré avec le câble d'alimentation requis pour la connexion à          s'alignera avec l'espace dans la prise, afin qu'il ne puisse pas être inséré de
+                                                                                                                                                                                                                                                                       manière incorrecte. Si le bloc d'alimentation n'a pas de prise à clé, veillez à
+                                                                                                                     (3)                                                    un système d'alimentation standard Eurorack. Suivez ces étapes pour connecter
+                                                                                                                                                                            l'alimentation au module. Il est plus facile d'effectuer ces connexions avant que le       orienter la broche 1 (-12 V) avec la bande rouge sur le câble.
+                                                                                                                                                                            module n'ait été monté dans un boîtier de rack.                                        3. Insérez le connecteur à 10 broches dans la prise à l'arrière du module.
+                                                                                                                                                                            1. Mettez le bloc d'alimentation ou le boîtier de rack hors tension et débranchez         Le connecteur a une languette qui s'alignera avec la prise pour une
+                                                                                                                                                                               le câble d'alimentation.                                                               orientation correcte.
+                                                                                                                     (4)                                                    2. Insérez le connecteur à 16 broches du câble d'alimentation dans la prise du         4. Une fois que les deux extrémités du câble d'alimentation ont été
+                                                                                                                                                                                                                                                                      solidement fixées, vous pouvez monter le module dans un boîtier et
+                                                                                                                     (5)                                                       bloc d'alimentation ou du boîtier du rack. Le connecteur a une languette qui
+                                                                                                                                                                                                                                                                      allumer l'alimentation.
+                                                                                                                     (6)
+                                                                                                                                                                            Installation
+                                                                                                                     (7)                                                    Les vis nécessaires sont incluses avec le module pour le montage dans un boîtier       Maintenez le module contre les rails Eurorack de sorte que chacun des trous
+                                                                                                                                                                            Eurorack. Connectez le câble d'alimentation avant le montage.                          de montage soit aligné avec un rail fileté ou une plaque filetée. Fixez les vis
+                                                                                                                                                                                                                                                                   partiellement pour commencer, ce qui permettra de petits ajustements au
+                                                                                                                                                                            Selon le cas de rack, il peut y avoir une série de trous fixes espacés de 2 HP sur
+                                                                                                                                                                                                                                                                   positionnement pendant que vous les alignerez tous. Une fois la position finale
+                                                                                                                                                                            la longueur du cas, ou une piste qui permet aux plaques filetées individuelles
+                                                                                                                                                                                                                                                                   établie, serrez les vis vers le bas.
+                                                                                                                                                                            de glisser le long de la longueur du cas. Les plaques filetées à déplacement libre
+1. SIG IN – Les prises d'entrée acceptent les signaux audio sur des câbles avec       4. LINEAR/EXPONENTIAL – Le commutateur bascule entre les modes de sortie              permettent un positionnement précis du module, mais chaque plaque doit être
+   connecteurs TS 3,5 mm.                                                                linéaire et exponentiel.                                                           positionnée approximativement par rapport aux trous de montage de votre
+2. SIG IN – les boutons contrôlent le niveau de gain aux entrées SIG IN.              5. INITIAL GAIN – Le bouton contrôle le niveau de gain aux prises VCA OUT.            module avant de fixer les vis.
+3. VCA OUT (HIGH/LOW) – Les sorties se connectent aux entrées de                      6. MOD IN – les boutons contrôlent la quantité de signal de porteuse autorisée
+   l'équipement externe via des câbles avec des connecteurs TRS de 3,5 mm.               par les prises MOD IN.
+   (Notez que ces connexions sont à la fois mono et non gauche / droite). La sortie   7. MOD IN – Les prises acceptent les signaux porteurs d'autres modules
+   HIGH mono peut être connectée aux entrées de niveau ligne des mélangeurs,             (par exemple, une onde sinusoïdale à 500 Hz) pour façonner les enveloppes
+   des amplificateurs de clavier ou des haut-parleurs amplifiés. La sortie LOW           de volume et les formes d'onde des signaux SIG IN. Pour ces prises, utilisez des
+   est un signal de niveau instrument qui peut être connecté aux entrées HI-Z            câbles avec des connecteurs TS de 3,5 mm.
+   d'équipements tels que des amplificateurs de guitare ou des mélangeurs.
+12    130 DUAL VCA                                                                                                                                                                                                                                                                                 Quick Start Guide       13
+
+
+130 DUAL VCA Bedienelemente                                                                                                                             Netzanschluss
+(DE) Bedienelemente
+
+
+
+                                                                                                            (1)
+
+                                                                                                            (2)
+
+                                                                                                                                                         Der 130 DUAL VCA wird mit dem erforderlichen Stromkabel für den Anschluss an ein         kann. Wenn das Netzteil keine Schlüsselbuchse hat, achten Sie darauf,
+                                                                                                                                                                                                                                                  Pin 1 (-12 V) mit dem roten Streifen am Kabel auszurichten.
+                                                                                                            (3)                                          Standard-Eurorack-Stromversorgungssystem geliefert. Befolgen Sie diese Schritte,
+                                                                                                                                                         um das Modul mit Strom zu versorgen. Es ist einfacher, diese Verbindungen            3. Stecken Sie den 10-poligen Stecker in die Buchse auf der Rückseite
+                                                                                                                                                         herzustellen, bevor das Modul in ein Rackgehäuse eingebaut wurde.                       des Moduls. Der Anschluss verfügt über eine Lasche, die zur korrekten
+                                                                                                                                                         1. Schalten Sie das Netzteil oder das Rackgehäuse aus und ziehen Sie das                Ausrichtung an der Buchse ausgerichtet wird.
+                                                                                                                                                            Netzkabel ab.                                                                     4. Nachdem beide Enden des Netzkabels fest angeschlossen wurden,
+                                                                                                            (4)                                          2. Stecken Sie den 16-poligen Stecker am Netzkabel in die Buchse am Netzteil            können Sie das Modul in einem Gehäuse montieren und die
+                                                                                                                                                                                                                                                 Stromversorgung einschalten.
+                                                                                                            (5)                                             oder im Rack-Gehäuse. Der Anschluss verfügt über eine Lasche, die an der
+                                                                                                                                                            Lücke in der Buchse ausgerichtet ist, sodass sie nicht falsch eingeführt werden
+                                                                                                            (6)
+                                                                                                                                                         Installation
+                                                                                                            (7)                                          Die erforderlichen Schrauben sind im Lieferumfang des Moduls für die Montage         Halten Sie das Modul so gegen die Eurorack-Schienen, dass jedes der
+                                                                                                                                                         in einem Eurorack-Gehäuse enthalten. Schließen Sie das Netzkabel vor der             Befestigungslöcher mit einer Gewindeschiene oder einer Gewindeplatte
+                                                                                                                                                         Montage an.                                                                          ausgerichtet ist. Bringen Sie die Schrauben teilweise an, um zu beginnen.
+                                                                                                                                                                                                                                              Dadurch können Sie die Position geringfügig anpassen, während Sie alle
+                                                                                                                                                         Abhängig vom Rack-Gehäuse kann es eine Reihe von festen Löchern geben,
+                                                                                                                                                                                                                                              ausrichten. Ziehen Sie die Schrauben fest, nachdem die endgültige Position
+                                                                                                                                                         die entlang der Länge des Gehäuses 2 PS voneinander entfernt sind, oder eine
+                                                                                                                                                                                                                                              festgelegt wurde.
+1. SIG IN – Eingangsbuchsen akzeptieren Audiosignale über Kabel mit            4. LINEAR/EXPONENTIAL – Umschalten zwischen linearem und                  Schiene, mit der einzelne Gewindeplatten entlang der Länge des Gehäuses
+   3,5-mm-TS‑Anschlüssen.                                                         exponentiellem Ausgangsmodus.                                          gleiten können. Die frei beweglichen Gewindeplatten ermöglichen eine
+2. SIG IN – Regler steuern den Verstärkungspegel an den SIG IN-Eingängen.      5. INITIAL GAIN – Der Regler regelt den Verstärkungspegel an den VCA      präzise Positionierung des Moduls. Jede Platte sollte jedoch in der ungefähren
+                                                                                  OUT‑Buchsen.                                                           Beziehung zu den Befestigungslöchern in Ihrem Modul positioniert werden,
+3. VCA OUT (HIGH/LOW) – Die Ausgänge werden über Kabel mit                                                                                               bevor Sie die Schrauben anbringen.
+   3,5-mm-TRS-Steckern mit den Eingängen externer Geräte verbunden.            6. MOD IN – Die Regler steuern die Menge des Trägersignals, das von den
+   (Beachten Sie, dass diese Verbindungen sowohl mono als auch nicht links /      MOD IN-Buchsen durchgelassen wird.
+   rechts sind). Der HIGH-Mono-Ausgang kann an die Line-Level-Eingänge von     7. MOD IN – Buchsen akzeptieren Trägersignale von anderen Modulen
+   Mischpulten, Tastaturverstärkern oder Aktivlautsprechern angeschlossen         (z. B. eine Sinuswelle mit 500 Hz), um die Volumenhüllkurven und
+   werden. Der LOW-Ausgang ist ein Signal auf Instrumentenpegel, das an           Wellenformen der SIG IN-Signale zu formen. Verwenden Sie für diese
+   die HI-Z-Eingänge von Geräten wie Gitarrenverstärkern oder Mischpulten         Buchsen Kabel mit 3,5-mm-TS‑Steckern.
+   angeschlossen werden kann.
+14     130 DUAL VCA                                                                                                                                                                                                                                                                                       Quick Start Guide          15
+
+
+130 DUAL VCA Controles                                                                                                                                              Conexão de Força
+(PT) Controles
+
+
+
+                                                                                                                 (1)
+
+                                                                                                                 (2)
+
+                                                                                                                                                                    O 130 DUAL VCA vem com o cabo de alimentação necessário para conectar a              com a lacuna no soquete, portanto, não pode ser inserido incorretamente.
+                                                                                                                                                                                                                                                         Se a fonte de alimentação não tiver um soquete chaveado, certifique-se de
+                                                                                                                 (3)                                                um sistema de fonte de alimentação Eurorack padrão. Siga estas etapas para
+                                                                                                                                                                    conectar a alimentação ao módulo. É mais fácil fazer essas conexões antes que        orientar o pino 1 (-12 V) com a faixa vermelha no cabo.
+                                                                                                                                                                    o módulo seja montado em um gabinete de rack.                                    3. Insira o conector de 10 pinos no soquete na parte traseira do módulo.
+                                                                                                                                                                    1. Desligue a fonte de alimentação ou o gabinete do rack e desconecte o cabo        O conector possui uma guia que se alinha ao soquete para orientação correta.
+                                                                                                                                                                       de alimentação.                                                               4. Depois que ambas as extremidades do cabo de alimentação estiverem
+                                                                                                                 (4)                                                2. Insira o conector de 16 pinos do cabo de alimentação no soquete da fonte de      firmemente conectadas, você pode montar o módulo em um gabinete e ligar
+                                                                                                                                                                                                                                                        a fonte de alimentação.
+                                                                                                                 (5)                                                   alimentação ou no gabinete do rack. O conector tem uma aba que se alinhará
+
+                                                                                                                 (6)
+                                                                                                                                                                    Instalação
+                                                                                                                                                                    Os parafusos necessários estão incluídos com o módulo para montagem em uma       Segure o módulo contra os trilhos Eurorack de forma que cada um dos orifícios
+                                                                                                                 (7)                                                caixa Eurorack. Conecte o cabo de alimentação antes da montagem.                 de montagem fiquem alinhados com um trilho ou placa rosqueada. Prenda os
+                                                                                                                                                                                                                                                     parafusos parcialmente para começar, o que permitirá pequenos ajustes no
+                                                                                                                                                                    Dependendo da caixa do rack, pode haver uma série de orifícios fixos espaçados
+                                                                                                                                                                                                                                                     posicionamento enquanto você os alinha. Depois de estabelecida a posição final,
+                                                                                                                                                                    de 2 HP ao longo do comprimento da caixa, ou um trilho que permite que placas
+                                                                                                                                                                                                                                                     aperte os parafusos.
+                                                                                                                                                                    roscadas individuais deslizem ao longo do comprimento da caixa. As placas
+                                                                                                                                                                    roscadas de movimento livre permitem o posicionamento preciso do módulo,
+1. SIG IN – Os conectores de entrada aceitam sinais de áudio em cabos com          4. LINEAR/EXPONENTIAL – switch alterna entre os modos de saída linear            mas cada placa deve ser posicionada em uma relação aproximada com os orifícios
+   conectores TS de 3,5 mm.                                                           e exponencial.                                                                de montagem em seu módulo antes de prender os parafusos.
+2. SIG IN – Os botões giratórios controlam o nível de ganho nas entradas SIG IN.   5. INITIAL GAIN – O botão giratório controla o nível de ganho nos conectores
+3. VCA OUT (HIGH/LOW) – as saídas são conectadas às entradas de                       VCA OUT.
+   equipamentos externos por meio de cabos com conectores TRS de 3,5 mm.           6. MOD IN – Os botões controlam a quantidade de sinal portador permitido
+   (Observe que essas conexões são mono e não esquerda / direita). A saída            através dos conectores MOD IN.
+   HIGH mono pode ser conectada às entradas de nível de linha de mixers,           7. MOD IN – Os conectores aceitam sinais de portadora de outros módulos
+   amplificadores de teclado ou alto-falantes amplificados. A saída LOW é um          (por exemplo, uma onda senoidal a 500 Hz) para moldar os envelopes de
+   sinal de nível de instrumento que pode ser conectado às entradas HI-Z de           volume e as formas de onda dos sinais SIG IN. Para essas tomadas, use cabos
+   equipamentos, como amplificadores de guitarra ou mixers.                           com conectores TS de 3,5 mm.
+16     130 DUAL VCA                                                                                                                                                                                                                                                                                                                 Quick Start Guide         17
+
+
+130 DUAL VCA Controlli                                                                                                                                                             Connessione di Alimentazione
+(IT) Controlli
+
+
+
+                                                                                                                           (1)
+
+                                                                                                                           (2)
+
+                                                                                                                                                                                   Il 130 DUAL VCA viene fornito con il cavo di alimentazione necessario per il               errato. Se l'alimentatore non dispone di una presa con chiave, assicurarsi di
+                                                                                                                                                                                                                                                                              orientare il pin 1 (-12 V) con la striscia rossa sul cavo.
+                                                                                                                           (3)                                                     collegamento a un sistema di alimentazione Eurorack standard. Seguire questi
+                                                                                                                                                                                   passaggi per collegare l'alimentazione al modulo. È più facile effettuare questi       3. Inserire il connettore a 10 pin nella presa sul retro del modulo. Il connettore
+                                                                                                                                                                                   collegamenti prima che il modulo sia stato montato in un case rack.                       ha una linguetta che si allineerà con la presa per un corretto orientamento.
+                                                                                                                                                                                   1. Spegnere l'alimentatore o il case del rack e scollegare il cavo di alimentazione.   4. Dopo che entrambe le estremità del cavo di alimentazione sono state
+                                                                                                                                                                                                                                                                             fissate saldamente, è possibile montare il modulo in una custodia e
+                                                                                                                           (4)                                                     2. Inserire il connettore a 16 pin del cavo di alimentazione nella presa
+                                                                                                                                                                                      sull'alimentatore o sul case del rack. Il connettore ha una linguetta che si           accendere l'alimentatore.
+                                                                                                                           (5)                                                        allineerà con lo spazio nella presa, quindi non può essere inserito in modo
+
+                                                                                                                           (6)
+                                                                                                                                                                                   Installazione
+                                                                                                                                                                                   Le viti necessarie sono incluse con il modulo per il montaggio in una custodia         Tenere il modulo contro le guide Eurorack in modo che ciascuno dei fori di
+                                                                                                                           (7)                                                     Eurorack. Collegare il cavo di alimentazione prima del montaggio.                      montaggio sia allineato con una guida filettata o una piastra filettata. Attacca le
+                                                                                                                                                                                                                                                                          viti in parte per iniziare, il che consentirà piccoli aggiustamenti al posizionamento
+                                                                                                                                                                                   A seconda del case del rack, potrebbero esserci una serie di fori fissi distanziati
+                                                                                                                                                                                                                                                                          mentre le fai allineare tutte. Dopo aver stabilito la posizione finale, serrare le viti.
+                                                                                                                                                                                   di 2 HP l'uno dall'altro lungo la lunghezza del case, o un binario che consente
+                                                                                                                                                                                   alle singole piastre filettate di scorrere lungo la lunghezza del case. Le piastre
+                                                                                                                                                                                   filettate a movimento libero consentono un posizionamento preciso del modulo,
+1. SIG IN – i jack di ingresso accettano segnali audio su cavi con connettori               4. LINEAR/EXPONENTIAL – cambia alterna tra le modalità di output lineare               ma ciascuna piastra deve essere posizionata in relazione approssimativa con i fori
+   TS da 3,5 mm.                                                                               ed esponenziale.                                                                    di montaggio nel modulo prima di fissare le viti.
+2. SIG IN – le manopole controllano il livello di guadagno sugli ingressi SIG IN.           5. INITIAL GAIN – la manopola controlla il livello di guadagno alle prese
+3. VCA OUT (HIGH/LOW) – le uscite si collegano agli ingressi di apparecchiature                VCA OUT.
+   esterne tramite cavi con connettori TRS da 3,5 mm. (Notare che queste                    6. MOD IN – le manopole controllano la quantità di segnale portante consentito
+   connessioni sono sia mono che non sinistra / destra). L'uscita mono HIGH può                dai jack MOD IN.
+   essere collegata agli ingressi a livello di linea di mixer, amplificatori per tastiere   7. MOD IN – i jack accettano segnali portanti da altri moduli (ad es. un'onda
+   o altoparlanti alimentati. L'uscita LOW è un segnale a livello di strumento che             sinusoidale a 500 Hz) per modellare gli inviluppi di volume e le forme d'onda
+   può essere collegato agli ingressi HI-Z di apparecchiature come amplificatori               dei segnali SIG IN. Per questi jack, utilizzare cavi con connettori TS da 3,5 mm.
+   per chitarra o mixer.
+18     130 DUAL VCA                                                                                                                                                                                                                                                                                        Quick Start Guide         19
+
+
+130 DUAL VCA Bediening                                                                                                                                            Stroomaansluiting
+(NL) Bediening
+
+
+
+                                                                                                              (1)
+
+                                                                                                              (2)
+
+                                                                                                                                                                  De 130 DUAL VCA wordt geleverd met de benodigde voedingskabel voor                     geplaatst. Als de voeding geen contactdoos met sleutel heeft, zorg er dan
+                                                                                                                                                                                                                                                         voor dat pen 1 (-12 V) met de rode streep op de kabel wordt georiënteerd.
+                                                                                                              (3)                                                 aansluiting op een standaard Eurorack-voedingssysteem. Volg deze stappen om
+                                                                                                                                                                  de module van stroom te voorzien. Het is gemakkelijker om deze aansluitingen       3. Steek de 10-pins connector in de aansluiting aan de achterkant van de
+                                                                                                                                                                  te maken voordat de module in een rekbehuizing is gemonteerd.                         module. De connector heeft een lipje dat uitgelijnd is met de aansluiting voor
+                                                                                                                                                                  1. Schakel de voeding of de rekbehuizing uit en koppel de voedingskabel los.          de juiste oriëntatie.
+                                                                                                                                                                                                                                                     4. Nadat beide uiteinden van de voedingskabel stevig zijn bevestigd, kunt u de
+                                                                                                              (4)                                                 2. Steek de 16-pins connector van de voedingskabel in de aansluiting op de
+                                                                                                                                                                     voedingseenheid of rekbehuizing. De connector heeft een lipje dat wordt            module in een hoesje monteren en de voeding inschakelen.
+                                                                                                              (5)                                                    uitgelijnd met de opening in de socket, zodat deze niet verkeerd kan worden
+
+                                                                                                              (6)
+                                                                                                                                                                  Installatie
+                                                                                                                                                                  De benodigde schroeven worden bij de module geleverd voor montage in een           Houd de module tegen de Eurorack-rails zodat elk van de montagegaten is
+                                                                                                              (7)                                                 Eurorack-koffer. Sluit de voedingskabel aan voor montage.                          uitgelijnd met een rail met schroefdraad of een plaat met schroefdraad. Bevestig
+                                                                                                                                                                                                                                                     de schroeven halverwege om te beginnen, waardoor kleine aanpassingen aan
+                                                                                                                                                                  Afhankelijk van de rackbehuizing kan er een reeks vaste gaten zijn die 2 HP uit
+                                                                                                                                                                                                                                                     de positionering mogelijk zijn terwijl u ze allemaal uitgelijnd krijgt. Nadat de
+                                                                                                                                                                  elkaar liggen over de lengte van de behuizing, of een rail waarmee afzonderlijke
+                                                                                                                                                                                                                                                     definitieve positie is bepaald, draait u de schroeven vast.
+                                                                                                                                                                  platen met schroefdraad langs de lengte van de behuizing kunnen schuiven.
+                                                                                                                                                                  De vrij bewegende plaatjes met schroefdraad maken een nauwkeurige
+1. SIG IN – ingangsaansluitingen accepteren audiosignalen via kabels met          4. LINEAR/EXPONENTIAL – schakelaar schakelt tussen lineaire en                  positionering van de module mogelijk, maar elke plaat moet ongeveer in
+   3,5 mm TS-connectoren.                                                            exponentiële uitvoermodi.                                                    verhouding tot de montagegaten in uw module worden geplaatst voordat u
+2. SIG IN – knoppen regelen het versterkingsniveau op de SIG IN-ingangen.         5. INITIAL GAIN – knop regelt het versterkingsniveau op de VCA                  de schroeven bevestigt.
+3. VCA OUT (HIGH/LOW) – uitgangen worden aangesloten op de ingangen van              OUT-aansluitingen.
+   externe apparatuur via kabels met 3,5 mm                                       6. MOD IN – knoppen regelen de hoeveelheid draaggolfsignaal die door de
+   TRS-connectoren. (Merk op dat deze aansluitingen zowel mono zijn als              MOD IN-aansluitingen wordt toegestaan.
+   niet links / rechts). De HIGH mono-uitgang kan worden aangesloten op de        7. MOD IN – aansluitingen accepteren draaggolfsignalen van andere modules
+   line-level-ingangen van mixers, keyboardversterkers of actieve luidsprekers.      (bijv. een sinusgolf van 500 Hz) om de volume‑enveloppen en golfvormen van
+   De LOW-uitgang is een signaal op instrumentniveau dat kan worden                  de SIG IN-signalen vorm te geven. Gebruik voor deze aansluitingen kabels
+   aangesloten op de HI-Z-ingangen van apparatuur zoals gitaarversterkers            met 3,5 mm TS-connectoren.
+   of mixers.
+20     130 DUAL VCA                                                                                                                                                                                                                                                                                                 Quick Start Guide        21
+
+
+130 DUAL VCA Kontroller                                                                                                                                                Strömanslutning
+(SE) Kontroller
+
+
+
+                                                                                                                 (1)
+
+                                                                                                                 (2)
+
+                                                                                                                                                                       130 DUAL VCA levereras med den nödvändiga strömkabeln för anslutning till                i uttaget så att den inte kan sättas in felaktigt. Om strömförsörjningen inte
+                                                                                                                                                                                                                                                                har ett nyckeluttag, se till att orientera stift 1 (-12 V) med den röda remsan
+                                                                                                                 (3)                                                   ett vanligt Eurorack-nätaggregat. Följ dessa steg för att ansluta ström till
+                                                                                                                                                                       modulen. Det är lättare att göra dessa anslutningar innan modulen har                    på kabeln.
+                                                                                                                                                                       monterats i ett rackfodral.                                                          3. Sätt i 10-polig kontakt i uttaget på baksidan av modulen. Kontaktdonet har
+                                                                                                                                                                       1. Stäng av strömmen eller rackhöljet och koppla bort strömkabeln.                      en flik som kommer i linje med uttaget för korrekt orientering.
+                                                                                                                                                                                                                                                            4. När båda ändarna av strömkabeln har anslutits ordentligt kan du montera
+                                                                                                                 (4)                                                   2. Sätt i den 16-poliga kontakten på strömkabeln i uttaget på nätaggregatet
+                                                                                                                                                                          eller rackfodralet. Kontaktdonet har en flik som kommer i linje med springan         modulen i ett fodral och slå på strömförsörjningen.
+                                                                                                                 (5)
+                                                                                                                 (6)                                                   Installation
+                                                                                                                                                                       De nödvändiga skruvarna ingår i modulen för montering i ett Eurorack-fodral.         Håll modulen mot Eurorack-skenorna så att var och en av monteringshålen ligger
+                                                                                                                                                                       Anslut strömkabeln före montering.                                                   i linje med en gängad skena eller gängad platta. Fäst skruvarna delvis för att
+                                                                                                                 (7)                                                   Beroende på stativhöljet kan det finnas en serie fasta hål som är åtskilda
+                                                                                                                                                                                                                                                            börja, vilket gör det möjligt att justera små positioner medan du justerar dem
+                                                                                                                                                                                                                                                            alla. När den slutliga positionen har fastställts drar du åt skruvarna.
+                                                                                                                                                                       2 hk längs höljets längd eller ett spår som gör att enskilda gängade plattor kan
+                                                                                                                                                                       glida längs höljets längd. De fritt rörliga gängade plattorna möjliggör exakt
+                                                                                                                                                                       positionering av modulen, men varje platta bör placeras i ungefärlig relation till
+                                                                                                                                                                       monteringshålen i din modul innan skruvarna fästs.
+1. SIG IN – ingångar accepterar ljudsignaler över kablar med 3,5 mm                 4. LINEAR/EXPONENTIAL – växla mellan linjära och exponentiella
+   TS-kontakter.                                                                       utmatningslägen.
+2. SIG IN – knapparna styr förstärkningsnivån vid SIG IN-ingångarna.                5. INITIAL GAIN – ratten kontrollerar förstärkningsnivån vid VCA OUT-uttagen.
+3. VCA OUT (HIGH/LOW) – utgångar ansluts till ingångarna till extern utrustning     6. MOD IN – knapparna styr mängden bärsignal som tillåts genom
+   via kablar med 3,5 mm TRS-kontakter. (Observera att dessa anslutningar är           MOD IN-uttagen.
+   både mono och inte vänster / höger). HIGH mono-utgången kan anslutas till        7. MOD IN – uttag accepterar bärarsignaler från andra moduler (t.ex. en sinusvåg
+   ingångarna på linjenivå för mixers, keyboardförstärkare eller högtalare med         vid 500 Hz) för att forma volymhöljet och vågformerna för SIG IN-signalerna.
+   strömförsörjning. LOW-utgången är en signal på instrumentnivå som kan               Använd dessa kablar med 3,5 mm TS-kontakter för dessa uttag.
+   anslutas till HI-Z-ingångarna på utrustning som gitarrförstärkare eller mixer.
+22    130 DUAL VCA                                                                                                                                                                                                                                                                                     Quick Start Guide        23
+
+
+130 DUAL VCA Sterowanica                                                                                                                                           Podłączenie Zasilania
+(PL) Sterowanica
+
+
+
+                                                                                                             (1)
+
+                                                                                                             (2)
+
+                                                                                                                                                                   130 DUAL VCA jest dostarczany z wymaganym kablem zasilającym do                    w gnieździe, więc nie można jej nieprawidłowo włożyć. Jeśli zasilacz nie ma
+                                                                                                                                                                                                                                                      gniazda z kluczem, należy zorientować styk 1 (-12 V) z czerwonym paskiem
+                                                                                                             (3)                                                   podłączenia do standardowego systemu zasilania Eurorack. Wykonaj poniższe
+                                                                                                                                                                   czynności, aby podłączyć zasilanie do modułu. Łatwiej jest wykonać te              na kablu.
+                                                                                                                                                                   połączenia przed zamontowaniem modułu w obudowie rack.                         3. Włóż 10-pinowe złącze do gniazda z tyłu modułu. Złącze ma wypustkę,
+                                                                                                                                                                   1. Wyłącz zasilacz lub obudowę szafy i odłącz kabel zasilający.                   która będzie wyrównana z gniazdem, aby zapewnić prawidłową orientację.
+                                                                                                                                                                                                                                                  4. Po solidnym zamocowaniu obu końców kabla zasilającego można
+                                                                                                             (4)                                                   2. Włóż 16-stykowe złącze przewodu zasilającego do gniazda w zasilaczu lub w
+                                                                                                                                                                      szafie typu Rack. Złącze ma wypustkę, która będzie wyrównana ze szczeliną      zamontować moduł w obudowie i włączyć zasilacz.
+                                                                                                             (5)
+                                                                                                             (6)                                                   Instalacja
+                                                                                                                                                                   Do modułu dołączone są niezbędne śruby do montażu w skrzynce Eurorack.         Przytrzymaj moduł na szynach Eurorack, tak aby każdy z otworów montażowych
+                                                                                                                                                                   Podłącz kabel zasilający przed montażem.                                       był wyrównany z szyną gwintowaną lub płytą gwintowaną. Wkręć śruby
+                                                                                                             (7)                                                   W zależności od obudowy szafy może występować szereg stałych otworów
+                                                                                                                                                                                                                                                  częściowo, aby rozpocząć, co pozwoli na drobne korekty położenia, gdy wszystkie
+                                                                                                                                                                                                                                                  zostaną wyrównane. Po ustaleniu ostatecznego położenia dokręcić śruby.
+                                                                                                                                                                   rozmieszczonych w odstępach 2 HP na całej długości obudowy lub prowadnica,
+                                                                                                                                                                   która umożliwia przesuwanie pojedynczych gwintowanych płyt wzdłuż całej
+                                                                                                                                                                   obudowy. Swobodnie poruszające się gwintowane płytki umożliwiają precyzyjne
+                                                                                                                                                                   ustawienie modułu, ale każda płyta powinna być ustawiona w przybliżeniu w
+1. SIG IN – gniazda wejściowe akceptują sygnały audio przez kable ze złączami   4. LINEAR/EXPONENTIAL – przełącza między liniowym i wykładniczym                   stosunku do otworów montażowych w module przed przykręceniem śrub.
+   TS 3,5 mm.                                                                      trybem wyjściowym.
+2. SIG IN – Pokrętła kontrolują poziom wzmocnienia na wejściach SIG IN.         5. INITIAL GAIN – Pokrętło reguluje poziom wzmocnienia na gniazdach VCA OUT.
+3. VCA OUT (HIGH/LOW) – wyjścia podłącza się do wejść urządzeń zewnętrznych     6. MOD IN – Pokrętła kontrolują ilość sygnału nośnego przepuszczanego z gniazd
+   za pomocą kabli ze złączami TRS 3,5 mm. (Zwróć uwagę, że te połączenia są       MOD IN.
+   zarówno monofoniczne, jak i nie lewe / prawe). Wyjście HIGH mono można       7. MOD IN – gniazda akceptują sygnały nośne z innych modułów (np. sinusoida
+   podłączyć do wejść liniowych mikserów, wzmacniaczy klawiaturowych lub           o częstotliwości 500 Hz) w celu kształtowania obwiedni głośności i przebiegów
+   aktywnych głośników. Wyjście LOW jest sygnałem na poziomie instrumentu,         sygnałów SIG IN. W przypadku tych gniazd należy używać kabli ze złączami
+   który można podłączyć do wejść HI-Z urządzeń, takich jak wzmacniacze            TS 3,5 mm.
+   gitarowe lub miksery.
+24    130 DUAL VCA                                                                                                                                                      Quick Start Guide   25
+
+
+130 DUAL VCA コントロール                                                                              電源接続
+(JP) コントロール
+
+
+
+                                                                  (1)
+
+                                                                  (2)
+
+                                                                                                 130 DUAL VCA には、標準の Eurorack 電源システムに接続するため        せん。電源装置にキー付きソケットがない場合は、必ずピン
+                                                                                                 に必要な電源ケーブルが付属しています。次の手順に従って、モジ                    1 (-12 V ) をケーブルの赤いストライプに向けてください。
+                                                                  (3)                            ュールに電源を接続します。モジュールをラックケースに取り付け
+                                                                                                                                              3.   モジュールの背面にあるソケットに 10 ピンコネクタを挿入し
+                                                                                                 る前に、これらの接続を行う方が簡単です。
+                                                                                                                                                   ます。コネクタには、正しい方向に向けてソケットと位置合わ
+                                                                                                 1.   電源装置またはラックケースの電源を切り、電源ケーブルを                  せするタブがあります。
+                                                                                                      外します。
+                                                                                                                                              4.   電源ケーブルの両端をしっかりと取り付けたら、モジュールを
+                                                                  (4)                            2.   電源ケーブルの 16 ピンコネクタを電源装置またはラックケ                ケースに取り付けて電源を入れます。
+                                                                                                      ースのソケットに挿入します。コネクタにはソケットの隙間に
+                                                                  (5)                                 合うタブが付いているので、間違って挿入することはできま
+
+                                                                  (6)
+                                                                                                 インストール
+                                                                  (7)                            必要なネジは、ユーロラックケースに取り付けるためのモジュー                モジュールを Eurorack レールに押し付けて、各取り付け穴がネジ
+                                                                                                 ルに含まれています。取り付ける前に電源ケーブルを接続してく                付きレールまたはネジ付きプレートと揃うようにします。開始の
+                                                                                                 ださい。                                         途中でネジを取り付けます。これにより、すべてのネジを揃えなが
+                                                                                                                                              ら、位置を微調整できます。最終位置が決まったら、ネジを締め
+                                                                                                 ラックケースによっては、ケースの長さに沿って 2 HP 間隔で配置
+                                                                                                                                              ます。
+                                                                                                 された一連の固定穴、または個々のネジ付きプレートをケースの
+                                                                                                 長さに沿ってスライドできるトラックが存在する場合があります。
+1. SIG IN – 入力ジャックは、3.5 mm TS コネクタ付きのケーブルを        4. LINEAR/EXPONENTIAL – スイッチは、線形出力モードと指数出力     自由に動くネジ付きプレートにより、モジュールを正確に配置でき
+     介してオーディオ信号を受け入れます。                             モードを切り替えます。                                  ますが、ネジを取り付ける前に、各プレートをモジュールの取り付
+2. SIG IN – ノブは、SIG IN 入力のゲインレベルを制御します。           5. INITIAL GAIN – ノブは VCA OUT ジャックのゲインレベルを制御   け穴とほぼ同じ位置に配置する必要があります。
+3. VCA OUT (HIGH/LOW) – 出力は、3.5 mm TRS コネクタを備えた     します。
+     ケーブルを介して外部機器の入力に接続します。(これらの                  6. MOD IN – ノブは、MOD IN ジャックから通過できるキャリア信号
+     接続は両方ともモノラルであり、左右ではないことに注意                     の量を制御します。
+     してください)。HIGH モノラル出力は、ミキサー、キーボードア             7. MOD IN – ジャックは、他のモジュールからの搬送波信号 (たと
+     ンプ、またはパワードスピーカーのラインレベル入力に接続                     えば、500 Hz の正弦波) を受け入れて、SIG IN 信号のボリューム
+     できます。LOW 出力は、ギターアンプやミキサーなどの機器の                  エンベロープと波形を形成します。これらのジャックには、3.5
+     HI -Z 入力に接続できる楽器レベルの信号です。                       mm TS コネクタ付きのケーブルを使用してください。
+26    130 DUAL VCA                                                                                                                                                    Quick Start Guide   27
+
+
+130 DUAL VCA 控制                                                                                  电源连接
+(CN) 控制
+
+
+
+                                                                    (1)
+
+                                                                    (2)
+
+                                                                                                 130 DUAL VCA 随附所需的电源线， 用于连接到标准 Eurorack 电源系   3. 将 10 针连接器插入模块背面的插槽中。 连接器具有一个卡舌,
+                                                                    (3)                          统。请按照以下步骤将电源连接到模块。在将模块安装到机架盒中
+                                                                                                 之前， 进行这些连接会更容易。
+                                                                                                                                                 该卡舌将与插座对齐以正确定向。
+                                                                                                                                               4. 在牢固连接电源线的两端之后, 您可以将模块安装在盒中并打
+                                                                                                 1. 关闭电源或机架式机箱的电源, 然后断开电源线的连接。                   开电源。
+                                                                                                 2. 将电源线上的 16 针连接器插入电源或机架盒上的插座。 该连
+                                                                                                   接器具有一个卡舌, 该卡舌将与插槽中的间隙对齐, 因此不会
+                                                                    (4)                            被错误地插入。 如果电源没有键控插座, 请确保将插针
+                                                                                                   1 (-12 V) 的方向与电缆上的红色条纹对准。
+                                                                    (5)
+                                                                    (6)
+                                                                                                 安装
+                                                                                                 模块随附了必要的螺钉, 用于将其安装在 Eurorack 箱中。 安装前,         将模块靠在 Eurorack 导轨上, 以使每个安装孔都与螺纹导轨或螺
+                                                                    (7)                          请先连接电源线。
+                                                                                                 根据机架机箱的不同, 可能会有一系列沿机箱长度方向相距 2 HP
+                                                                                                                                               纹板对齐。 从头开始固定螺丝, 在对齐时可以对位置进行细微调
+                                                                                                                                               整。 确定最终位置后, 拧紧螺钉。
+                                                                                                 的固定孔, 或者是一条允许单个螺纹板沿机箱长度方向滑动的导
+                                                                                                 轨。 可以自由移动的螺纹板可以精确定位模块, 但是在安装螺钉之
+                                                                                                 前, 应将每个板的位置与模块上的安装孔大致成一定关系。
+
+1. SIG IN – 输入插孔通过带有 3.5 毫米 TS 连接器的电缆接受音频          4.   LINEAR/EXPONENTIAL – 开关在线性和指数输出模式之间切换。
+     信号。                                           5.   INITIAL GAIN – 旋钮控制 VCA OUT 插孔的增益水平。
+2. SIG IN – 旋钮控制 SIG IN 输入处的增益水平。                  6.   MOD IN – 旋钮控制从 MOD IN 插孔允许的载波信号量。
+3. VCA OUT (HIGH/LOW) – 输出通过带有 3.5 毫米 TRS 连接器的电缆   7.   MOD IN – 插孔可接收来自其他模块的载波信号 (例如 500 Hz 的
+     连接到外部设备的输入。 (请注意, 这些连接都是单声道的,                      正弦波) 以调整 SIG IN 信号的音量包络和波形。 对于这些插孔,
+     不是左 / 右)。 HIGH 单声道输出可以连接到混音器, 键盘放                  请使用带有 3. 5 毫米 TS 连接器的电缆。
+     大器或有源扬声器的线路电平输入。 LOW 输出是乐器级别的
+     信号, 可以连接到诸如吉他放大器或混音器之类的设备的
+     HI-Z 输入。
+28     130 DUAL VCA                                                                                                     Quick Start Guide   29
+
+
+Specifications                                                     技术参数
+ Signal Connections                                                信号连接
+     Signal in                      6 x 3.5 mm jack, summed         信号输入                 总计 6 x 3. 5 mm 插孔
+        Impedance                   > 50 kΩ unbalanced                  阻抗               > 50 kΩ 不平衡
+        Maximum input level         +18 dBu @ unity gain                最大输入电平           +18 dBu @ 单位增益
+     VCA out high / low             4 x 3.5 mm jack
+                                                                    VCA 输出高 / 低          4 x 3. 5 mm 插孔
+        High output Impedance       1 kΩ unbalanced
+                                                                        高输出阻抗            1 kΩ 不平衡
+        Low output Impedance        3 kΩ unbalanced
+                                                                        低输出阻抗            3 kΩ 不平衡
+        High maximum output level   +18 dBu
+        Low maximum output level    -2 dBu                              高最大输出电平          +18 dBu
+
+        High output noise           < -66 dBu, 22 Hz - 22 kHz           最大输出水平低          -2 dBu
+        Low output noise            < -86 dBu, 22 Hz - 22 kHz           高输出噪音            < -66 dBu, 22 Hz - 22 kHz
+     Mod in                         6 x 3.5 mm jack                     低输出噪音            < -86 dBu, 22 Hz - 22 kHz
+        Impedance                   > 50 kΩ unbalanced              修改中                  6 x 3. 5 mm 插孔
+        CV input range              0 V to +10 V                        阻抗               > 50 kΩ 不平衡
+        CV scaling in EXP mode      Typically 1 V/10 dB                 恒压输入范围           0 V to +10 V
+ Controls                                                               EXP 模式下的 CV 缩放   通常为 1 V/10 dB
+
+       Initial gain                 2 x rotary knob Linear /       控制项
+                                    exponential, switchable
+       Sig in level                 6 x rotary knob                     初始收益             2 个旋钮线性 /
+       Mod in level                 6 x rotary knob                                      指数型, 可切换
+
+       Linear / exponential CV      2 x sliding switch                  信号等级             6 x 旋钮
+
+ Power
+                                                                        模组水平             6 x 旋钮
+                                                                        线性 / 指数简历        2 个滑动开关
+       Power supply                 Eurorack
+       Current draw                 30 mA (+12 V), 20 mA (-12 V)   力量
+
+ Physical                                                               电源供应             欧陆架
+                                                                        电流消耗             30 mA (+12 V), 20 mA (-12 V)
+       Dimensions (H x W x D)       44 x 81 x 129 mm
+                                    (1.7 x 3.2 x 5.1")             身体的
+       Rack units                   16 HP
+                                                                        尺寸 (H x W x D)   44 x 81 x 129 mm
+       Weight                       0.18 kg (0.4 lbs)                                    (1.7 x 3.2 x 5.1")
+                                                                        机架单位             16 HP
+                                                                        重量               0.18 kg (0.4 lbs)
+30     130 DUAL VCA                                                                                                                                                                  Quick Start Guide   31
+
+FEDERAL COMMUNICATIONS                                                                                           Correct disposal of this product: This symbol indicates that this
+                                                                                                                 product must not be disposed of with household waste,
+COMMISSION COMPLIANCE                                                                                            according to the WEEE Directive (2012/19/EU) and your
+                                                                                                                 national law. This product should be taken to a collection
+INFORMATION                                                                                                      center licensed for the recycling of waste electrical and
+                                                                                                                 electronic equipment (EEE). The mishandling of this type of
+                                                                                                                 waste could have a possible negative impact on the
+                                                                                                                 environment and human health due to potentially hazardous
+     Behringer                                                                                                   substances that are generally associated with EEE. At the same
+                                                                                         time, your cooperation in the correct disposal of this product will contribute to the
+     130 DUAL VCA                                                                        efficient use of natural resources. For more information about where you can take
+                                                                                         your waste equipment for recycling, please contact your local city office, or your
+                                                                                         household waste collection service.
+Responsible Party Name:              Music Tribe Commercial NV Inc.
+Address:                             122 E. 42nd St.1,                                   型号: 130 DUAL VCA
+                                     8th Floor NY, NY 10168,                             合成器与采样器
+                                     United States
+                                                                                         制造商: Empower Tribe Commercial FZE
+Email Address:                       legal@musictribe.com                                Made in China 中国制造
+                                                                                         CAN ICES–003 (B)/NMB–003 (B)
+130 DUAL VCA
+This equipment has been tested and found to comply with the limits for a Class B
+digital device, pursuant to part 15 of the FCC Rules. These limits are designed
+to provide reasonable protection against harmful interference in a residential
+installation. This equipment generates, uses and can radiate radio frequency
+energy and, if not installed and used in accordance with the instructions, may cause
+harmful interference to radio communications. However, there is no guarantee that
+interference will not occur in a particular installation. If this equipment does cause
+harmful interference to radio or television reception, which can be determined
+by turning the equipment off and on, the user is encouraged to try to correct the
+interference by one or more of the following measures:
+• Reorient or relocate the receiving antenna.
+• Increase the separation between the equipment and receiver.
+• Connect the equipment into an outlet on a circuit different from that to which the
+  receiver is connected.
+• Consult the dealer or an experienced radio/TV technician for help.
+
+This equipment complies with Part 15 of the FCC rules. Operation is subject to the
+following two conditions:
+(1) this device may not cause harmful interference, and
+(2) this device must accept any interference received, including interference that may
+cause undesired operation.
+Important information:
+Changes or modifications to the equipment not expressly approved by Music Tribe
+can void the user’s authority to use the equipment.
+
+
+
+
+Hereby, Music Tribe declares that this product is in compliance with General Product
+Safety Regulation (EU) 2023/988, Directive 2014/30/EU, Directive 2011/65/EU and
+Amendment 2015/863/EU, Directive 2012/19/EU, Regulation 519/2012 REACH SVHC
+and Directive 1907/2006/EC.
+Full text of EU DoC is available at https://community.musictribe.com/
+EU Representative: Music Tribe Brands DK A/S
+Address: Gammel Strand 44, DK-1202 København K, Denmark
+UK Representative: Music Tribe Brands UK Ltd.
+Address: 8th Floor, 20 Farringdon Street London EC4A 4AB, United Kingdom
+We Hear You
+

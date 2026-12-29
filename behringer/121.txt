@@ -1,0 +1,702 @@
+Quick Start Guide
+
+
+
+
+121 DUAL VCF
+Legendary Analog Dual VCF Module for Eurorack
+
+
+
+
+V 3.0
+2     121 DUAL VCF                                                                                                                                                                                                                    Quick Start Guide       3
+
+(EN) Safety Instruction                      LIMITED WARRANTY                           contenidas en este documento están          8. Évitez l'installation dans             Sie gemäß den Anweisungen                gewährten beschränkten Garantie
+1. Please read and follow all                For the applicable warranty terms          sujetas a modificaciones sin previo         des espaces confinés comme les            des Herstellers.                         finden Sie online unter community.
+instructions.                                and conditions and additional              aviso. Todas las marcas comerciales         bibliothèques.                            5. Installieren Sie nicht in der Nähe    musictribe.com/support.
+2. Keep the apparatus away from              information regarding Music Tribe’s        que aparecen aquí son propiedad             9. Ne pas placer près de sources          von Wärmequellen wie Heizkörpern,
+water, except for outdoor products..         Limited Warranty, please see               de sus respectivos dueños. Midas,           de flamme nue, telles que des             Heizregistern, Öfen oder anderen
+3. Clean only with a dry cloth.              complete details online at community.      Klark Teknik, Lab Gruppen, Lake,            bougies allumées.                         Geräten (einschließlich Verstärkern),
+                                             musictribe.com/support.                    Tannoy, Turbosound, TC Electronic,          10. Plage de température de               die Wärme erzeugen.                      (PT) Instruções de
+4. Do not block any ventilation                                                                                                                                                                                        Seguranç Importantes
+                                                                                        TC Helicon, Behringer, Bugera, Aston        fonctionnement de 5° à 45° C              6. Verwenden Sie nur Zubehörteile,
+openings. Install in accordance with the                                                                                                                                                                               1. Por favor, leia e siga todas as
+                                                                                        Microphones y Coolaudio son marcas          (41° à 113)                               die vom Hersteller angegeben sind.
+manufacturer’s instructions.                                                                                                                                                                                           instruções.
+                                                                                        comerciales o marcas registradas                                                                            7. Verwenden
+5. Do not install near any heat                                                         de Music Tribe Global Brands Ltd.                                                                                              2. Mantenha o aparelho longe da
+sources such as radiators, heat              (ES) Instrucción de seguridad                                                                                                                          Sie nur
+                                             1. Por favor, lea y siga todas las         © Music Tribe Global Brands Ltd.            DÉNI LÉGAL                                                      spezifizierte      água, exceto para produtos destinados
+registers, stoves or other apparatus                                                    2024 Reservados todos los derechos.                                                                                            ao uso externo.
+(including amplifiers) that                  instrucciones.                                                                         Music Tribe ne peut être tenu pour                              Wagen, Ständer,
+produce heat.                                2. Mantenga el aparato alejado                                                         responsable pour toute perte pouvant                            Stative,           3. Limpe apenas com um pano seco.
+6. Use only attachments/accessories          del agua, excepto para productos           GARANTÍA LIMITADA                           être subie par toute personne se                                Halterungen oder   4. Não bloqueie nenhuma abertura
+specified by the manufacturer.               destinados al uso en exteriores.                                                       fiant en partie ou en totalité à          Tische. Achten Sie darauf, beim          de ventilação. Instale de acordo com as
+                                                                                        Si quiere conocer los detalles y            toute description, photographie           Bewegen der Wagen-Geräte-                instruções do fabricante.
+                      7. Use only            3. Limpie solo con un paño seco.
+                                                                                        condiciones aplicables de la garantía       ou affirmation contenue dans ce           Kombination ein Umkippen
+                      specified carts,       4. No bloquee ninguna abertura de                                                                                                                                         5. Não instale próximo a fontes
+                                                                                        así como información adicional sobre        document. Les caractéristiques,           zu vermeiden.
+                      stands, tripods,       ventilación. Instale de acuerdo con las                                                                                                                                   de calor, como radiadores, grelhas
+                                                                                        la Garantía limitada de Music Tribe,        l’apparence et d’autres informations
+                      brackets, or tables.   instrucciones del fabricante.              consulte online toda la información                                                   8. Vermeiden Sie die Installation in     de calor, fogões ou outros aparelhos
+                      Use caution to         5. No instale cerca de fuentes de                                                      peuvent faire l’objet de modifications    beengten Räumen wie Bücherregalen.       (incluindo amplificadores) que
+                                                                                        en la web community.musictribe.             sans notification. Toutes les marques
+                      prevent tip-over       calor como radiadores, registros                                                                                                 9. Nicht in der Nähe von offenen         gerem calor.
+                                                                                        com/support.                                appartiennent à leurs propriétaires
+when moving the cart/apparatus               de calor, estufas u otros aparatos                                                                                               Flammenquellen platzieren,               6. Use apenas acessórios
+combination.                                 (incluyendo amplificadores) que                                                        respectifs. Midas, Klark Teknik,          wie brennende Kerzen.                    especificados pelo fabricante.
+                                             generen calor.                                                                         Lab Gruppen, Lake, Tannoy,                10. Betriebstemperaturbereich von 5°                          7. Use apenas
+8. Avoid installing in confined spaces                                                                                              Turbosound, TC Electronic, TC Helicon,
+like bookcases.                              6. Utilice solo accesorios                 (FR) Consignes de sécurité                                                            bis 45°C (41° bis 113°F).                                     carrinhos,
+                                                                                                                                    Behringer, Bugera, Aston Microphones                                                                    suportes, tripés,
+9. Do not place near naked flame             especificados por el fabricante.           1. Veuillez lire et suivre toutes les       et Coolaudio sont des marques ou
+sources, such as lighted candles.                                  7. Use solo          instructions.                                                                                                                                       suportes ou mesas
+                                                                                                                                    marques déposées de Music Tribe           HAFTUNGSAUSSCHLUSS                                            especificados.
+10. Operating temperature range 5°                                 carros, soportes,    2. Gardez l'appareil éloigné de l'eau,      Global Brands Ltd. © Music Tribe Global
+                                                                   trípodes, soportes   sauf pour les produits destinés à une                                                 Music Tribe übernimmt keine Haftung                           Tenha cuidado
+to 45°C (41° to 113°F).                                                                                                             Brands Ltd. 2024 Tous droits réservés.                                             para evitar tombamentos ao mover a
+                                                                   o mesas              utilisation en extérieur.                                                             für Verluste, die Personen entstanden
+                                                                   especificados.       3. Nettoyez uniquement avec un                                                        sind, die sich ganz oder teilweise auf   combinação carrinho/aparelho.
+LEGAL DISCLAIMER                                                   Tenga precaución     chiffon sec.                                GARANTIE LIMITÉE                          hier enthaltene Beschreibungen,          8. Evite instalar em espaços
+                                             para evitar el vuelco al mover la          4. Ne bloquez aucune ouverture de                                                     Fotos oder Aussagen verlassen haben.     confinados, como estantes.
+Music Tribe accepts no liability for                                                                                                Pour connaître les termes et conditions
+                                             combinación carro/aparato.                 ventilation. Installez conformément         de garantie applicables, ainsi que        Technische Daten, Erscheinungsbild       9. Não coloque perto de fontes de
+any loss which may be suffered by
+                                             8. Evite la instalación en espacios        aux instructions du fabricant.              les informations supplémentaires et       und andere Informationen können          chama nua, como velas acesas.
+any person who relies either wholly
+                                             confinados como estanterías.                                                           détaillées sur la Garantie Limitée de     ohne vorherige Ankündigung               10. Intervalo de temperatura de
+or in part upon any description,                                                        5. N'installez pas près de sources de                                                 geändert werden. Alle Warenzeichen
+photograph, or statement contained           9. No colocar cerca de fuentes de          chaleur telles que radiateurs, grilles de   Music Tribe, consultez le site Internet                                            operação de 5° a 45° C (41° a 113° F).
+                                             llama desnuda, como velas encendidas.                                                  community.musictribe.com/support.         sind Eigentum der jeweiligen
+herein. Technical specifications,                                                       chaleur, cuisinières ou autres appareils                                              Inhaber. Midas, Klark Teknik, Lab
+appearances and other information            10. Rango de temperatura de                (y compris les amplificateurs) qui                                                    Gruppen, Lake, Tannoy, Turbosound,       LEGAL RENUNCIANTE
+are subject to change without notice.        funcionamiento de 5° a 45° C               produisent de la chaleur.                                                             TC Electronic, TC Helicon, Behringer,    O Music Tribe não se responsabiliza
+All trademarks are the property              (41° a 113° F).                            6. Utilisez uniquement les
+                                                                                                                                    (DE) Wichtige                             Bugera, Aston Microphones und            por perda alguma que possa ser
+of their respective owners. Midas,                                                      accessoires spécifiés par le fabricant.
+                                                                                                                                    Sicherheitshinweise                       Coolaudio sind Warenzeichen oder         sofrida por qualquer pessoa que
+Klark Teknik, Lab Gruppen, Lake,                                                                              7. Utilisez
+                                             NEGACIÓN LEGAL                                                                         1. Bitte lesen Sie alle Anweisungen       eingetragene Warenzeichen der            dependa, seja de maneira completa
+Tannoy, Turbosound, TC Electronic,                                                                            uniquement des
+                                                                                                                                    sorgfältig durch und befolgen             Music Tribe Global Brands Ltd.           ou parcial, de qualquer descrição,
+TC Helicon, Behringer, Bugera, Aston         Music Tribe no admite ningún tipo                                chariots, des
+                                                                                                                                    Sie diese.                                © Music Tribe Global Brands Ltd.         fotografia, ou declaração aqui
+Microphones and Coolaudio are                de responsabilidad por cualquier                                 supports, des                                                   2024 Alle Rechte vorbehalten.            contidas. Dados técnicos, aparências
+trademarks or registered trademarks          daño o pérdida que pudiera sufrir                                trépieds, des         2. Halten Sie das Gerät von Wasser
+of Music Tribe Global Brands Ltd.            cualquier persona por confiar total                              supports ou des       fern, außer für Produkte, die für den                                              e outras informações estão sujeitas
+© Music Tribe Global Brands Ltd.             o parcialmente en la descripciones,        tables spécifiés. Faites attention pour     Außeneinsatz vorgesehen sind.             BESCHRÄNKTE GARANTIE                     a modificações sem aviso prévio.
+2024 All rights reserved.                    fotografías o afirmaciones                 éviter le renversement lors du              3. Reinigen Sie es nur mit einem                                                   Todas as marcas são propriedade
+                                                                                                                                                                              Die geltenden Garantiebedingungen        de seus respectivos donos. Midas,
+                                             contenidas en este documento.              déplacement de la combinaison               trockenen Tuch.                           und zusätzliche Informationen
+                                             Las especificaciones técnicas,             chariot/appareil.                           4. Blockieren Sie keine                                                            Klark Teknik, Lab Gruppen, Lake,
+                                                                                                                                                                              bezüglich der von Music Tribe            Tannoy, Turbosound, TC Electronic,
+                                             imágenes y otras informaciones                                                         Belüftungsöffnungen. Installieren
+4     121 DUAL VCF                                                                                                                                                                                                                              Quick Start Guide     5
+
+TC Helicon, Behringer, Bugera,               DISCLAIMER LEGALE                           bij het verplaatsen van de kar/            5. Installera inte nära några                    (PL) Ważne informacje o                      znakami towarowymi firmy Music
+Aston Microphones e Coolaudio                Music Tribe non si assume alcuna            apparaatcombinatie.                        värmekällor som element,                         bezpieczeństwie                              Tribe Global Brands Ltd. © Music Tribe
+são marcas ou marcas registradas             responsabilità per eventuali danni          8. Vermijd installatie in afgesloten       värmeregistrar, spisar eller andra               1. Proszę przeczytać i ścisłe                Global Brands Ltd. 2024 Wszystkie
+do Music Tribe Global Brands Ltd.            che possono essere subiti da chiunque       ruimtes zoals boekenkasten.                apparater (inklusive förstärkare) som            przestrzegać wszystkich instrukcji.          prawa zastrzeżone.
+© Music Tribe Global Brands Ltd.             si affidi in tutto o in parte a qualsiasi   9. Plaats niet in de buurt                 genererar värme.                                 2. Trzymaj urządzenie z dala
+2024 Todos direitos reservados.              descrizione, fotografia o dichiarazione     van naakte vlambronnen,                    6. Använd endast tillbehör som                   od wody, z wyjątkiem produktów
+                                             contenuta qui. Specifiche tecniche,         zoals brandende kaarsen.                   anges av tillverkaren.                           przeznaczonych do użytku na                  OGRANICZONA GWARANCJA
+                                             aspetti e altre informazioni sono           10. Bedrijfstemperatuurbereik van 5°                               7. Använd                zewnątrz.                                    Aby zapoznać się z obowiązującymi
+GARANTIA LIMITADA
+                                             soggette a modifiche senza preavviso.       tot 45°C (41° tot 113°F).                                          endast                   3. Czyść tylko suchą szmatką.                warunkami gwarancji i dodatkowymi
+Para obter os termos de garantia             Tutti i marchi sono di proprietà                                                                               specificerade            4. Nie blokuj żadnych otworów                informacjami dotyczącymi
+aplicáveis e condições e informações         dei rispettivi titolari. Midas, Klark                                                                          vagnar, ställ, stativ,   wentylacyjnych. Instaluj zgodnie z           ograniczonej gwarancji Music Tribe,
+adicionais a respeito da garantia            Teknik, Lab Gruppen, Lake, Tannoy,          WETTELIJKE ONTKENNING                                              fästen eller bord.       instrukcjami producenta.                     zapoznaj się ze wszystkimi szczegółami
+limitada do Music Tribe, favor verificar     Turbosound, TC Electronic, TC Helicon,                                                                         Var försiktig för att                                                 w trybie online pod adresem
+detalhes na íntegra através do website                                                   Music Tribe aanvaardt geen                                                                  5. Nie instaluj w pobliżu źródeł
+                                             Behringer, Bugera, Aston Microphones        aansprakelijkheid voor enig verlies        undvika att vagnen/                              ciepła, takich jak grzejniki, rejestratory   community.musictribe.com/support.
+community.musictribe.com/support.            e Coolaudio sono marchi o marchi                                                       apparatkombinationen tippar när
+                                                                                         dat kan worden geleden door een                                                             ciepła, kuchenki lub inne urządzenia
+                                             registrati di Music Tribe Global Brands     persoon die geheel of gedeeltelijk         den flyttas.                                     (w tym wzmacniacze), które generują
+                                             Ltd. © Music Tribe Global Brands Ltd.       vertrouwt op enige beschrijving,           8. Undvik installation i trånga                  ciepło.
+                                             2024 Tutti i diritti riservati.             foto of verklaring hierin. Technische      utrymmen som bokhyllor.                                                                       (JP) 安全指示
+(IT) Istruzioni di sicurezza                                                                                                                                                         6. Używaj tylko akcesoriów
+importanti                                                                               specificaties, verschijningen en andere    9. Placera inte nära öppen låga,                 określonych przez producenta.                1. すべての指示を読んで、
+1. Per favore, leggere e seguire tutte       GARANZIA LIMITATA                           informatie kunnen zonder voorafgaande      såsom tända ljus.                                                      7. Używaj tylko        従ってください。
+                                                                                         kennisgeving worden gewijzigd. Alle        10. Driftstemperaturområde 5° till
+le istruzioni.                               Per i termini e le condizioni di garanzia   handelsmerken zijn eigendom van hun
+                                                                                                                                                                                                           określonych            2. 屋外の製品を除き、機器
+                                                                                                                                    45° C (41° till 113° F).                                               wózków, stojaków,
+2. Mantenere l'apparecchio lontano           applicabili e le informazioni aggiuntive    respectievelijke eigenaren. Midas, Klark                                                                                                 を水から遠ざけてください。
+dall'acqua, tranne per i prodotti                                                                                                                                                                          statywów,
+                                             relative alla garanzia limitata di Music    Teknik, Lab Gruppen, Lake, Tannoy,                                                                                uchwytów lub           3. 乾いた布でのみ清掃して
+destinati all'uso all'aperto.                Tribe, consultare online i dettagli         Turbosound, TC Electronic, TC Helicon,     FRISKRIVNINGSKLAUSUL                                                                          ください。
+3. Pulire solo con un panno asciutto.        completi su community.musictribe.                                                                                                                             stołów. Uważaj,
+                                                                                         Behringer, Bugera, Aston Microphones       Music Tribe tar inget ansvar för                 aby zapobiec przewróceniu się wózka/         4. 通気口を塞がないでくだ
+4. Non ostruire alcuna apertura di           com/support.                                en Coolaudio zijn handelsmerken of
+ventilazione. Installare in conformità
+                                                                                                                                    någon förlust som kan drabbas av                 aparatu podczas przemieszczania.             さい。メーカーの指示に従っ
+                                                                                         gedeponeerde handelsmerken van             någon person som helt eller delvis                                                            てインストールしてください。
+alle istruzioni del produttore.                                                                                                                                                      8. Unikaj instalacji w ciasnych
+                                                                                         Music Tribe Global Brands Ltd. © Music     förlitar sig på någon beskrivning,               miejscach, takich jak regały na książki.     5. 暖房器、ヒートレジスタ
+5. Non installare vicino a fonti di                                                      Tribe Global Brands Ltd. 2024 Alle         fotografi eller uttalande som finns här.
+calore come termosifoni, bocchette           (NL) Belangrijke                            rechten voorbehouden.                                                                       9. Nie umieszczaj w pobliżu                  ー、ストーブなどの発熱機器
+                                                                                                                                    Tekniska specifikationer, utseenden              źródeł otwartego ognia, takich jak
+di calore, fornelli o altri apparecchi       veiligheidsvoorschriften                                                               och annan information kan ändras                                                              （アンプを含む）の近くには
+(compresi gli amplificatori) che             1. Lees alsjeblieft alle instructies en                                                                                                 zapalone świeczki.                           取り付けないでください。
+                                                                                         BEPERKTE GARANTIE                          utan föregående meddelande. Alla
+producono calore.                            volg deze op.                                                                                                                           10. Zakres temperatury pracy od 5°
+                                                                                                                                    varumärken tillhör respektive ägare.
+                                                                                                                                                                                     do 45°C (41° do 113°F).                      6. メーカーが指定したアタ
+6. Utilizzare solo accessori specificati     2. Houd het apparaat uit de buurt           Voor de toepasselijke                      Midas, Klark Teknik, Lab Gruppen, Lake,                                                       ッチメント/アクセサリーのみ
+dal produttore.                              van water, behalve voor producten die       garantievoorwaarden en aanvullende         Tannoy, Turbosound, TC Electronic,                                                            使用してください。
+                       7. Usare solo         bedoeld zijn voor buitengebruik.            informatie met betrekking tot de           TC Helicon, Behringer, Bugera,
+                                                                                         beperkte garantie van Music Tribe,                                                          ZASTRZEŻENIA PRAWNE                                    指定され     7.
+                       carrelli, supporti,   3. Reinig alleen met een droge doek.                                                   Aston Microphones och Coolaudio
+                                                                                         zie de volledige details online op                                                          Music Tribe nie ponosi                               たカート、スタ
+                       treppiedi, staffe o   4. Blokker geen ventilatieopeningen.                                                   är varumärken eller registrerade
+                       tavoli specificati.                                               community.musictribe.com/support.          varumärken som tillhör Music Tribe Global        odpowiedzialności za jakiekolwiek                    ンド、三脚、ブ
+                                             Installeer volgens de instructies van de
+                       Prestare                                                                                                     Brands Ltd. © Music Tribe Global Brands          straty, które mogą ponieść osoby,                    ラケット、また
+                                             fabrikant.
+                       attenzione per                                                                                               Ltd. 2024 Alla Rättigheter reserverade.          które polegają w całości lub w                       はテーブルの
+                                             5. Installeer niet in de buurt van                                                                                                      części na jakimkolwiek opisie,                       み使用してく
+evitare il ribaltamento durante lo           warmtebronnen zoals radiatoren,
+spostamento della combinazione                                                           (SE) Viktiga                                                                                fotografii lub oświadczeniu                  ださい。カート/機器の組み合
+                                             warmte registers, fornuizen of andere
+carrello/apparecchio.                        apparaten (inclusief versterkers) die       säkerhetsanvisningar                       BEGRÄNSAD GARANTI                                zawartym w niniejszym dokumencie.            わせを移動する際には、転倒
+8. Evitare l'installazione in spazi          warmte produceren.                          1. Vänligen läs och följ alla              För tillämpliga garantivillkor och               Specyfikacje techniczne, wygląd i            を防ぐよう注意してくだ
+confinati come librerie.                                                                                                            ytterligare information om Music Tribes          inne informacje mogą ulec zmianie            さい。
+                                             6. Gebruik alleen accessoires die           instruktioner noggrant.                                                                     bez powiadomienia. Wszystkie
+9. Non posizionare vicino a fonti di         door de fabrikant zijn gespecificeerd.      2. Håll apparaten borta från vatten,       begränsade garanti, se fullständig
+                                                                                                                                                                                     znaki towarowe są własnością ich             8. 書棚などの密閉された
+fiamma nude, come candele accese.                                                        förutom för utomhusprodukter.              information online på community.                                                              空間には設置しないでくだ
+                                                                  7. Gebruik                                                                                                         odpowiednich właścicieli. Midas,
+10. Intervallo di temperatura                                                                                                       musictribe.com/support.                                                                       さい。
+                                                                  alleen                 3. Rengör endast med en torr trasa.                                                         Klark Teknik, Lab Gruppen, Lake,
+di funzionamento da 5° a 45° C                                    gespecificeerde        4. Blockera inte några                                                                      Tannoy, Turbosound, TC Electronic,           9. 裸火のような火の元の近
+(41° a 113° F)                                                    karren, standaards,    ventilationsöppningar. Installera enligt                                                    TC Helicon, Behringer, Bugera, Aston         くに置かないでください。
+                                                                  statieven, beugels     tillverkarens anvisningar.                                                                  Microphones i Coolaudio są znakami
+                                                                  of tafels. Wees                                                                                                    towarowymi lub zastrzeżonymi
+                                             voorzichtig om kantelen te voorkomen
+6    121 DUAL VCF                                                             Quick Start Guide   7
+
+10. 動作温度範囲は摂氏 5                      子等。 若使用手推车来搬运设
+度から 45 度 (華氏 41 度から                  备, 请注意安全放置设备, 以
+113 度) です。                           避免手推车和设备倾倒而
+                                     受伤。
+                                     6. 请勿安装在密闭空间, 如书
+法的放棄                                 柜或类似装置。
+ここに含まれる記述、
+                                     7. 请勿将本产品安装在热源
+写真、意見の全体または一
+                                     附近, 如暖气片, 炉子或其它产
+部に依拠して､いかなる人
+                                     生热量的设备 (包括功放器)
+が損害を生じさせた場合に
+                                     。 产品上不要放置裸露的火焰
+も､MUSIC Tribe は一切の賠償
+                                     源, 如点燃的蜡烛。
+責任を負いません。技術仕
+様､外観およびその他の情報                        8. 如果液体流入或异物落入
+は予告なく変更になる場合                         设备内, 设备遭雨淋或受潮, 设
+があります。商標はすべて､                        备不 能正常运作或被摔坏等,
+それぞれの所有者に帰属し                         设备受损需进行维修时, 所有
+ます。Midas､Klark Teknik､               维修均须由 合格的维修人员
+Lab Gruppen､Lake､Tannoy､             进行维修。
+Turbosound､TC Electronic､
+TC Helicon､Behringer､Bugera､Aston    法律声明
+Microphones および Coolaudio は
+Music Tribe Global Brands Ltd. の商標   对于任何因在此说明书提到
+または登録商標です。© Music                    的全部或部份描述、 图片或
+Tribe Global Brands Ltd. 2024 無断転    声明而造成的损失, Music Tribe
+用禁止。                                 不负任何责任。 技术参数和
+                                     外观若有更改, 恕不另行通
+                                     知。 所有的商标均为其各自所
+限定保証                                 有者的财产。 Midas, Klark Teknik,
+                                     Lab Gruppen, Lake, Tannoy,
+適用される保証条件と
+                                     Turbosound, TC Electronic, TC Helicon,
+Music Tribe の限定保証に関
+する概要については、オン                         Behringer, Bugera, Aston Microphones
+ライン上 community.musictribe.           和 Coolaudio 是 Music Tribe Global
+com/support にて詳細をご確認                 Brands Ltd. 公司的商标或注册
+ください。                                商标。 © Music Tribe Global Brands
+                                     Ltd. 2024 版权所有。
+
+
+(CN) 安全须知                            保修条款
+1.请阅读, 保存, 遵守所有
+                                     有关音乐集团保修的适用条
+的说明, 注意所有的警示。
+                                     款及其它相关信息, 请登陆
+2. 请勿在靠近水的地方使用                       community.musictribe.com/support
+本产品。                                 网站查看完整的详细信息。
+3. 请用干布清洁本产品。
+4. 请只使用厂家指定的附属
+设备和配件。 不要堵塞任何
+通风口。按照制造商的说明进
+行安装。
+                 5. 请只使用厂
+                  家指定的或随
+                  货销售的手推
+                  车, 架子, 三角
+                  架, 支架和桌
+8   121 DUAL VCF                                                                                                                  Quick Start Guide       9
+
+
+121 DUAL VCF Controls
+                         (EN) Controls
+                         (1)   SIG IN – Connect incoming signals via 3.5 mm TS cable.      (5)   RES – Boosts the resonance frequencies selected with the
+                                                                                                 CUTOFF slider, potentially causing VCF oscillation.
+                         (2)   SIG LEVEL – Adjust the level of the signals connected to
+                               the inputs.                                                 (6)   FIXED HPF – Adjust the high-pass filter from OFF,
+                                                                                                 1 (1 kHz), 2 (2 kHz), or 3 (5 kHz).
+                         (3)   VCF OUT – Send the VCF signal to other modules via
+                               3.5 mm TS cable.                                            (7)   MOD LEVEL – Attenuate the voltage connected to the
+                                                                                                 associated MOD IN jack.
+                         (4)   CUTOFF – Adjust the cutoff frequency of the
+                               low-pass filter.                                            (8)   MOD IN – Connect a voltage that controls the
+                                                                                                 VCF LPF frequency.
+
+
+                         (ES) Controles
+                         (1)   SIG IN – Conecte las señales entrantes mediante un cable    (5)   RES – Aumenta las frecuencias de resonancia
+                   (1)         TS de 3,5 mm.                                                     seleccionadas con el control deslizante CUTOFF, lo que
+                                                                                                 puede causar una oscilación VCF.
+                         (2)   SIG LEVEL – Ajustar el nivel de las señales conectadas a
+                               las entradas.                                               (6)   FIXED HPF – Ajuste el filtro de paso alto entre OFF,
+                   (2)   (3)   VCF OUT – Envíe la señal VCF a otros módulos a través de
+                                                                                                 1 (1 kHz), 2 (2 kHz) o 3 (5 kHz).
+                               un cable TS de 3,5 mm.                                      (7)   MOD LEVEL – Atenuar el voltaje conectado al conector
+                                                                                                 MOD IN asociado.
+                         (4)   CUTOFF – Ajuste la frecuencia de corte del filtro de paso
+                   (3)         bajo.                                                       (8)   MOD IN – Conecte un voltaje que controle la frecuencia
+                                                                                                 VCF LPF.
+                   (4)
+                         (FR) Réglages
+                   (5)   (1)   SIG IN – Connectez les signaux entrants via un câble        (5)   RES – Augmente les fréquences de résonance
+                   (6)         TS de 3,5 mm.                                                     sélectionnées avec le curseur CUTOFF, provoquant
+                                                                                                 potentiellement une oscillation VCF.
+                         (2)   SIG LEVEL – Ajustez le niveau des signaux connectés
+                               aux entrées.                                                (6)   FIXED HPF – Réglez le filtre passe-haut sur OFF,
+                   (7)   (3)   VCF OUT – Envoyez le signal VCF à d’autres modules via un
+                                                                                                 1 (1 kHz), 2 (2 kHz) ou 3 (5 kHz).
+                               câble TS de 3,5 mm.                                         (7)   MOD LEVEL – Atténuez la tension connectée à la prise
+                                                                                                 MOD IN associée.
+                         (4)   CUTOFF – Ajustez la fréquence de coupure du filtre
+                   (8)         passe-bas.                                                  (8)   MOD IN – Connectez une tension qui contrôle la
+                                                                                                 fréquence VCF LPF.
+
+                         (DE) Bedienelemente
+                         (1)   SIG IN – Schließen Sie eingehende Signale über ein          (5)   RES – Erhöht die mit dem CUTOFF-Schieberegler
+                               3,5 mm TS-Kabel an.                                               ausgewählten Resonanzfrequenzen und verursacht
+                                                                                                 möglicherweise VCF-Oszillationen.
+                         (2)   SIG LEVEL – Stellen Sie den Pegel der an die Eingänge
+                               angeschlossenen Signale ein.                                (6)   FIXED HPF – Stellen Sie den Hochpassfilter auf AUS,
+                                                                                                 1 (1 kHz), 2 (2 kHz) oder 3 (5 kHz) ein.
+                         (3)   VCF OUT – Senden Sie das VCF-Signal über ein
+                               3,5-mm-TS-Kabel an andere Module.                           (7)   MOD LEVEL – Dämpfen Sie die an die zugehörige MOD
+                                                                                                 IN-Buchse angeschlossene Spannung.
+                         (4)   CUTOFF – Stellen Sie die Grenzfrequenz des
+                               Tiefpassfilters ein.                                        (8)   MOD IN – Schließen Sie eine Spannung an, die die VCF-
+                                                                                                 LPF-Frequenz steuert.
+10    121 DUAL VCF                                                                                                                                                                                                                   Quick Start Guide      11
+
+
+121 DUAL VCF Controls
+(PT) Controles                                                                                                                        (PL) Sterowanica
+(1)    SIG IN – Conecte os sinais de entrada por meio de um       (5)   RES – Aumenta as frequências de ressonância                   (1)   SIG IN – Podłącz przychodzące sygnały kablem        (5)   RES – Zwiększa częstotliwości rezonansowe wybrane
+       cabo TS de 3,5 mm.                                               selecionadas com o controle deslizante CUTOFF,                      TS 3,5 mm.                                                za pomocą suwaka CUTOFF, potencjalnie powodując
+                                                                        podendo causar oscilação de VCF.                                                                                              oscylacje VCF.
+(2)    SIG LEVEL – Ajuste o nível dos sinais conectados                                                                               (2)   SIG LEVEL – Dostosuj poziom sygnałów podłączonych
+       às entradas.                                               (6)   FIXED HPF – Ajuste o filtro passa-alta de OFF,                      do wejść.                                           (6)   FIXED HPF – Ustaw filtr górnoprzepustowy z pozycji OFF,
+                                                                        1 (1 kHz), 2 (2 kHz) ou 3 (5 kHz).                                                                                            1 (1 kHz), 2 (2 kHz) lub 3 (5 kHz).
+(3)    VCF OUT – Envie o sinal VCF para outros módulos via cabo                                                                       (3)   VCF OUT – Wyślij sygnał VCF do innych modułów za
+       TS de 3,5 mm.                                              (7)   MOD LEVEL – Atenuar a tensão conectada ao conector                  pomocą kabla TS 3,5 mm.                             (7)   MOD LEVEL – Zmniejsz napięcie podłączone do
+                                                                        MOD IN associado.                                                                                                             skojarzonego gniazda MOD IN.
+(4)    CUTOFF – Ajuste a frequência de corte do filtro                                                                                (4)   CUTOFF – Dostosuj częstotliwość odcięcia filtra
+       passa-baixas.                                              (8)   MOD IN – Conecte uma tensão que controle a frequência               dolnoprzepustowego.                                 (8)   MOD IN – Podłącz napięcie sterujące częstotliwością
+                                                                        VCF LPF.                                                                                                                      VCF LPF.
+
+(IT) Controlli                                                                                                                        (JP) コントロール
+(1)    SIG IN – Collegare i segnali in ingresso tramite cavo      (5)   RES – Potenzia le frequenze di risonanza selezionate con il   (1)   SIG IN – 3.5 mm TS ケーブルを介して着信信号を接                   (5)   RES – CUTOFF スライダーで選択された共振周波
+       TS da 3,5 mm.                                                    cursore CUTOFF, causando potenzialmente un’oscillazione             続します。                                                     数をブーストし､ VCF 発振を引き起こす可能性が
+                                                                        del VCF.                                                                                                                      あります。
+(2)    SIG LEVEL – Regolare il livello dei segnali collegati                                                                          (2)   SIG LEVEL – 入力に接続されている信号のレベル
+       agli ingressi.                                             (6)   FIXED HPF – Regola il filtro passa-alto da OFF,                     を調整します。                                             (6)   FIXED HPF – ハイパスフィルターを OFF､ 1 (1 kHz)､
+                                                                        1 (1 kHz), 2 (2 kHz) o 3 (5 kHz).                                                                                             2 (2 kHz)、または 3 (5 kHz）から調整します。
+(3)    VCF OUT – Inviare il segnale VCF ad altri moduli tramite                                                                       (3)   VCF OUT – 3.5 mm TS ケーブルを介して VCF 信号を
+       un cavo TS da 3,5 mm.                                      (7)   MOD LEVEL – Attenuare la tensione collegata al jack                 他のモジュールに送信します。                                      (7)   MOD LEVEL – 関連する MOD IN ジャックに接続され
+                                                                        MOD IN associato.                                                                                                             ている電圧を減衰させます。
+(4)    CUTOFF – Regola la frequenza di taglio del filtro                                                                              (4)   CUTOFF – ローパスフィルターのカットオフ周波数
+       passa-basso.                                               (8)   MOD IN – Collegare una tensione che controlli la                    を調整します。                                             (8)   MOD IN – VCF LPF 周波数を制御する電圧を接続
+                                                                        frequenza LPF VCF.                                                                                                            します。
+
+
+(NL) Bediening                                                                                                                        (CN) 控制
+(1)    SIG IN – Sluit inkomende signalen aan via 3,5 mm           (5)   RES – Versterkt de resonantiefrequenties die zijn             (1)   SIG IN – 通过 3.5 毫米 TS 电缆连接输入信号。                     (5)   RES – 增强使用 CUTOFF 滑块选择的共振频率，
+       TS-kabel.                                                        geselecteerd met de CUTOFF-schuifregelaar, waardoor                                                                           有可能导致 VCF 振荡。
+                                                                        mogelijk VCF-oscillatie wordt veroorzaakt.                    (2)   SIG LEVEL – 调整连接到输入的信号电平。
+(2)    SIG LEVEL – Pas het niveau aan van de signalen die op de                                                                                                                                 (6)   FIXED HPF – 将高通滤波器从 OFF， 1 （1 kHz）， 2 （2 kHz）
+       ingangen zijn aangesloten.                                 (6)   FIXED HPF – Pas het hoogdoorlaatfilter aan van OFF,           (3)   VCF OUT – 通过 3.5 毫米 TS 电缆将 VCF 信号发送到                      或 3 （5 kHz） 进行调整。
+                                                                        1 (1 kHz), 2 (2 kHz) of 3 (5 kHz).                                  其他模块。
+(3)    VCF OUT – Stuur het VCF-signaal naar andere modules via                                                                                                                                  (7)   MOD LEVEL – 减弱连接到相关 MOD IN 插孔的电压。
+       3,5 mm TS-kabel.                                           (7)   MOD LEVEL – Verzwak de spanning die is aangesloten op         (4)   CUTOFF – 调整低通滤波器的截止频率。
+                                                                        de bijbehorende MOD IN-aansluiting.                                                                                     (8)   MOD IN – 连接控制 VCF LPF 频率的电压。
+(4)    CUTOFF – Pas de afsnijfrequentie van het
+       laagdoorlaatfilter aan.                                    (8)   MOD IN – Sluit een spanning aan die de VCF
+                                                                        LPF-frequentie regelt.
+
+(SE) Kontroller
+(1)    SIG IN – Anslut inkommande signaler via 3,5 mm             (5)   RES – Ökar de resonansfrekvenser som valts med CUTOFF-
+       TS-kabel.                                                        reglaget, vilket kan orsaka VCF-svängning.
+(2)    SIG LEVEL – Justera nivån på signalerna som är anslutna    (6)   FIXED HPF – Justera högpassfiltret från OFF,
+       till ingångarna.                                                 1 (1 kHz), 2 (2 kHz) eller 3 (5 kHz).
+(3)    VCF OUT – Skicka VCF-signalen till andra moduler via       (7)   MOD LEVEL – Dämp spänningen som är ansluten till det
+       3,5 mm TS-kabel.                                                 tillhörande MOD IN-uttaget.
+(4)    CUTOFF – Justera avgränsningsfrekvensen                    (8)   MOD IN – Anslut en spänning som styr VCF
+       för lågpassfiltret.                                              LPF-frekvensen.
+12        121 DUAL VCF                                                                                                                                                                                                                                                        Quick Start Guide          13
+
+Power Connection                                                                                                                                     Conexión Eléctrica
+     P1                                                          P2                                                                                       P1                                                          P2
+ 2        1          Red Stripe                              1        2                                                                               2        1          Red Stripe                              1        2
+
+
+10        9                                                                        HOT USED                                                          10        9                                                                        HOT USED
+
+                                                            15        16           + 12V             + 12V                                                                                                       15        16           + 12V              + 12V
+                                  200 mm ± 10                                                                                                                                          200 mm ± 10
+                                                                                   GROUND            GROUND                                                                                                                             GROUND             GROUND
+
+                                                                                   - 12V             - 12V                                                                                                                              - 12V              - 12V
+
+
+
+
+     Connect end P1 to the module socket                                                                                                                  Connect end P1 to the module socket
+     Connect end P2 to the power supply                                                                                                                   Connect end P2 to the power supply
+
+
+The module comes with the required power cable for connecting to a standard Eurorack power supply system. Follow these steps to                      El módulo viene con el cable de alimentación necesario para conectarse a un sistema de suministro de energía Eurorack estándar. Siga estos
+connect power to the module. It is easier to make these connections before the module has been mounted into a rack case.                             pasos para conectar la alimentación al módulo. Es más fácil realizar estas conexiones antes de que el módulo se haya montado en una caja
+1.            Turn the power supply or rack case power off and disconnect the power cable.                                                           de rack.
+2.            Insert the 16-pin connector on the power cable into the socket on the power supply or rack case. The connector has a tab that will     1.            Apague la fuente de alimentación o la caja del bastidor y desconecte el cable de alimentación.
+              align with the gap in the socket, so it cannot be inserted incorrectly. If the power supply does not have a keyed socket, be sure to   2.            Inserte el conector de 16 clavijas del cable de alimentación en la toma de la fuente de alimentación o en la caja del bastidor. El
+              orient pin 1 (-12 V) with the red stripe on the cable.                                                                                               conector tiene una pestaña que se alineará con el espacio en el zócalo, por lo que no se puede insertar incorrectamente. Si la fuente
+3.            Insert the 10-pin connector into the socket on the back of the module. The connector has a tab that will align with the socket for                   de alimentación no tiene un enchufe con llave, asegúrese de orientar el pin 1 (-12 V) con la raya roja en el cable.
+              correct orientation.                                                                                                                   3.            Inserte el conector de 10 pines en el zócalo en la parte posterior del módulo. El conector tiene una pestaña que se alineará con el
+4.            After both ends of the power cable have been securely attached, you may mount the module in a case and turn on the                                   enchufe para una orientación correcta.
+              power supply.                                                                                                                          4.            Una vez que ambos extremos del cable de alimentación se hayan conectado de forma segura, puede montar el módulo en una caja
+                                                                                                                                                                   y encender la fuente de alimentación.
+Installation
+                                                                                                                                                     Instalación
+The necessary screws are included with the module for mounting in a Eurorack case. Connect the power cable before mounting.
+                                                                                                                                                     Los tornillos necesarios se incluyen con el módulo para su montaje en una caja Eurorack. Conecte el cable de alimentación antes
+Depending on the rack case, there may be a series of fixed holes spaced 2 HP apart along the length of the case, or a track that allows
+                                                                                                                                                     del montaje.
+individual threaded plates to slide along the length of the case. The free-moving threaded plates allow precise positioning of the module,
+but each plate should be positioned in the approximate relation to the mounting holes in your module before attaching the screws.                    Dependiendo de la caja del bastidor, puede haber una serie de orificios fijos separados 2 HP a lo largo de la caja, o una pista que permita
+                                                                                                                                                     que las placas roscadas individuales se deslicen a lo largo de la caja. Las placas roscadas de movimiento libre permiten un posicionamiento
+Hold the module against the Eurorack rails so that each of the mounting holes are aligned with a threaded rail or threaded plate. Attach
+                                                                                                                                                     preciso del módulo, pero cada placa debe colocarse en una relación aproximada con los orificios de montaje en su módulo antes de colocar
+the screws part way to start, which will allow small adjustments to the positioning while you get them all aligned. After the final position
+                                                                                                                                                     los tornillos.
+has been established, tighten the screws down.
+                                                                                                                                                     Sostenga el módulo contra los rieles Eurorack de modo que cada uno de los orificios de montaje esté alineado con un riel o placa roscada.
+                                                                                                                                                     Coloque los tornillos parcialmente para comenzar, lo que permitirá pequeños ajustes en la posición mientras los alinea todos. Una vez
+                                                                                                                                                     establecida la posición final, apriete los tornillos.
+14        121 DUAL VCF                                                                                                                                                                                                                                                     Quick Start Guide        15
+
+Connexion Électrique                                                                                                                                 Netzanschluss
+     P1                                                          P2                                                                                       P1                                                         P2
+ 2        1          Red Stripe                              1        2                                                                               2        1          Red Stripe                             1        2
+
+
+10        9                                                                        HOT USED                                                          10        9                                                                      HOT USED
+
+                                                            15        16           + 12V              + 12V                                                                                                    15         16          + 12V              + 12V
+                                  200 mm ± 10                                                                                                                                          200 mm ± 10
+                                                                                   GROUND             GROUND                                                                                                                          GROUND             GROUND
+
+                                                                                   - 12V              - 12V                                                                                                                           - 12V              - 12V
+
+
+
+
+     Connect end P1 to the module socket                                                                                                                  Connect end P1 to the module socket
+     Connect end P2 to the power supply                                                                                                                   Connect end P2 to the power supply
+
+
+Le module est livré avec le câble d’alimentation requis pour la connexion à un système d’alimentation standard Eurorack. Suivez ces                  Das Modul wird mit dem erforderlichen Stromkabel für den Anschluss an ein Standard-Eurorack-Stromversorgungssystem geliefert.
+étapes pour connecter l’alimentation au module. Il est plus facile d’effectuer ces connexions avant que le module n’ait été monté dans un            Befolgen Sie diese Schritte, um das Modul mit Strom zu versorgen. Es ist einfacher, diese Verbindungen herzustellen, bevor das Modul in
+boîtier de rack.                                                                                                                                     ein Rackgehäuse eingebaut wurde.
+1.            Mettez le bloc d’alimentation ou le boîtier de rack hors tension et débranchez le câble d’alimentation.                                1.            Schalten Sie das Netzteil oder das Rackgehäuse aus und ziehen Sie das Netzkabel ab.
+2.            Insérez le connecteur à 16 broches du câble d’alimentation dans la prise du bloc d’alimentation ou du boîtier du rack. Le connecteur   2.            Stecken Sie den 16-poligen Stecker am Netzkabel in die Buchse am Netzteil oder im Rack-Gehäuse. Der Anschluss verfügt über eine
+              a une languette qui s’alignera avec l’espace dans la prise, de sorte qu’il ne peut pas être inséré de manière incorrecte. Si le bloc                 Lasche, die an der Lücke in der Buchse ausgerichtet ist, sodass sie nicht falsch eingesetzt werden kann. Wenn das Netzteil keine
+              d’alimentation n’a pas de prise à clé, veillez à orienter la broche 1 (-12 V) avec la bande rouge sur le câble.                                      Schlüsselbuchse hat, achten Sie darauf, Pin 1 (-12 V) mit dem roten Streifen am Kabel auszurichten.
+3.            Insérez le connecteur à 10 broches dans la prise à l’arrière du module. Le connecteur a une languette qui s’alignera avec la prise     3.            Stecken Sie den 10-poligen Stecker in die Buchse auf der Rückseite des Moduls. Der Anschluss verfügt über eine Lasche, die zur
+              pour une orientation correcte.                                                                                                                       korrekten Ausrichtung an der Buchse ausgerichtet wird.
+4.            Une fois que les deux extrémités du câble d’alimentation ont été solidement fixées, vous pouvez monter le module dans un boîtier       4.            Nachdem beide Enden des Netzkabels fest angeschlossen wurden, können Sie das Modul in einem Gehäuse montieren und die
+              et allumer l’alimentation.                                                                                                                           Stromversorgung einschalten.
+
+Installation                                                                                                                                         Installation
+Les vis nécessaires sont incluses avec le module pour le montage dans un boîtier Eurorack. Connectez le câble d’alimentation avant                   Die erforderlichen Schrauben sind im Lieferumfang des Moduls für die Montage in einem Eurorack-Gehäuse enthalten. Schließen Sie das
+le montage.                                                                                                                                          Netzkabel vor der Montage an.
+Selon le cas de rack, il peut y avoir une série de trous fixes espacés de 2 HP sur la longueur du cas, ou une piste qui permet aux plaques           Abhängig vom Rack-Gehäuse kann es eine Reihe von festen Löchern geben, die entlang der Länge des Gehäuses 2 PS voneinander
+filetées individuelles de glisser le long de la longueur du cas. Les plaques filetées à déplacement libre permettent un positionnement               entfernt sind, oder eine Schiene, mit der einzelne Gewindeplatten entlang der Länge des Gehäuses gleiten können. Die frei beweglichen
+précis du module, mais chaque plaque doit être positionnée approximativement par rapport aux trous de montage de votre module avant                  Gewindeplatten ermöglichen eine präzise Positionierung des Moduls. Jede Platte sollte jedoch in der ungefähren Beziehung zu den
+de fixer les vis.                                                                                                                                    Befestigungslöchern in Ihrem Modul positioniert werden, bevor Sie die Schrauben anbringen.
+Maintenez le module contre les rails Eurorack de sorte que chacun des trous de montage soit aligné avec un rail fileté ou une plaque                 Halten Sie das Modul so gegen die Eurorack-Schienen, dass jedes der Befestigungslöcher mit einer Gewindeschiene oder einer
+filetée. Fixez les vis partiellement pour commencer, ce qui permettra de petits ajustements au positionnement pendant que vous les                   Gewindeplatte ausgerichtet ist. Bringen Sie die Schrauben teilweise an, um zu beginnen. Dadurch können Sie die Position geringfügig
+alignerez tous. Une fois la position finale établie, serrez les vis vers le bas.                                                                     anpassen, während Sie alle ausrichten. Ziehen Sie die Schrauben fest, nachdem die endgültige Position festgelegt wurde.
+16        121 DUAL VCF                                                                                                                                                                                                                                                       Quick Start Guide          17
+
+Conexão de Força                                                                                                                                  Connessione di Alimentazione
+     P1                                                         P2                                                                                     P1                                                           P2
+ 2        1          Red Stripe                             1        2                                                                             2        1           Red Stripe                              1        2
+
+
+10        9                                                                      HOT USED                                                         10        9                                                                         HOT USED
+
+                                                          15         16          + 12V             + 12V                                                                                                       15        16           + 12V              + 12V
+                                  200 mm ± 10                                                                                                                                        200 mm ± 10
+                                                                                 GROUND            GROUND                                                                                                                             GROUND             GROUND
+
+                                                                                 - 12V             - 12V                                                                                                                              - 12V              - 12V
+
+
+
+
+     Connect end P1 to the module socket                                                                                                               Connect end P1 to the module socket
+     Connect end P2 to the power supply                                                                                                                Connect end P2 to the power supply
+
+
+O módulo vem com o cabo de alimentação necessário para conectar a um sistema de fonte de alimentação Eurorack padrão. Siga estas                  Il modulo viene fornito con il cavo di alimentazione necessario per il collegamento a un sistema di alimentazione Eurorack standard.
+etapas para conectar a alimentação ao módulo. É mais fácil fazer essas conexões antes que o módulo seja montado em um gabinete                    Seguire questi passaggi per collegare l’alimentazione al modulo. È più facile effettuare questi collegamenti prima che il modulo sia stato
+de rack.                                                                                                                                          montato in un case rack.
+1.            Desligue a fonte de alimentação ou o gabinete do rack e desconecte o cabo de alimentação.                                           1.            Spegnere l’alimentatore o il case del rack e scollegare il cavo di alimentazione.
+2.            Insira o conector de 16 pinos do cabo de alimentação no soquete da fonte de alimentação ou no gabinete do rack. O conector possui   2.            Inserire il connettore a 16 pin del cavo di alimentazione nella presa sull’alimentatore o sulla custodia del rack. Il connettore ha una
+              uma aba que se alinhará com a lacuna no soquete, portanto, não pode ser inserido incorretamente. Se a fonte de alimentação não                    linguetta che si allineerà con lo spazio nella presa, quindi non può essere inserito in modo errato. Se l’alimentatore non dispone di
+              tiver um soquete chaveado, certifique-se de orientar o pino 1 (-12 V) com a faixa vermelha no cabo.                                               una presa con chiave, assicurarsi di orientare il pin 1 (-12 V) con la striscia rossa sul cavo.
+3.            Insira o conector de 10 pinos no soquete na parte traseira do módulo. O conector possui uma guia que se alinha ao soquete para      3.            Inserire il connettore a 10 pin nella presa sul retro del modulo. Il connettore ha una linguetta che si allineerà con la presa per un
+              orientação correta.                                                                                                                               corretto orientamento.
+4.            Depois que ambas as extremidades do cabo de alimentação forem conectadas com segurança, você pode montar o módulo em                4.            Dopo che entrambe le estremità del cavo di alimentazione sono state fissate saldamente, è possibile montare il modulo in una
+              uma caixa e ligar a fonte de alimentação.                                                                                                         custodia e accendere l’alimentatore.
+
+Instalação                                                                                                                                        Installazione
+Os parafusos necessários estão incluídos com o módulo para montagem em uma caixa Eurorack. Conecte o cabo de alimentação antes                    Le viti necessarie sono incluse con il modulo per il montaggio in una custodia Eurorack. Collegare il cavo di alimentazione prima
+da montagem.                                                                                                                                      del montaggio.
+Dependendo da caixa do rack, pode haver uma série de orifícios fixos espaçados de 2 HP ao longo do comprimento da caixa, ou um                    A seconda del case del rack, potrebbero esserci una serie di fori fissi distanziati di 2 HP l’uno dall’altro lungo la lunghezza del case, o
+trilho que permite que placas roscadas individuais deslizem ao longo do comprimento da caixa. As placas roscadas de movimento livre               un binario che consente alle singole piastre filettate di scorrere lungo la lunghezza del case. Le piastre filettate a movimento libero
+permitem o posicionamento preciso do módulo, mas cada placa deve ser posicionada em relação aproximada aos orifícios de montagem                  consentono un posizionamento preciso del modulo, ma ciascuna piastra deve essere posizionata in relazione approssimativa con i fori di
+em seu módulo antes de prender os parafusos.                                                                                                      montaggio nel modulo prima di fissare le viti.
+Segure o módulo contra os trilhos Eurorack de forma que cada um dos orifícios de montagem fiquem alinhados com um trilho ou placa                 Tenere il modulo contro le guide Eurorack in modo che ciascuno dei fori di montaggio sia allineato con una guida filettata o una piastra
+rosqueada. Prenda os parafusos parcialmente para começar, o que permitirá pequenos ajustes no posicionamento enquanto você os                     filettata. Attacca le viti in parte per iniziare, il che consentirà piccoli aggiustamenti al posizionamento mentre le fai allineare tutte. Dopo
+alinha. Depois de estabelecida a posição final, aperte os parafusos.                                                                              aver stabilito la posizione finale, serrare le viti.
+18        121 DUAL VCF                                                                                                                                                                                                                                                 Quick Start Guide       19
+
+Stroomaansluiting                                                                                                                                Strömanslutning
+     P1                                                         P2                                                                                    P1                                                         P2
+ 2        1          Red Stripe                             1        2                                                                            2        1          Red Stripe                             1        2
+
+
+10        9                                                                      HOT USED                                                        10        9                                                                      HOT USED
+
+                                                          15         16          + 12V             + 12V                                                                                                   15         16          + 12V             + 12V
+                                  200 mm ± 10                                                                                                                                      200 mm ± 10
+                                                                                 GROUND            GROUND                                                                                                                         GROUND            GROUND
+
+                                                                                 - 12V             - 12V                                                                                                                          - 12V             - 12V
+
+
+
+
+     Connect end P1 to the module socket                                                                                                              Connect end P1 to the module socket
+     Connect end P2 to the power supply                                                                                                               Connect end P2 to the power supply
+
+
+De module wordt geleverd met de benodigde voedingskabel voor aansluiting op een standaard Eurorack-voedingssysteem. Volg                         Modulen levereras med den strömkabel som krävs för att ansluta till ett vanligt Eurorack-nätaggregat. Följ dessa steg för att ansluta
+deze stappen om de module van stroom te voorzien. Het is gemakkelijker om deze aansluitingen te maken voordat de module in een                   ström till modulen. Det är lättare att göra dessa anslutningar innan modulen har monterats i ett rackfodral.
+rekbehuizing is gemonteerd.                                                                                                                      1.            Stäng av strömmen eller rackhöljet och koppla bort strömkabeln.
+1.            Schakel de voeding of de rekbehuizing uit en koppel de voedingskabel los.                                                          2.            Sätt i den 16-poliga kontakten på strömkabeln i uttaget på nätaggregatet eller rackfodralet. Kontaktdonet har en flik som kommer
+2.            Steek de 16-pins connector van de voedingskabel in de aansluiting op de voedingseenheid of rekbehuizing. De connector heeft                      i linje med springan i uttaget så att den inte kan sättas in felaktigt. Om strömförsörjningen inte har ett nyckeluttag, se till att
+              een lipje dat wordt uitgelijnd met de opening in de socket, zodat deze niet verkeerd kan worden geplaatst. Als de voeding geen                   orientera stift 1 (-12 V) med den röda remsan på kabeln.
+              contactdoos met sleutel heeft, zorg er dan voor dat pen 1 (-12 V) met de rode streep op de kabel wordt georiënteerd.               3.            Sätt i 10-polig kontakt i uttaget på baksidan av modulen. Kontaktdonet har en flik som kommer i linje med uttaget för korrekt
+3.            Steek de 10-pins connector in de aansluiting aan de achterkant van de module. De connector heeft een lipje dat uitgelijnd is met                 orientering.
+              de aansluiting voor de juiste oriëntatie.                                                                                          4.            När båda ändarna av strömkabeln har anslutits ordentligt kan du montera modulen i ett fodral och slå på strömförsörjningen.
+4.            Nadat beide uiteinden van de voedingskabel stevig zijn bevestigd, kunt u de module in een hoesje monteren en de voeding
+              inschakelen.
+                                                                                                                                                 Installation
+Installatie                                                                                                                                      De nödvändiga skruvarna ingår i modulen för montering i ett Eurorack-fodral. Anslut strömkabeln före montering.
+                                                                                                                                                 Beroende på stativhöljet kan det finnas en serie fasta hål som är åtskilda 2 hk längs höljets längd eller ett spår som gör att enskilda
+De benodigde schroeven worden bij de module geleverd voor montage in een Eurorack-koffer. Sluit de voedingskabel aan voor montage.
+                                                                                                                                                 gängade plattor kan glida längs höljets längd. De fritt rörliga gängade plattorna möjliggör exakt positionering av modulen, men varje
+Afhankelijk van de rackbehuizing kan er een reeks vaste gaten zijn die 2 HP uit elkaar liggen over de lengte van de behuizing, of een            platta bör placeras i ungefärlig relation till monteringshålen i din modul innan skruvarna fästs.
+rail waarmee afzonderlijke platen met schroefdraad langs de lengte van de behuizing kunnen schuiven. De vrij bewegende plaatjes
+                                                                                                                                                 Håll modulen mot Eurorack-skenorna så att var och en av monteringshålen ligger i linje med en gängad skena eller gängad platta. Fäst
+met schroefdraad maken een nauwkeurige positionering van de module mogelijk, maar elke plaat moet ongeveer in verhouding tot de
+                                                                                                                                                 skruvarna delvis för att börja, vilket gör det möjligt att justera små positioner medan du justerar dem alla. När den slutliga positionen har
+montagegaten in uw module worden geplaatst voordat u de schroeven bevestigt.
+                                                                                                                                                 fastställts drar du åt skruvarna.
+Houd de module tegen de Eurorack-rails zodat elk van de montagegaten is uitgelijnd met een rail met schroefdraad of een plaat met
+schroefdraad. Bevestig de schroeven halverwege om te beginnen, waardoor kleine aanpassingen aan de positionering mogelijk zijn
+terwijl u ze allemaal op één lijn krijgt. Nadat de definitieve positie is bepaald, draait u de schroeven vast.
+20        121 DUAL VCF                                                                                                                                                                                                     Quick Start Guide   21
+
+Podłączenie Zasilania                                                                                                                        電源接続
+     P1                                                         P2                                                                                P1                                         P2
+ 2        1          Red Stripe                             1        2                                                                       2         1     Red Stripe                  1        2
+
+
+10        9                                                                    HOT USED                                                      10        9                                               HOT USED
+
+                                                           15        16        + 12V             + 12V                                                                                  15        16   + 12V      + 12V
+                                  200 mm ± 10                                                                                                                             200 mm ± 10
+                                                                               GROUND            GROUND                                                                                                GROUND     GROUND
+
+                                                                               - 12V             - 12V                                                                                                 - 12V      - 12V
+
+
+
+
+     Connect end P1 to the module socket                                                                                                      Connect end P1 to the module socket
+     Connect end P2 to the power supply                                                                                                       Connect end P2 to the power supply
+
+
+Do modułu dołączony jest wymagany kabel zasilający do podłączenia do standardowego systemu zasilania Eurorack. Wykonaj poniższe              モジュールには、標準の Eurorack 電源システムに接続するために必要な電源ケーブルが付属していま
+czynności, aby podłączyć zasilanie do modułu. Łatwiej jest wykonać te połączenia przed zamontowaniem modułu w obudowie rack.                 す。次の手順に従って、モジュールに電源を接続します。モジュールをラックケースに取り付ける前に、
+1.            Wyłącz zasilacz lub obudowę szafy i odłącz kabel zasilający.                                                                   これらの接続を行う方が簡単です。
+2.            Włóż 16-stykowe złącze przewodu zasilającego do gniazda w zasilaczu lub w szafie typu rack. Złącze ma wypustkę, która będzie   1.            電源装置またはラックケースの電源を切り、電源ケーブルを外します。
+              wyrównana ze szczeliną w gnieździe, więc nie można jej nieprawidłowo włożyć. Jeśli zasilacz nie ma gniazda z kluczem, należy   2.            源ケーブルの 16 ピンコネクタを電源装置またはラックケースのソケットに挿入します。コネクタ
+              zorientować styk 1 (-12 V) z czerwonym paskiem na kablu.                                                                                     にはソケットの隙間に合うタブが付いているので、間違って挿入することはできません。電源装
+3.            Włóż 10-pinowe złącze do gniazda z tyłu modułu. Złącze ma wypustkę, która będzie wyrównana z gniazdem, aby zapewnić                          置にキー付きソケットがない場合は、必ずピン 1 (-12 V）をケーブルの赤いストライプに向けてく
+              prawidłową orientację.                                                                                                                       ださい。
+4.            Po solidnym zamocowaniu obu końców kabla zasilającego można zamontować moduł w obudowie i włączyć zasilacz.                    3.            モジュールの背面にあるソケットに 10 ピンコネクタを挿入します。コネクタには、正しい方向に向
+                                                                                                                                                           けてソケットと位置合わせするタブがあります。
+                                                                                                                                             4.            電源ケーブルの両端をしっかりと取り付けたら、モジュールをケースに取り付けて電源を入
+Instalacja                                                                                                                                                 れます。
+Do modułu dołączone są niezbędne śruby do montażu w skrzynce Eurorack. Podłącz kabel zasilający przed montażem.
+W zależności od obudowy szafy może występować szereg stałych otworów rozmieszczonych w odstępach 2 HP na całej długości                      インストール
+obudowy lub prowadnica, która umożliwia przesuwanie pojedynczych gwintowanych płyt wzdłuż całej obudowy. Swobodnie                           必要なネジは、ユーロラックケースに取り付けるためのモジュールに含まれています。取り付ける前に
+poruszające się gwintowane płytki umożliwiają precyzyjne ustawienie modułu, ale każda płyta powinna być ustawiona w przybliżeniu w           電源ケーブルを接続してください。
+stosunku do otworów montażowych w module przed przykręceniem śrub.
+                                                                                                                                             ラックケースによっては、ケースの長さに沿って 2 HP 間隔で配置された一連の固定穴、または個々のネ
+Przytrzymaj moduł na szynach Eurorack, tak aby każdy z otworów montażowych był wyrównany z szyną gwintowaną lub płytą                        ジ付きプレートをケースの長さに沿ってスライドできるトラックが存在する場合があります。自由に動
+gwintowaną. Wkręć śruby częściowo, aby rozpocząć, co pozwoli na drobne korekty położenia, gdy wszystkie zostaną wyrównane. Po                くネジ付きプレートにより、モジュールを正確に配置できますが、ネジを取り付ける前に、各プレート
+ustaleniu ostatecznego położenia dokręcić śruby.                                                                                             をモジュールの取り付け穴とほぼ同じ位置に配置する必要があります。
+                                                                                                                                             モジュールを Eurorack レールに押し付けて、各取り付け穴がネジ付きレールまたはネジ付きプレートと
+                                                                                                                                             揃うようにします。開始の途中でネジを取り付けます。これにより、すべてのネジを揃えながら、位置
+                                                                                                                                             を微調整できます。最終位置が決まったら、ネジを締めます。
+22        121 DUAL VCF                                                                                                                Quick Start Guide   23
+
+电源连接
+                                                                               Specifications
+     P1                                          P2
+ 2        1      Red Stripe                  1        2
+                                                                               Signal Input
+
+10        9                                                HOT USED
+                                                                                  Type                   6 x 3.5 mm jack, AC
+                              200 mm ± 10
+                                            15        16   + 12V      + 12V                              coupled
+                                                           GROUND     GROUND
+                                                                                  Impedance              50 kΩ, unbalanced
+                                                           - 12V      - 12V
+                                                                                  Maximum input level    +16 dBu
+                                                                               VCF Output
+ Connect end P1 to the module socket
+ Connect end P2 to the power supply
+                                                                                                         4 x 3.5 mm jack, AC
+                                                                                  Type                   coupled
+该模块随附所需的电源线， 用于连接到标准 Eurorack 电源系统。 请按照以下步骤将电源连接到模块。
+                                                                                  Impedance              1 kΩ, unbalanced
+在将模块安装到机架盒中之前， 进行这些连接会更容易。
+                                                                                  Maximum output level   +16 dBu
+1.            关闭电源或机架式机箱的电源， 然后断开电源线的连接。                                          Output noise           <-64 dBu, 22 Hz - 22 kHz
+2.            将电源线上的 16 针连接器插入电源或机架盒上的插座。 该连接器具有一个卡舌， 该卡舌将与插                   Control Inputs
+              槽中的间隙对齐， 因此不会被错误地插入。 如果电源没有键控插座， 请确保将插针 1 （ -12 V ） 的方向
+              与电缆上的红色条纹对准。                                                                               6 x 3.5 mm jacks,
+                                                                                  Type                   summed
+3.            将 10 针连接器插入模块背面的插槽中。 连接器具有一个卡舌， 该卡舌将与插座对齐以正确定向。                     Impedance              50 kΩ, unbalanced
+4.            在牢固连接电源线的两端之后， 您可以将模块安装在盒中并打开电源。                                                           0 V to +10 V, 1 V per
+                                                                                  CV range               octave
+安装                                                                             Controls
+                                                                                  Signal input level     -∞ to unity gain (0 dB)
+模块随附了必要的螺钉， 用于将其安装在 Eurorack 箱中。安装前， 请先连接电源线。
+                                                                                  Cutoff frequency       20 Hz to 20 kHz
+根据机架机箱的不同， 可能会有一系列沿机箱长度方向相距 2 HP 的固定孔， 或者是一条允许单个螺纹
+                                                                                  Resonance              Off to self oscillation
+板沿机箱长度方向滑动的导轨。 可以自由移动的螺纹板可以精确定位模块， 但是在安装螺钉之前， 应将
+每个板的位置与模块上的安装孔大致成一定关系。                                                                                   Off, 1 (1 kHz), 2 (2 kHz),
+                                                                                  Fixed HPF              3 (5 kHz)
+将模块靠在 Eurorack 导轨上， 以使每个安装孔都与螺纹导轨或螺纹板对齐。 从头开始固定螺丝， 在对齐                            Mod input level        -∞ to unity gain (0 dB)
+时可以对位置进行细微调整。 确定最终位置后， 拧紧螺钉。
+                                                                               Power
+                                                                                  Power supply           Eurorack
+                                                                                                         40 mA (+12 V),
+                                                                                  Current draw           40 mA (-12 V)
+                                                                               Physical
+                                                                                                         39 x 129 x 81 mm
+                                                                                  Dimensions             (1.5 x 5.1 x 3.2")
+                                                                                  Rack units             16 HP
+                                                                                  Weight                 0.19 kg (0.42 lbs)
+24    121 DUAL VCF                                                                                                                                                   Quick Start Guide       25
+
+
+技术参数                                            FEDERAL COMMUNICATIONS
+                                                COMMISSION COMPLIANCE
+                                                INFORMATION                                                                Hereby, Music Tribe declares that this product is in compliance
+ 信号输入                                                                                                                      with Directive 2014/30/EU, Directive 2011/65/EU and Amendment
+                     6 x 3.5 mm 插孔，                                                                                        2015/863/EU, Directive 2012/19/EU, Regulation 519/2012 REACH
+     类型                                            Behringer                                                               SVHC and Directive 1907/2006/EC.
+                     交流耦合
+     阻抗              50 kΩ， 不平衡                    121 DUAL VCF                                                            Full text of EU DoC is available at https://community.musictribe.com/
+     最大输入电平          +16 dBu                                                                                               EU Representative: Music Tribe Brands DK A/S
+                                                                                                                           Address: Gammel Strand 44, DK-1202 København K, Denmark
+ VCF 输出                                         Responsible Party Name:           Music Tribe Commercial NV Inc.
+                     4 x 3.5 mm 插孔，             Address:                          122 E. 42nd St.1,                        UK Representative: Music Tribe Brands UK Ltd.
+     类型                                                                                                                    Address: 8th Floor, 20 Farringdon Street London EC4A 4AB,
+                     交流耦合                                                         8th Floor NY, NY 10168,
+                                                                                  United States                            United Kingdom
+     阻抗              1 kΩ， 不平衡
+     最大输出水平          +16 dBu                    Email Address:                    legal@musictribe.com                                          Correct disposal of this product: This symbol
+                                                                                                                                                indicates that this product must not be disposed
+     输出噪音            <-64 dBu， 22 Hz - 22 kHz   121 DUAL VCF                                                                                    of with household waste, according to the
+                                                                                                                                                WEEE Directive (2012/19/EU) and your national
+ 控制输入
+                                                This equipment has been tested and found to comply with                                         law. This product should be taken to a collection
+     类型              总计 6 x 3.5 mm 插孔           the limits for a Class B digital device, pursuant to part                                       center licensed for the recycling of waste
+                                                15 of the FCC Rules. These limits are designed to provide                                       electrical and electronic equipment (EEE).
+     阻抗              50 kΩ， 不平衡
+                                                reasonable protection against harmful interference in                                           The mishandling of this type of waste could
+     简历范围            0 V 至 +10 V，               a residential installation. This equipment generates,                      have a possible negative impact on the environment and human
+                     每倍频程 1 V                   uses and can radiate radio frequency energy and, if not installed          health due to potentially hazardous substances that are generally
+                                                and used in accordance with the instructions, may cause harmful            associated with EEE. At the same time, your cooperation in the
+ 控制项
+                                                interference to radio communications. However, there is no                 correct disposal of this product will contribute to the efficient use
+     信号输入电平          -∞ 至单位增益 （0 dB）            guarantee that interference will not occur in a particular installation.   of natural resources. For more information about where you can
+                                                If this equipment does cause harmful interference to radio or              take your waste equipment for recycling, please contact your local
+     截止频率            20 Hz 至 20 kHz
+                                                television reception, which can be determined by turning the               city office, or your household waste collection service.
+     谐振              产生自振荡                      equipment off and on, the user is encouraged to try to correct the
+                     关， 1 （1 kHz）， 2 （2 kHz），   interference by one or more of the following measures:                     型号: 121 DUAL VCF 合成器与采样器
+     固定 HPF                                                                                                                制造商: Empower Tribe Commercial FZE –
+                     3 （5 kHz）                  • Reorient or relocate the receiving antenna.
+                                                                                                                           Made in China 中国制造
+     模组输入等级          -∞ 至单位增益 （0 dB）            • Increase the separation between the equipment and receiver.
+                                                                                                                           CAN ICES–003 (B)/NMB–003 (B)
+ 力量                                             • Connect the equipment into an outlet on a circuit different
+     电源              欧罗克                           from that to which the receiver is connected.
+                     40 mA （+12 V），             • Consult the dealer or an experienced radio/TV
+     电流消耗                                          technician for help.
+                     40 mA （-12 V）
+                                                This equipment complies with Part 15 of the FCC rules. Operation
+ 身体的
+                                                is subject to the following two conditions:
+     方面              39 x 129 x 81 mm           (1) this device may not cause harmful interference, and
+                     （1.5 x 5.1 x 3.2"）         (2) this device must accept any interference received, including
+     机架单位            16 HP                      interference that may cause undesired operation.
+     重量              0.19 kg (0.42 lbs)         Important information:
+                                                Changes or modifications to the equipment not expressly
+                                                approved by Music Tribe can void the user’s authority to
+                                                use the equipment.
+We Hear You
+

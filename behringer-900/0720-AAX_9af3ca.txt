@@ -1,0 +1,458 @@
+Quick Start Guide
+
+
+
+
+923 FILTERS
+Legendary Analog Dual Filter Module for Eurorack
+
+
+
+
+V 2.0
+2     923 FILTERS                                                                                                                                                                                                                                   Quick Start Guide   3
+
+
+LEGAL DISCLAIMER                                 DÉNI LÉGAL                                      LEGAL RENUNCIANTE                                 WETTELIJKE ONTKENNING                            ZASTRZEŻENIA PRAWNE
+Music Tribe accepts no liability for any loss    Music Tribe ne peut être tenu pour              O Music Tribe não se responsabiliza por           Music Tribe aanvaardt geen                       Music Tribe nie ponosi odpowiedzialności
+which may be suffered by any person who          responsable pour toute perte pouvant            perda alguma que possa ser sofrida por            aansprakelijkheid voor enig verlies dat          za jakiekolwiek straty, które mogą ponieść
+relies either wholly or in part upon any         être subie par toute personne se fiant en       qualquer pessoa que dependa, seja de              kan worden geleden door een persoon die          osoby, które polegają w całości lub w
+description, photograph, or statement            partie ou en totalité à toute description,      maneira completa ou parcial, de qualquer          geheel of gedeeltelijk vertrouwt op enige        części na jakimkolwiek opisie, fotografii
+contained herein. Technical specifications,      photographie ou affirmation contenue            descrição, fotografia, ou declaração aqui         beschrijving, foto of verklaring hierin.         lub oświadczeniu zawartym w niniejszym
+appearances and other information are            dans ce document. Les caractéristiques,         contidas. Dados técnicos, aparências              Technische specificaties, verschijningen         dokumencie. Specyfikacje techniczne,
+subject to change without notice. All            l’apparence et d’autres informations            e outras informações estão sujeitas a             en andere informatie kunnen zonder               wygląd i inne informacje mogą ulec zmianie
+trademarks are the property of their             peuvent faire l’objet de modifications          modificações sem aviso prévio. Todas              voorafgaande kennisgeving worden                 bez powiadomienia. Wszystkie znaki
+respective owners. Midas, Klark Teknik,          sans notification. Toutes les marques           as marcas são propriedade de seus                 gewijzigd. Alle handelsmerken zijn               towarowe są własnością ich odpowiednich
+Lab Gruppen, Lake, Tannoy, Turbosound,           appartiennent à leurs propriétaires             respectivos donos. Midas, Klark Teknik,           eigendom van hun respectievelijke                właścicieli. Midas, Klark Teknik,
+TC Electronic, TC Helicon, Behringer, Bugera,    respectifs. Midas, Klark Teknik, Lab Gruppen,   Lab Gruppen, Lake, Tannoy, Turbosound,            eigenaren. Midas, Klark Teknik, Lab              Lab Gruppen, Lake, Tannoy, Turbosound,
+Oberheim, Auratone, Aston Microphones,           Lake, Tannoy, Turbosound, TC Electronic,        TC Electronic, TC Helicon, Behringer, Bugera,     Gruppen, Lake, Tannoy, Turbosound,               TC Electronic, TC Helicon, Behringer, Bugera,
+Aston Microphones and Coolaudio are              TC Helicon, Behringer, Bugera, Oberheim,        Oberheim, Auratone, Aston Microphones             TC Electronic, TC Helicon, Behringer, Bugera,    Oberheim, Auratone, Aston Microphones
+trademarks or registered trademarks of           Auratone, Aston Microphones et Coolaudio        e Coolaudio são marcas ou marcas                  Oberheim, Auratone, Aston Microphones            i Coolaudio są znakami towarowymi lub
+Music Tribe Global Brands Ltd. © Music Tribe     sont des marques ou marques déposées de         registradas do Music Tribe Global Brands          en Coolaudio zijn handelsmerken of               zastrzeżonymi znakami towarowymi firmy
+Global Brands Ltd. 2021 All rights reserved.     Music Tribe Global Brands Ltd. © Music Tribe    Ltd. © Music Tribe Global Brands Ltd.             gedeponeerde handelsmerken van Music             Music Tribe Global Brands Ltd. © Music Tribe
+                                                 Global Brands Ltd. 2021 Tous droits réservés.   2021 Todos direitos reservados.                   Tribe Global Brands Ltd. © Music Tribe           Global Brands Ltd. 2021 Wszystkie prawa
+                                                                                                                                                   Global Brands Ltd. 2021 Alle rechten             zastrzeżone.
+LIMITED WARRANTY                                                                                                                                   voorbehouden.
+                                                 GARANTIE LIMITÉE                                GARANTIA LIMITADA
+For the applicable warranty terms and                                                                                                                                                               OGRANICZONA
+conditions and additional information            Pour connaître les termes et conditions         Para obter os termos de garantia aplicáveis       BEPERKTE GARANTIE                                GWARANCJA
+regarding Music Tribe’s Limited Warranty,        de garantie applicables, ainsi que les          e condições e informações adicionais a
+please see complete details online at            informations supplémentaires et                 respeito da garantia limitada do Music Tribe,     Voor de toepasselijke garantievoorwaarden        Aby zapoznać się z obowiązującymi
+musictribe.com/warranty.                         détaillées sur la Garantie Limitée de           favor verificar detalhes na íntegra através do    en aanvullende informatie met betrekking         warunkami gwarancji i dodatkowymi
+                                                 Music Tribe, consultez le site Internet         website musictribe.com/warranty.                  tot de beperkte garantie van Music Tribe,        informacjami dotyczącymi ograniczonej
+                                                 musictribe.com/warranty.                                                                          zie de volledige details online op               gwarancji Music Tribe, zapoznaj się ze
+NEGACIÓN LEGAL                                                                                                                                     musictribe.com/warranty.                         wszystkimi szczegółami w trybie online pod
+                                                                                                 DISCLAIMER LEGALE                                                                                  adresem musictribe.com/warranty.
+Music Tribe no admite ningún tipo de             HAFTUNGSAUSSCHLUSS
+responsabilidad por cualquier daño o                                                             Music Tribe non si assume alcuna                  FRISKRIVNINGSKLAUSUL
+pérdida que pudiera sufrir cualquier persona     Music Tribe übernimmt keine Haftung für         responsabilità per eventuali danni che
+por confiar total o parcialmente en la           Verluste, die Personen entstanden sind, die     possono essere subiti da chiunque si affidi       Music Tribe tar inget ansvar för någon
+descripciones, fotografías o afirmaciones        sich ganz oder teilweise auf hier enthaltene    in tutto o in parte a qualsiasi descrizione,      förlust som kan drabbas av någon person
+contenidas en este documento. Las                Beschreibungen, Fotos oder Aussagen             fotografia o dichiarazione contenuta              som helt eller delvis förlitar sig på någon
+especificaciones técnicas, imágenes y            verlassen haben. Technische Daten,              qui. Specifiche tecniche, aspetti e altre         beskrivning, fotografi eller uttalande
+otras informaciones contenidas en este           Erscheinungsbild und andere Informationen       informazioni sono soggette a modifiche            som finns här. Tekniska specifikationer,
+documento están sujetas a modificaciones         können ohne vorherige Ankündigung               senza preavviso. Tutti i marchi sono di           utseenden och annan information kan
+sin previo aviso. Todas las marcas comerciales   geändert werden. Alle Warenzeichen sind         proprietà dei rispettivi titolari. Midas,         ändras utan föregående meddelande. Alla
+que aparecen aquí son propiedad de sus           Eigentum der jeweiligen Inhaber. Midas,         Klark Teknik, Lab Gruppen, Lake, Tannoy,          varumärken tillhör respektive ägare. Midas,
+respectivos dueños. Midas, Klark Teknik,         Klark Teknik, Lab Gruppen, Lake, Tannoy,        Turbosound, TC Electronic, TC Helicon,            Klark Teknik, Lab Gruppen, Lake, Tannoy,
+Lab Gruppen, Lake, Tannoy, Turbosound,           Turbosound, TC Electronic, TC Helicon,          Behringer, Bugera, Oberheim, Auratone,            Turbosound, TC Electronic, TC Helicon,
+TC Electronic, TC Helicon, Behringer, Bugera,    Behringer, Bugera, Oberheim, Auratone,          Aston Microphones e Coolaudio sono marchi         Behringer, Bugera, Oberheim, Auratone,
+Oberheim, Auratone, Aston Microphones            Aston Microphones und Coolaudio                 o marchi registrati di Music Tribe Global         Aston Microphones och Coolaudio är
+y Coolaudio son marcas comerciales o             sind Warenzeichen oder eingetragene             Brands Ltd. © Music Tribe Global Brands           varumärken eller registrerade varumärken
+marcas registradas de Music Tribe Global         Warenzeichen der Music Tribe Global Brands      Ltd. 2021 Tutti i diritti riservati.              som tillhör Music Tribe Global Brands Ltd.
+Brands Ltd. © Music Tribe Global Brands Ltd.     Ltd. © Music Tribe Global Brands Ltd. 2021                                                        © Music Tribe Global Brands Ltd. 2021 Alla
+2021 Reservados todos los derechos.              Alle Rechte vorbehalten.                                                                          Rättigheter reserverade.
+                                                                                                 GARANZIA LIMITATA
+
+GARANTÍA LIMITADA                                BESCHRÄNKTE GARANTIE                            Per i termini e le condizioni di garanzia         BEGRÄNSAD GARANTI
+                                                                                                 applicabili e le informazioni aggiuntive
+Si quiere conocer los detalles y condiciones     Die geltenden Garantiebedingungen und           relative alla garanzia limitata di Music Tribe,   För tillämpliga garantivillkor och ytterligare
+aplicables de la garantía así como               zusätzliche Informationen bezüglich der         consultare online i dettagli completi su          information om Music Tribes begränsade
+información adicional sobre la Garantía          von Music Tribe gewährten beschränkten          musictribe.com/warranty.                          garanti, se fullständig information online på
+limitada de Music Tribe, consulte online         Garantie finden Sie online unter                                                                  musictribe.com/warranty.
+toda la información en la web                    musictribe.com/warranty.
+musictribe.com/warranty.
+4   923 FILTERS                                                                                             Quick Start Guide         5
+
+
+923 FILTERS Controls
+                             (EN) Controls    (1)   LOW PASS – This knob controls            (4)   HIGH PASS IN/OUT – Route the
+                                                    the threshold or “cutoff” frequency            incoming signal into the high pass
+                                                    for the low pass filter. The low pass          filter via the IN jack, and then send
+                                                    filter will roll off all frequencies           the outgoing, filtered signal back
+                                                    above this threshold frequency.                out via the OUT jack. Connect the
+                                                                                                   incoming and outgoing signals
+                                              (2)   LOW PASS IN/OUT – Route the                    by using cables with 3.5 mm
+                                                    incoming signal into the low pass              TS connectors.
+                                                    filter via the IN jack, and then send
+                                                    the outgoing, filtered signal back       (5)   NOISE SOURCE/WHITE – Use
+                                                    out via the OUT jack. Connect the              these parallel jacks to send out a
+                                                    incoming and outgoing signals                  white noise signal via cables with
+                                                    by using cables with 3.5 mm                    3.5 mm TS connectors.
+                                                    TS connectors.
+                                                                                             (6)   NOISE SOURCE/PINK – Use these
+                                              (3)   HIGH PASS – This knob controls                 parallel jacks to send out a pink
+                                                    the threshold or “cutoff”                      noise signal via cables with
+                                                    frequency for the high pass                    3.5 mm TS connectors.
+                       (1)                          filter. The high pass filter will
+                                                    roll off all frequencies below this
+                                                    threshold frequency.
+                                                    			
+                                                    			
+                                                    			
+                       (2)
+
+                       (3)
+                             (ES) Controles   (1)   PASO BAJO – Esta perilla controla        (4)   PASO ALTO IN/OUT – Dirija la señal
+                                                    el umbral o la frecuencia de                   entrante al filtro de paso alto a
+                                                    “corte” para el filtro de paso bajo.           través del conector IN, y luego envíe
+                       (4)                          El filtro de paso bajo reducirá
+                                                    todas las frecuencias por encima
+                                                                                                   la señal saliente filtrada de regreso
+                                                                                                   a través del conector OUT. Conecte
+                                                    de este umbral de frecuencia.                  las señales entrantes y salientes
+                                                                                                   mediante cables con conectores
+                       (5)                    (2)   PASO BAJO ENTRADA/SALIDA –
+                                                    Dirija la señal entrante al filtro de
+                                                                                                   TS de 3,5 mm.
+                                                    paso bajo a través del conector IN, y    (5)   FUENTE DE RUIDO/BLANCO –
+                       (6)                          luego envíe la señal saliente filtrada
+                                                    de regreso a través del conector
+                                                                                                   Utilice estas tomas paralelas para
+                                                                                                   enviar una señal de ruido blanco a
+                                                    OUT. Conecte las señales entrantes             través de cables con conectores TS
+                                                    y salientes mediante cables con                de 3,5 mm.
+                                                    conectores TS de 3,5 mm.
+                                                                                             (6)   FUENTE DE RUIDO/ROSA – Utilice
+                                              (3)   PASO ALTO – Esta perilla controla              estas tomas paralelas para enviar
+                                                    el umbral o la frecuencia de                   una señal de ruido rosa a través
+                                                    “corte” para el filtro de paso alto.           de cables con conectores
+                                                    El filtro de paso alto reducirá todas          TS de 3,5 mm.
+                                                    las frecuencias por debajo de este
+                                                    umbral de frecuencia.
+                                                    			
+                                                    			
+                                                    		
+6   923 FILTERS                                                                                                                                                                                   Quick Start Guide             7
+
+
+923 FILTERS Controls
+(FR) Réglages          (1)   PASSE-BAS – Ce bouton contrôle        (4)   HIGH PASS IN/OUT – Acheminez le           (PT) Controles   (1)   BAIXA APROVAÇÃO – Este botão             (4)   HIGH PASS IN/OUT – Encaminhe
+                             le seuil ou la fréquence de                 signal entrant dans le filtre passe-                             controla o limite ou frequência de             o sinal de entrada para o filtro
+                             «coupure» du filtre passe-bas. Le           haut via la prise IN, puis renvoyez le                           “corte” para o filtro passa-baixas.            passa-alto por meio do conector
+                             filtre passe-bas supprimera toutes          signal filtré sortant via la prise OUT.                          O filtro passa-baixo eliminará                 IN e, em seguida, envie o sinal
+                             les fréquences au-dessus de cette           Connectez les signaux entrants                                   todas as frequências acima desta               filtrado de saída de volta pelo
+                             fréquence seuil.                            et sortants à l’aide de câbles avec                              frequência limite.                             conector OUT. Conecte os sinais de
+                                                                         connecteurs TS 3,5 mm.                                                                                          entrada e saída usando cabos com
+                       (2)   FAIBLE PASS IN/OUT –                                                                                   (2)   BAIXA PASSAGEM DE ENTRADA/                     conectores TS de 3,5 mm.
+                             Acheminez le signal entrant dans      (5)   SOURCE DE BRUIT/BLANC –                                          SAÍDA – Encaminhe o sinal de
+                             le filtre passe-bas via la prise            Utilisez ces prises parallèles pour                              entrada para o filtro passa-baixo        (5)   FONTE DE RUÍDO/BRANCO – Use
+                             IN, puis renvoyez le signal filtré          envoyer un signal de bruit blanc                                 por meio do conector IN e, em                  esses conectores paralelos para
+                             sortant via la prise OUT. Connectez         via des câbles avec connecteurs                                  seguida, envie o sinal filtrado                enviar um sinal de ruído branco
+                             les signaux entrants et sortants à          TS 3,5 mm.                                                       de saída de volta pelo conector                por meio de cabos com conectores
+                             l’aide de câbles avec connecteurs                                                                            OUT. Conecte os sinais de entrada              TS de 3,5 mm.
+                             TS 3,5 mm.                            (6)   SOURCE DE BRUIT/ROSE –                                           e saída usando cabos com
+                                                                         Utilisez ces prises parallèles pour                              conectores TS de 3,5 mm.                 (6)   FONTE DE RUÍDO/ROSA – Use
+                       (3)   PASSE HAUT – Ce bouton                      envoyer un signal de bruit rose                                                                                 esses conectores paralelos para
+                             contrôle le seuil ou la fréquence           via des câbles avec connecteurs                            (3)   HIGH PASS – Este botão controla                enviar um sinal de ruído rosa por
+                             de «coupure» du filtre passe-haut.          TS 3,5 mm.                                                       o limite ou frequência de “corte”              meio de cabos com conectores TS
+                             Le filtre passe-haut supprimera                                                                              para o filtro passa-altas. O filtro            de 3,5 mm.
+                             toutes les fréquences inférieures à                                                                          passa-altas eliminará todas
+                             cette fréquence seuil.                                                                                       as frequências abaixo desta
+                             			                                                                                                          frequência limite.		
+                             			                                                                                                          			
+                             		                                                                                                           			
+
+
+
+
+(DE) Bedienelemente   (1)   TIEFPASS – Dieser Regler              (4)   HIGH PASS IN/OUT – Leiten Sie             (IT) Controlli   (1)   PASSA BASSA – Questa manopola            (4)   PASSA ALTO IN/OUT – Indirizzare
+                             steuert den Schwellenwert                   das eingehende Signal über die                                   controlla la soglia o la frequenza di          il segnale in ingresso al filtro
+                             oder die Grenzfrequenz für das              IN-Buchse in das Hochpassfilter                                  “taglio” per il filtro passa basso. Il         passa-alto tramite la presa IN,
+                             Tiefpassfilter. Das Tiefpassfilter          und senden Sie das ausgehende,                                   filtro passa basso eliminerà tutte             quindi inviare di nuovo il segnale
+                             rollt alle Frequenzen oberhalb              gefilterte Signal über die                                       le frequenze al di sopra di questa             filtrato in uscita tramite la presa
+                             dieser Schwellenfrequenz ab.                OUT-Buchse zurück. Verbinden                                     frequenza di soglia.                           OUT. Collegare i segnali in entrata
+                                                                         Sie die eingehenden und                                                                                         e in uscita utilizzando cavi con
+                       (2)   LOW PASS IN/OUT – Leiten Sie                ausgehenden Signale mithilfe                               (2)   PASSAGGIO BASSO IN/OUT –                       connettori TS da 3,5 mm.
+                             das eingehende Signal über die              von Kabeln mit 3,5-mm-                                           Instradare il segnale in ingresso
+                             IN-Buchse in das Tiefpassfilter             TS-Steckern.                                                     nel filtro passa basso tramite la        (5)   FONTE DI RUMORE/BIANCO –
+                             und senden Sie das ausgehende,                                                                               presa IN, quindi inviare di nuovo              Utilizzare questi jack paralleli
+                             gefilterte Signal über die OUT-       (5)   LÄRMSQUELLE/WEISS –                                              il segnale filtrato in uscita tramite          per inviare un segnale di rumore
+                             Buchse zurück. Verbinden Sie die            Verwenden Sie diese parallelen                                   la presa OUT. Collegare i segnali in           bianco tramite cavi con connettori
+                             eingehenden und ausgehenden                 Buchsen, um ein weißes                                           entrata e in uscita utilizzando cavi           TS da 3,5 mm.
+                             Signale mithilfe von Kabeln mit             Rauschsignal über Kabel mit                                      con connettori TS da 3,5 mm.
+                             3,5-mm-TS-Steckern.                         3,5-mm-TS-Steckern zu senden.                                                                             (6)   FONTE DI RUMORE/ROSA –
+                                                                                                                                    (3)   ALTO PASSAGGIO – Questa                        Utilizzare questi jack paralleli per
+                       (3)   HOCHPASS – Dieser Regler              (6)   LÄRMQUELLE/ROSA –                                                manopola controlla la soglia o la              inviare un segnale di rumore rosa
+                             steuert den Schwellenwert                   Verwenden Sie diese parallelen                                   frequenza di “taglio” per il filtro            tramite cavi con connettori TS
+                             oder die Grenzfrequenz für das              Buchsen, um über Kabel mit                                       passa alto. Il filtro passa alto               da 3,5 mm.
+                             Hochpassfilter. Das Hochpassfilter          3,5-mm-TS-Steckern ein rosa                                      eliminerà tutte le frequenze al di
+                             rollt alle Frequenzen unterhalb             Rauschsignal zu senden.                                          sotto di questa frequenza di soglia.
+                             dieser Schwellenfrequenz ab.                                                                                 			
+                             			                                                                                                          			
+                             			                                                                                                          		
+                             		
+8   923 FILTERS                                                                                                                                                                       Quick Start Guide        9
+
+
+923 FILTERS Controls
+(NL) Bediening    (1)   LAGE PAS – Deze knop regelt de        (4)   HOGE DOORGANG IN/UIT –                  (PL) Sterowanica   (1)   LOW PASS – To pokrętło             (4)   HIGH PASS IN/OUT – Skieruj
+                        drempel- of “cutoff” -frequentie            Leid het inkomende signaal                                       kontroluje częstotliwość                 przychodzący sygnał do filtra
+                        voor het laagdoorlaatfilter.                naar het hoogdoorlaatfilter via                                  progową lub „odcięcia” filtra            górnoprzepustowego przez
+                        Het laagdoorlaatfilter zal                  de IN-aansluiting en stuur het                                   dolnoprzepustowego. Filtr                gniazdo IN, a następnie wyślij
+                        alle frequenties boven deze                 uitgaande, gefilterde signaal                                    dolnoprzepustowy wycofa                  wychodzący, przefiltrowany
+                        drempelfrequentie afrollen.                 weer naar buiten via de OUT-                                     wszystkie częstotliwości powyżej         sygnał z powrotem przez gniazdo
+                                                                    aansluiting. Verbind de inkomende                                tej częstotliwości progowej.             OUT. Połącz sygnały przychodzące
+                  (2)   LAGE PASS IN/OUT – Leid                     en uitgaande signalen door middel                                                                         i wychodzące za pomocą kabli ze
+                        het inkomende signaal naar                  van kabels met 3,5 mm                                      (2)   LOW PASS IN/OUT – Skieruj                złączami TS 3,5 mm.
+                        het laagdoorlaatfilter via de               TS connectoren.                                                  przychodzący sygnał do filtra
+                        IN-aansluiting en stuur vervolgens                                                                           dolnoprzepustowego przez           (5)   ŹRÓDŁO HAŁASU/BIAŁY – Użyj
+                        het uitgaande, gefilterde             (5)   GELUIDSBRON/WIT – Gebruik                                        gniazdo IN, a następnie wyślij           tych równoległych gniazd, aby
+                        signaal weer naar buiten via de             deze parallelle aansluitingen                                    wychodzący, przefiltrowany               wysłać sygnał białego szumu
+                        OUT-aansluiting. Verbind de                 om een witte-ruissignaal uit te                                  sygnał z powrotem przez gniazdo          za pomocą kabli ze złączami TS
+                        inkomende en uitgaande signalen             zenden via kabels met 3,5 mm                                     OUT. Połącz sygnały przychodzące         3,5 mm.
+                        door middel van kabels met 3,5              TS-connectoren.                                                  i wychodzące za pomocą kabli ze
+                        mm TS connectoren.                                                                                           złączami TS 3,5 mm.                (6)   ŹRÓDŁO HAŁASU/RÓŻOWY –
+                                                              (6)   GELUIDSBRON/ROZE – Gebruik                                                                                Użyj tych równoległych gniazd do
+                  (3)   HOGE PAS – Deze knop regelt de              deze parallelle aansluitingen                              (3)   HIGH PASS – To pokrętło                  wysłania sygnału szumu różowego
+                        drempel- of “cutoff” -frequentie            om een roze ruissignaal uit te                                   kontroluje częstotliwość                 za pomocą kabli ze złączami TS
+                        voor het hoogdoorlaatfilter.                zenden via kabels met 3,5 mm                                     progową lub „odcięcia” filtra            3,5 mm.
+                        Het hoogdoorlaatfilter zal                  TS-connectoren.                                                  górnoprzepustowego. Filtr
+                        alle frequenties onder deze                                                                                  górnoprzepustowy wycofa
+                        drempelfrequentie afrollen.                                                                                  wszystkie częstotliwości poniżej
+                        			                                                                                                          tej częstotliwości progowej.
+                        			                                                                                                          			
+                        		                                                                                                           			
+
+
+
+
+(SE) Kontroller   (1)   LÅGPASS – Den här ratten styr         (4)   HÖGT PASS IN/UT – Dra den
+                        tröskeln eller “cutoff” -frekvensen         inkommande signalen in i
+                        för lågpassfiltret. Lågpassfiltret          högpassfiltret via IN-uttaget och
+                        rullar av alla frekvenser över              skicka sedan utgående, filtrerad
+                        denna tröskelfrekvens.                      signal ut via OUT-uttaget. Anslut
+                                                                    inkommande och utgående
+                  (2)   LÅG PASS IN/UT – Dra den                    signaler med kablar med 3,5 mm
+                        inkommande signalen till                    TS-kontakter.
+                        lågpassfiltret via IN-uttaget och
+                        skicka sedan utgående, filtrerad      (5)   LJUDKÄLLA/VIT – Använd dessa
+                        signal ut via OUT-uttaget. Anslut           parallella uttag för att skicka ut en
+                        inkommande och utgående                     vit brus-signal via kablar med 3,5
+                        signaler med kablar med 3,5 mm              mm TS-kontakter.
+                        TS-kontakter.
+                                                              (6)   LJUDKÄLLA/ROSA – Använd
+                  (3)   HÖG PASSAGE – Den här                       dessa parallella uttag för att
+                        ratten styr tröskelvärdet                   skicka ut en rosa brussignal via
+                        eller “cutoff” -frekvensen för              kablar med 3,5 mm TS-kontakter.
+                        högpassfiltret. Högpassfiltret
+                        rullar av alla frekvenser under
+                        denna tröskelfrekvens.
+                        			
+                        			
+10    923 FILTERS                                                                                                                                                                                                                                     Quick Start Guide    11
+
+
+Power Connection                                                                                                                     Conexión Eléctrica
+
+
+
+
+The 923 FILTERS module comes with the required power cable for connecting to a standard Eurorack power supply system.                El módulo 923 FILTERS viene con el cable de alimentación necesario para la conexión a un sistema de alimentación estándar Eurorack.
+Follow these steps to connect power to the module. It is easier to make these connections before the module has been mounted         Siga estos pasos para conectar la alimentación al módulo. Es más fácil realizar estas conexiones antes de que el módulo se haya
+into a rack case.                                                                                                                    montado en una caja de rack.
+1.    Turn the power supply or rack case power off and disconnect the power cable.                                                   1.    Apague la fuente de alimentación o la caja del bastidor y desconecte el cable de alimentación.
+2.    Insert the 16-pin connector on the power cable into the socket on the power supply or rack case. The connector has a tab       2.    Inserte el conector de 16 clavijas del cable de alimentación en la toma de la fuente de alimentación o en la caja del
+      that will align with the gap in the socket, so it cannot be inserted incorrectly. If the power supply does not have a keyed          bastidor. El conector tiene una pestaña que se alineará con el espacio en el zócalo, por lo que no se puede insertar
+      socket, be sure to orient pin 1 (-12 V) with the red stripe on the cable.                                                            incorrectamente. Si la fuente de alimentación no tiene un enchufe con llave, asegúrese de orientar el pin 1 (-12 V) con la
+                                                                                                                                           raya roja en el cable.
+3.    Insert the 10-pin connector into the socket on the back of the module. The connector has a tab that will align with the
+      socket for correct orientation.                                                                                                3.    Inserte el conector de 10 pines en el zócalo en la parte posterior del módulo. El conector tiene una pestaña que se alineará
+                                                                                                                                           con el enchufe para una orientación correcta.
+4.    After both ends of the power cable have been securely attached, you may mount the module in a case and turn on the
+      power supply.                                                                                                                  4.    Una vez que ambos extremos del cable de alimentación se hayan conectado de forma segura, puede montar el módulo en
+                                                                                                                                           una caja y encender la fuente de alimentación.
+
+
+
+Installation                                                                                                                         Instalación
+The necessary screws are included with the module for mounting in a Eurorack case. Connect the power cable before mounting.          Los tornillos necesarios se incluyen con el módulo para el montaje en una caja Eurorack. Conecte el cable de alimentación antes
+                                                                                                                                     del montaje.
+Depending on the rack case, there may be a series of fixed holes spaced 2 HP apart along the length of the case, or a track that
+allows individual threaded plates to slide along the length of the case. The free-moving threaded plates allow precise positioning   Dependiendo de la caja del bastidor, puede haber una serie de orificios fijos separados 2 HP a lo largo de la caja, o una pista que
+of the module, but each plate should be positioned in the approximate relation to the mounting holes in your module before           permita que las placas roscadas individuales se deslicen a lo largo de la caja. Las placas roscadas de movimiento libre permiten un
+attaching the screws.                                                                                                                posicionamiento preciso del módulo, pero cada placa debe colocarse en una relación aproximada con los orificios de montaje en
+                                                                                                                                     su módulo antes de colocar los tornillos.
+Hold the module against the Eurorack rails so that each of the mounting holes are aligned with a threaded rail or threaded plate.
+Attach the screws part way to start, which will allow small adjustments to the positioning while you get them all aligned. After     Sostenga el módulo contra los rieles Eurorack de modo que cada uno de los orificios de montaje esté alineado con un riel o placa
+the final position has been established, tighten the screws down.                                                                    roscada. Coloque los tornillos parcialmente para comenzar, lo que permitirá pequeños ajustes en la posición mientras los alinea
+                                                                                                                                     todos. Una vez establecida la posición final, apriete los tornillos.
+12    923 FILTERS                                                                                                                                                                                                                                            Quick Start Guide      13
+
+
+Connexion Électrique                                                                                                                          Netzanschluss
+
+
+
+
+Le module 923 FILTERS est livré avec le câble d’alimentation requis pour la connexion à un système d’alimentation standard Eurorack.          Das 923 FILTERS-Modul wird mit dem erforderlichen Netzkabel für den Anschluss an ein Standard-Eurorack-
+Suivez ces étapes pour connecter l’alimentation au module. Il est plus facile d’effectuer ces connexions avant que le module n’ait été        Stromversorgungssystem geliefert. Befolgen Sie diese Schritte, um das Modul mit Strom zu versorgen. Es ist einfacher, diese
+monté dans un boîtier de rack.                                                                                                                Verbindungen herzustellen, bevor das Modul in ein Rackgehäuse eingebaut wurde.
+1.     Mettez le bloc d’alimentation ou le boîtier de rack hors tension et débranchez le câble d’alimentation.                                1.    Schalten Sie das Netzteil oder das Rackgehäuse aus und ziehen Sie das Netzkabel ab.
+2.     Insérez le connecteur à 16 broches du câble d’alimentation dans la prise du bloc d’alimentation ou du boîtier du rack. Le connecteur   2.    Stecken Sie den 16-poligen Stecker am Netzkabel in die Buchse am Netzteil oder im Rack-Gehäuse. Der Anschluss verfügt
+       a une languette qui s’alignera avec l’espace dans la prise, de sorte qu’il ne peut pas être inséré de manière incorrecte. Si le bloc         über eine Lasche, die an der Lücke in der Buchse ausgerichtet ist, sodass sie nicht falsch eingeführt werden kann. Wenn das
+       d’alimentation n’a pas de prise à clé, veillez à orienter la broche 1 (-12 V) avec la bande rouge sur le câble.                              Netzteil keine Schlüsselbuchse hat, achten Sie darauf, Pin 1 (-12 V) mit dem roten Streifen am Kabel auszurichten.
+3.     Insérez le connecteur à 10 broches dans la prise à l’arrière du module. Le connecteur a une languette qui s’alignera avec la prise     3.    Stecken Sie den 10-poligen Stecker in die Buchse auf der Rückseite des Moduls. Der Anschluss verfügt über eine Lasche, die
+       pour une orientation correcte.                                                                                                               zur korrekten Ausrichtung an der Buchse ausgerichtet wird.
+4.     Une fois que les deux extrémités du câble d’alimentation ont été solidement fixées, vous pouvez monter le module dans un boîtier       4.    Nachdem beide Enden des Netzkabels fest angeschlossen wurden, können Sie das Modul in einem Gehäuse montieren und
+       et allumer l’alimentation.                                                                                                                   die Stromversorgung einschalten.
+
+
+
+
+Installation                                                                                                                                  Installation
+Les vis nécessaires sont incluses avec le module pour le montage dans un boîtier Eurorack. Connectez le câble d’alimentation                  Die erforderlichen Schrauben sind im Lieferumfang des Moduls für die Montage in einem Eurorack-Gehäuse enthalten. Schließen Sie
+avant le montage.                                                                                                                             das Netzkabel vor der Montage an.
+Selon le cas de rack, il peut y avoir une série de trous fixes espacés de 2 HP sur la longueur du cas, ou une piste qui permet aux            Abhängig vom Rack-Gehäuse kann es eine Reihe von festen Löchern geben, die entlang der Länge des Gehäuses 2 PS voneinander
+plaques filetées individuelles de glisser le long de la longueur du cas. Les plaques filetées à déplacement libre permettent un               entfernt sind, oder eine Schiene, mit der einzelne Gewindeplatten entlang der Länge des Gehäuses gleiten können. Die frei
+positionnement précis du module, mais chaque plaque doit être positionnée approximativement par rapport aux trous de                          beweglichen Gewindeplatten ermöglichen eine präzise Positionierung des Moduls. Jede Platte sollte jedoch in der ungefähren
+montage de votre module avant de fixer les vis.                                                                                               Beziehung zu den Befestigungslöchern in Ihrem Modul positioniert werden, bevor Sie die Schrauben anbringen.
+Maintenez le module contre les rails Eurorack de sorte que chacun des trous de montage soit aligné avec un rail fileté ou une                 Halten Sie das Modul so gegen die Eurorack-Schienen, dass jedes der Befestigungslöcher mit einer Gewindeschiene oder einer
+plaque filetée. Fixez les vis partiellement pour commencer, ce qui permettra de petits ajustements au positionnement pendant                  Gewindeplatte ausgerichtet ist. Bringen Sie die Schrauben teilweise an, um zu beginnen. Dadurch können Sie die Position geringfügig
+que vous les alignerez tous. Une fois la position finale établie, serrez les vis vers le bas.                                                 anpassen, während Sie alle ausrichten. Ziehen Sie die Schrauben fest, nachdem die endgültige Position festgelegt wurde.
+14    923 FILTERS                                                                                                                                                                                                                                      Quick Start Guide   15
+
+
+Conexão de Força                                                                                                                  Connessione di Alimentazione
+
+
+
+
+O módulo 923 FILTERS vem com o cabo de alimentação necessário para conectar a um sistema de fonte de alimentação Eurorack         Il modulo 923 FILTERS viene fornito con il cavo di alimentazione necessario per il collegamento a un sistema di alimentazione
+padrão. Siga estas etapas para conectar a alimentação ao módulo. É mais fácil fazer essas conexões antes que o módulo seja        Eurorack standard. Seguire questi passaggi per collegare l’alimentazione al modulo. È più facile effettuare questi collegamenti
+montado em um gabinete de rack.                                                                                                   prima che il modulo sia stato montato in un case rack.
+1.    Desligue a fonte de alimentação ou o gabinete do rack e desconecte o cabo de alimentação.                                   1.     Spegnere l’alimentatore o il case del rack e scollegare il cavo di alimentazione.
+2.    Insira o conector de 16 pinos do cabo de alimentação no soquete da fonte de alimentação ou no gabinete do rack. O           2.     Inserire il connettore a 16 pin del cavo di alimentazione nella presa sull’alimentatore o sulla custodia del rack. Il
+      conector possui uma aba que se alinhará com a lacuna no soquete, de forma que não pode ser inserido incorretamente. Se             connettore ha una linguetta che si allineerà con lo spazio nella presa, quindi non può essere inserito in modo errato. Se
+      a fonte de alimentação não tiver um soquete chaveado, certifique-se de orientar o pino 1 (-12 V) com a faixa vermelha no           l’alimentatore non dispone di una presa con chiave, assicurarsi di orientare il pin 1 (-12 V) con la striscia rossa sul cavo.
+      cabo.
+                                                                                                                                  3.     Inserire il connettore a 10 pin nella presa sul retro del modulo. Il connettore ha una linguetta che si allineerà con la presa
+3.    Insira o conector de 10 pinos no soquete na parte traseira do módulo. O conector possui uma guia que se alinha ao soquete          per un corretto orientamento.
+      para orientação correta.
+                                                                                                                                  4.     Dopo che entrambe le estremità del cavo di alimentazione sono state fissate saldamente, è possibile montare il modulo in
+4.    Depois que ambas as extremidades do cabo de alimentação forem firmemente conectadas, você pode montar o módulo                     una custodia e accendere l’alimentatore.
+      em um gabinete e ligar a fonte de alimentação.
+
+
+
+Instalação                                                                                                                        Installazione
+Os parafusos necessários estão incluídos com o módulo para montagem em uma caixa Eurorack. Conecte o cabo de alimentação          Le viti necessarie sono incluse con il modulo per il montaggio in una custodia Eurorack. Collegare il cavo di alimentazione prima
+antes da montagem.                                                                                                                del montaggio.
+Dependendo da caixa do rack, pode haver uma série de orifícios fixos espaçados de 2 HP ao longo do comprimento da caixa,          A seconda del case del rack, potrebbero esserci una serie di fori fissi distanziati di 2 HP l’uno dall’altro lungo la lunghezza
+ou um trilho que permite que placas roscadas individuais deslizem ao longo do comprimento da caixa. As placas roscadas            del case, o un binario che consente alle singole piastre filettate di scorrere lungo la lunghezza del case. Le piastre filettate a
+de movimento livre permitem o posicionamento preciso do módulo, mas cada placa deve ser posicionada em uma relação                movimento libero consentono un posizionamento preciso del modulo, ma ciascuna piastra deve essere posizionata in relazione
+aproximada com os orifícios de montagem em seu módulo antes de prender os parafusos.                                              approssimativa con i fori di montaggio nel modulo prima di fissare le viti.
+Segure o módulo contra os trilhos Eurorack de forma que cada um dos orifícios de montagem fique alinhado com um trilho            Tenere il modulo contro le guide Eurorack in modo che ciascuno dei fori di montaggio sia allineato con una guida filettata o
+ou placa rosqueada. Prenda os parafusos parcialmente para começar, o que permitirá pequenos ajustes no posicionamento             una piastra filettata. Attacca le viti in parte per iniziare, il che consentirà piccoli aggiustamenti al posizionamento mentre le fai
+enquanto você os alinha. Depois de estabelecida a posição final, aperte os parafusos.                                             allineare tutte. Dopo aver stabilito la posizione finale, serrare le viti.
+16    923 FILTERS                                                                                                                                                                                                                                      Quick Start Guide   17
+
+
+Stroomaansluiting                                                                                                                   Strömanslutning
+
+
+
+
+De 923 FILTERS-module wordt geleverd met de benodigde voedingskabel voor aansluiting op een standaard Eurorack-                     923 FILTERS-modulen levereras med den nödvändiga strömkabeln för anslutning till ett vanligt Eurorack-nätaggregat. Följ dessa
+voedingssysteem. Volg deze stappen om de module van stroom te voorzien. Het is gemakkelijker om deze aansluitingen te               steg för att ansluta ström till modulen. Det är lättare att göra dessa anslutningar innan modulen har monterats i ett rackfodral.
+maken voordat de module in een rekbehuizing is gemonteerd.
+                                                                                                                                    1.    Stäng av strömmen eller rackhöljet och koppla bort strömkabeln.
+1.    Schakel de voeding of de rekbehuizing uit en koppel de voedingskabel los.
+                                                                                                                                    2.    Sätt i den 16-poliga kontakten på strömkabeln i uttaget på nätaggregatet eller rackfodralet. Kontaktdonet har en flik
+2.    Steek de 16-pins connector van de voedingskabel in de aansluiting op de voedingseenheid of rekbehuizing. De connector               som kommer i linje med springan i uttaget så att den inte kan sättas in felaktigt. Om strömförsörjningen inte har ett
+      heeft een lipje dat wordt uitgelijnd met de opening in de socket, zodat deze niet verkeerd kan worden geplaatst. Als de             nyckeluttag, se till att orientera stift 1 (-12 V) med den röda remsan på kabeln.
+      voeding geen contactdoos met sleutel heeft, zorg er dan voor dat pen 1 (-12 V) met de rode streep op de kabel wordt
+                                                                                                                                    3.    Sätt i 10-polig kontakt i uttaget på baksidan av modulen. Kontaktdonet har en flik som kommer i linje med uttaget för
+      georiënteerd.
+                                                                                                                                          korrekt orientering.
+3.    Steek de 10-pins connector in de aansluiting aan de achterkant van de module. De connector heeft een lipje dat uitgelijnd
+                                                                                                                                    4.    När båda ändarna av strömkabeln har anslutits ordentligt kan du montera modulen i ett fodral och slå på
+      is met de aansluiting voor de juiste oriëntatie.
+                                                                                                                                          strömförsörjningen.
+4.    Nadat beide uiteinden van de voedingskabel stevig zijn bevestigd, kunt u de module in een hoesje monteren en de
+      voeding inschakelen.
+
+
+
+Installatie                                                                                                                         Installation
+De benodigde schroeven worden bij de module geleverd voor montage in een Eurorack-koffer. Sluit de voedingskabel aan voor           De nödvändiga skruvarna ingår i modulen för montering i ett Eurorack-fodral. Anslut strömkabeln före montering.
+montage.
+                                                                                                                                    Beroende på stativhöljet kan det finnas en serie fasta hål som är åtskilda 2 hk längs höljets längd eller ett spår som gör att
+Afhankelijk van de rackbehuizing kan er een reeks vaste gaten zijn die 2 HP uit elkaar liggen over de lengte van de behuizing, of   enskilda gängade plattor kan glida längs höljets längd. De fritt rörliga gängade plattorna möjliggör exakt positionering av
+een rail waardoor individuele platen met schroefdraad langs de lengte van de behuizing kunnen schuiven. De vrij bewegende           modulen, men varje platta bör placeras i ungefärlig relation till monteringshålen i din modul innan skruvarna fästs.
+plaatjes met schroefdraad maken een nauwkeurige positionering van de module mogelijk, maar elke plaat moet ongeveer in
+                                                                                                                                    Håll modulen mot Eurorack-skenorna så att var och en av monteringshålen ligger i linje med en gängad skena eller gängad
+verhouding tot de montagegaten in uw module worden geplaatst voordat u de schroeven bevestigt.
+                                                                                                                                    platta. Fäst skruvarna delvis för att börja, vilket gör det möjligt att justera små positioner medan du justerar dem alla. När den
+Houd de module tegen de Eurorack-rails zodat elk van de montagegaten is uitgelijnd met een rail met schroefdraad of een plaat       slutliga positionen har fastställts drar du åt skruvarna.
+met schroefdraad. Bevestig de schroeven halverwege om te beginnen, waardoor kleine aanpassingen aan de positionering
+mogelijk zijn terwijl u ze allemaal op één lijn krijgt. Nadat de definitieve positie is bepaald, draait u de schroeven vast.
+18    923 FILTERS                                                                                                                                                                                               Quick Start Guide       19
+
+
+Podłączenie Zasilania                                                                                                         Specifications
+
+                                                                                                                               Controls                                                  Power
+                                                                                                                                Low pass               1 x rotary knob                    Power supply   Eurorack
+                                                                                                                                                       10 Hz to 10 kHz frequency range
+                                                                                                                                                                                          Current draw   35 mA (+12 V), 45 mA (-12 V)
+                                                                                                                                High pass              1 x rotary knob
+                                                                                                                                                       10 Hz to 10 kHz frequency range   Physical
+
+                                                                                                                               Signal Connections                                         Dimensions     35 x 40 x 129 mm
+                                                                                                                                                                                                         (1.4 x 1.6 x 5.1")
+                                                                                                                                Low pass in / out      2 x 3.5 mm jack, DC coupled
+                                                                                                                                                                                          Rack units     8 HP
+                                                                                                                                   Impedance input /   22 kΩ / 470 Ω, unbalanced
+                                                                                                                                   output                                                 Weight         0.09 kg (0.20 lbs)
+
+                                                                                                                                   Maximum input /     +19 dBu
+Moduł 923 FILTERS jest dostarczany z wymaganym kablem zasilającym do podłączenia do standardowego systemu zasilania                output level
+Eurorack. Wykonaj poniższe czynności, aby podłączyć zasilanie do modułu. Łatwiej jest wykonać te połączenia przed
+                                                                                                                                   Filter slope        6 dB / oct.
+zamontowaniem modułu w obudowie rack.
+1.    Wyłącz zasilacz lub obudowę szafy i odłącz kabel zasilający.                                                                 Noise               -100 dBu, 22 Hz - 22 kHz
+2.    Włóż 16-stykowe złącze przewodu zasilającego do gniazda w zasilaczu lub w szafie typu Rack. Złącze ma wypustkę, która     High pass in / out     2 x 3.5 mm jack, DC coupled
+      będzie wyrównana ze szczeliną w gnieździe, więc nie można jej nieprawidłowo włożyć. Jeśli zasilacz nie ma gniazda z          Impedance input /   22 kΩ / 470 Ω, unbalanced
+      kluczem, należy zorientować styk 1 (-12 V) z czerwonym paskiem na kablu.                                                     output
+3.    Włóż 10-pinowe złącze do gniazda z tyłu modułu. Złącze ma wypustkę, która będzie wyrównana z gniazdem, aby
+                                                                                                                                   Maximum input /     +19 dBu
+      zapewnić prawidłową orientację.                                                                                              output level
+4.    Po solidnym zamocowaniu obu końców kabla zasilającego można zamontować moduł w obudowie i włączyć zasilacz.
+                                                                                                                                   Filter slope        6 dB/oct.
+                                                                                                                                   Noise               -90 dBu , 22 Hz -22 kHz
+                                                                                                                                Noise source, white    2 x 3.5 mm jack, AC coupled
+                                                                                                                                   Impedance           700 Ω unbalanced
+Instalacja                                                                                                                         Output level        0 dBu, 22 Hz - 22 kHz
+                                                                                                                                Noise source, pink     2 x 3.5 mm jack, AC coupled
+Do modułu dołączone są niezbędne śruby do montażu w skrzynce Eurorack. Podłącz kabel zasilający przed montażem.
+                                                                                                                                   Impedance           700 Ω unbalanced
+W zależności od obudowy szafy może występować szereg stałych otworów rozmieszczonych w odstępach 2 HP na całej długości
+obudowy lub prowadnica, która umożliwia przesuwanie pojedynczych gwintowanych płyt wzdłuż całej obudowy. Swobodnie                 Output level        +4 dBu, 22 Hz - 22 kHz
+poruszające się gwintowane płytki umożliwiają precyzyjne ustawienie modułu, ale każda płyta powinna być ustawiona w
+przybliżeniu w stosunku do otworów montażowych w module przed przykręceniem śrub.
+Przytrzymaj moduł na szynach Eurorack, tak aby każdy z otworów montażowych był wyrównany z szyną gwintowaną lub
+płytą gwintowaną. Wkręć śruby częściowo, aby rozpocząć, co pozwoli na drobne korekty położenia, gdy wszystkie zostaną
+wyrównane. Po ustaleniu ostatecznej pozycji dokręcić śruby.
+20   923 FILTERS
+
+
+
+
+Hereby, Music Tribe declares that this product is in compliance with Directive
+2014/30/EU, Directive 2011/65/EU and Amendment 2015/863/EU, Directive 2012/19/
+EU, Regulation 519/2012 REACH SVHC and Directive 1907/2006/EC.
+Full text of EU DoC is available at https://community.musictribe.com/
+EU Representative: Music Tribe Brands DK A/S
+Address: Ib Spang Olsens Gade 17, DK - 8200 Aarhus N, Denmark
+

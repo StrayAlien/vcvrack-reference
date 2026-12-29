@@ -1,0 +1,1068 @@
+Quick Start Guide
+
+
+
+
+914 FIXED FILTER BANK
+Legendary Analog Fixed Filter Bank Module for Eurorack
+
+
+
+
+V 4.0
+2       914 FIXED FILTER BANK                                                                                                                                                                                                                                                                                                                             Quick Start Guide               3
+
+(EN) Safety Instruction                                        6. Utilice solo accesorios especificados por el fabricante.                                    7. Utilisez uniquement                                       7. Verwenden Sie nur           9. Não coloque perto de fontes de chama nua,                       si affidi in tutto o in parte a qualsiasi descrizione,
+                                                                                               7. Use solo carros,                                           des chariots, des supports,                                   spezifizierte Wagen,           como velas acesas.                                                 fotografia o dichiarazione contenuta qui. Specifiche
+1. Please read and follow all instructions.
+                                                                                               soportes, trípodes,                                           des trépieds, des supports                                    Ständer, Stative,              10. Intervalo de temperatura de operação de 5° a 45°C              tecniche, aspetti e altre informazioni sono soggette
+2. Keep the apparatus away from water, except for                                                                                                            ou des tables spécifiés.                                      Halterungen oder Tische.                                                                          a modifiche senza preavviso. Tutti i marchi sono di
+                                                                                               soportes o mesas                                                                                                                                           (41° a 113° F).
+outdoor products.                                                                                                                                            Faites attention pour éviter                                  Achten Sie darauf, beim
+                                                                                               especificados. Tenga                                                                                                                                                                                                          proprietà dei rispettivi titolari. Midas, Klark Teknik,
+3. Clean only with a dry cloth.                                                                precaución para evitar el                                     le renversement lors du                                       Bewegen der Wagen-                                                                                Lab Gruppen, Lake, Tannoy, Turbosound, TC Electronic,
+4. Do not block any ventilation openings. Install in                                           vuelco al mover la                                            déplacement de la                                             Geräte-Kombination ein                                                                            TC Helicon, Behringer, Bugera, Aston Microphones e
+accordance with the manufacturer’s instructions.                                               combinación carro/                                            combinaison chariot/                                          Umkippen zu vermeiden.         LEGAL RENUNCIANTE                                                  Coolaudio sono marchi o marchi registrati di Music Tribe
+                                                                                               aparato.                                                      appareil.                      8. Vermeiden Sie die Installation in beengten Räumen                                                                             Global Brands Ltd. © Music Tribe Global Brands Ltd.
+5. Do not install near any heat sources such as radiators,                                                                                                                                                                                                O Music Tribe não se responsabiliza por perda
+heat registers, stoves or other apparatus (including           8. Evite la instalación en espacios confinados                8. Évitez l'installation dans des espaces confinés comme       wie Bücherregalen.                                                                                                               2024 Tutti i diritti riservati.
+                                                                                                                             les bibliothèques.                                                                                                           alguma que possa ser sofrida por qualquer pessoa
+amplifiers) that produce heat.                                 como estanterías.                                                                                                            9. Nicht in der Nähe von offenen Flammenquellen
+                                                                                                                                                                                                                                                          que dependa, seja de maneira completa ou parcial,
+6. Use only attachments/accessories specified by               9. No colocar cerca de fuentes de llama desnuda,              9. Ne pas placer près de sources de flamme nue,                platzieren, wie brennende Kerzen.
+                                                                                                                                                                                                                                                          de qualquer descrição, fotografia, ou declaração                   GARANZIA LIMITATA
+the manufacturer.                                              como velas encendidas.                                        telles que des bougies allumées.                               10. Betriebstemperaturbereich von 5° bis 45°C                 aqui contidas. Dados técnicos, aparências e outras
+                                 7. Use only specified         10. Rango de temperatura de funcionamiento de                 10. Plage de température de fonctionnement de                  (41° bis 113°F).                                              informações estão sujeitas a modificações sem aviso                Per i termini e le condizioni di garanzia applicabili e le
+                                 carts, stands, tripods,       5° a 45°C (41° a 113° F).                                     5° à 45°C (41° à 113°F)                                                                                                      prévio. Todas as marcas são propriedade de seus                    informazioni aggiuntive relative alla garanzia limitata
+                                 brackets, or tables. Use                                                                                                                                                                                                 respectivos donos. Midas, Klark Teknik, Lab Gruppen,               di Music Tribe, consultare online i dettagli completi su
+                                                                                                                                                                                            HAFTUNGSAUSSCHLUSS                                                                                                               community.musictribe.com/support.
+                                 caution to prevent tip-over                                                                                                                                                                                              Lake, Tannoy, Turbosound, TC Electronic, TC Helicon,
+                                 when moving the cart/         NEGACIÓN LEGAL                                                                                                               Music Tribe übernimmt keine Haftung für Verluste,             Behringer, Bugera, Aston Microphones e Coolaudio
+                                 apparatus combination.                                                                      DÉNI LÉGAL
+                                                               Music Tribe no admite ningún tipo de responsabilidad                                                                         die Personen entstanden sind, die sich ganz oder              são marcas ou marcas registradas do Music Tribe
+                                                               por cualquier daño o pérdida que pudiera sufrir               Music Tribe ne peut être tenu pour responsable pour            teilweise auf hier enthaltene Beschreibungen,                 Global Brands Ltd. © Music Tribe Global Brands Ltd.
+                                                                                                                             toute perte pouvant être subie par toute personne              Fotos oder Aussagen verlassen haben. Technische Daten,        2024 Todos direitos reservados.                                    (NL) Belangrijke
+8. Avoid installing in confined spaces like bookcases.         cualquier persona por confiar total o parcialmente en la
+                                                                                                                             se fiant en partie ou en totalité à toute description,         Erscheinungsbild und andere Informationen können                                                                                 veiligheidsvoorschriften
+9. Do not place near naked flame sources, such as              descripciones, fotografías o afirmaciones contenidas en
+                                                               este documento. Las especificaciones técnicas, imágenes       photographie ou affirmation contenue dans ce                   ohne vorherige Ankündigung geändert werden. Alle                                                                                 1. Lees alsjeblieft alle instructies en volg deze op.
+lighted candles.                                                                                                                                                                                                                                          GARANTIA LIMITADA
+                                                               y otras informaciones contenidas en este documento            document. Les caractéristiques, l’apparence et d’autres        Warenzeichen sind Eigentum der jeweiligen Inhaber.                                                                               2. Houd het apparaat uit de buurt van water, behalve
+10. Operating temperature range 5° to 45°C                                                                                   informations peuvent faire l’objet de modifications            Midas, Klark Teknik, Lab Gruppen, Lake, Tannoy,                                                                                  voor producten die bedoeld zijn voor buitengebruik.
+                                                               están sujetas a modificaciones sin previo aviso. Todas las                                                                                                                                 Para obter os termos de garantia aplicáveis e condições e
+(41° to 113°F).                                                                                                              sans notification. Toutes les marques appartiennent            Turbosound, TC Electronic, TC Helicon, Behringer, Bugera,
+                                                               marcas comerciales que aparecen aquí son propiedad                                                                                                                                         informações adicionais a respeito da garantia limitada do          3. Reinig alleen met een droge doek.
+                                                               de sus respectivos dueños. Midas, Klark Teknik,               à leurs propriétaires respectifs. Midas, Klark Teknik,         Aston Microphones und Coolaudio sind Warenzeichen             Music Tribe, favor verificar detalhes na íntegra através do
+                                                                                                                             Lab Gruppen, Lake, Tannoy, Turbosound, TC Electronic,          oder eingetragene Warenzeichen der Music Tribe Global                                                                            4. Blokker geen ventilatieopeningen. Installeer volgens
+                                                               Lab Gruppen, Lake, Tannoy, Turbosound, TC Electronic,                                                                                                                                      website community.musictribe.com/support.                          de instructies van de fabrikant.
+                                                               TC Helicon, Behringer, Bugera, Aston Microphones y            TC Helicon, Behringer, Bugera, Aston Microphones et            Brands Ltd. © Music Tribe Global Brands Ltd. 2024 Alle
+LEGAL DISCLAIMER                                                                                                                                                                                                                                                                                                             5. Installeer niet in de buurt van warmtebronnen
+                                                               Coolaudio son marcas comerciales o marcas registradas         Coolaudio sont des marques ou marques déposées de              Rechte vorbehalten.
+Music Tribe accepts no liability for any loss which may                                                                      Music Tribe Global Brands Ltd. © Music Tribe Global                                                                                                                                             zoals radiatoren, warmte registers, fornuizen of andere
+                                                               de Music Tribe Global Brands Ltd. © Music Tribe Global
+be suffered by any person who relies either wholly or in                                                                     Brands Ltd. 2024 Tous droits réservés.                                                                                                                                                          apparaten (inclusief versterkers) die warmte produceren.
+                                                               Brands Ltd. 2024 Reservados todos los derechos.
+part upon any description, photograph, or statement                                                                                                                                         BESCHRÄNKTE GARANTIE                                          (IT) Istruzioni di sicurezza importanti                            6. Gebruik alleen accessoires die door de fabrikant
+contained herein. Technical specifications, appearances                                                                                                                                     Die geltenden Garantiebedingungen und zusätzliche             1. Per favore, leggere e seguire tutte le istruzioni.              zijn gespecificeerd.
+and other information are subject to change without            GARANTÍA LIMITADA                                             GARANTIE LIMITÉE                                                                                                                                                                                                                  7. Gebruik alleen
+                                                                                                                                                                                            Informationen bezüglich der von Music Tribe gewährten         2. Mantenere l'apparecchio lontano dall'acqua, tranne
+notice. All trademarks are the property of their                                                                             Pour connaître les termes et conditions de                     beschränkten Garantie finden Sie online unter                 per i prodotti destinati all'uso all'aperto.                                                         gespecificeerde karren,
+                                                               Si quiere conocer los detalles y condiciones aplicables
+respective owners. Midas, Klark Teknik, Lab Gruppen,                                                                         garantie applicables, ainsi que les informations               community.musictribe.com/support.                                                                                                                                  standaards, statieven,
+                                                               de la garantía así como información adicional sobre                                                                                                                                        3. Pulire solo con un panno asciutto.
+Lake, Tannoy, Turbosound, TC Electronic, TC Helicon,                                                                         supplémentaires et détaillées sur la Garantie                                                                                                                                                                                     beugels of tafels. Wees
+                                                               la Garantía limitada de Music Tribe, consulte online                                                                                                                                       4. Non ostruire alcuna apertura di ventilazione. Installare
+Behringer, Bugera, Aston Microphones and Coolaudio                                                                           Limitée de Music Tribe, consultez le site Internet                                                                                                                                                                                voorzichtig om kantelen te
+                                                               toda la información en la web community.musictribe.                                                                                                                                        in conformità alle istruzioni del produttore.
+are trademarks or registered trademarks of Music                                                                             community.musictribe.com/support.                                                                                                                                                                                                 voorkomen bij het
+                                                               com/support.
+Tribe Global Brands Ltd. © Music Tribe Global Brands                                                                                                                                        (PT) Instruções de Seguranç                                   5. Non installare vicino a fonti di calore come                                                      verplaatsen van de kar/
+Ltd. 2024 All rights reserved.                                                                                                                                                              Importantes                                                   termosifoni, bocchette di calore, fornelli o altri apparecchi                                        apparaatcombinatie.
+                                                                                                                                                                                                                                                          (compresi gli amplificatori) che producono calore.                 8. Vermijd installatie in afgesloten ruimtes
+                                                                                                                                                                                            1. Por favor, leia e siga todas as instruções.
+                                                                                                                                                                                                                                                          6. Utilizzare solo accessori specificati dal produttore.           zoals boekenkasten.
+LIMITED WARRANTY                                               (FR) Consignes de sécurité                                    (DE) Wichtige Sicherheitshinweise                              2. Mantenha o aparelho longe da água, exceto para
+                                                                                                                                                                                            produtos destinados ao uso externo.                                                              7. Usare solo carrelli,         9. Plaats niet in de buurt van naakte vlambronnen,
+For the applicable warranty terms and conditions               1. Veuillez lire et suivre toutes les instructions.           1. Bitte lesen Sie alle Anweisungen sorgfältig durch und                                                                                                       supporti, treppiedi, staffe      zoals brandende kaarsen.
+and additional information regarding Music Tribe’s                                                                           befolgen Sie diese.                                            3. Limpe apenas com um pano seco.
+                                                               2. Gardez l'appareil éloigné de l'eau, sauf pour les                                                                                                                                                                         o tavoli specificati. Prestare   10. Bedrijfstemperatuurbereik
+Limited Warranty, please see complete details online at        produits destinés à une utilisation en extérieur.             2. Halten Sie das Gerät von Wasser fern, außer für             4. Não bloqueie nenhuma abertura de ventilação. Instale                                         attenzione per evitare il        van 5° tot 45°C (41° tot 113°F).
+community.musictribe.com/support.                                                                                            Produkte, die für den Außeneinsatz vorgesehen sind.            de acordo com as instruções do fabricante.                                                      ribaltamento durante lo
+                                                               3. Nettoyez uniquement avec un chiffon sec.
+                                                                                                                             3. Reinigen Sie es nur mit einem trockenen Tuch.               5. Não instale próximo a fontes de calor, como                                                  spostamento della
+                                                               4. Ne bloquez aucune ouverture de ventilation. Installez                                                                     radiadores, grelhas de calor, fogões ou outros aparelhos                                        combinazione carrello/
+                                                               conformément aux instructions du fabricant.                   4. Blockieren Sie keine Belüftungsöffnungen. Installieren                                                                                                      apparecchio.
+                                                                                                                                                                                            (incluindo amplificadores) que gerem calor.                                                                                      WETTELIJKE ONTKENNING
+                                                               5. N'installez pas près de sources de chaleur telles          Sie gemäß den Anweisungen des Herstellers.
+(ES) Instrucción de seguridad                                                                                                                                                               6. Use apenas acessórios especificados pelo fabricante.       8. Evitare l'installazione in spazi confinati come librerie.
+                                                               que radiateurs, grilles de chaleur, cuisinières ou autres     5. Installieren Sie nicht in der Nähe von Wärmequellen                                                                                                                                          Music Tribe aanvaardt geen aansprakelijkheid voor enig
+1. Por favor, lea y siga todas las instrucciones.                                                                                                                                                                            7. Use apenas carrinhos,     9. Non posizionare vicino a fonti di fiamma nude,                  verlies dat kan worden geleden door een persoon die
+                                                               appareils (y compris les amplificateurs) qui produisent de    wie Heizkörpern, Heizregistern, Öfen oder anderen
+2. Mantenga el aparato alejado del agua, excepto para          la chaleur.                                                   Geräten (einschließlich Verstärkern), die Wärme erzeugen.                                       suportes, tripés, suportes   come candele accese.                                               geheel of gedeeltelijk vertrouwt op enige beschrijving,
+productos destinados al uso en exteriores.                                                                                                                                                                                   ou mesas especificados.      10. Intervallo di temperatura di funzionamento da                  foto of verklaring hierin. Technische specificaties,
+                                                               6. Utilisez uniquement les accessoires spécifiés par          6. Verwenden Sie nur Zubehörteile, die vom Hersteller
+3. Limpie solo con un paño seco.                                                                                                                                                                                             Tenha cuidado para evitar    5° a 45°C (41° a 113°F).                                           verschijningen en andere informatie kunnen zonder
+                                                               le fabricant.                                                 angegeben sind.
+                                                                                                                                                                                                                             tombamentos ao mover a                                                                          voorafgaande kennisgeving worden gewijzigd. Alle
+4. No bloquee ninguna abertura de ventilación. Instale                                                                                                                                                                       combinação carrinho/
+de acuerdo con las instrucciones del fabricante.                                                                                                                                                                                                                                                                             handelsmerken zijn eigendom van hun respectievelijke
+                                                                                                                                                                                                                             aparelho.                    DISCLAIMER LEGALE                                                  eigenaren. Midas, Klark Teknik, Lab Gruppen, Lake,
+5. No instale cerca de fuentes de calor como radiadores,
+                                                                                                                                                                                            8. Evite instalar em espaços confinados, como estantes.                                                                          Tannoy, Turbosound, TC Electronic, TC Helicon,
+registros de calor, estufas u otros aparatos (incluyendo                                                                                                                                                                                                  Music Tribe non si assume alcuna responsabilità per
+                                                                                                                                                                                                                                                                                                                             Behringer, Bugera, Aston Microphones en Coolaudio
+amplificadores) que generen calor.                                                                                                                                                                                                                        eventuali danni che possono essere subiti da chiunque
+4       914 FIXED FILTER BANK                                                                                                                                                                                                            Quick Start Guide   5
+
+zijn handelsmerken of gedeponeerde handelsmerken                   (PL) Ważne informacje o                                        (JP) 安全指示                                       (CN) 安全须知
+van Music Tribe Global Brands Ltd. © Music Tribe Global            bezpieczeństwie
+Brands Ltd. 2024 Alle rechten voorbehouden.                                                                                       1. すべての指示を読んで、従ってくだ                             1. 请阅读, 保存, 遵守所有的说明, 注意所
+                                                                   1. Proszę przeczytać i ścisłe przestrzegać                     さい。                                             有的警示。
+                                                                   wszystkich instrukcji.
+                                                                                                                                  2. 屋外の製品を除き、機器を水から遠ざ                            2. 请勿在靠近水的地方使用本产品。
+BEPERKTE GARANTIE                                                  2. Trzymaj urządzenie z dala od wody, z wyjątkiem              けてください。                                         3. 请用干布清洁本产品。
+                                                                   produktów przeznaczonych do użytku na zewnątrz.
+Voor de toepasselijke garantievoorwaarden en                                                                                      3. 乾いた布でのみ清掃してください。                             4. 请只使用厂家指定的附属设备和配件。
+                                                                   3. Czyść tylko suchą szmatką.
+aanvullende informatie met betrekking tot de beperkte                                                                             4. 通気口を塞がないでください。                               不要堵塞任何通风口。按照制造商的说明
+garantie van Music Tribe, zie de volledige details online          4. Nie blokuj żadnych otworów wentylacyjnych.                  メーカーの指示に従ってインストールして                             进行安装。
+op community.musictribe.com/support.                               Instaluj zgodnie z instrukcjami producenta.                    ください。                                                                      5. 请只使用厂家指
+                                                                   5. Nie instaluj w pobliżu źródeł ciepła, takich jak            5. 暖房器、ヒートレジスター、ストーブな                                                      定的或随货销售的
+                                                                   grzejniki, rejestratory ciepła, kuchenki lub inne urządzenia   どの発熱機器（アンプを含む）の近くには                                                        手推车, 架子, 三角
+                                                                   (w tym wzmacniacze), które generują ciepło.                    取り付けないでください。                                                               架, 支架和桌子等。
+(SE) Viktiga säkerhetsanvisningar                                  6. Używaj tylko akcesoriów określonych                         6. メーカーが指定したアタッチメント/                                                       若使用手推车来搬
+1. Vänligen läs och följ alla instruktioner noggrant.              przez producenta.                                              アクセサリーのみ使用してください。                                                          运设备, 请注意安
+                                                                                                     7. Używaj tylko                                                                                         全放置设备, 以避
+2. Håll apparaten borta från vatten, förutom                                                                                                 7. 指定されたカー
+                                                                                                                                                                                                             免手推车和设备倾
+för utomhusprodukter.                                                                                określonych wózków,                     ト、スタンド、三
+                                                                                                                                                                                  倒而受伤。
+3. Rengör endast med en torr trasa.
+                                                                                                     stojaków, statywów,                     脚、ブラケット、ま
+                                                                                                     uchwytów lub stołów.                    たはテーブルのみ                             6. 请勿安装在密闭空间, 如书柜或类似
+4. Blockera inte några ventilationsöppningar.                                                        Uważaj, aby zapobiec                    使用してください。                            装置。
+Installera enligt tillverkarens anvisningar.                                                         przewróceniu się wózka/                 カート/機器の組み                            7. 请勿将本产品安装在热源附近, 如暖气
+5. Installera inte nära några värmekällor som element,                                               aparatu podczas                         合わせを移動する                             片, 炉子或其它产生热量的设备 (包括功放
+värmeregistrar, spisar eller andra apparater (inklusive                                              przemieszczania.                        際には、転倒を防ぐ                            器)。 产品上不要放置裸露的火焰源, 如点
+förstärkare) som genererar värme.                                  8. Unikaj instalacji w ciasnych miejscach, takich jak          よう注意してください。                                     燃的蜡烛。
+6. Använd endast tillbehör som anges av tillverkaren.              regały na książki.                                             8. 書棚などの密閉された空間には設置し                            8. 如果液体流入或异物落入设备内,
+                                  7. Använd endast                 9. Nie umieszczaj w pobliżu źródeł otwartego ognia,            ないでください。                                        设备遭雨淋或受潮, 设备不 能正常运作或
+                                  specificerade vagnar, ställ,     takich jak zapalone świeczki.                                  9. 裸火のような火の元の近くに置かない                            被摔坏等, 设备受损需进行维修时, 所有维
+                                  stativ, fästen eller bord. Var   10. Zakres temperatury pracy od 5° do 45°C                     でください。                                          修均须由 合格的维修人员进行维修。
+                                  försiktig för att undvika att    (41° do 113°F).                                                10. 動作温度範囲は摂氏 5 度から 45
+                                  vagnen/
+                                                                                                                                  度 (華氏 41 度から 113 度) です。                         法律声明
+                                  apparatkombinationen
+                                  tippar när den flyttas.                                                                                                                         对于任何因在此说明书提到的全部或部份
+                                  8. Undvik installation i         ZASTRZEŻENIA PRAWNE                                            法的放棄                                            描述、 图片或声明而造成的损失, Music Tribe
+trånga utrymmen som bokhyllor.                                                                                                                                                    不负任何责任。 技术参数和外观若有更改,
+                                                                   Music Tribe nie ponosi odpowiedzialności za                    ここに含まれる記述、写真、意見の全                               恕不另行通知。 所有的商标均为其各自所
+9. Placera inte nära öppen låga, såsom tända ljus.                 jakiekolwiek straty, które mogą ponieść osoby, które           体または一部に依拠して、いかなる人が                              有者的财产。 Midas, Klark Teknik, Lab Gruppen,
+10. Driftstemperaturområde 5° till 45°C (41° till 113°F).          polegają w całości lub w części na jakimkolwiek opisie,        損害を生じさせた場合にも、Music Tribe                        Lake, Tannoy, Turbosound, TC Electronic, TC Helicon,
+                                                                   fotografii lub oświadczeniu zawartym w niniejszym              は一切の賠償責任を負いません。技術                               Behringer, Bugera, Aston Microphones 和 Coolaudio
+                                                                   dokumencie. Specyfikacje techniczne, wygląd i inne             仕様、外観およびその他の情報は予告                               是 Music Tribe Global Brands Ltd. 公司的商标
+FRISKRIVNINGSKLAUSUL                                               informacje mogą ulec zmianie bez powiadomienia.                なく変更になる場合があります。商標                               或注册商标。 © Music Tribe Global Brands Ltd.
+Music Tribe tar inget ansvar för någon förlust som kan             Wszystkie znaki towarowe są własnością ich                     はすべて、それぞれの所有者に帰属し                               2024 版权所有。
+drabbas av någon person som helt eller delvis förlitar             odpowiednich właścicieli. Midas, Klark Teknik,                 ます。Midas、Klark Teknik、Lab Gruppen、
+sig på någon beskrivning, fotografi eller uttalande som            Lab Gruppen, Lake, Tannoy, Turbosound, TC Electronic,          Lake、Tannoy、Turbosound、TC Electronic、
+finns här. Tekniska specifikationer, utseenden och annan           TC Helicon, Behringer, Bugera, Aston Microphones i             TC Helicon、Behringer、Bugera、Aston Microphones   保修条款
+information kan ändras utan föregående meddelande.                 Coolaudio są znakami towarowymi lub zastrzeżonymi              および Coolaudio は Music Tribe Global Brands       有关音乐集团保修的适用条款及其它相关
+Alla varumärken tillhör respektive ägare. Midas,                   znakami towarowymi firmy Music Tribe Global Brands             Ltd. の商標または登録商標です。© Music                       信息, 请登陆 community.musictribe.com/support
+Klark Teknik, Lab Gruppen, Lake, Tannoy, Turbosound,               Ltd. © Music Tribe Global Brands Ltd. 2024 Wszystkie           Tribe Global Brands Ltd. 2024 無断転用禁止。           网站查看完整的详细信息。
+TC Electronic, TC Helicon, Behringer, Bugera, Aston                prawa zastrzeżone.
+Microphones och Coolaudio är varumärken eller
+registrerade varumärken som tillhör Music Tribe Global                                                                            限定保証
+                                                                   OGRANICZONA GWARANCJA
+Brands Ltd. © Music Tribe Global Brands Ltd. 2024 Alla                                                                            適用される保証条件と Music Tribe の限定
+Rättigheter reserverade.                                           Aby zapoznać się z obowiązującymi warunkami                    保証に関する概要については、オンライ
+                                                                   gwarancji i dodatkowymi informacjami dotyczącymi               ン上 community.musictribe.com/support にて詳
+                                                                   ograniczonej gwarancji Music Tribe, zapoznaj się ze            細をご確認ください。
+BEGRÄNSAD GARANTI                                                  wszystkimi szczegółami w trybie online pod adresem
+För tillämpliga garantivillkor och ytterligare information         community.musictribe.com/support.
+om Music Tribes begränsade garanti, se fullständig
+information online på community.musictribe.
+com/support.
+6      914 FIXED FILTER BANK                                                                                                                                                                                                                                                                                                          Quick Start Guide    7
+
+
+914 FIXED FILTER BANK Controls                                                                                                                                              Power Connection
+(EN) Controls
+
+                                            (2)                                 (3)                                 (4)
+
+
+
+
+                                                                                                                                                                            The 914 FIXED FILTER BANK module comes with the required power cable for                         have a keyed socket, be sure to orient pin 1 (-12 V) with the red stripe on
+                                                                                                                                                                            connecting to a standard Eurorack power supply system. Follow these steps to                     the cable.
+                                                                                                                                                                            connect power to the module. It is easier to make these connections before the       3. Insert the 10-pin connector into the socket on the back of the
+                                                                                                                                                                            module has been mounted into a rack case.                                                module. The connector has a tab that will align with the socket for
+                                                                                                                                                                            1. Turn the power supply or rack case power off and disconnect the power cable.          correct orientation.
+                                                                                                                                                                            2. Insert the 16-pin connector on the power cable into the socket on the power      4. After both ends of the power cable have been securely attached, you may
+                                                                                                                                                                                supply or rack case. The connector has a tab that will align with the gap in         mount the module in a case and turn on the power supply.
+                                                                                                                                                                                the socket, so it cannot be inserted incorrectly. If the power supply does not
+
+
+
+                                                                                                                                                                            Installation
+                                                                                                                                                                            The necessary screws are included with the module for mounting in a Eurorack         Hold the module against the Eurorack rails so that each of the mounting holes
+                                                                                                                                                                            case. Connect the power cable before mounting.                                       are aligned with a threaded rail or threaded plate. Attach the screws part way
+                                                                                                                                                                                                                                                                 to start, which will allow small adjustments to the positioning while you get
+                                                                                                                                                                            Depending on the rack case, there may be a series of fixed holes spaced 2 HP apart
+                                                                                                                                                                                                                                                                 them all aligned. After the final position has been established, tighten the
+                                            (1)                                                                     (5)                                                     along the length of the case, or a track that allows individual threaded plates to
+                                                                                                                                                                            slide along the length of the case. The free-moving threaded plates allow precise
+                                                                                                                                                                                                                                                                 screws down.
+                                                                                                                                                                            positioning of the module, but each plate should be positioned in the approximate
+                                                                                                                                                                            relation to the mounting holes in your module before attaching the screws.
+1. INPUT – Route the incoming signal into the filter bank via the dual parallel      4. HIGH PASS – This knob controls the level of the fixed-frequency high pass filter.
+   INPUT jacks by using cables with 3.5 mm TS connectors.                               The high pass filter will interact with the higher-frequency bandpass filters.
+
+                                                                                                                                                                            Equalization Graphs
+2. LOW PASS – This knob controls the level of the fixed-frequency low pass filter.   5. OUTPUT – Route the filtered signal back out of the module via the dual
+   The low pass filter will interact with the lower-frequency bandpass filters.         OUTPUT jacks by using cables with 3.5 mm TS connectors.
+3. BANDPASS FILTERS – These 12 knobs control the output level of the fixed-                                                                                                 Equalization curves measured with each filter knob set to maximum, one at a time:    Equalization curve measured with all filters knobs set to maximum:
+   frequency, high-Q bandpass filters. The level controls can reduce the level of
+   frequencies centered around the marked frequency. All 14 filters, including the                                                                                               +5                                                                                 +2.5
+                                                                                                                                                                                                                                                                      +0
+                                                                                                                                                                                 +0
+                                                                                                                                                                                                                                                                    -2.5
+                                                                                                                                                                                  -5
+
+   low and high pass filters, are in parallel and will interact with each other to
+                                                                                                                                                                                                                                                                      -5
+                                                                                                                                                                                -10                                                                                 -7.5
+                                                                                                                                                                                -15                                                                                  -10
+
+
+   allow control of musical timbre and resonance.
+                                                                                                                                                                                -20                                                                                -12.5
+                                                                                                                                                                            d   -25                                                                              d -15
+                                                                                                                                                                            B   -30                                                                              B -17.5
+                                                                                                                                                                                                                                                                     -20
+                                                                                                                                                                            u   -35                                                                              u -22.5
+                                                                                                                                                                                -40
+                                                                                                                                                                                                                                                                     -25
+                                                                                                                                                                                -45                                                                                -27.5
+                                                                                                                                                                                -50                                                                                  -30
+                                                                                                                                                                                -55                                                                                -32.5
+                                                                                                                                                                                -60                                                                                  -35
+                                                                                                                                                                                -65                                                                                -37.5
+                                                                                                                                                                                                                                                                     -40
+                                                                                                                                                                                -70                                                                                     20        50   100   200   500   1k   2k     5k   10k   20k
+                                                                                                                                                                                       20   50   100   200   500   1k   2k   5k   10k   20k
+                                                                                                                                                                                                             Hz                                                                                    Hz
+8      914 FIXED FILTER BANK                                                                                                                                                                                                                                                                                                                     Quick Start Guide       9
+
+
+914 FIXED FILTER BANK Controles                                                                                                                                                          Conexión Eléctrica
+(ES) Controles
+
+                                                (2)                                    (3)                                  (4)
+
+
+
+
+                                                                                                                                                                                         El módulo 914 FIXED FILTER BANK viene con el cable de alimentación necesario                    insertar incorrectamente. Si la fuente de alimentación no tiene un enchufe
+                                                                                                                                                                                         para conectarse a un sistema de alimentación estándar Eurorack. Siga estos pasos                con llave, asegúrese de orientar el pin 1 (-12 V) con la raya roja del cable.
+                                                                                                                                                                                         para conectar la alimentación al módulo. Es más fácil realizar estas conexiones     3. Inserte el conector de 10 pines en el zócalo en la parte posterior del módulo.
+                                                                                                                                                                                         antes de que el módulo se haya montado en una caja de rack.                             El conector tiene una pestaña que se alineará con el enchufe para una
+                                                                                                                                                                                         1. Apague la fuente de alimentación o la caja del bastidor y desconecte el cable       orientación correcta.
+                                                                                                                                                                                             de alimentación.                                                                4. Una vez que ambos extremos del cable de alimentación se hayan conectado
+                                                                                                                                                                                         2. Inserte el conector de 16 pines del cable de alimentación en la toma de             firmemente, puede montar el módulo en una caja y encender la fuente
+                                                                                                                                                                                             la fuente de alimentación o en la caja del bastidor. El conector tiene una          de alimentación.
+                                                                                                                                                                                             pestaña que se alineará con el espacio en el zócalo, por lo que no se puede
+
+
+
+                                                                                                                                                                                         Instalación
+                                                                                                                                                                                         Los tornillos necesarios se incluyen con el módulo para su montaje en una caja      Sostenga el módulo contra los rieles Eurorack de modo que cada uno de los
+                                                                                                                                                                                         Eurorack. Conecte el cable de alimentación antes del montaje.                       orificios de montaje queden alineados con un riel o placa roscada. Coloque los
+                                                                                                                                                                                                                                                                             tornillos parcialmente para comenzar, lo que permitirá pequeños ajustes
+                                                (1)                                                                         (5)                                                          Dependiendo de la caja del bastidor, puede haber una serie de orificios fijos
+                                                                                                                                                                                         separados 2 HP a lo largo de la caja, o una pista que permita que las placas
+                                                                                                                                                                                                                                                                             en la posición mientras los alinea. Una vez establecida la posición final,
+                                                                                                                                                                                                                                                                             apriete los tornillos.
+                                                                                                                                                                                         roscadas individuales se deslicen a lo largo de la caja. Las placas roscadas de
+                                                                                                                                                                                         movimiento libre permiten un posicionamiento preciso del módulo, pero cada
+1. INPUT – Dirija la señal de entrada al banco de filtros a través de las tomas            4. HIGH PASS – Esta perilla controla el nivel del filtro de paso alto de frecuencia fija.     placa debe colocarse en una relación aproximada con los orificios de montaje en
+   INPUT paralelas duales mediante cables con conectores TS de 3,5 mm.                        El filtro de paso alto interactuará con los filtros de paso de banda de alta frecuencia.   su módulo antes de colocar los tornillos.
+2. LOW PASS – Esta perilla controla el nivel del filtro de paso bajo de frecuencia         5. OUTPUT – Dirija la señal filtrada fuera del módulo a través de las tomas de
+   fija. El filtro de paso bajo interactuará con los filtros de paso de banda de              SALIDA duales utilizando cables con conectores TS de 3,5 mm.
+
+                                                                                                                                                                                         Gráficas de Ecualización
+   baja frecuencia.
+3. BANDPASS FILTERS – Estas 12 perillas controlan el nivel de salida del paso de
+   banda de alta Q de frecuencia fija filtros. Los controles de nivel pueden reducir el                                                                                                  Curvas de ecualización medidas con cada botón de filtro ajustado al máximo,         Curva de ecualización medida con todos los mandos de filtros ajustados al máximo:
+   nivel de frecuencias centradas alrededor de la frecuencia marcada. Los 14 filtros,                                                                                                    uno a la vez:
+   incluidos los filtros de paso alto y bajo, están en paralelo e interactuarán entre sí
+   para permitir control del timbre musical y la resonancia.                                                                                                                                  +5                                                                                +2.5
+                                                                                                                                                                                                                                                                                  +0
+                                                                                                                                                                                              +0
+                                                                                                                                                                                                                                                                                -2.5
+                                                                                                                                                                                               -5
+                                                                                                                                                                                                                                                                                  -5
+                                                                                                                                                                                             -10                                                                                -7.5
+                                                                                                                                                                                             -15                                                                                 -10
+                                                                                                                                                                                             -20                                                                               -12.5
+                                                                                                                                                                                         d   -25                                                                             d -15
+                                                                                                                                                                                         B   -30                                                                             B -17.5
+                                                                                                                                                                                                                                                                                 -20
+                                                                                                                                                                                         u   -35                                                                             u -22.5
+                                                                                                                                                                                             -40
+                                                                                                                                                                                                                                                                                 -25
+                                                                                                                                                                                             -45                                                                               -27.5
+                                                                                                                                                                                             -50                                                                                 -30
+                                                                                                                                                                                             -55                                                                               -32.5
+                                                                                                                                                                                             -60                                                                                 -35
+                                                                                                                                                                                             -65                                                                               -37.5
+                                                                                                                                                                                                                                                                                 -40
+                                                                                                                                                                                             -70                                                                                    20        50   100   200   500   1k   2k    5k   10k   20k
+                                                                                                                                                                                                    20   50   100   200   500   1k   2k   5k   10k   20k
+                                                                                                                                                                                                                          Hz                                                                                   Hz
+10     914 FIXED FILTER BANK                                                                                                                                                                                                                                                                                                             Quick Start Guide    11
+
+
+914 FIXED FILTER BANK Réglages                                                                                                                                                Connexion Électrique
+(FR) Réglages
+
+                                              (2)                                   (3)                                 (4)
+
+
+
+
+                                                                                                                                                                              Le module 914 FIXED FILTER BANK est livré avec le câble d’alimentation requis                    qui s'alignera avec l'espace dans la prise, il ne peut donc pas être inséré de
+                                                                                                                                                                              pour la connexion à un système d’alimentation Eurorack standard. Suivez ces                      manière incorrecte. Si le bloc d'alimentation n'a pas de prise à clé, assurez-vous
+                                                                                                                                                                              étapes pour connecter l’alimentation au module. Il est plus facile d’effectuer ces               d'orienter la broche 1 (-12 V) avec la bande rouge sur le câble.
+                                                                                                                                                                              connexions avant que le module n’ait été monté dans un boîtier en rack.              3. Insérez le connecteur à 10 broches dans la prise à l'arrière du module.
+                                                                                                                                                                              1. Mettez le bloc d'alimentation ou le boîtier de rack hors tension et débranchez       Le connecteur a une languette qui s'alignera avec la prise pour une
+                                                                                                                                                                                  le câble d'alimentation.                                                             orientation correcte.
+                                                                                                                                                                              2. Insérez le connecteur à 16 broches du câble d'alimentation dans la prise du      4. Une fois que les deux extrémités du câble d'alimentation ont été solidement
+                                                                                                                                                                                  bloc d'alimentation ou du boîtier du rack. Le connecteur a une languette             fixées, vous pouvez monter le module dans un boîtier et allumer l'alimentation.
+
+
+
+                                                                                                                                                                              Installation
+                                                                                                                                                                              Les vis nécessaires sont incluses avec le module pour le montage dans un boîtier     Maintenez le module contre les rails Eurorack de sorte que chacun des trous
+                                                                                                                                                                              Eurorack. Connectez le câble d'alimentation avant le montage.                        de montage soit aligné avec un rail fileté ou une plaque filetée. Fixez les vis
+                                                                                                                                                                                                                                                                   partiellement pour commencer, ce qui permettra de petits ajustements au
+                                                                                                                                                                              Selon le cas de rack, il peut y avoir une série de trous fixes espacés de 2 HP sur
+                                                                                                                                                                                                                                                                   positionnement pendant que vous les alignerez tous. Une fois la position finale
+                                              (1)                                                                       (5)                                                   la longueur du cas, ou une piste qui permet aux plaques filetées individuelles
+                                                                                                                                                                              de glisser le long de la longueur du cas. Les plaques filetées à déplacement libre
+                                                                                                                                                                                                                                                                   établie, serrez les vis.
+                                                                                                                                                                              permettent un positionnement précis du module, mais chaque plaque doit être
+                                                                                                                                                                              positionnée approximativement par rapport aux trous de montage de votre
+1. INPUT – Acheminez le signal entrant dans le banc de filtres via les prises            4. HIGH PASS – Ce bouton contrôle le niveau du filtre passe-haut à fréquence fixe.   module avant de fixer les vis.
+   doubles INPUT parallèles en utilisant des câbles avec des connecteurs TS 3,5 mm.         Le filtre passe-haut interagira avec les filtres passe-bande à haute fréquence.
+2. LOW PASS – Ce bouton contrôle le niveau du filtre passe-bas à fréquence fixe. Le      5. OUTPUT – Réacheminez le signal filtré hors du module via les prises doubles
+
+                                                                                                                                                                              Graphiques d'égalisation
+   filtre passe-bas interagira avec les filtres passe-bande des basses fréquences.          OUTPUT en utilisant des câbles avec des connecteurs TS de 3,5 mm.
+3. BANDPASS FILTERS – Ces 12 potards contrôlent le niveau de sortie de la bande
+   passante à fréquence fixe et à Q élevé filtres. Les commandes de niveau peuvent                                                                                            Courbes d’égalisation mesurées avec chaque bouton de filtre réglé au maximum,        Courbe d’égalisation mesurée avec tous les boutons de filtre réglés au maximum:
+   réduire le niveau des fréquences centrées autour de la fréquence marquée.                                                                                                  un à la fois:
+   Les 14 filtres, y compris les filtres passe-bas et passe-haut, sont en parallèle et
+   interagiront les uns avec les autres pour permettre contrôle du timbre musical                                                                                                  +5                                                                                 +2.5
+                                                                                                                                                                                                                                                                        +0
+                                                                                                                                                                                   +0
+                                                                                                                                                                                                                                                                      -2.5
+                                                                                                                                                                                    -5
+
+   et de la résonance.
+                                                                                                                                                                                                                                                                        -5
+                                                                                                                                                                                  -10                                                                                 -7.5
+                                                                                                                                                                                  -15                                                                                  -10
+                                                                                                                                                                                  -20                                                                                -12.5
+                                                                                                                                                                              d   -25                                                                              d -15
+                                                                                                                                                                              B   -30                                                                              B -17.5
+                                                                                                                                                                                                                                                                       -20
+                                                                                                                                                                              u   -35                                                                              u -22.5
+                                                                                                                                                                                  -40
+                                                                                                                                                                                                                                                                       -25
+                                                                                                                                                                                  -45                                                                                -27.5
+                                                                                                                                                                                  -50                                                                                  -30
+                                                                                                                                                                                  -55                                                                                -32.5
+                                                                                                                                                                                  -60                                                                                  -35
+                                                                                                                                                                                  -65                                                                                -37.5
+                                                                                                                                                                                                                                                                       -40
+                                                                                                                                                                                  -70                                                                                     20        50   100   200    500   1k   2k     5k   10k   20k
+                                                                                                                                                                                         20   50   100   200   500   1k   2k   5k   10k   20k
+                                                                                                                                                                                                               Hz                                                                                    Hz
+12     914 FIXED FILTER BANK                                                                                                                                                                                                                                                                                                                           Quick Start Guide     13
+
+
+914 FIXED FILTER BANK Bedienelemente                                                                                                                                         Netzanschluss
+(DE) Bedienelemente
+
+                                             (2)                                 (3)                                 (4)
+
+
+
+
+                                                                                                                                                                             Das 914 FIXED FILTER BANK-Modul wird mit dem erforderlichen Stromkabel für                                     Buchse ausgerichtet ist, sodass sie nicht falsch eingeführt werden kann. Wenn das
+                                                                                                                                                                                                                                                                                            Netzteil keine Schlüsselbuchse hat, achten Sie darauf, Pin 1 (-12 V) mit dem roten
+                                                                                                                                                                             den Anschluss an ein Standard-Eurorack-Stromversorgungssystem geliefert.
+                                                                                                                                                                                                                                                                                            Streifen am Kabel auszurichten.
+                                                                                                                                                                             Befolgen Sie diese Schritte, um das Modul mit Strom zu versorgen. Es ist
+                                                                                                                                                                             einfacher, diese Verbindungen herzustellen, bevor das Modul in ein Rackgehäuse                     3. Stecken Sie den 10-poligen Stecker in die Buchse auf der Rückseite
+                                                                                                                                                                             eingebaut wurde.                                                                                       des Moduls. Der Anschluss verfügt über eine Lasche, die zur korrekten
+                                                                                                                                                                             1. Schalten Sie das Netzteil oder das Rackgehäuse aus und ziehen Sie das                              Ausrichtung an der Buchse ausgerichtet wird.
+                                                                                                                                                                                  Netzkabel ab.                                                                                 4. Nachdem beide Enden des Netzkabels fest angeschlossen wurden,
+                                                                                                                                                                             2. Stecken Sie den 16-poligen Stecker am Netzkabel in die Buchse am Netzteil oder                     können Sie das Modul in einem Gehäuse montieren und die
+                                                                                                                                                                                             im Rack-Gehäuse. Der Anschluss verfügt über eine Lasche, die an der Lücke in der       Stromversorgung einschalten.
+
+
+
+                                                                                                                                                                             Installation
+                                                                                                                                                                             Die erforderlichen Schrauben sind im Lieferumfang des Moduls für die Montage                       Halten Sie das Modul so gegen die Eurorack-Schienen, dass jedes der
+                                                                                                                                                                             in einem Eurorack-Gehäuse enthalten. Schließen Sie das Netzkabel vor der                           Befestigungslöcher mit einer Gewindeschiene oder einer Gewindeplatte
+                                                                                                                                                                             Montage an.                                                                                        ausgerichtet ist. Bringen Sie die Schrauben teilweise an, um zu beginnen.
+                                             (1)                                                                     (5)                                                     Abhängig vom Rack-Gehäuse kann es eine Reihe von festen Löchern geben,
+                                                                                                                                                                                                                                                                                Dadurch können Sie die Position geringfügig anpassen, während Sie alle
+                                                                                                                                                                                                                                                                                ausrichten. Ziehen Sie die Schrauben fest, nachdem die endgültige Position
+                                                                                                                                                                             die entlang der Länge des Gehäuses 2 PS voneinander entfernt sind, oder eine
+                                                                                                                                                                                                                                                                                festgelegt wurde.
+                                                                                                                                                                             Schiene, mit der einzelne Gewindeplatten entlang der Länge des Gehäuses
+1. INPUT – Leiten Sie das eingehende Signal über die beiden parallelen                4. HIGH PASS – Dieser Regler steuert den Pegel des Hochfrequenzfilters mit fester      gleiten können. Die frei beweglichen Gewindeplatten ermöglichen eine präzise
+   INPUT-Buchsen mit Kabeln mit 3,5-mm-TS-Steckern in die Filterbank.                    Frequenz. Das Hochpassfilter interagiert mit den höherfrequenten Bandpassfiltern.   Positionierung des Moduls. Jede Platte sollte jedoch in ungefährem Verhältnis
+2. LOW PASS – Dieser Regler regelt den Pegel des Tieffrequenzfilters mit fester       5. OUTPUT – Führen Sie das gefilterte Signal mithilfe von Kabeln mit 3,5-mm-TS-        zu den Befestigungslöchern in Ihrem Modul positioniert werden, bevor Sie die
+   Frequenz. Das Tiefpassfilter interagiert mit den Niederfrequenzbandpassfiltern.       Steckern über die beiden OUTPUT-Buchsen aus dem Modul zurück.                       Schrauben anbringen.
+3. BANDPASS FILTERS – Diese 12 Regler steuern der Ausgangspegel des
+   hochfrequenten Bandpasses mit fester Frequenz Filter. Die Pegelregler können
+   den Pegel von Frequenzen reduzieren, die um die markierte Frequenz zentriert
+   sind. Alle 14 Filter, einschließlich Tief- und Hochpassfilter, sind parallel und                                                                                          Equalizer-Diagramme
+   interagieren miteinander, um zu ermöglichen Kontrolle des musikalischen                                                                                                   Ausgleichskurven gemessen, wobei jeder Filterknopf einzeln auf Maximum                             Ausgleichskurve gemessen mit allen Filterknöpfen auf Maximum eingestellt:
+   Timbres und der Resonanz.                                                                                                                                                 eingestellt ist:
+                                                                                                                                                                                  +5                                                                                               +2.5
+                                                                                                                                                                                                                                                                                     +0
+                                                                                                                                                                                  +0
+                                                                                                                                                                                                                                                                                   -2.5
+                                                                                                                                                                                   -5
+                                                                                                                                                                                                                                                                                     -5
+                                                                                                                                                                                 -10                                                                                               -7.5
+                                                                                                                                                                                 -15                                                                                                -10
+                                                                                                                                                                                 -20                                                                                              -12.5
+                                                                                                                                                                             d   -25                                                                                            d -15
+                                                                                                                                                                             B   -30                                                                                            B -17.5
+                                                                                                                                                                                                                                                                                    -20
+                                                                                                                                                                             u   -35                                                                                            u -22.5
+                                                                                                                                                                                 -40
+                                                                                                                                                                                                                                                                                    -25
+                                                                                                                                                                                 -45                                                                                              -27.5
+                                                                                                                                                                                 -50                                                                                                -30
+                                                                                                                                                                                 -55                                                                                              -32.5
+                                                                                                                                                                                 -60                                                                                                -35
+                                                                                                                                                                                 -65                                                                                              -37.5
+                                                                                                                                                                                                                                                                                    -40
+                                                                                                                                                                                 -70                                                                                                   20        50   100   200    500   1k    2k     5k   10k   20k
+                                                                                                                                                                                        20        50   100   200    500   1k   2k     5k    10k   20k
+                                                                                                                                                                                                                   Hz                                                                                              Hz
+14     914 FIXED FILTER BANK                                                                                                                                                                                                                                                                                                               Quick Start Guide   15
+
+
+914 FIXED FILTER BANK Controles                                                                                                                                                    Conexão de Força
+(PT) Controles
+
+                                                (2)                                     (3)                                  (4)
+
+
+
+
+                                                                                                                                                                                   O módulo 914 FIXED FILTER BANK vem com o cabo de alimentação necessário                         com a lacuna no soquete, portanto, não pode ser inserido incorretamente. Se a
+                                                                                                                                                                                   para conexão a um sistema de fonte de alimentação Eurorack padrão. Siga estas                   fonte de alimentação não tiver um soquete chaveado, certifique-se de orientar
+                                                                                                                                                                                   etapas para conectar a alimentação ao módulo. É mais fácil fazer essas conexões                 o pino 1 (-12 V) com a faixa vermelha no cabo.
+                                                                                                                                                                                   antes que o módulo seja montado em um gabinete de rack.                             3. Insira o conector de 10 pinos no soquete na parte traseira do módulo. O
+                                                                                                                                                                                   1. Desligue a fonte de alimentação ou o gabinete do rack e desconecte o cabo de        conector possui uma guia que se alinha ao soquete para orientação correta.
+                                                                                                                                                                                       alimentação.                                                                    4. Depois que as duas extremidades do cabo de alimentação estiverem
+                                                                                                                                                                                   2. Insira o conector de 16 pinos do cabo de alimentação no soquete da fonte de         firmemente conectadas, você pode montar o módulo em um gabinete e ligar a
+                                                                                                                                                                                       alimentação ou no gabinete do rack. O conector possui uma aba que se alinhará       fonte de alimentação.
+
+
+
+                                                                                                                                                                                   Instalação
+                                                                                                                                                                                   Os parafusos necessários estão incluídos com o módulo para montagem em uma          Segure o módulo contra os trilhos Eurorack de modo que cada um dos orifícios
+                                                                                                                                                                                   caixa Eurorack. Conecte o cabo de alimentação antes da montagem.                    de montagem estejam alinhados com um trilho ou placa rosqueada. Prenda
+                                                                                                                                                                                                                                                                       os parafusos parcialmente para começar, o que permitirá pequenos ajustes
+                                                                                                                                                                                   Dependendo da caixa do rack, pode haver uma série de orifícios fixos espaçados
+                                                                                                                                                                                                                                                                       no posicionamento enquanto você os alinha. Após a posição final ter sido
+                                                (1)                                                                          (5)                                                   de 2 HP ao longo do comprimento da caixa, ou uma trilha que permite que placas
+                                                                                                                                                                                   roscadas individuais deslizem ao longo do comprimento da caixa. As placas
+                                                                                                                                                                                                                                                                       estabelecida, aperte os parafusos.
+                                                                                                                                                                                   roscadas de movimento livre permitem o posicionamento preciso do módulo,
+                                                                                                                                                                                   mas cada placa deve ser posicionada em uma relação aproximada com os orifícios
+1. INPUT – Direcione o sinal de entrada para o banco de filtros por meio dos                 4. HIGH PASS – Este botão controla o nível do filtro passa-alto de frequência fixa.   de montagem em seu módulo antes de prender os parafusos.
+   conectores INPUT paralelos duplos usando cabos com conectores TS                             O filtro passa-alto irá interagir com os filtros passa-banda de alta frequência.
+   de 3,5 mm.                                                                                5. OUTPUT – Encaminhe o sinal filtrado de volta para fora do módulo por meio dos
+2. LOW PASS – Este botão controla o nível do filtro passa-baixas de frequência fixa.
+                                                                                                                                                                                   Gráficos de Equalização
+                                                                                                conectores OUTPUT duplos usando cabos com conectores TS de 3,5 mm.
+   O filtro passa-baixo irá interagir com os filtros passa-banda de baixa frequência.
+3. BANDPASS FILTERS – Estes 12 botões controlam o nível de saída do passa-banda
+   de Q alto e de frequência fixa filtros. Os controles de nível podem reduzir o nível das                                                                                         Curvas de equalização medidas com cada botão de filtro definido para o máximo,      Curva de equalização medida com todos os botões de filtro definidos para
+   frequências centradas em torno da frequência marcada. Todos os 14 filtros, incluindo                                                                                            uma de cada vez:                                                                    o máximo:
+   os filtros de passagem baixa e alta, estão em paralelo e irão interagir uns com os                                                                                                   +5                                                                                +2.5
+                                                                                                                                                                                                                                                                            +0
+
+   outros para permitir controle de timbre musical e ressonância.
+                                                                                                                                                                                        +0
+                                                                                                                                                                                                                                                                          -2.5
+                                                                                                                                                                                         -5
+                                                                                                                                                                                                                                                                            -5
+                                                                                                                                                                                       -10                                                                                -7.5
+                                                                                                                                                                                       -15                                                                                 -10
+                                                                                                                                                                                       -20                                                                               -12.5
+                                                                                                                                                                                   d   -25                                                                             d -15
+                                                                                                                                                                                   B   -30                                                                             B -17.5
+                                                                                                                                                                                                                                                                           -20
+                                                                                                                                                                                   u   -35                                                                             u -22.5
+                                                                                                                                                                                       -40
+                                                                                                                                                                                                                                                                           -25
+                                                                                                                                                                                       -45                                                                               -27.5
+                                                                                                                                                                                       -50                                                                                 -30
+                                                                                                                                                                                       -55                                                                               -32.5
+                                                                                                                                                                                       -60                                                                                 -35
+                                                                                                                                                                                       -65                                                                               -37.5
+                                                                                                                                                                                                                                                                           -40
+                                                                                                                                                                                       -70                                                                                    20        50   100   200   500   1k   2k    5k   10k   20k
+                                                                                                                                                                                              20   50   100   200   500   1k   2k   5k   10k   20k
+                                                                                                                                                                                                                    Hz                                                                                   Hz
+16      914 FIXED FILTER BANK                                                                                                                                                                                                                                                                                                                       Quick Start Guide   17
+
+
+914 FIXED FILTER BANK Controlli                                                                                                                                                         Connessione di Alimentazione
+(IT) Controlli
+
+                                                   (2)                                      (3)                                 (4)
+
+
+
+
+                                                                                                                                                                                        Il modulo 914 FIXED FILTER BANK viene fornito con il cavo di alimentazione necessario               errato. Se l'alimentatore non dispone di una presa con chiave, assicurarsi di
+                                                                                                                                                                                        per il collegamento a un sistema di alimentazione Eurorack standard. Seguire questi                 orientare il pin 1 (-12 V) con la striscia rossa sul cavo.
+                                                                                                                                                                                        passaggi per collegare l’alimentazione al modulo. È più facile effettuare questi        3. Inserire il connettore a 10 pin nella presa sul retro del modulo. Il connettore
+                                                                                                                                                                                        collegamenti prima che il modulo sia stato montato in un case rack.                        ha una linguetta che si allineerà con la presa per il corretto orientamento.
+                                                                                                                                                                                        1. Spegnere l'alimentatore o il case del rack e scollegare il cavo di alimentazione.   4. Dopo che entrambe le estremità del cavo di alimentazione sono state
+                                                                                                                                                                                        2. Inserire il connettore a 16 pin del cavo di alimentazione nella presa                   fissate saldamente, è possibile montare il modulo in una custodia e
+                                                                                                                                                                                           sull'alimentatore o sul case del rack. Il connettore ha una linguetta che si            accendere l'alimentatore.
+                                                                                                                                                                                           allineerà con lo spazio nella presa, quindi non può essere inserito in modo
+
+
+
+                                                                                                                                                                                        Installazione
+                                                                                                                                                                                        Le viti necessarie sono incluse con il modulo per il montaggio in una custodia          Tenere il modulo contro le guide Eurorack in modo che ciascuno dei fori
+                                                                                                                                                                                        Eurorack. Collegare il cavo di alimentazione prima del montaggio.                       di montaggio sia allineato con una guida filettata o una piastra filettata.
+                                                                                                                                                                                                                                                                                Attaccare le viti in parte per iniziare, il che consentirà piccole regolazioni al
+                                                                                                                                                                                        A seconda del case del rack, potrebbero esserci una serie di fori fissi distanziati
+                                                                                                                                                                                                                                                                                posizionamento mentre le si allineano tutte. Dopo aver stabilito la posizione
+                                                   (1)                                                                          (5)                                                     di 2 HP l'uno dall'altro lungo la lunghezza del case, o un binario che consente
+                                                                                                                                                                                        alle singole piastre filettate di scorrere lungo la lunghezza del case. Le piastre
+                                                                                                                                                                                                                                                                                finale, serrare le viti.
+                                                                                                                                                                                        filettate a movimento libero consentono un posizionamento preciso del modulo,
+                                                                                                                                                                                        ma ciascuna piastra deve essere posizionata in relazione approssimativa con i fori
+1. INPUT – Instradare il segnale in ingresso nel banco di filtri tramite i doppi                4. HIGH PASS – Questa manopola controlla il livello del filtro passa alto a frequenza   di montaggio nel modulo prima di fissare le viti.
+   jack INPUT paralleli utilizzando cavi con connettori TS da 3,5 mm.                              fissa. Il filtro passa alto interagirà con i filtri passa banda ad alta frequenza.
+2. LOW PASS – Questa manopola controlla il livello del filtro passa basso a frequenza           5. OUTPUT – Instradare il segnale filtrato fuori dal modulo tramite i doppi jack
+
+                                                                                                                                                                                        Grafici di Equalizzazione
+   fissa. Il filtro passa basso interagirà con i filtri passa banda a bassa frequenza.             OUTPUT utilizzando cavi con connettori TS da 3,5 mm.
+3. BANDPASS FILTERS – Queste 12 manopole controllano il livello di uscita del passa
+   banda a frequenza fissa e Q alto filtri. I controlli di livello possono ridurre il livello                                                                                           Curve di equalizzazione misurate con ciascuna manopola del filtro impostata             Curva di equalizzazione misurata con tutte le manopole dei filtri impostate
+   delle frequenze centrate attorno alla frequenza contrassegnata. Tutti i 14 filtri,                                                                                                   al massimo, una alla volta:                                                             al massimo:
+   inclusi i filtri passa basso e passa alto, sono in parallelo e interagiranno tra loro per
+   consentire controllo del timbro e della risonanza musicale.                                                                                                                               +5                                                                                    +2.5
+                                                                                                                                                                                                                                                                                     +0
+                                                                                                                                                                                             +0
+                                                                                                                                                                                                                                                                                   -2.5
+                                                                                                                                                                                              -5
+                                                                                                                                                                                                                                                                                     -5
+                                                                                                                                                                                            -10                                                                                    -7.5
+                                                                                                                                                                                            -15                                                                                     -10
+                                                                                                                                                                                            -20                                                                                   -12.5
+                                                                                                                                                                                        d   -25                                                                                 d -15
+                                                                                                                                                                                        B   -30                                                                                 B -17.5
+                                                                                                                                                                                                                                                                                    -20
+                                                                                                                                                                                        u   -35                                                                                 u -22.5
+                                                                                                                                                                                            -40
+                                                                                                                                                                                                                                                                                    -25
+                                                                                                                                                                                            -45                                                                                   -27.5
+                                                                                                                                                                                            -50                                                                                     -30
+                                                                                                                                                                                            -55                                                                                   -32.5
+                                                                                                                                                                                            -60                                                                                     -35
+                                                                                                                                                                                            -65                                                                                   -37.5
+                                                                                                                                                                                                                                                                                    -40
+                                                                                                                                                                                            -70                                                                                        20        50   100   200   500   1k   2k    5k   10k   20k
+                                                                                                                                                                                                   20   50   100   200   500   1k   2k   5k   10k   20k
+                                                                                                                                                                                                                         Hz                                                                                       Hz
+18     914 FIXED FILTER BANK                                                                                                                                                                                                                                                                                                      Quick Start Guide   19
+
+
+914 FIXED FILTER BANK Bediening                                                                                                                                      Stroomaansluiting
+(NL) Bediening
+
+                                            (2)                                 (3)                                (4)
+
+
+
+
+                                                                                                                                                                     De module 914 FIXED FILTER BANK wordt geleverd met de benodigde voedingskabel                        geplaatst. Als de voeding geen contactdoos met sleutel heeft, zorg er dan voor
+                                                                                                                                                                     voor aansluiting op een standaard Eurorack-voedingssysteem. Volg deze stappen                        dat pen 1 (-12 V) met de rode streep op de kabel wordt georiënteerd.
+                                                                                                                                                                     om de module van stroom te voorzien. Het is gemakkelijker om deze aansluitingen          3. Steek de 10-pins connector in de aansluiting aan de achterkant van de module.
+                                                                                                                                                                     te maken voordat de module in een rekbehuizing is gemonteerd.                               De connector heeft een lipje dat uitgelijnd is met de aansluiting voor de
+                                                                                                                                                                     1. Schakel de voeding of de rekbehuizing uit en koppel de voedingskabel los.                juiste oriëntatie.
+                                                                                                                                                                     2. Steek de 16-pins connector van de voedingskabel in de aansluiting op de               4. Nadat beide uiteinden van de voedingskabel stevig zijn bevestigd, kunt u de
+                                                                                                                                                                        voedingseenheid of rekbehuizing. De connector heeft een lipje dat wordt                  module in een hoesje monteren en de voeding inschakelen.
+                                                                                                                                                                        uitgelijnd met de opening in de socket, zodat deze niet verkeerd kan worden
+
+
+
+                                                                                                                                                                     Installatie
+                                                                                                                                                                     De benodigde schroeven worden bij de module geleverd voor montage in een                 Houd de module tegen de Eurorack-rails zodat elk van de montagegaten is
+                                                                                                                                                                     Eurorack-koffer. Sluit de voedingskabel aan voor montage.                                uitgelijnd met een rail met schroefdraad of een plaat met schroefdraad. Bevestig
+                                                                                                                                                                                                                                                              de schroeven halverwege om te beginnen, waardoor kleine aanpassingen aan
+                                                                                                                                                                     Afhankelijk van de rackbehuizing kan er een reeks vaste gaten zijn die 2 HP uit elkaar
+                                                                                                                                                                                                                                                              de positionering mogelijk zijn terwijl u ze allemaal op één lijn krijgt. Draai de
+                                            (1)                                                                    (5)                                               liggen over de lengte van de behuizing, of een rail waardoor individuele platen met
+                                                                                                                                                                     schroefdraad langs de lengte van de behuizing kunnen schuiven. De vrij bewegende
+                                                                                                                                                                                                                                                              schroeven vast nadat de definitieve positie is bepaald.
+                                                                                                                                                                     plaatjes met schroefdraad maken een nauwkeurige positionering van de module
+                                                                                                                                                                     mogelijk, maar elke plaat moet ongeveer in verhouding tot de montagegaten in uw
+1. INPUT – Leid het inkomende signaal naar de filterbank via de dubbele parallelle   4. HIGH PASS – Deze knop regelt het niveau van het hoogdoorlaatfilter met       module worden geplaatst voordat u de schroeven bevestigt.
+   INPUT-aansluitingen door kabels met 3,5 mm TS-connectoren te gebruiken.              vaste frequentie. Het hoogdoorlaatfilter werkt samen met de hogerfrequente
+2. LOW PASS – Deze knop regelt het niveau van het laagdoorlaatfilter                    banddoorlaatfilters.
+
+                                                                                                                                                                     Equalizer-Grafieken
+   met vaste frequentie. Het laagdoorlaatfilter werkt samen met de                   5. OUTPUT – Leid het gefilterde signaal terug uit de module via de dubbele
+   lagerfrequente banddoorlaatfilters.                                                  OUTPUT-aansluitingen door kabels met 3,5 mm TS-connectoren te gebruiken.
+3. BANDPASS FILTERS – Deze 12 knoppen bedienen het uitgangsniveau van                                                                                                Egalisatiecurven gemeten met elke filterknop op maximum ingesteld, een voor een:         Egalisatiecurve gemeten met alle filterknoppen op maximum ingesteld:
+   de vaste frequentie, hoge Q-banddoorlaat filters. De niveauregelaars kunnen
+   het niveau van frequenties verminderen die rond de gemarkeerde frequentie                                                                                              +5                                                                                     +2.5
+                                                                                                                                                                                                                                                                   +0
+                                                                                                                                                                          +0
+                                                                                                                                                                                                                                                                 -2.5
+                                                                                                                                                                           -5
+
+   zijn gecentreerd. Alle 14 filters, inclusief de laag- en hoogdoorlaatfilters,
+                                                                                                                                                                                                                                                                   -5
+                                                                                                                                                                         -10                                                                                     -7.5
+                                                                                                                                                                         -15                                                                                      -10
+
+
+   zijn parallel en zullen met elkaar in wisselwerking staan om toe te staan
+                                                                                                                                                                         -20                                                                                    -12.5
+                                                                                                                                                                     d   -25                                                                                  d -15
+                                                                                                                                                                     B   -30                                                                                  B -17.5
+
+   controle van muzikaal timbre en resonantie.
+                                                                                                                                                                                                                                                                  -20
+                                                                                                                                                                     u   -35                                                                                  u -22.5
+                                                                                                                                                                         -40
+                                                                                                                                                                                                                                                                  -25
+                                                                                                                                                                         -45                                                                                    -27.5
+                                                                                                                                                                         -50                                                                                      -30
+                                                                                                                                                                         -55                                                                                    -32.5
+                                                                                                                                                                         -60                                                                                      -35
+                                                                                                                                                                         -65                                                                                    -37.5
+                                                                                                                                                                                                                                                                  -40
+                                                                                                                                                                         -70                                                                                         20        50   100   200   500   1k   2k    5k   10k   20k
+                                                                                                                                                                                20   50   100   200   500   1k   2k   5k   10k   20k
+                                                                                                                                                                                                      Hz                                                                                        Hz
+20     914 FIXED FILTER BANK                                                                                                                                                                                                                                                                                                               Quick Start Guide   21
+
+
+914 FIXED FILTER BANK Kontroller                                                                                                                                                 Strömanslutning
+(SE) Kontroller
+
+                                              (2)                                   (3)                                 (4)
+
+
+
+
+                                                                                                                                                                                 914 FIXED FILTER BANK-modulen levereras med den nödvändiga strömkabeln för                       uttaget så att den inte kan sättas in felaktigt. Om strömförsörjningen inte har
+                                                                                                                                                                                 anslutning till ett vanligt Eurorack-nätaggregat. Följ dessa steg för att ansluta                ett nyckeluttag, se till att orientera stift 1 (-12 V) med den röda remsan
+                                                                                                                                                                                 ström till modulen. Det är lättare att göra dessa anslutningar innan modulen har                 på kabeln.
+                                                                                                                                                                                 monterats i ett rackfodral.                                                          3. Sätt i 10-polig kontakt i uttaget på baksidan av modulen. Kontaktdonet har en
+                                                                                                                                                                                 1. Stäng av strömmen eller rackhöljet och koppla bort strömkabeln.                     flik som kommer i linje med uttaget för korrekt orientering.
+                                                                                                                                                                                 2. Sätt i den 16-poliga kontakten på strömkabeln i uttaget på nätaggregatet          4. När båda ändarna av strömkabeln har anslutits ordentligt kan du montera
+                                                                                                                                                                                    eller rackfodralet. Kontaktdonet har en flik som kommer i linje med springan i       modulen i ett fodral och slå på strömförsörjningen.
+
+
+
+                                                                                                                                                                                 Installation
+                                                                                                                                                                                 De nödvändiga skruvarna ingår i modulen för montering i ett Eurorack-fodral.         Håll modulen mot Eurorack-skenorna så att var och en av monteringshålen ligger
+                                                                                                                                                                                 Anslut strömkabeln före montering.                                                   i linje med en gängad skena eller gängad platta. Fäst skruvarna delvis för att
+                                                                                                                                                                                                                                                                      börja, vilket gör det möjligt att justera små positioner medan du justerar dem
+                                                                                                                                                                                 Beroende på stativhöljet kan det finnas en serie fasta hål som är åtskilda 2
+                                                                                                                                                                                                                                                                      alla. När den slutliga positionen har fastställts drar du åt skruvarna.
+                                                                                                                                                                                 hk längs höljets längd eller ett spår som gör att enskilda gängade plattor kan
+                                              (1)                                                                       (5)                                                      glida längs höljets längd. De fritt rörliga gängade plattorna möjliggör exakt
+                                                                                                                                                                                 positionering av modulen, men varje platta bör placeras i ungefärlig relation till
+                                                                                                                                                                                 monteringshålen i din modul innan skruvarna fästs.
+1. INPUT – INMATNING - Dra den inkommande signalen in i filterbanken via de              4. HIGH PASS – Denna ratt kontrollerar nivån på högfrekvensfiltret med fast frekvens.
+   dubbla parallella INPUT-uttagen med kablar med 3,5 mm TS-kontakter.                      Högpassfiltret interagerar med bandfrekvensfilter med högre frekvens.
+2. LOW PASS – Denna ratt kontrollerar nivån på lågfrekvensfiltret med fast frekvens.
+   Lågpassfiltret kommer att interagera med bandpassfiltret med lägre frekvens.
+                                                                                         5. OUTPUT – Dra tillbaka den filtrerade signalen från modulen via de dubbla
+                                                                                            OUTPUT-uttagen med kablar med 3,5 mm TS-kontakter.
+                                                                                                                                                                                 Equalizer-Diagrammer
+3. BANDPASS FILTERS – Dessa 12 knoppar styr utgångsnivån för det fasta                                                                                                           Utjämningskurvor uppmätta med varje filterratt inställd på maximalt, en i taget:     Utjämningskurva mätt med alla filterrattar inställda på maximalt:
+   frekvensbandet med hög Q-band filter. Nivåkontrollerna kan minska frekvensen                                                                                                       +5                                                                                 +2.5
+                                                                                                                                                                                                                                                                           +0
+
+   centrerad kring den markerade frekvensen. Alla 14 filter, inklusive låg- och
+                                                                                                                                                                                      +0
+                                                                                                                                                                                                                                                                         -2.5
+                                                                                                                                                                                       -5
+                                                                                                                                                                                                                                                                           -5
+                                                                                                                                                                                     -10                                                                                 -7.5
+
+   högpassfilter, är parallella och kommer att interagera med varandra för att tillåta                                                                                               -15
+                                                                                                                                                                                     -20
+                                                                                                                                                                                     -25
+                                                                                                                                                                                                                                                                          -10
+                                                                                                                                                                                                                                                                        -12.5
+                                                                                                                                                                                                                                                                      d -15
+                                                                                                                                                                                 d
+   kontroll av musikalisk klang och resonans.                                                                                                                                    B
+                                                                                                                                                                                 u
+                                                                                                                                                                                     -30
+                                                                                                                                                                                     -35
+                                                                                                                                                                                                                                                                      B -17.5
+                                                                                                                                                                                                                                                                          -20
+                                                                                                                                                                                                                                                                      u -22.5
+                                                                                                                                                                                     -40
+                                                                                                                                                                                                                                                                          -25
+                                                                                                                                                                                     -45                                                                                -27.5
+                                                                                                                                                                                     -50                                                                                  -30
+                                                                                                                                                                                     -55                                                                                -32.5
+                                                                                                                                                                                     -60                                                                                  -35
+                                                                                                                                                                                     -65                                                                                -37.5
+                                                                                                                                                                                                                                                                          -40
+                                                                                                                                                                                     -70                                                                                     20        50   100   200   500   1k   2k     5k   10k   20k
+                                                                                                                                                                                            20   50   100   200   500   1k   2k   5k   10k   20k
+                                                                                                                                                                                                                  Hz                                                                                    Hz
+22    914 FIXED FILTER BANK                                                                                                                                                                                                                                                                                           Quick Start Guide   23
+
+
+914 FIXED FILTER BANK Sterowanica                                                                                                                                 Podłączenie Zasilania
+(PL) Sterowanica
+
+                                          (2)                                (3)                              (4)
+
+
+
+
+                                                                                                                                                                  Moduł 914 FIXED FILTER BANK jest dostarczany z wymaganym kablem                              gniazda z kluczem, należy zorientować styk 1 (-12 V) z czerwonym paskiem
+                                                                                                                                                                  zasilającym do podłączenia do standardowego systemu zasilania Eurorack.                      na kablu.
+                                                                                                                                                                  Wykonaj poniższe czynności, aby podłączyć zasilanie do modułu. Łatwiej jest      3. Włóż 10-pinowe złącze do gniazda z tyłu modułu. Złącze ma wypustkę, która
+                                                                                                                                                                  wykonać te połączenia przed zamontowaniem modułu w obudowie rack.                   będzie dopasowana do gniazda w celu zapewnienia prawidłowej orientacji.
+                                                                                                                                                                  1. Wyłącz zasilacz lub obudowę szafy i odłącz kabel zasilający.                  4. Po solidnym zamocowaniu obu końców kabla zasilającego można zamontować
+                                                                                                                                                                  2. Włóż 16-stykowe złącze przewodu zasilającego do gniazda w zasilaczu lub w        moduł w obudowie i włączyć zasilacz.
+                                                                                                                                                                     szafie typu Rack. Złącze ma wypustkę, która będzie wyrównana ze szczeliną
+                                                                                                                                                                     w gnieździe, więc nie można jej nieprawidłowo włożyć. Jeśli zasilacz nie ma
+
+
+
+                                                                                                                                                                  Instalacja
+                                                                                                                                                                  Do modułu dołączone są niezbędne śruby do montażu w skrzynce Eurorack.           Przytrzymaj moduł na szynach Eurorack, tak aby każdy z otworów montażowych
+                                                                                                                                                                  Podłącz kabel zasilający przed montażem.                                         był wyrównany z szyną gwintowaną lub płytą gwintowaną. Wkręć śruby
+                                                                                                                                                                                                                                                   częściowo, aby rozpocząć, co pozwoli na drobne korekty położenia, gdy wszystkie
+                                                                                                                                                                  W zależności od obudowy szafy może występować szereg stałych otworów
+                                                                                                                                                                                                                                                   zostaną wyrównane. Po ustaleniu ostatecznego położenia dokręcić śruby.
+                                          (1)                                                                 (5)                                                 rozmieszczonych w odstępach 2 HP na całej długości obudowy lub prowadnica,
+                                                                                                                                                                  która umożliwia przesuwanie pojedynczych gwintowanych płyt wzdłuż całej
+                                                                                                                                                                  obudowy. Swobodnie poruszające się gwintowane płytki umożliwiają precyzyjne
+                                                                                                                                                                  ustawienie modułu, ale każda płyta powinna być ustawiona w przybliżeniu w
+1. INPUT – Skieruj przychodzący sygnał do banku filtrów przez podwójne           4. HIGH PASS – To pokrętło kontroluje poziom filtra górnoprzepustowego o         stosunku do otworów montażowych w module przed przykręceniem śrub.
+   równoległe gniazda INPUT przy użyciu kabli ze złączami TS 3,5 mm.                stałej częstotliwości. Filtr górnoprzepustowy będzie oddziaływał z filtrami
+2. LOW PASS – To pokrętło kontroluje poziom filtra dolnoprzepustowego o             pasmowoprzepustowymi o wyższej częstotliwości.
+
+                                                                                                                                                                  Wykresy Equalizacji
+   stałej częstotliwości. Filtr dolnoprzepustowy będzie oddziaływał z filtrami   5. OUTPUT – Przeprowadź filtrowany sygnał z powrotem z modułu przez podwójne
+   pasmowoprzepustowymi niższej częstotliwości.                                     gniazda OUTPUT za pomocą kabli ze złączami TS 3,5 mm.
+3. BANDPASS FILTERS – Te 12 pokręteł steruje poziom wyjściowy pasma                                                                                               Krzywe wyrównania mierzone przy każdym pokrętle filtra ustawionym na             Krzywa korekcji mierzona przy wszystkich pokrętłach filtrów ustawionych
+   wysokiej częstotliwości o stałej częstotliwości filtry. Elementy sterujące                                                                                     maksimum, pojedynczo:                                                            na maksimum:
+   poziomem mogą zmniejszyć poziom częstotliwości wyśrodkowanych wokół
+   zaznaczonej częstotliwości. Wszystkie 14 filtrów, w tym dolnoprzepustowy i                                                                                          +5                                                                             +2.5
+                                                                                                                                                                                                                                                        +0
+                                                                                                                                                                       +0
+                                                                                                                                                                                                                                                      -2.5
+                                                                                                                                                                        -5
+
+   górnoprzepustowy, są równoległe i będą ze sobą współdziałać, aby umożliwić
+                                                                                                                                                                                                                                                        -5
+                                                                                                                                                                      -10                                                                             -7.5
+                                                                                                                                                                      -15                                                                              -10
+
+
+   kontrola barwy i rezonansu muzycznego.
+                                                                                                                                                                      -20                                                                            -12.5
+                                                                                                                                                                  d   -25                                                                          d -15
+                                                                                                                                                                  B   -30                                                                          B -17.5
+                                                                                                                                                                                                                                                       -20
+                                                                                                                                                                  u   -35                                                                          u -22.5
+                                                                                                                                                                      -40
+                                                                                                                                                                                                                                                       -25
+                                                                                                                                                                      -45                                                                            -27.5
+                                                                                                                                                                      -50                                                                              -30
+                                                                                                                                                                      -55                                                                            -32.5
+                                                                                                                                                                      -60                                                                              -35
+                                                                                                                                                                      -65                                                                            -37.5
+                                                                                                                                                                                                                                                       -40
+                                                                                                                                                                      -70                                                                                 20       50   100   200   500   1k   2k    5k   10k   20k
+                                                                                                                                                                             20   50   100   200   500   1k   2k   5k   10k   20k
+                                                                                                                                                                                                   Hz                                                                               Hz
+24    914 FIXED FILTER BANK                                                                                                                                                                                                  Quick Start Guide   25
+
+
+914 FIXED FILTER BANK コントロール                                                              電源接続
+(JP) コントロール
+
+                              (2)         (3)                (4)
+
+
+
+                                                                                          914 FIXED FILTER BANK モジュールには、標準の Eurorack 電源システ                               タブが付いているので、間違って挿入することはできません。
+                                                                                          ムに接続するために必要な電源ケーブルが付属しています。次の                                                  電源装置にキー付きソケットがない場合は、必ずピン 1 (-12 V)
+                                                                                          手順に従って、モジュールに電源を接続します。モジュールをラッ                                                 をケーブルの赤いストライプに向けてください。
+                                                                                          クケースに取り付ける前に、これらの接続を行う方が簡単です。
+                                                                                                                                                             3. モジュールの背面にあるソケットに 10 ピンコネクタを挿入しま
+                                                                                          1. 電源装置またはラックケースの電源を切り、電源ケーブルを外                                                す。コネクタには、正しい方向に向けてソケットと位置合わせ
+                                                                                                          します。                                                           するタブがあります。
+                                                                                          2. 電源ケーブルの 16 ピンコネクタを電源装置またはラックケー                                  4. 電源ケーブルの両端をしっかりと取り付けたら、モジュールを
+                                                                                                          スのソケットに挿入します。コネクタにはソケットの隙間に合う                                  ケースに取り付けて電源を入れます。
+
+
+
+
+                                                                                          インストール
+                                                                                          必要なネジは、ユーロラックケースに取り付けるためのモジュー                                      モジュールを Eurorack レールに押し付けて、各取り付け穴がネジ
+                                                                                          ルに含まれています。取り付ける前に電源ケーブルを接続してく                                      付きレールまたはネジ付きプレートと揃うようにします。開始の
+                                                                                          ださい。                                                               途中でネジを取り付けます。これにより、すべてのネジを揃えなが
+                                                                                                                                                             ら、位置を微調整できます。最終位置が決まったら、ネジを締め
+                                                                                          ラックケースによっては、ケースの長さに沿って 2 HP 間隔で配置                                  ます。
+                              (1)                            (5)                          された一連の固定穴、または個々のネジ付きプレートをケースの
+                                                                                          長さに沿ってスライドできるトラックが存在する場合があります。
+                                                                                          自由に動くネジ付きプレートにより、モジュールを正確に配置でき
+                                                                                          ますが、ネジを取り付ける前に、各プレートをモジュールの取り付
+1. INPUT – 3.5 mm TS コネクタ付きのケーブルを使用して、デュア     4. HIGH PASS – このノブは、固定周波数ハイパスフィルターのレ       け穴とほぼ同じ位置に配置する必要があります。
+   ルパラレル INPUT ジャックを介して入力信号をフィルタバンク             ベルを制御します。ハイパスフィルターは、高周波バンドパス
+     にルーティングします。                                フィルターと相互作用します。
+
+                                                                                          イコライザーグラフ
+2. LOW PASS – このノブは、固定周波数ローパスフィルターのレ          5. OUTPUT – 3.5 mm TS コネクタ付きのケーブルを使用して、フィ
+     ベルを制御します。ローパスフィルターは、低周波数のバンド                ルタリングされた信号をデュアルOUTPUT ジャックを介してモ
+     パスフィルターと相互作用します。                           ジュールから配線し直します。                            各フィルターノブを一度に1つずつ最大に設定して測定さ れた等                                     すべてのフィルターノブを最大に設定して測定された等 化曲線:
+3. BANDPASS FILTERS – これらの 12 個のノブは制御します 固定                                               化曲線:
+   周波数、高 Q バンドパスの出力レベル フィルタ。レベルコント
+     ロールは、マークされた周波数を中心とした周波数のレベル
+                                                                                               +5                                                               +2.5
+                                                                                                                                                                  +0
+                                                                                               +0
+                                                                                                                                                                -2.5
+
+
+     を下げることができます。ローパスフィルターとハイパスフィ
+                                                                                                -5
+                                                                                                                                                                  -5
+                                                                                              -10                                                               -7.5
+                                                                                              -15                                                                -10
+
+
+     ルターを含む 14 個のフィルターすべて並列であり、相互作用
+                                                                                              -20                                                              -12.5
+                                                                                          d   -25                                                            d -15
+                                                                                                                                                             B -17.5
+
+     して許可します 音楽の音色と共鳴の制御.
+                                                                                              -30
+                                                                                          B                                                                      -20
+                                                                                          u   -35                                                            u -22.5
+                                                                                              -40
+                                                                                                                                                                 -25
+                                                                                              -45                                                              -27.5
+                                                                                              -50                                                                -30
+                                                                                              -55                                                              -32.5
+                                                                                              -60                                                                -35
+                                                                                              -65                                                              -37.5
+                                                                                                                                                                 -40
+                                                                                              -70                                                                   20     50   100   200   500   1k   2k   5k   10k   20k
+                                                                                                     20    50   100   200   500   1k   2k   5k   10k   20k
+                                                                                                                            Hz                                                              Hz
+26    914 FIXED FILTER BANK                                                                                                                                                                                                              Quick Start Guide   27
+
+
+914 FIXED FILTER BANK 控制                                                                              电源连接
+(CN) 控制
+
+                              (2)                (3)                (4)
+
+
+
+                                                                                                      914 固定过滤网模块带有所需的电源线, 用于连接到标准 Eurorack                               3. 将10针连接器插入模块背面的插槽中。 连接器具有一个卡舌,
+                                                                                                      电源系统。 请按照以下步骤将电源连接到模块。 在将模块安装到                                                  该卡舌将与插座对齐以正确定向。
+                                                                                                      机架盒中之前, 进行这些连接会更容易。
+                                                                                                                                                                          4. 在牢固连接电源线的两端之后, 您可以将模块安装在盒中并
+                                                                                                      1. 关闭电源或机架式机箱的电源, 然后断开电源线的连接。                                                   打开电源
+                                                                                                      2. 将电源线上的 16 针连接器插入电源或机架盒上的插座。 该连
+                                                                                                                      接器具有一个卡口, 该卡口将与插座中的间隙对齐, 因此不会被
+                                                                                                                      错误地插入。 如果电源没有键控插座, 请确保将插针 1 (-12 V)
+                                                                                                                      对准电缆上的红色条纹。
+
+
+
+
+                                                                                                      安装
+                                                                                                      模块随附了必要的螺钉, 用于将其安装在 Eurorack 箱中。 安装前请                               将模块靠在 Eurorack 导轨上, 以使每个安装孔都与螺纹导轨或螺
+                                                                                                      连接电源线。                                                              纹板对齐。 从头开始固定螺丝, 在对齐时可以对位置进行细微调
+                                                                                                                                                                          整。 确定最终位置后, 拧紧螺钉。
+                                                                                                      根据机架机箱的不同, 可能会有一系列沿机箱长度方向间隔 2 HP
+                                                                                                      的固定孔, 或者是一条允许单个螺纹板沿机箱长度滑动的轨道。
+                              (1)                                   (5)                               可以自由移动的螺纹板可以精确定位模块, 但是在固定螺钉之前,
+                                                                                                      应将每个板的位置与模块上的安装孔大致成一定关系。
+
+
+1. INPUT - 使用带有 3.5 mm TS 连接器的电缆, 通过双并行 INPUT 插    4. HIGH PASS - 此旋钮控制固定频率高通滤波器的电平。 高通滤波
+     孔将输入信号路由到滤波器组。
+2. LOW PASS - 此旋钮控制固定频率低通滤波器的电平。 低通滤波
+                                                       器将与高频带通滤波器相互作用。
+                                                   5. OUTPUT - 使用带有 3.5 mm TS 连接器的电缆, 通过双 OUTPUT 插孔
+                                                                                                      均衡图
+                                                                                                      每个滤波器旋钮设置为最大值时测得的均衡曲线, 一次一次:                                        所有滤波器旋钮设置为最大值时测得的均衡曲线:
+     器将与低频带通滤波器相互作用。                                   将滤波后的信号从模块引回到模块之外。
+3. BANDPASS FILTERS - 这 12 个旋钮控制 固定频率高 Q 带通的输出                                                             +5                                                                +2.5
+                                                                                                                                                                               +0
+                                                                                                           +0
+                                                                                                                                                                             -2.5
+                                                                                                            -5
+                                                                                                                                                                               -5
+     电平 过滤器。 电平控件可以降低以标记频率为中心的频率电平。                                                                       -10
+                                                                                                          -15
+                                                                                                                                                                             -7.5
+                                                                                                                                                                              -10
+
+
+     所有 14 个滤波器, 包括低通和高通滤波器, 是并行的, 并且会互
+                                                                                                          -20                                                               -12.5
+                                                                                                      d   -25                                                             d -15
+                                                                                                      B   -30                                                             B -17.5
+                                                                                                                                                                              -20
+     相影响以允许 控制音乐音色和共鸣。                                                                                u   -35
+                                                                                                          -40
+                                                                                                                                                                          u -22.5
+                                                                                                                                                                              -25
+                                                                                                          -45                                                               -27.5
+                                                                                                          -50                                                                 -30
+                                                                                                          -55                                                               -32.5
+                                                                                                          -60                                                                 -35
+                                                                                                          -65                                                               -37.5
+                                                                                                                                                                              -40
+                                                                                                          -70                                                                    20    50   100   200   500   1k   2k   5k   10k   20k
+                                                                                                                 20     50   100   200   500   1k   2k   5k   10k   20k
+                                                                                                                                         Hz                                                             Hz
+28      914 FIXED FILTER BANK                                                                                                                                                                 Quick Start Guide   29
+
+
+Specifications                                                                                        技术参数
+ Signal Connections                                                                                   信号连接
+     Input                      2 x 3.5 mm parallel jacks, AC coupled                                  输入               2 x 3. 5 mm 并联插孔, 交流耦合
+        Impedance               30 kΩ , unbalanced                                                         阻抗           30 kΩ , 不平衡
+        Maximum input level     +20 dBu @ 1 kHz                                                            最大输入电平       +20 dBu @ 1 kHz
+     Output                     2 x 3.5 mm parallel jacks, AC coupled                                  输出               2 x 3. 5 mm 并联插孔, 交流耦合
+        Impedance               <600 Ω, unbalanced                                                         阻抗           <600 Ω, 不平衡
+        Maximum output level    +10 dBu                                                                    最大输出电平       +10 dBu
+ Controls                                                                                             控制
+
+     Low pass filter            1 x rotary knob                                                        低通滤波器            1 x 旋转旋钮
+        Peak frequency          100 Hz                                                                     峰值频率         100 Hz
+        Slope                   24 dB/oct.                                                                 斜率           24 dB/oct.
+     Filter bank                12 x rotary knob                                                       滤波器组             12 x 旋转旋钮
+        Type                    Bandpass filter                                                            类型           带通滤波器
+
+        Frequency bands         125, 175, 250, 350, 500, 700, 1000, 1400, 2000, 2800, 4000, 5600 Hz        频率带          125, 175, 250, 350, 500, 700, 1000, 1400, 2000, 2800, 4000, 5600 Hz
+        Level reduction         -3 to -80 dB, adjustable                                                   电平降低         -3 to -80 dB, 可调节的
+        Q                       7                                                                          Q            7
+     High pass filter           1 x rotary knob                                                        高通滤波器            1 x 旋转旋钮
+        Peak frequency          7.5 kHz                                                                    峰值频率         7. 5 kHz
+        Slope                   24 dB/oct.                                                                 斜率           24 dB/oct.
+ System                                                                                               系统
+
+     Distortion                 <0.1% @ 1 kHz, 0 dBu                                                   失真               <0.1% @ 1 kHz , 0 dBu
+
+     Noise                      <-80 dBu, 22 Hz to 22 kHz                                              噪音               <-80 dBu, 22 Hz to 22 kHz
+                                                                                                      电源
+ Power
+                                                                                                       电源供应             Eurorack
+     Power supply               Eurorack
+                                                                                                       电流消耗             60 mA (+12 V), 70 mA (-12 V)
+     Current draw               60 mA (+12 V), 70 mA (-12 V)
+                                                                                                      物理
+ Physical
+                                                                                                       尺寸 (H x W x D)   42 x 142 x 129 mm (1.7 x 5.6 x 5.1")
+     Dimensions (H x W x D)     42 x 142 x 129 mm (1.7 x 5.6 x 5.1")
+                                                                                                       机架单位             28 HP
+     Rack units                 28 HP
+                                                                                                       重量               0. 26 kg (0. 57 lbs)
+     Weight                     0.26 kg (0.57 lbs)
+30     914 FIXED FILTER BANK                                                                                                                                                         Quick Start Guide   31
+
+FEDERAL COMMUNICATIONS                                                                                           Correct disposal of this product: This symbol indicates that this
+                                                                                                                 product must not be disposed of with household waste,
+COMMISSION COMPLIANCE                                                                                            according to the WEEE Directive (2012/19/EU) and your
+                                                                                                                 national law. This product should be taken to a collection
+INFORMATION                                                                                                      center licensed for the recycling of waste electrical and
+                                                                                                                 electronic equipment (EEE). The mishandling of this type of
+                                                                                                                 waste could have a possible negative impact on the
+                                                                                                                 environment and human health due to potentially hazardous
+     Behringer                                                                                                   substances that are generally associated with EEE. At the same
+                                                                                         time, your cooperation in the correct disposal of this product will contribute to the
+     914 FIXED FILTER BANK                                                               efficient use of natural resources. For more information about where you can take
+                                                                                         your waste equipment for recycling, please contact your local city office, or your
+                                                                                         household waste collection service.
+Responsible Party Name:              Music Tribe Commercial NV Inc.
+Address:                             122 E. 42nd St.1,                                   型号: 914 FIXED FILTER BANK
+                                     8th Floor NY, NY 10168,                             合成器与采样器
+                                     United States
+                                                                                         制造商: Empower Tribe Commercial FZE
+Email Address:                       legal@musictribe.com                                Made in China 中国制造
+                                                                                         CAN ICES–003 (B)/NMB–003 (B)
+914 FIXED FILTER BANK
+This equipment has been tested and found to comply with the limits for a Class B
+digital device, pursuant to part 15 of the FCC Rules. These limits are designed
+to provide reasonable protection against harmful interference in a residential
+installation. This equipment generates, uses and can radiate radio frequency
+energy and, if not installed and used in accordance with the instructions, may cause
+harmful interference to radio communications. However, there is no guarantee that
+interference will not occur in a particular installation. If this equipment does cause
+harmful interference to radio or television reception, which can be determined
+by turning the equipment off and on, the user is encouraged to try to correct the
+interference by one or more of the following measures:
+• Reorient or relocate the receiving antenna.
+• Increase the separation between the equipment and receiver.
+• Connect the equipment into an outlet on a circuit different from that to which the
+  receiver is connected.
+• Consult the dealer or an experienced radio/TV technician for help.
+
+This equipment complies with Part 15 of the FCC rules. Operation is subject to the
+following two conditions:
+(1) this device may not cause harmful interference, and
+(2) this device must accept any interference received, including interference that may
+cause undesired operation.
+Important information:
+Changes or modifications to the equipment not expressly approved by Music Tribe
+can void the user’s authority to use the equipment.
+
+
+
+
+Hereby, Music Tribe declares that this product is in compliance with General Product
+Safety Regulation (EU) 2023/988, Directive 2014/30/EU, Directive 2011/65/EU and
+Amendment 2015/863/EU, Directive 2012/19/EU, Regulation 519/2012 REACH SVHC
+and Directive 1907/2006/EC.
+Full text of EU DoC is available at https://community.musictribe.com/
+EU Representative: Music Tribe Brands DK A/S
+Address: Gammel Strand 44, DK-1202 København K, Denmark
+UK Representative: Music Tribe Brands UK Ltd.
+Address: 8th Floor, 20 Farringdon Street London EC4A 4AB, United Kingdom
+We Hear You
+

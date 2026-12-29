@@ -1,0 +1,871 @@
+Quick Start Guide
+
+
+
+
+110 VCO/VCF/VCA
+Legendary Analog VCO/VCF/VCA Module for Eurorack
+
+
+
+
+V 5.0
+2       110 VCO/VCF/VCA                                                                                                                                                                                                                                                                                                                                   Quick Start Guide               3
+
+(EN) Safety Instruction                                        6. Utilice solo accesorios especificados por el fabricante.                                    7. Utilisez uniquement                                       7. Verwenden Sie nur           9. Não coloque perto de fontes de chama nua,                       si affidi in tutto o in parte a qualsiasi descrizione,
+                                                                                               7. Use solo carros,                                           des chariots, des supports,                                   spezifizierte Wagen,           como velas acesas.                                                 fotografia o dichiarazione contenuta qui. Specifiche
+1. Please read and follow all instructions.
+                                                                                               soportes, trípodes,                                           des trépieds, des supports                                    Ständer, Stative,              10. Intervalo de temperatura de operação de 5° a 45°C              tecniche, aspetti e altre informazioni sono soggette
+2. Keep the apparatus away from water, except for                                                                                                            ou des tables spécifiés.                                      Halterungen oder Tische.                                                                          a modifiche senza preavviso. Tutti i marchi sono di
+                                                                                               soportes o mesas                                                                                                                                           (41° a 113° F).
+outdoor products.                                                                                                                                            Faites attention pour éviter                                  Achten Sie darauf, beim
+                                                                                               especificados. Tenga                                                                                                                                                                                                          proprietà dei rispettivi titolari. Midas, Klark Teknik,
+3. Clean only with a dry cloth.                                                                precaución para evitar el                                     le renversement lors du                                       Bewegen der Wagen-                                                                                Lab Gruppen, Lake, Tannoy, Turbosound, TC Electronic,
+4. Do not block any ventilation openings. Install in                                           vuelco al mover la                                            déplacement de la                                             Geräte-Kombination ein                                                                            TC Helicon, Behringer, Bugera, Aston Microphones e
+accordance with the manufacturer’s instructions.                                               combinación carro/                                            combinaison chariot/                                          Umkippen zu vermeiden.         LEGAL RENUNCIANTE                                                  Coolaudio sono marchi o marchi registrati di Music Tribe
+                                                                                               aparato.                                                      appareil.                      8. Vermeiden Sie die Installation in beengten Räumen                                                                             Global Brands Ltd. © Music Tribe Global Brands Ltd.
+5. Do not install near any heat sources such as radiators,                                                                                                                                                                                                O Music Tribe não se responsabiliza por perda
+heat registers, stoves or other apparatus (including           8. Evite la instalación en espacios confinados                8. Évitez l'installation dans des espaces confinés comme       wie Bücherregalen.                                                                                                               2024 Tutti i diritti riservati.
+                                                                                                                             les bibliothèques.                                                                                                           alguma que possa ser sofrida por qualquer pessoa
+amplifiers) that produce heat.                                 como estanterías.                                                                                                            9. Nicht in der Nähe von offenen Flammenquellen
+                                                                                                                                                                                                                                                          que dependa, seja de maneira completa ou parcial,
+6. Use only attachments/accessories specified by               9. No colocar cerca de fuentes de llama desnuda,              9. Ne pas placer près de sources de flamme nue,                platzieren, wie brennende Kerzen.
+                                                                                                                                                                                                                                                          de qualquer descrição, fotografia, ou declaração                   GARANZIA LIMITATA
+the manufacturer.                                              como velas encendidas.                                        telles que des bougies allumées.                               10. Betriebstemperaturbereich von 5° bis 45°C                 aqui contidas. Dados técnicos, aparências e outras
+                                 7. Use only specified         10. Rango de temperatura de funcionamiento de                 10. Plage de température de fonctionnement de                  (41° bis 113°F).                                              informações estão sujeitas a modificações sem aviso                Per i termini e le condizioni di garanzia applicabili e le
+                                 carts, stands, tripods,       5° a 45°C (41° a 113° F).                                     5° à 45°C (41° à 113°F)                                                                                                      prévio. Todas as marcas são propriedade de seus                    informazioni aggiuntive relative alla garanzia limitata
+                                 brackets, or tables. Use                                                                                                                                                                                                 respectivos donos. Midas, Klark Teknik, Lab Gruppen,               di Music Tribe, consultare online i dettagli completi su
+                                                                                                                                                                                            HAFTUNGSAUSSCHLUSS                                                                                                               community.musictribe.com/support.
+                                 caution to prevent tip-over                                                                                                                                                                                              Lake, Tannoy, Turbosound, TC Electronic, TC Helicon,
+                                 when moving the cart/         NEGACIÓN LEGAL                                                                                                               Music Tribe übernimmt keine Haftung für Verluste,             Behringer, Bugera, Aston Microphones e Coolaudio
+                                 apparatus combination.                                                                      DÉNI LÉGAL
+                                                               Music Tribe no admite ningún tipo de responsabilidad                                                                         die Personen entstanden sind, die sich ganz oder              são marcas ou marcas registradas do Music Tribe
+                                                               por cualquier daño o pérdida que pudiera sufrir               Music Tribe ne peut être tenu pour responsable pour            teilweise auf hier enthaltene Beschreibungen,                 Global Brands Ltd. © Music Tribe Global Brands Ltd.
+                                                                                                                             toute perte pouvant être subie par toute personne              Fotos oder Aussagen verlassen haben. Technische Daten,        2024 Todos direitos reservados.                                    (NL) Belangrijke
+8. Avoid installing in confined spaces like bookcases.         cualquier persona por confiar total o parcialmente en la
+                                                                                                                             se fiant en partie ou en totalité à toute description,         Erscheinungsbild und andere Informationen können                                                                                 veiligheidsvoorschriften
+9. Do not place near naked flame sources, such as              descripciones, fotografías o afirmaciones contenidas en
+                                                               este documento. Las especificaciones técnicas, imágenes       photographie ou affirmation contenue dans ce                   ohne vorherige Ankündigung geändert werden. Alle                                                                                 1. Lees alsjeblieft alle instructies en volg deze op.
+lighted candles.                                                                                                                                                                                                                                          GARANTIA LIMITADA
+                                                               y otras informaciones contenidas en este documento            document. Les caractéristiques, l’apparence et d’autres        Warenzeichen sind Eigentum der jeweiligen Inhaber.                                                                               2. Houd het apparaat uit de buurt van water, behalve
+10. Operating temperature range 5° to 45°C                                                                                   informations peuvent faire l’objet de modifications            Midas, Klark Teknik, Lab Gruppen, Lake, Tannoy,                                                                                  voor producten die bedoeld zijn voor buitengebruik.
+                                                               están sujetas a modificaciones sin previo aviso. Todas las                                                                                                                                 Para obter os termos de garantia aplicáveis e condições e
+(41° to 113°F).                                                                                                              sans notification. Toutes les marques appartiennent            Turbosound, TC Electronic, TC Helicon, Behringer, Bugera,
+                                                               marcas comerciales que aparecen aquí son propiedad                                                                                                                                         informações adicionais a respeito da garantia limitada do          3. Reinig alleen met een droge doek.
+                                                               de sus respectivos dueños. Midas, Klark Teknik,               à leurs propriétaires respectifs. Midas, Klark Teknik,         Aston Microphones und Coolaudio sind Warenzeichen             Music Tribe, favor verificar detalhes na íntegra através do
+                                                                                                                             Lab Gruppen, Lake, Tannoy, Turbosound, TC Electronic,          oder eingetragene Warenzeichen der Music Tribe Global                                                                            4. Blokker geen ventilatieopeningen. Installeer volgens
+                                                               Lab Gruppen, Lake, Tannoy, Turbosound, TC Electronic,                                                                                                                                      website community.musictribe.com/support.                          de instructies van de fabrikant.
+                                                               TC Helicon, Behringer, Bugera, Aston Microphones y            TC Helicon, Behringer, Bugera, Aston Microphones et            Brands Ltd. © Music Tribe Global Brands Ltd. 2024 Alle
+LEGAL DISCLAIMER                                                                                                                                                                                                                                                                                                             5. Installeer niet in de buurt van warmtebronnen
+                                                               Coolaudio son marcas comerciales o marcas registradas         Coolaudio sont des marques ou marques déposées de              Rechte vorbehalten.
+Music Tribe accepts no liability for any loss which may                                                                      Music Tribe Global Brands Ltd. © Music Tribe Global                                                                                                                                             zoals radiatoren, warmte registers, fornuizen of andere
+                                                               de Music Tribe Global Brands Ltd. © Music Tribe Global
+be suffered by any person who relies either wholly or in                                                                     Brands Ltd. 2024 Tous droits réservés.                                                                                                                                                          apparaten (inclusief versterkers) die warmte produceren.
+                                                               Brands Ltd. 2024 Reservados todos los derechos.
+part upon any description, photograph, or statement                                                                                                                                         BESCHRÄNKTE GARANTIE                                          (IT) Istruzioni di sicurezza importanti                            6. Gebruik alleen accessoires die door de fabrikant
+contained herein. Technical specifications, appearances                                                                                                                                     Die geltenden Garantiebedingungen und zusätzliche             1. Per favore, leggere e seguire tutte le istruzioni.              zijn gespecificeerd.
+and other information are subject to change without            GARANTÍA LIMITADA                                             GARANTIE LIMITÉE                                                                                                                                                                                                                  7. Gebruik alleen
+                                                                                                                                                                                            Informationen bezüglich der von Music Tribe gewährten         2. Mantenere l'apparecchio lontano dall'acqua, tranne
+notice. All trademarks are the property of their                                                                             Pour connaître les termes et conditions de                     beschränkten Garantie finden Sie online unter                 per i prodotti destinati all'uso all'aperto.                                                         gespecificeerde karren,
+                                                               Si quiere conocer los detalles y condiciones aplicables
+respective owners. Midas, Klark Teknik, Lab Gruppen,                                                                         garantie applicables, ainsi que les informations               community.musictribe.com/support.                                                                                                                                  standaards, statieven,
+                                                               de la garantía así como información adicional sobre                                                                                                                                        3. Pulire solo con un panno asciutto.
+Lake, Tannoy, Turbosound, TC Electronic, TC Helicon,                                                                         supplémentaires et détaillées sur la Garantie                                                                                                                                                                                     beugels of tafels. Wees
+                                                               la Garantía limitada de Music Tribe, consulte online                                                                                                                                       4. Non ostruire alcuna apertura di ventilazione. Installare
+Behringer, Bugera, Aston Microphones and Coolaudio                                                                           Limitée de Music Tribe, consultez le site Internet                                                                                                                                                                                voorzichtig om kantelen te
+                                                               toda la información en la web community.musictribe.                                                                                                                                        in conformità alle istruzioni del produttore.
+are trademarks or registered trademarks of Music                                                                             community.musictribe.com/support.                                                                                                                                                                                                 voorkomen bij het
+                                                               com/support.
+Tribe Global Brands Ltd. © Music Tribe Global Brands                                                                                                                                        (PT) Instruções de Seguranç                                   5. Non installare vicino a fonti di calore come                                                      verplaatsen van de kar/
+Ltd. 2024 All rights reserved.                                                                                                                                                              Importantes                                                   termosifoni, bocchette di calore, fornelli o altri apparecchi                                        apparaatcombinatie.
+                                                                                                                                                                                                                                                          (compresi gli amplificatori) che producono calore.                 8. Vermijd installatie in afgesloten ruimtes
+                                                                                                                                                                                            1. Por favor, leia e siga todas as instruções.
+                                                                                                                                                                                                                                                          6. Utilizzare solo accessori specificati dal produttore.           zoals boekenkasten.
+LIMITED WARRANTY                                               (FR) Consignes de sécurité                                    (DE) Wichtige Sicherheitshinweise                              2. Mantenha o aparelho longe da água, exceto para
+                                                                                                                                                                                            produtos destinados ao uso externo.                                                              7. Usare solo carrelli,         9. Plaats niet in de buurt van naakte vlambronnen,
+For the applicable warranty terms and conditions               1. Veuillez lire et suivre toutes les instructions.           1. Bitte lesen Sie alle Anweisungen sorgfältig durch und                                                                                                       supporti, treppiedi, staffe      zoals brandende kaarsen.
+and additional information regarding Music Tribe’s                                                                           befolgen Sie diese.                                            3. Limpe apenas com um pano seco.
+                                                               2. Gardez l'appareil éloigné de l'eau, sauf pour les                                                                                                                                                                         o tavoli specificati. Prestare   10. Bedrijfstemperatuurbereik
+Limited Warranty, please see complete details online at        produits destinés à une utilisation en extérieur.             2. Halten Sie das Gerät von Wasser fern, außer für             4. Não bloqueie nenhuma abertura de ventilação. Instale                                         attenzione per evitare il        van 5° tot 45°C (41° tot 113°F).
+community.musictribe.com/support.                                                                                            Produkte, die für den Außeneinsatz vorgesehen sind.            de acordo com as instruções do fabricante.                                                      ribaltamento durante lo
+                                                               3. Nettoyez uniquement avec un chiffon sec.
+                                                                                                                             3. Reinigen Sie es nur mit einem trockenen Tuch.               5. Não instale próximo a fontes de calor, como                                                  spostamento della
+                                                               4. Ne bloquez aucune ouverture de ventilation. Installez                                                                     radiadores, grelhas de calor, fogões ou outros aparelhos                                        combinazione carrello/
+                                                               conformément aux instructions du fabricant.                   4. Blockieren Sie keine Belüftungsöffnungen. Installieren                                                                                                      apparecchio.
+                                                                                                                                                                                            (incluindo amplificadores) que gerem calor.                                                                                      WETTELIJKE ONTKENNING
+                                                               5. N'installez pas près de sources de chaleur telles          Sie gemäß den Anweisungen des Herstellers.
+(ES) Instrucción de seguridad                                                                                                                                                               6. Use apenas acessórios especificados pelo fabricante.       8. Evitare l'installazione in spazi confinati come librerie.
+                                                               que radiateurs, grilles de chaleur, cuisinières ou autres     5. Installieren Sie nicht in der Nähe von Wärmequellen                                                                                                                                          Music Tribe aanvaardt geen aansprakelijkheid voor enig
+1. Por favor, lea y siga todas las instrucciones.                                                                                                                                                                            7. Use apenas carrinhos,     9. Non posizionare vicino a fonti di fiamma nude,                  verlies dat kan worden geleden door een persoon die
+                                                               appareils (y compris les amplificateurs) qui produisent de    wie Heizkörpern, Heizregistern, Öfen oder anderen
+2. Mantenga el aparato alejado del agua, excepto para          la chaleur.                                                   Geräten (einschließlich Verstärkern), die Wärme erzeugen.                                       suportes, tripés, suportes   come candele accese.                                               geheel of gedeeltelijk vertrouwt op enige beschrijving,
+productos destinados al uso en exteriores.                                                                                                                                                                                   ou mesas especificados.      10. Intervallo di temperatura di funzionamento da                  foto of verklaring hierin. Technische specificaties,
+                                                               6. Utilisez uniquement les accessoires spécifiés par          6. Verwenden Sie nur Zubehörteile, die vom Hersteller
+3. Limpie solo con un paño seco.                                                                                                                                                                                             Tenha cuidado para evitar    5° a 45°C (41° a 113°F).                                           verschijningen en andere informatie kunnen zonder
+                                                               le fabricant.                                                 angegeben sind.
+                                                                                                                                                                                                                             tombamentos ao mover a                                                                          voorafgaande kennisgeving worden gewijzigd. Alle
+4. No bloquee ninguna abertura de ventilación. Instale                                                                                                                                                                       combinação carrinho/
+de acuerdo con las instrucciones del fabricante.                                                                                                                                                                                                                                                                             handelsmerken zijn eigendom van hun respectievelijke
+                                                                                                                                                                                                                             aparelho.                    DISCLAIMER LEGALE                                                  eigenaren. Midas, Klark Teknik, Lab Gruppen, Lake,
+5. No instale cerca de fuentes de calor como radiadores,
+                                                                                                                                                                                            8. Evite instalar em espaços confinados, como estantes.                                                                          Tannoy, Turbosound, TC Electronic, TC Helicon,
+registros de calor, estufas u otros aparatos (incluyendo                                                                                                                                                                                                  Music Tribe non si assume alcuna responsabilità per
+                                                                                                                                                                                                                                                                                                                             Behringer, Bugera, Aston Microphones en Coolaudio
+amplificadores) que generen calor.                                                                                                                                                                                                                        eventuali danni che possono essere subiti da chiunque
+4       110 VCO/VCF/VCA                                                                                                                                                                                                                  Quick Start Guide   5
+
+zijn handelsmerken of gedeponeerde handelsmerken                   (PL) Ważne informacje o                                        (JP) 安全指示                                       (CN) 安全须知
+van Music Tribe Global Brands Ltd. © Music Tribe Global            bezpieczeństwie
+Brands Ltd. 2024 Alle rechten voorbehouden.                                                                                       1. すべての指示を読んで、従ってくだ                             1. 请阅读, 保存, 遵守所有的说明, 注意所
+                                                                   1. Proszę przeczytać i ścisłe przestrzegać                     さい。                                             有的警示。
+                                                                   wszystkich instrukcji.
+                                                                                                                                  2. 屋外の製品を除き、機器を水から遠ざ                            2. 请勿在靠近水的地方使用本产品。
+BEPERKTE GARANTIE                                                  2. Trzymaj urządzenie z dala od wody, z wyjątkiem              けてください。                                         3. 请用干布清洁本产品。
+                                                                   produktów przeznaczonych do użytku na zewnątrz.
+Voor de toepasselijke garantievoorwaarden en                                                                                      3. 乾いた布でのみ清掃してください。                             4. 请只使用厂家指定的附属设备和配件。
+                                                                   3. Czyść tylko suchą szmatką.
+aanvullende informatie met betrekking tot de beperkte                                                                             4. 通気口を塞がないでください。                               不要堵塞任何通风口。按照制造商的说明
+garantie van Music Tribe, zie de volledige details online          4. Nie blokuj żadnych otworów wentylacyjnych.                  メーカーの指示に従ってインストールして                             进行安装。
+op community.musictribe.com/support.                               Instaluj zgodnie z instrukcjami producenta.                    ください。                                                                      5. 请只使用厂家指
+                                                                   5. Nie instaluj w pobliżu źródeł ciepła, takich jak            5. 暖房器、ヒートレジスター、ストーブな                                                      定的或随货销售的
+                                                                   grzejniki, rejestratory ciepła, kuchenki lub inne urządzenia   どの発熱機器（アンプを含む）の近くには                                                        手推车, 架子, 三角
+                                                                   (w tym wzmacniacze), które generują ciepło.                    取り付けないでください。                                                               架, 支架和桌子等。
+(SE) Viktiga säkerhetsanvisningar                                  6. Używaj tylko akcesoriów określonych                         6. メーカーが指定したアタッチメント/                                                       若使用手推车来搬
+1. Vänligen läs och följ alla instruktioner noggrant.              przez producenta.                                              アクセサリーのみ使用してください。                                                          运设备, 请注意安
+                                                                                                     7. Używaj tylko                                                                                         全放置设备, 以避
+2. Håll apparaten borta från vatten, förutom                                                                                                 7. 指定されたカー
+                                                                                                                                                                                                             免手推车和设备倾
+för utomhusprodukter.                                                                                określonych wózków,                     ト、スタンド、三
+                                                                                                                                                                                  倒而受伤。
+3. Rengör endast med en torr trasa.
+                                                                                                     stojaków, statywów,                     脚、ブラケット、ま
+                                                                                                     uchwytów lub stołów.                    たはテーブルのみ                             6. 请勿安装在密闭空间, 如书柜或类似
+4. Blockera inte några ventilationsöppningar.                                                        Uważaj, aby zapobiec                    使用してください。                            装置。
+Installera enligt tillverkarens anvisningar.                                                         przewróceniu się wózka/                 カート/機器の組み                            7. 请勿将本产品安装在热源附近, 如暖气
+5. Installera inte nära några värmekällor som element,                                               aparatu podczas                         合わせを移動する                             片, 炉子或其它产生热量的设备 (包括功放
+värmeregistrar, spisar eller andra apparater (inklusive                                              przemieszczania.                        際には、転倒を防ぐ                            器)。 产品上不要放置裸露的火焰源, 如点
+förstärkare) som genererar värme.                                  8. Unikaj instalacji w ciasnych miejscach, takich jak          よう注意してください。                                     燃的蜡烛。
+6. Använd endast tillbehör som anges av tillverkaren.              regały na książki.                                             8. 書棚などの密閉された空間には設置し                            8. 如果液体流入或异物落入设备内,
+                                  7. Använd endast                 9. Nie umieszczaj w pobliżu źródeł otwartego ognia,            ないでください。                                        设备遭雨淋或受潮, 设备不 能正常运作或
+                                  specificerade vagnar, ställ,     takich jak zapalone świeczki.                                  9. 裸火のような火の元の近くに置かない                            被摔坏等, 设备受损需进行维修时, 所有维
+                                  stativ, fästen eller bord. Var   10. Zakres temperatury pracy od 5° do 45°C                     でください。                                          修均须由 合格的维修人员进行维修。
+                                  försiktig för att undvika att    (41° do 113°F).                                                10. 動作温度範囲は摂氏 5 度から 45
+                                  vagnen/
+                                                                                                                                  度 (華氏 41 度から 113 度) です。                         法律声明
+                                  apparatkombinationen
+                                  tippar när den flyttas.                                                                                                                         对于任何因在此说明书提到的全部或部份
+                                  8. Undvik installation i         ZASTRZEŻENIA PRAWNE                                            法的放棄                                            描述、 图片或声明而造成的损失, Music Tribe
+trånga utrymmen som bokhyllor.                                                                                                                                                    不负任何责任。 技术参数和外观若有更改,
+                                                                   Music Tribe nie ponosi odpowiedzialności za                    ここに含まれる記述、写真、意見の全                               恕不另行通知。 所有的商标均为其各自所
+9. Placera inte nära öppen låga, såsom tända ljus.                 jakiekolwiek straty, które mogą ponieść osoby, które           体または一部に依拠して、いかなる人が                              有者的财产。 Midas, Klark Teknik, Lab Gruppen,
+10. Driftstemperaturområde 5° till 45°C (41° till 113°F).          polegają w całości lub w części na jakimkolwiek opisie,        損害を生じさせた場合にも、Music Tribe                        Lake, Tannoy, Turbosound, TC Electronic, TC Helicon,
+                                                                   fotografii lub oświadczeniu zawartym w niniejszym              は一切の賠償責任を負いません。技術                               Behringer, Bugera, Aston Microphones 和 Coolaudio
+                                                                   dokumencie. Specyfikacje techniczne, wygląd i inne             仕様、外観およびその他の情報は予告                               是 Music Tribe Global Brands Ltd. 公司的商标
+FRISKRIVNINGSKLAUSUL                                               informacje mogą ulec zmianie bez powiadomienia.                なく変更になる場合があります。商標                               或注册商标。 © Music Tribe Global Brands Ltd.
+Music Tribe tar inget ansvar för någon förlust som kan             Wszystkie znaki towarowe są własnością ich                     はすべて、それぞれの所有者に帰属し                               2024 版权所有。
+drabbas av någon person som helt eller delvis förlitar             odpowiednich właścicieli. Midas, Klark Teknik,                 ます。Midas、Klark Teknik、Lab Gruppen、
+sig på någon beskrivning, fotografi eller uttalande som            Lab Gruppen, Lake, Tannoy, Turbosound, TC Electronic,          Lake、Tannoy、Turbosound、TC Electronic、
+finns här. Tekniska specifikationer, utseenden och annan           TC Helicon, Behringer, Bugera, Aston Microphones i             TC Helicon、Behringer、Bugera、Aston Microphones   保修条款
+information kan ändras utan föregående meddelande.                 Coolaudio są znakami towarowymi lub zastrzeżonymi              および Coolaudio は Music Tribe Global Brands       有关音乐集团保修的适用条款及其它相关
+Alla varumärken tillhör respektive ägare. Midas,                   znakami towarowymi firmy Music Tribe Global Brands             Ltd. の商標または登録商標です。© Music                       信息, 请登陆 community.musictribe.com/support
+Klark Teknik, Lab Gruppen, Lake, Tannoy, Turbosound,               Ltd. © Music Tribe Global Brands Ltd. 2024 Wszystkie           Tribe Global Brands Ltd. 2024 無断転用禁止。           网站查看完整的详细信息。
+TC Electronic, TC Helicon, Behringer, Bugera, Aston                prawa zastrzeżone.
+Microphones och Coolaudio är varumärken eller
+registrerade varumärken som tillhör Music Tribe Global                                                                            限定保証
+                                                                   OGRANICZONA GWARANCJA
+Brands Ltd. © Music Tribe Global Brands Ltd. 2024 Alla                                                                            適用される保証条件と Music Tribe の限定
+Rättigheter reserverade.                                           Aby zapoznać się z obowiązującymi warunkami                    保証に関する概要については、オンライ
+                                                                   gwarancji i dodatkowymi informacjami dotyczącymi               ン上 community.musictribe.com/support にて詳
+                                                                   ograniczonej gwarancji Music Tribe, zapoznaj się ze            細をご確認ください。
+BEGRÄNSAD GARANTI                                                  wszystkimi szczegółami w trybie online pod adresem
+För tillämpliga garantivillkor och ytterligare information         community.musictribe.com/support.
+om Music Tribes begränsade garanti, se fullständig
+information online på community.musictribe.
+com/support.
+6      110 VCO/VCF/VCA                                                                                                                                                                                                                                                                                                 Quick Start Guide              7
+
+
+110 VCO/VCF/VCA Controls                                                                                                                                               Power Connection
+                       (1) (2)                (9)                                  10. SIG LEVEL – Adjust the level of the signals connected to the inputs.
+                                                                                                                                                                                            P1                                                                          P2
+                                                                                   11. VCA OUT – Sends the VCA signal via 3.5 mm TS cable with either high or low                                          Red Stripe
+                                                                                        signal levels.                                                                                  2        1                                                                  1        2
+                                                                                   12. INITIAL GAIN – Adjusts the initial gain level when there is no control
+             (3)                                                                        voltage present. The adjacent LEDs will light to indicate signal (green) and
+                                                                                        overload (red).                                                                                10        9                                                                                                 HOT USED
+
+             (4)                                                                                                                                                                                                                                                  15         16                    + 12V                      + 12V
+                                                                (10)               13. MOD LEVEL – Adjusts the level of the signal connected to the associated                                                            200 mm ± 10
+             (5)                                                                        MOD IN jack.                                                                                                                                                                                               GROUND                     GROUND
+             (6)
+             (7)                                                                   14. MOD IN – Accepts voltages that control or modulate the VCO, VCF or VCA.                                                                                                                                     - 12V                      - 12V
+                                                                (11)
+
+             (8)                                                (12)                                                                                                                     Connect end P1 to the module socket
+                                                                                                                                                                                         Connect end P2 to the power supply
+
+                                                                (13)
+                                                                                                                                                                       The module comes with the required power cable for connecting to a standard             3. Insert the 10-pin connector into the socket on the back of the module.
+                                                                (14)                                                                                                   Eurorack power supply system. Follow these steps to connect power to the                    The connector has a tab that will align with the socket for correct orientation.
+                                                                                                                                                                       module. It is easier to make these connections before the module has been               4. After both ends of the power cable have been securely attached, you may
+                                                                                                                                                                       mounted into a rack case.                                                                   mount the module in a case and turn on the power supply.
+1. PW MOD – Accepts a voltage from another module to control the pulse width.                                                                                         1. Turn the power supply or rack case power off and disconnect the
+    When a jack is inserted the MOD MANUAL control acts as a MOD input                                                                                                     power cable.
+    level control.                                                                                                                                                     2. Insert the 16-pin connector on the power cable into the socket on the power
+2. VCO OUT – Send the VCO signal to another source via 3.5 mm TS cable.                                                                                                    supply or rack case. The connector has a tab that will align with the gap in the
+                                                                                                                                                                           socket, so it cannot be inserted incorrectly. If the power supply does not have a
+3. WAVEFORM – Select triangle, sawtooth or pulse waveforms for the VCO.                                                                                                    keyed socket, be sure to orient pin 1 (-12 V) with the red stripe on the cable.
+4. MOD MANUAL – Sets the ratio between the upper and lower portions of the
+    pulse wave.
+5. RES – Boosts the resonance frequencies selected with the CUTOFF FREQ slider,
+    potentially causing VCF oscillation.                                                                                                                               Installation
+6. CUTOFF FREQ – Adjusts the cutoff frequency of the low-pass filter.                                                                                                  The necessary screws are included with the module for mounting in a Eurorack            Hold the module against the Eurorack rails so that each of the mounting holes
+                                                                                                                                                                       case. Connect the power cable before mounting.                                          are aligned with a threaded rail or threaded plate. Attach the screws part way
+7. RANGE – Sets the pitch range of the VCO in octave steps.
+                                                                                                                                                                                                                                                               to start, which will allow small adjustments to the positioning while you get
+8. PITCH – Fine tunes the pitch.                                                                                                                                       Depending on the rack case, there may be a series of fixed holes spaced 2 HP
+                                                                                                                                                                                                                                                               them all aligned. After the final position has been established, tighten the
+                                                                                                                                                                       apart along the length of the case, or a track that allows individual threaded
+9. VCF/VCA SIG IN – Connect incoming signals via 3.5 mm TS cables.                                                                                                                                                                                             screws down.
+                                                                                                                                                                       plates to slide along the length of the case. The free-moving threaded plates
+                                                                                                                                                                       allow precise positioning of the module, but each plate should be positioned in
+                                                                                                                                                                       the approximate relation to the mounting holes in your module before attaching
+                                                                                                                                                                       the screws.
+8      110 VCO/VCF/VCA                                                                                                                                                                                                                                                                                                 Quick Start Guide            9
+
+
+110 VCO/VCF/VCA Controles                                                                                                                                                Conexión Eléctrica
+                       (1) (2)                (9)                                   10. SIG LEVEL – Ajustar el nivel de las señales conectadas a las entradas.
+                                                                                                                                                                                              P1                                                                        P2
+                                                                                    11. VCA OUT – Envía la señal VCA a través de un cable TS de 3,5 mm con niveles de                                       Red Stripe
+                                                                                         señal altos o bajos.                                                                             2        1                                                                1        2
+                                                                                    12. INITIAL GAIN – Ajusta el nivel de ganancia inicial cuando no hay voltaje de
+             (3)                                                                         control presente. Los LED adyacentes se encenderán para indicar señal (verde)
+                                                                                         y sobrecarga (rojo).                                                                           10         9                                                                                               HOT USED
+
+             (4)                                                                                                                                                                                                                                                 15          16                    + 12V                      + 12V
+                                                                 (10)               13. MOD LEVEL – Ajusta el nivel de la señal conectada a la toma MOD IN asociada.                                                       200 mm ± 10
+             (5)                                                                                                                                                                                                                                                                                   GROUND                     GROUND
+             (6)                                                                    14. MOD IN – Acepta voltajes que controlan o modulan el VCO, VCF o VCA.
+                                                                                                                                                                                                                                                                                                   - 12V                      - 12V
+             (7)                                                 (11)
+
+             (8)                                                 (12)                                                                                                                      Connect end P1 to the module socket
+                                                                                                                                                                                           Connect end P2 to the power supply
+
+                                                                 (13)
+                                                                                                                                                                         El módulo viene con el cable de alimentación necesario para conectarse a un           3. Inserte el conector de 10 pines en el zócalo en la parte posterior del módulo.
+                                                                 (14)                                                                                                    sistema de suministro de energía Eurorack estándar. Siga estos pasos para                 El conector tiene una pestaña que se alineará con el enchufe para una
+                                                                                                                                                                         conectar la alimentación al módulo. Es más fácil realizar estas conexiones antes          orientación correcta.
+                                                                                                                                                                         de que el módulo se haya montado en una caja de rack.                                 4. Una vez que ambos extremos del cable de alimentación se hayan conectado
+                                                                                                                                                                         1. Apague la fuente de alimentación o la caja del bastidor y desconecte el cable         de forma segura, puede montar el módulo en una caja y encender la fuente
+1. PW MOD – Acepta un voltaje de otro módulo para controlar el ancho de pulso.                                                                                                                                                                                    de alimentación.
+    Cuando se inserta un conector, el control MOD MANUAL actúa como un control                                                                                               de alimentación.
+    de nivel de entrada MOD.                                                                                                                                             2. Inserte el conector de 16 clavijas del cable de alimentación en la toma de la
+2. VCO OUT – Envíe la señal VCO a otra fuente a través de un cable TS de 3,5 mm.                                                                                             fuente de alimentación o en la caja del bastidor. El conector tiene una pestaña
+                                                                                                                                                                             que se alineará con el espacio en el zócalo, por lo que no se puede insertar
+3. WAVEFORM – Seleccione formas de onda de triángulo, diente de sierra o pulso                                                                                              incorrectamente. Si la fuente de alimentación no tiene un enchufe con llave,
+    para el VCO.                                                                                                                                                             asegúrese de orientar el pin 1 (-12 V) con la raya roja en el cable.
+4. MOD MANUAL – Establece la relación entre las porciones superior e inferior de
+    la onda de pulso.
+5. RES – Aumenta las frecuencias de resonancia seleccionadas con el control
+    deslizante CUTOFF FREQ, lo que puede causar una oscilación VCF.                                                                                                      Instalación
+6. CUTOFF FREQ – Ajusta la frecuencia de corte del filtro de paso bajo.                                                                                                  Los tornillos necesarios se incluyen con el módulo para el montaje en una caja        Sostenga el módulo contra los rieles Eurorack de modo que cada uno de los
+                                                                                                                                                                         Eurorack. Conecte el cable de alimentación antes del montaje.                         orificios de montaje esté alineado con un riel o placa roscada. Coloque los
+7. RANGE – Establece el rango de tono del VCO en pasos de octava.
+                                                                                                                                                                                                                                                               tornillos parcialmente para comenzar, lo que permitirá pequeños ajustes en
+8. PITCH – Afina el tono.                                                                                                                                                Dependiendo de la caja del bastidor, puede haber una serie de orificios fijos
+                                                                                                                                                                                                                                                               la posición mientras los alinea todos. Una vez establecida la posición final,
+                                                                                                                                                                         separados 2 HP a lo largo de la caja, o una pista que permita que las placas
+9. VCF/VCA SIG IN – Conecte las señales entrantes mediante cables TS de 3,5 mm.                                                                                                                                                                                apriete los tornillos.
+                                                                                                                                                                         roscadas individuales se deslicen a lo largo de la caja. Las placas roscadas de
+                                                                                                                                                                         movimiento libre permiten un posicionamiento preciso del módulo, pero cada
+                                                                                                                                                                         placa debe colocarse en una relación aproximada con los orificios de montaje en
+                                                                                                                                                                         su módulo antes de colocar los tornillos.
+10     110 VCO/VCF/VCA                                                                                                                                                                                                                                                                                                Quick Start Guide        11
+
+
+110 VCO/VCF/VCA Réglages                                                                                                                                                Connexion Électrique
+                       (1) (2)               (9)                                   10. SIG LEVEL – Ajustez le niveau des signaux connectés aux entrées.
+                                                                                                                                                                                             P1                                                                          P2
+                                                                                   11. VCA OUT – Envoie le signal VCA via un câble TS de 3,5 mm avec des niveaux de                                           Red Stripe
+                                                                                       signal élevés ou bas.                                                                             2        1                                                                  1        2
+                                                                                   12. INITIAL GAIN – Règle le niveau de gain initial en l’absence de tension de
+             (3)                                                                       commande. Les LED adjacentes s’allumeront pour indiquer le signal (vert) et la
+                                                                                       surcharge (rouge).                                                                               10        9                                                                                                HOT USED
+
+             (4)                                                                                                                                                                                                                                                  15          16                   + 12V                     + 12V
+                                                                (10)               13. MOD LEVEL – Règle le niveau du signal connecté à la prise MOD IN associée.                                                           200 mm ± 10
+             (5)                                                                                                                                                                                                                                                                                   GROUND                    GROUND
+             (6)                                                                   14. MOD IN – Accepte les tensions qui contrôlent ou modulent le VCO, le VCF ou
+             (7)                                                                       le VCA.                                                                                                                                                                                                     - 12V                     - 12V
+                                                                (11)
+
+             (8)                                                (12)                                                                                                                       Connect end P1 to the module socket
+                                                                                                                                                                                           Connect end P2 to the power supply
+
+                                                                (13)
+                                                                                                                                                                        Le module est livré avec le câble d’alimentation requis pour la connexion à un          3. Insérez le connecteur à 10 broches dans la prise à l’arrière du module.
+                                                                (14)                                                                                                    système d’alimentation standard Eurorack. Suivez ces étapes pour connecter                  Le connecteur a une languette qui s’alignera avec la prise pour une
+                                                                                                                                                                        l’alimentation au module. Il est plus facile d’effectuer ces connexions avant que le        orientation correcte.
+                                                                                                                                                                        module n’ait été monté dans un boîtier de rack.                                         4. Une fois que les deux extrémités du câble d’alimentation ont été solidement
+                                                                                                                                                                        1. Mettez le bloc d’alimentation ou le boîtier de rack hors tension et débranchez          fixées, vous pouvez monter le module dans un boîtier et allumer l’alimentation.
+1. PW MOD – Accepte une tension d’un autre module pour contrôler la largeur
+   d’impulsion. Lorsqu’une prise est insérée, la commande MOD MANUAL agit                                                                                                   le câble d’alimentation.
+   comme une commande de niveau d’entrée MOD.                                                                                                                           2. Insérez le connecteur à 16 broches du câble d’alimentation dans la prise du
+2. VCO OUT – Envoyez le signal VCO à une autre source via un câble TS de 3,5 mm.                                                                                            bloc d’alimentation ou du boîtier du rack. Le connecteur a une languette qui
+                                                                                                                                                                            s’alignera avec l’espace dans la prise, de sorte qu’il ne peut pas être inséré de
+3. WAVEFORM – Sélectionnez des formes d’onde triangulaires, en dents de scie                                                                                                manière incorrecte. Si le bloc d’alimentation n’a pas de prise à clé, veillez à
+   ou à impulsions pour le VCO.                                                                                                                                             orienter la broche 1 (-12 V) avec la bande rouge sur le câble.
+4. MOD MANUAL – Règle le rapport entre les parties supérieure et inférieure de
+   l’onde de pouls.
+5. RES – Augmente les fréquences de résonance sélectionnées avec le curseur
+   CUTOFF FREQ, provoquant potentiellement une oscillation VCF.                                                                                                         Installation
+6. CUTOFF FREQ – Règle la fréquence de coupure du filtre passe-bas.                                                                                                     Les vis nécessaires sont incluses avec le module pour le montage dans un boîtier        Maintenez le module contre les rails Eurorack de sorte que chacun des trous
+7. RANGE – Règle la plage de hauteur tonale du VCO par pas d’octave.                                                                                                    Eurorack. Connectez le câble d’alimentation avant le montage.                           de montage soit aligné avec un rail fileté ou une plaque filetée. Fixez les vis
+                                                                                                                                                                                                                                                                partiellement pour commencer, ce qui permettra de petits ajustements au
+8. PITCH – Ajuste finement la hauteur.                                                                                                                                  Selon le cas de rack, il peut y avoir une série de trous fixes espacés de 2 HP sur
+                                                                                                                                                                                                                                                                positionnement pendant que vous les alignerez tous. Une fois la position finale
+9. VCF/VCA SIG IN – Connectez les signaux entrants via des câbles TS de 3,5 mm.                                                                                         la longueur du cas, ou une piste qui permet aux plaques filetées individuelles
+                                                                                                                                                                                                                                                                établie, serrez les vis vers le bas.
+                                                                                                                                                                        de glisser le long de la longueur du cas. Les plaques filetées à déplacement libre
+                                                                                                                                                                        permettent un positionnement précis du module, mais chaque plaque doit être
+                                                                                                                                                                        positionnée approximativement par rapport aux trous de montage de votre
+                                                                                                                                                                        module avant de fixer les vis.
+12    110 VCO/VCF/VCA                                                                                                                                                                                                                                                                                 Quick Start Guide        13
+
+
+110 VCO/VCF/VCA Bedienelemente                                                                                                                              Netzanschluss
+                      (1) (2)               (9)                              10. SIG LEVEL – Stellen Sie den Pegel der an die Eingänge angeschlossenen
+                                                                                 Signale ein.                                                                                   P1                                                                       P2
+                                                                                                                                                                            2        1         Red Stripe                                            1        2
+                                                                             11. VCA OUT – Sendet das VCA-Signal über ein 3,5-mm-TS-Kabel mit entweder
+                                                                                 hohen oder niedrigen Signalpegeln.
+            (3)                                                              12. INITIAL GAIN – Stellt den anfänglichen Verstärkungspegel ein, wenn keine
+                                                                                 Steuerspannung vorhanden ist. Die benachbarten LEDs leuchten, um Signal                   10        9                                                                                             HOT USED
+
+            (4)                                                                  (grün) und Überlast (rot) anzuzeigen.                                                                                                                            15          16                   + 12V                     + 12V
+                                                              (10)                                                                                                                                           200 mm ± 10
+            (5)                                                              13. MOD LEVEL – Stellt den Pegel des Signals ein, das an die zugehörige MOD                                                                                                                           GROUND                    GROUND
+            (6)                                                                  IN-Buchse angeschlossen ist.                                                                                                                                                                      - 12V                     - 12V
+            (7)                                               (11)           14. MOD IN – Akzeptiert Spannungen, die den VCO, VCF oder VCA steuern
+                                                                                 oder modulieren.
+            (8)                                               (12)                                                                                                            Connect end P1 to the module socket
+                                                                                                                                                                              Connect end P2 to the power supply
+
+                                                              (13)
+                                                                                                                                                            Das Modul wird mit dem erforderlichen Stromkabel für den Anschluss an ein           3. Stecken Sie den 10-poligen Stecker in die Buchse auf der Rückseite des Moduls.
+                                                              (14)                                                                                          Standard-Eurorack-Stromversorgungssystem geliefert. Befolgen Sie diese Schritte,        Der Anschluss verfügt über eine Lasche, die zur korrekten Ausrichtung an der
+                                                                                                                                                            um das Modul mit Strom zu versorgen. Es ist einfacher, diese Verbindungen               Buchse ausgerichtet wird.
+                                                                                                                                                            herzustellen, bevor das Modul in ein Rackgehäuse eingebaut wurde.                   4. Nachdem beide Enden des Netzkabels fest angeschlossen wurden, können Sie
+                                                                                                                                                            1. Schalten Sie das Netzteil oder das Rackgehäuse aus und ziehen Sie das                das Modul in einem Gehäuse montieren und die Stromversorgung einschalten.
+1. PW MOD – Akzeptiert eine Spannung von einem anderen Modul, um die
+   Impulsbreite zu steuern. Wenn eine Buchse eingesteckt ist, fungiert der                                                                                      Netzkabel ab.
+   MOD MANUAL-Regler als MOD-Eingangspegelregler.                                                                                                           2. Stecken Sie den 16-poligen Stecker am Netzkabel in die Buchse am
+2. VCO OUT – Senden Sie das VCO-Signal über ein 3,5-mm-TS-Kabel an eine                                                                                         Netzteil oder im Rack-Gehäuse. Der Anschluss verfügt über eine Lasche, die an
+   andere Quelle.                                                                                                                                               der Lücke in der Buchse ausgerichtet ist, sodass sie nicht falsch eingeführt
+                                                                                                                                                                werden kann. Wenn das Netzteil keine Schlüsselbuchse hat, achten Sie darauf,
+3. WAVEFORM – Wählen Sie Dreiecks-, Sägezahn- oder Pulswellenformen für                                                                                         Pin 1 (-12 V) mit dem roten Streifen am Kabel auszurichten.
+   den VCO.
+4. MOD MANUAL – Legt das Verhältnis zwischen dem oberen und unteren
+
+                                                                                                                                                            Installation
+   Teil der Pulswelle fest.
+5. RES – Erhöht die mit dem Schieberegler CUTOFF FREQ ausgewählten
+   Resonanzfrequenzen und verursacht möglicherweise VCF-Oszillationen.                                                                                      Die erforderlichen Schrauben sind im Lieferumfang des Moduls für die Montage        Halten Sie das Modul so gegen die Eurorack-Schienen, dass jedes der
+6. CUTOFF FREQ – Stellt die Grenzfrequenz des Tiefpassfilters ein.                                                                                          in einem Eurorack-Gehäuse enthalten. Schließen Sie das Netzkabel vor der            Befestigungslöcher mit einer Gewindeschiene oder einer Gewindeplatte
+7. RANGE – Stellt den Tonhöhenbereich des VCO in Oktavschritten ein.                                                                                        Montage an.                                                                         ausgerichtet ist. Bringen Sie die Schrauben teilweise an, um zu beginnen.
+                                                                                                                                                                                                                                                Dadurch können Sie die Position geringfügig anpassen, während Sie alle
+8. PITCH – Feinabstimmung der Tonhöhe.                                                                                                                      Abhängig vom Rack-Gehäuse kann es eine Reihe von festen Löchern geben,
+                                                                                                                                                                                                                                                ausrichten. Ziehen Sie die Schrauben fest, nachdem die endgültige Position
+9. VCF/VCA SIG IN – Schließen Sie eingehende Signale über 3,5-mm-TS-                                                                                        die entlang der Länge des Gehäuses 2 PS voneinander entfernt sind, oder eine
+                                                                                                                                                                                                                                                festgelegt wurde.
+   Kabel an.                                                                                                                                                Schiene, mit der einzelne Gewindeplatten entlang der Länge des Gehäuses
+                                                                                                                                                            gleiten können. Die frei beweglichen Gewindeplatten ermöglichen eine
+                                                                                                                                                            präzise Positionierung des Moduls. Jede Platte sollte jedoch in der ungefähren
+                                                                                                                                                            Beziehung zu den Befestigungslöchern in Ihrem Modul positioniert werden,
+                                                                                                                                                            bevor Sie die Schrauben anbringen.
+14     110 VCO/VCF/VCA                                                                                                                                                                                                                                                                                      Quick Start Guide       15
+
+
+110 VCO/VCF/VCA Controles                                                                                                                                             Conexão de Força
+                       (1) (2)               (9)                                   10. SIG LEVEL – Ajuste o nível dos sinais conectados às entradas.
+                                                                                                                                                                                          P1                                                                   P2
+                                                                                   11. VCA OUT – Envia o sinal VCA via cabo TS de 3,5 mm com níveis de sinal altos                                       Red Stripe
+                                                                                       ou baixos.                                                                                     2        1                                                           1        2
+                                                                                   12. INITIAL GAIN – Ajusta o nível de ganho inicial quando não há tensão de
+             (3)                                                                       controle presente. Os LEDs adjacentes acenderão para indicar sinal (verde) e
+                                                                                       sobrecarga (vermelho).                                                                        10        9                                                                                         HOT USED
+
+             (4)                                                                                                                                                                                                                                         15         16                   + 12V                     + 12V
+                                                                (10)               13. MOD LEVEL – Ajusta o nível do sinal conectado ao conector MOD IN associado.                                                    200 mm ± 10
+             (5)                                                                                                                                                                                                                                                                         GROUND                    GROUND
+             (6)                                                                   14. MOD IN – Aceita tensões que controlam ou modulam o VCO, VCF ou VCA.
+                                                                                                                                                                                                                                                                                         - 12V                     - 12V
+             (7)                                                (11)
+
+             (8)                                                (12)                                                                                                                   Connect end P1 to the module socket
+                                                                                                                                                                                       Connect end P2 to the power supply
+
+                                                                (13)
+                                                                                                                                                                      O módulo vem com o cabo de alimentação necessário para conectar a um sistema     3. Insira o conector de 10 pinos no soquete na parte traseira do módulo.
+                                                                (14)                                                                                                  de fonte de alimentação Eurorack padrão. Siga estas etapas para conectar a           O conector possui uma guia que se alinha ao soquete para orientação correta.
+                                                                                                                                                                      energia ao módulo. É mais fácil fazer essas conexões antes que o módulo seja     4. Depois que ambas as extremidades do cabo de alimentação forem
+                                                                                                                                                                      montado em um gabinete de rack.                                                      firmemente conectadas, você pode montar o módulo em um gabinete e ligar a
+                                                                                                                                                                      1. Desligue a fonte de alimentação ou o gabinete do rack e desconecte o cabo        fonte de alimentação.
+1. PW MOD – Aceita uma tensão de outro módulo para controlar a largura do
+   pulso. Quando um conector é inserido, o controle MOD MANUAL atua como um                                                                                               de alimentação.
+   controle de nível de entrada do MOD.                                                                                                                               2. Insira o conector de 16 pinos do cabo de alimentação no soquete da fonte
+2. VCO OUT – Envie o sinal VCO para outra fonte via cabo TS de 3,5 mm.                                                                                                    de alimentação ou no gabinete do rack. O conector possui uma aba que
+                                                                                                                                                                          se alinhará com a lacuna no soquete, de forma que não pode ser inserido
+3. WAVEFORM – Selecione formas de onda de triângulo, dente de serra ou pulso                                                                                              incorretamente. Se a fonte de alimentação não tiver um soquete chaveado,
+   para o VCO.                                                                                                                                                            certifique-se de orientar o pino 1 (-12 V) com a faixa vermelha no cabo.
+4. MOD MANUAL – Define a proporção entre as partes superior e inferior da onda
+   de pulso.
+5. RES – Aumenta as frequências de ressonância selecionadas com o controle
+   deslizante CUTOFF FREQ, podendo causar oscilação de VCF.                                                                                                           Instalação
+6. CUTOFF FREQ – Ajusta a frequência de corte do filtro passa-baixas.                                                                                                 Os parafusos necessários estão incluídos com o módulo para montagem em uma       Segure o módulo contra os trilhos Eurorack de forma que cada um dos orifícios
+7. RANGE – Define a faixa de afinação do VCO em passos de oitava.                                                                                                     caixa Eurorack. Conecte o cabo de alimentação antes da montagem.                 de montagem fique alinhado com um trilho ou placa rosqueada. Prenda os
+                                                                                                                                                                                                                                                       parafusos parcialmente para começar, o que permitirá pequenos ajustes no
+8. PITCH – Afina o tom.                                                                                                                                               Dependendo da caixa do rack, pode haver uma série de orifícios fixos espaçados
+                                                                                                                                                                                                                                                       posicionamento enquanto você os alinha. Depois de estabelecida a posição final,
+9. VCF/VCA SIG IN – Conecte os sinais de entrada por meio de cabos TS de 3,5 mm.                                                                                      de 2 HP ao longo do comprimento da caixa, ou um trilho que permite que placas
+                                                                                                                                                                                                                                                       aperte os parafusos.
+                                                                                                                                                                      roscadas individuais deslizem ao longo do comprimento da caixa. As placas
+                                                                                                                                                                      roscadas de movimento livre permitem o posicionamento preciso do módulo,
+                                                                                                                                                                      mas cada placa deve ser posicionada em uma relação aproximada com os orifícios
+                                                                                                                                                                      de montagem em seu módulo antes de prender os parafusos.
+16     110 VCO/VCF/VCA                                                                                                                                                                                                                                                                                                       Quick Start Guide         17
+
+
+110 VCO/VCF/VCA Controlli                                                                                                                                                  Connessione di Alimentazione
+                       (1) (2)               (9)                                   10. SIG LEVEL – Regolare il livello dei segnali collegati agli ingressi.
+                                                                                                                                                                                                P1                                                                          P2
+                                                                                   11. VCA OUT – Invia il segnale VCA tramite cavo TS da 3,5 mm con livelli di segnale                                          Red Stripe
+                                                                                       alti o bassi.                                                                                        2        1                                                                  1        2
+                                                                                   12. INITIAL GAIN – Regola il livello di guadagno iniziale quando non è presente
+             (3)                                                                       la tensione di controllo. I LED adiacenti si accenderanno per indicare il segnale
+                                                                                       (verde) e il sovraccarico (rosso).                                                                  10        9                                                                                                  HOT USED
+
+             (4)                                                                                                                                                                                                                                                      15         16                     + 12V                       + 12V
+                                                                (10)               13. MOD LEVEL – Regola il livello del segnale collegato al jack MOD IN associato.                                                          200 mm ± 10
+             (5)                                                                                                                                                                                                                                                                                        GROUND                      GROUND
+             (6)                                                                   14. MOD IN – Accetta tensioni che controllano o modulano VCO, VCF o VCA.
+                                                                                                                                                                                                                                                                                                        - 12V                       - 12V
+             (7)                                                (11)
+
+             (8)                                                (12)                                                                                                                          Connect end P1 to the module socket
+                                                                                                                                                                                              Connect end P2 to the power supply
+
+                                                                (13)
+                                                                                                                                                                           Il modulo viene fornito con il cavo di alimentazione necessario per il collegamento     3. Inserire il connettore a 10 pin nella presa sul retro del modulo. Il connettore ha
+                                                                (14)                                                                                                       a un sistema di alimentazione Eurorack standard. Seguire questi passaggi per                una linguetta che si allineerà con la presa per un corretto orientamento.
+                                                                                                                                                                           collegare l’alimentazione al modulo. È più facile effettuare questi collegamenti        4. Dopo che entrambe le estremità del cavo di alimentazione sono state
+                                                                                                                                                                           prima che il modulo sia stato montato in un case rack.                                      fissate saldamente, è possibile montare il modulo in una custodia e
+                                                                                                                                                                           1. Spegnere l’alimentatore o il case del rack e scollegare il cavo di alimentazione.       accendere l’alimentatore.
+1. PW MOD – Accetta una tensione da un altro modulo per controllare l’ampiezza
+   dell’impulso. Quando viene inserito un jack, il controllo MOD MANUAL funge da                                                                                           2. Inserire il connettore a 16 pin del cavo di alimentazione nella presa
+   controllo del livello di ingresso MOD.                                                                                                                                      sull’alimentatore o sulla custodia del rack. Il connettore ha una linguetta che
+2. VCO OUT – Invia il segnale VCO a un’altra sorgente tramite cavo TS da 3,5 mm.                                                                                               si allineerà con lo spazio nella presa, quindi non può essere inserito in modo
+                                                                                                                                                                               errato. Se l’alimentatore non dispone di una presa con chiave, assicurarsi di
+3. WAVEFORM – Selezionare le forme d’onda triangolari, a dente di sega o a                                                                                                     orientare il pin 1 (-12 V) con la striscia rossa sul cavo.
+   impulsi per il VCO.
+4. MOD MANUAL – Imposta il rapporto tra le parti superiore e inferiore dell’onda
+
+                                                                                                                                                                           Installazione
+   del polso.
+5. RES – Potenzia le frequenze di risonanza selezionate con il cursore CUTOFF
+   FREQ, causando potenzialmente oscillazioni VCF.                                                                                                                         Le viti necessarie sono incluse con il modulo per il montaggio in una custodia          Tenere il modulo contro le guide Eurorack in modo che ciascuno dei fori di
+6. CUTOFF FREQ – Regola la frequenza di taglio del filtro passa-basso.                                                                                                     Eurorack. Collegare il cavo di alimentazione prima del montaggio.                       montaggio sia allineato con una guida filettata o una piastra filettata. Attacca le
+7. RANGE – Imposta la gamma di intonazione del VCO in incrementi di ottava.                                                                                                                                                                                        viti in parte per iniziare, il che consentirà piccoli aggiustamenti al posizionamento
+                                                                                                                                                                           A seconda del case del rack, potrebbero esserci una serie di fori fissi distanziati
+                                                                                                                                                                                                                                                                   mentre le fai allineare tutte. Dopo aver stabilito la posizione finale, serrare le viti.
+8. PITCH – Ottimizza l’intonazione.                                                                                                                                        di 2 HP l’uno dall’altro lungo la lunghezza del case, o un binario che consente
+9. VCF/VCA SIG IN – Collegare i segnali in ingresso tramite cavi TS da 3,5 mm.                                                                                             alle singole piastre filettate di scorrere lungo la lunghezza del case. Le piastre
+                                                                                                                                                                           filettate a movimento libero consentono un posizionamento preciso del modulo,
+                                                                                                                                                                           ma ciascuna piastra deve essere posizionata in relazione approssimativa con i fori
+                                                                                                                                                                           di montaggio nel modulo prima di fissare le viti.
+18     110 VCO/VCF/VCA                                                                                                                                                                                                                                                                                        Quick Start Guide        19
+
+
+110 VCO/VCF/VCA Bediening                                                                                                                                          Stroomaansluiting
+                       (1) (2)                (9)                                  10. SIG LEVEL – Pas het niveau aan van de signalen die op de ingangen
+                                                                                        zijn aangesloten.                                                                              P1                                                                        P2
+                                                                                                                                                                                   2        1          Red Stripe                                            1        2
+                                                                                   11. VCA OUT – Verzendt het VCA-signaal via 3,5 mm TS-kabel met hoge of
+                                                                                        lage signaalniveaus.
+             (3)                                                                   12. INITIAL GAIN – Past het aanvankelijke versterkingsniveau aan als er geen
+                                                                                        stuurspanning aanwezig is. De aangrenzende LED’s gaan branden om signaal                  10        9                                                                                              HOT USED
+
+             (4)                                                                        (groen) en overbelasting (rood) aan te geven.                                                                                                                     15          16                   + 12V                     + 12V
+                                                                (10)                                                                                                                                                200 mm ± 10
+             (5)                                                                   13. MOD LEVEL – Past het niveau aan van het signaal dat is aangesloten op de                                                                                                                           GROUND                    GROUND
+             (6)                                                                        bijbehorende MOD IN-aansluiting.                                                                                                                                                                   - 12V                     - 12V
+             (7)                                                (11)               14. MOD IN – Accepteert spanningen die de VCO, VCF of VCA regelen
+                                                                                        of moduleren.
+             (8)                                                (12)                                                                                                                 Connect end P1 to the module socket
+                                                                                                                                                                                     Connect end P2 to the power supply
+
+                                                                (13)
+                                                                                                                                                                   De module wordt geleverd met de benodigde voedingskabel voor aansluiting op          3. Steek de 10-pins connector in de aansluiting aan de achterkant van de module.
+                                                                (14)                                                                                               een standaard Eurorack-voedingssysteem. Volg deze stappen om de voeding op               De connector heeft een lipje dat uitgelijnd is met de aansluiting voor de
+                                                                                                                                                                   de module aan te sluiten. Het is gemakkelijker om deze aansluitingen te maken            juiste oriëntatie.
+                                                                                                                                                                   voordat de module in een rekbehuizing is gemonteerd.                                 4. Nadat beide uiteinden van de voedingskabel stevig zijn bevestigd, kunt u de
+                                                                                                                                                                   1. Schakel de voeding of de rekbehuizing uit en koppel de voedingskabel los.            module in een hoesje monteren en de voeding inschakelen.
+1. PW MOD – Accepteert een spanning van een andere module om de
+    pulsbreedte te regelen. Wanneer een jack is aangesloten, fungeert de MOD                                                                                       2. Steek de 16-pins connector van de voedingskabel in de aansluiting op de
+    MANUAL-regelaar als een MOD-ingangsniveauregelaar.                                                                                                                 voedingseenheid of rekbehuizing. De connector heeft een lipje dat wordt
+2. VCO OUT – Stuur het VCO-signaal naar een andere bron via een                                                                                                        uitgelijnd met de opening in de socket, zodat deze niet verkeerd kan worden
+    3,5 mm TS-kabel.                                                                                                                                                   geplaatst. Als de voeding geen contactdoos met sleutel heeft, zorg er dan voor
+                                                                                                                                                                       dat pen 1 (-12 V) met de rode streep op de kabel wordt georiënteerd.
+3. WAVEFORM – Selecteer driehoeks-, zaagtand- of pulsgolfvormen voor
+    de VCO.
+4. MOD MANUAL – Stelt de verhouding tussen het bovenste en onderste
+    gedeelte van de pulsgolf in.                                                                                                                                   Installatie
+5. RES – Versterkt de resonantiefrequenties die zijn geselecteerd met de CUTOFF                                                                                   De benodigde schroeven worden bij de module geleverd voor montage in een             Houd de module tegen de Eurorack-rails zodat elk van de montagegaten
+    FREQ-schuifregelaar, waardoor mogelijk VCF-oscillatie wordt veroorzaakt.                                                                                       Eurorack-koffer. Sluit de voedingskabel aan voor montage.                            is uitgelijnd met een rail met schroefdraad of een plaat met schroefdraad.
+6. CUTOFF FREQ – Past de afsnijfrequentie van het laagdoorlaatfilter aan.                                                                                                                                                                               Bevestig de schroeven halverwege om te beginnen, waardoor kleine
+                                                                                                                                                                   Afhankelijk van de rackbehuizing kan er een reeks vaste gaten zijn die 2 HP uit
+7. RANGE – Stelt het toonhoogtebereik van de VCO in in stappen van een octaaf.                                                                                                                                                                          aanpassingen aan de positionering mogelijk zijn terwijl u ze allemaal op één lijn
+                                                                                                                                                                   elkaar liggen over de lengte van de behuizing, of een rail waardoor individuele
+                                                                                                                                                                                                                                                        krijgt. Nadat de definitieve positie is bepaald, draait u de schroeven vast.
+8. PITCH – Stemt de toonhoogte af.                                                                                                                                 platen met schroefdraad langs de lengte van de behuizing kunnen schuiven.
+9. VCF/VCA SIG IN – Sluit inkomende signalen aan via 3,5 mm TS-kabels.                                                                                             De vrij bewegende plaatjes met schroefdraad maken een nauwkeurige
+                                                                                                                                                                   positionering van de module mogelijk, maar elke plaat moet ongeveer in
+                                                                                                                                                                   verhouding tot de montagegaten in uw module worden geplaatst voordat u de
+                                                                                                                                                                   schroeven bevestigt.
+20    110 VCO/VCF/VCA                                                                                                                                                                                                                                                                                            Quick Start Guide       21
+
+
+110 VCO/VCF/VCA Kontroller                                                                                                                                            Strömanslutning
+                      (1) (2)               (9)                                 10. SIG LEVEL – Justera nivån på signalerna som är anslutna till ingångarna.
+                                                                                                                                                                                           P1                                                                      P2
+                                                                                11. VCA OUT – Skickar VCA-signalen via 3,5 mm TS-kabel med antingen höga eller                                           Red Stripe
+                                                                                     låga signalnivåer.                                                                                2        1                                                              1        2
+                                                                                12. INITIAL GAIN – Justerar den initiala förstärkningsnivån när det inte finns
+             (3)                                                                     någon styrspänning. De intilliggande lysdioderna tänds för att indikera signal
+                                                                                     (grön) och överbelastning (röd).                                                                10         9                                                                                            HOT USED
+
+             (4)                                                                                                                                                                                                                                             15         16                   + 12V                     + 12V
+                                                               (10)             13. MOD LEVEL – Justerar nivån på signalen som är ansluten till det tillhörande                                                        200 mm ± 10
+             (5)                                                                     MOD IN-uttaget.                                                                                                                                                                                         GROUND                    GROUND
+             (6)
+             (7)                                                                14. MOD IN – Accepterar spänningar som styr eller modulerar VCO, VCF eller VCA.                                                                                                                              - 12V                     - 12V
+                                                               (11)
+
+             (8)                                               (12)                                                                                                                     Connect end P1 to the module socket
+                                                                                                                                                                                        Connect end P2 to the power supply
+
+                                                               (13)
+                                                                                                                                                                      Modulen levereras med den strömkabel som krävs för att ansluta till ett vanligt      3. Sätt i 10-polig kontakt i uttaget på baksidan av modulen. Kontaktdonet har en
+                                                               (14)                                                                                                   Eurorack-nätaggregat. Följ dessa steg för att ansluta ström till modulen. Det är         flik som kommer i linje med uttaget för korrekt orientering.
+                                                                                                                                                                      lättare att göra dessa anslutningar innan modulen har monterats i ett rackfodral.    4. När båda ändarna av strömkabeln har anslutits ordentligt kan du montera
+                                                                                                                                                                      1. Stäng av strömmen eller rackhöljet och koppla bort strömkabeln.                       modulen i ett fodral och slå på strömförsörjningen.
+1. PW MOD – Accepterar en spänning från en annan modul för att styra                                                                                                  2. Sätt i den 16-poliga kontakten på strömkabeln i uttaget på nätaggregatet
+    pulsbredden. När ett uttag sätts in fungerar MOD MANUAL-kontrollen som en                                                                                             eller rackfodralet. Kontaktdonet har en flik som kommer i linje med springan
+    MOD-ingångsnivåkontroll.                                                                                                                                              i uttaget så att den inte kan sättas in felaktigt. Om strömförsörjningen
+2. VCO OUT – Skicka VCO-signalen till en annan källa via 3,5 mm TS-kabel.                                                                                                 inte har ett nyckeluttag, se till att orientera stift 1 (-12 V) med den röda
+                                                                                                                                                                          remsan på kabeln.
+3. WAVEFORM – Välj triangel-, sågtand- eller pulsvågformer för VCO.
+4. MOD MANUAL – Ställer in förhållandet mellan de övre och nedre delarna av
+
+                                                                                                                                                                      Installation
+    pulsvågen.
+5. RES – Ökar de resonansfrekvenser som valts med CUTOFF FREQ-reglaget,
+    vilket kan orsaka VCF-svängning.                                                                                                                                  De nödvändiga skruvarna ingår i modulen för montering i ett Eurorack-fodral.         Håll modulen mot Eurorack-skenorna så att var och en av monteringshålen ligger
+6. CUTOFF FREQ – Justerar avgränsningsfrekvensen för lågpassfiltret.                                                                                                  Anslut strömkabeln före montering.                                                   i linje med en gängad skena eller gängad platta. Fäst skruvarna delvis för att
+7. RANGE – Ställer in tonhöjdsområdet för VCO i oktavsteg.                                                                                                                                                                                                 börja, vilket gör det möjligt att justera små positioner medan du justerar dem
+                                                                                                                                                                      Beroende på stativhöljet kan det finnas en serie fasta hål som är åtskilda 2 hk
+                                                                                                                                                                                                                                                           alla. När den slutliga positionen har fastställts drar du åt skruvarna.
+8. PITCH – Finjusterar tonhöjden.                                                                                                                                     längs höljets längd eller ett spår som gör att enskilda gängade plattor kan
+9. VCF/VCA SIG IN – Anslut inkommande signaler via 3,5 mm TS-kablar.                                                                                                  glida längs höljets längd. De fritt rörliga gängade plattorna möjliggör exakt
+                                                                                                                                                                      positionering av modulen, men varje platta bör placeras i ungefärlig relation till
+                                                                                                                                                                      monteringshålen i din modul innan skruvarna fästs.
+22    110 VCO/VCF/VCA                                                                                                                                                                                                                                                                                 Quick Start Guide      23
+
+
+110 VCO/VCF/VCA Sterowanica                                                                                                                                     Podłączenie Zasilania
+                      (1) (2)               (9)                                 10. SIG LEVEL – Dostosuj poziom sygnałów podłączonych do wejść.
+                                                                                                                                                                                    P1                                                                    P2
+                                                                                11. VCA OUT – Wysyła sygnał VCA przez kabel TS 3,5 mm z wysokim lub niskim                                        Red Stripe
+                                                                                     poziomem sygnału.                                                                          2        1                                                            1        2
+                                                                                12. INITIAL GAIN – Reguluje początkowy poziom wzmocnienia, gdy nie ma
+             (3)                                                                     napięcia sterującego. Sąsiednie diody LED zaświecą się, wskazując sygnał
+                                                                                     (zielony) i przeciążenie (czerwony).                                                      10        9                                                                                         HOT USED
+
+             (4)                                                                                                                                                                                                                                    15         16                  + 12V                    + 12V
+                                                              (10)              13. MOD LEVEL – Regulacja poziomu sygnału podłączonego do skojarzonego                                                         200 mm ± 10
+             (5)                                                                     gniazda MOD IN.                                                                                                                                                                               GROUND                   GROUND
+             (6)
+             (7)                                                                14. MOD IN – Akceptuje napięcia sterujące lub modulujące VCO, VCF lub VCA.                                                                                                                         - 12V                    - 12V
+                                                              (11)
+
+             (8)                                              (12)                                                                                                               Connect end P1 to the module socket
+                                                                                                                                                                                 Connect end P2 to the power supply
+
+                                                              (13)
+                                                                                                                                                                Do modułu dołączony jest wymagany kabel zasilający do podłączenia do              3. Włóż 10-pinowe złącze do gniazda z tyłu modułu. Złącze ma wypustkę,
+                                                              (14)                                                                                              standardowego systemu zasilania Eurorack. Wykonaj poniższe czynności,                 która będzie wyrównana z gniazdem, aby zapewnić prawidłową orientację.
+                                                                                                                                                                aby podłączyć zasilanie do modułu. Łatwiej jest wykonać te połączenia przed       4. Po solidnym zamocowaniu obu końców kabla zasilającego można zamontować
+                                                                                                                                                                zamontowaniem modułu w obudowie rack.                                                 moduł w obudowie i włączyć zasilacz.
+1. PW MOD – Akceptuje napięcie z innego modułu, aby kontrolować szerokość                                                                                      1. Wyłącz zasilacz lub obudowę szafy i odłącz kabel zasilający.
+    impulsu. Kiedy wtyczka jest włożona, regulator MOD MANUAL działa jako                                                                                       2. Włóż 16-stykowe złącze przewodu zasilającego do gniazda w zasilaczu lub
+    regulator poziomu wejścia MOD.                                                                                                                                  w szafie typu Rack. Złącze ma wypustkę, która będzie wyrównana ze szczeliną
+2. VCO OUT – Wyślij sygnał VCO do innego źródła za pomocą kabla TS 3,5 mm.                                                                                          w gnieździe, więc nie można jej nieprawidłowo włożyć. Jeśli zasilacz nie ma
+                                                                                                                                                                    gniazda z kluczem, należy zorientować styk 1 (-12 V) z czerwonym paskiem
+3. WAVEFORM – Wybierz przebiegi trójkątne, piłokształtne lub impulsowe                                                                                              na kablu.
+    dla VCO.
+4. MOD MANUAL – Ustawia stosunek między górną i dolną częścią fali tętna.
+5. RES – Wzmacnia częstotliwości rezonansowe wybrane za pomocą suwaka
+    CUTOFF FREQ, potencjalnie powodując oscylacje VCF.                                                                                                          Instalacja
+6. CUTOFF FREQ – Regulacja częstotliwości odcięcia filtra dolnoprzepustowego.                                                                                   Do modułu dołączone są niezbędne śruby do montażu w skrzynce Eurorack.            Przytrzymaj moduł na szynach Eurorack, tak aby każdy z otworów montażowych
+7. RANGE – Ustawia zakres wysokości dźwięku VCO w krokach oktawowych.                                                                                           Podłącz kabel zasilający przed montażem.                                          był wyrównany z szyną gwintowaną lub płytą gwintowaną. Wkręć śruby
+                                                                                                                                                                                                                                                  częściowo, aby rozpocząć, co pozwoli na drobne korekty położenia, gdy wszystkie
+8. PITCH – Dostraja boisko.                                                                                                                                     W zależności od obudowy szafy może występować szereg stałych otworów
+                                                                                                                                                                                                                                                  zostaną wyrównane. Po ustaleniu ostatecznej pozycji dokręcić śruby.
+9. VCF/VCA SIG IN – Podłącz przychodzące sygnały kablami TS 3,5 mm.                                                                                             rozmieszczonych w odstępach 2 HP na całej długości obudowy lub prowadnica,
+                                                                                                                                                                która umożliwia przesuwanie pojedynczych gwintowanych płyt wzdłuż całej
+                                                                                                                                                                obudowy. Swobodnie poruszające się gwintowane płytki umożliwiają precyzyjne
+                                                                                                                                                                ustawienie modułu, ale każda płyta powinna być ustawiona w przybliżeniu w
+                                                                                                                                                                stosunku do otworów montażowych w module przed przykręceniem śrub.
+24   110 VCO/VCF/VCA                                                                                                                                                          Quick Start Guide   25
+
+
+110 VCO/VCF/VCA コントロール                                                                            電源接続
+                 (1) (2)   (9)                   10. SIG LEVEL – 入力に接続されている信号のレベルを調整します。
+                                                                                                              P1                                         P2
+                                                 11. VCA OUT – 信号レベルが高いまたは低い 3.5 mm TS ケーブルを介                           Red Stripe
+                                                     して VCA 信号を送信します。
+                                                                                                         2         1                                 1        2
+                                                 12. INITIAL GAIN – 制御電圧が存在しない場合の初期ゲインレベル
+           (3)                                       を調整します。隣接する LED が点灯して、信号（緑）と過負荷
+                                                     (赤) を示します。                                          10        9                                               HOT USED
+
+           (4)                                                                                                                                      15        16
+                                                 13. MOD LEVEL – 関連する MOD IN ジャックに接続されている信号の
+                                                                                                                                                                   + 12V           + 12V
+                                      (10)                                                                                           200 mm ± 10
+           (5)                                     レベルを調整します。                                                                                                      GROUND          GROUND
+           (6)
+           (7)                                   14. MOD IN – VCO, VCF, または VCA を制御または変調する電圧を受け                                                                    - 12V           - 12V
+                                      (11)         入れます。
+
+
+           (8)                        (12)                                                                Connect end P1 to the module socket
+                                                                                                          Connect end P2 to the power supply
+
+                                      (13)
+                                                                                                  モジュールには、標準の Eurorack 電源システムに接続するために              3. モジュールの背面にあるソケットに 10 ピンコネクタを挿入し
+                                      (14)                                                        必要な電源ケーブルが付属しています。次の手順に従って、電源を                     ます。コネクタには、正しい方向に向けてソケットと位置合わせ
+                                                                                                  モジュールに接続します。モジュールをラックケースに取り付ける                     するタブがあります。
+                                                                                                  前に、これらの接続を行う方が簡単です。
+                                                                                                                                                   4. 電源ケーブルの両端をしっかりと取り付けたら、モジュールをケ
+                                                                                                  1. 電源装置またはラックケースの電源を切り、電源ケーブルを外し                   ースに取り付けて電源を入れます。
+1. PW MOD – パルス幅を制御するために、別のモジュールからの電                                                               ます。
+   圧を受け入れます。ジャックが挿入されると、MOD MANUAL コント
+   ロールは MOD 入力レベルコントロールとして機能します。
+                                                                                                  2. 電源ケーブルの 16 ピンコネクタを電源装置またはラックケース
+                                                                                                   のソケットに挿入します。コネクタにはソケットの隙間に合うタ
+2. VCO OUT – 3.5 mm TS ケーブルを介して VCO 信号を別のソースに送                                                     ブが付いているので、間違って挿入することはできません。電源
+     信します。                                                                                         装置にキー付きソケットがない場合は、必ずピン 1 (-12 V) をケー
+3. WAVEFORM – VCO の三角形、鋸歯状、またはパルス波形を選択し                                                            ブルの赤いストライプに向けてください。
+     ます。
+4. MOD MANUAL – 脈波の上部と下部の比率を設定します。
+5. RES – CUT OFF FREQ スライダーで選択された共振周波数をブースト
+   し、VCF 発振を引き起こす可能性があります。                                                                        インストール
+6. CUTOFF FREQ – ローパスフィルターのカットオフ周波数を調整し                                                           モジュールに含まれています。取り付ける前に電源ケーブルを接                    モジュールを Eurorack レールに押し付けて、各取り付け穴がネジ
+     ます。                                                                                          続してください。                                         付きレールまたはネジ付きプレートと揃うようにします。開始の
+                                                                                                                                                   途中でネジを取り付けます。これにより、すべてのネジを揃えな
+7. RANGE – VCO のピッチ範囲をオクターブ単位で設定します。                                                              ラックケースによっては、ケースの長さに沿って 2 HP 間隔で配置                がら、位置を微調整できます。最終位置が決まったら、ネジを締
+8. PITCH – ピッチを微調整します。                                                                            された一連の固定穴、または個々のネジ付きプレートをケースの                    めます。
+                                                                                                  長さに沿ってスライドできるトラックが存在する場合があります。
+9. VCF/VCA SIG IN – 3.5 mm TS ケーブルを介して着信信号を接続し                                                    自由に動くネジ付きプレートにより、モジュールを正確に配置でき
+     ます。                                                                                          ますが、ネジを取り付ける前に、各プレートをモジュールの取り付
+                                                                                                  け穴とほぼ同じ位置に配置する必要があります。
+26   110 VCO/VCF/VCA                                                                                                                                                           Quick Start Guide   27
+
+
+110 VCO/VCF/VCA 控制                                                                                 电源连接
+                (1) (2)   (9)                    10. SIG LEVEL – 调整连接到输入的信号电平。
+                                                                                                               P1                                         P2
+                                                 11. VCA OUT – 通过 3.5 mm TS 电缆以高或低信号电平发送 VCA 信号。                         Red Stripe
+                                                                                                           2        1                                 1        2
+                                                 12. INITIAL GAIN – 当不存在控制电压时, 调整初始增益水平。
+                                                     相邻的 LED 指示灯将点亮, 以指示信号 (绿色) 和过载 (红色)。
+         (3)                                     13. MOD LEVEL – 调整连接到相关 MOD IN 插孔的信号的电平。
+                                                                                                          10        9                                               HOT USED
+
+         (4)                                     14. MOD IN – 接受控制或调制 VCO, VCF 或 VCA 的电压。                                                            15        16   + 12V           + 12V
+                                     (10)                                                                                             200 mm ± 10
+         (5)                                                                                                                                                        GROUND          GROUND
+         (6)                                                                                                                                                        - 12V           - 12V
+         (7)                         (11)
+
+         (8)                         (12)                                                                  Connect end P1 to the module socket
+                                                                                                           Connect end P2 to the power supply
+
+                                     (13)
+                                                                                                   该模块随附所需的电源线, 用于连接到标准 Eurorack 电源系统。              3. 将 10 针连接器插入模块背面的插槽中。 连接器具有一个卡舌,
+                                     (14)                                                          请按照以下步骤将电源连接到模块。 在将模块安装到机架盒中                       该卡舌将与插座对齐以正确定向。
+                                                                                                   之前, 进行这些连接会更容易。
+                                                                                                                                                    4. 在牢固连接电源线的两端之后, 您可以将模块安装在盒中并打开
+                                                                                                   1. 关闭电源或机架式机箱的电源, 然后断开电源线的连接。                      电源。
+
+1. PW MOD – 接受来自另一个模块的电压以控制脉冲宽度。 插入插                                                               2. 将电源线上的 16 针连接器插入电源或机架盒上的插座。 该连接
+                                                                                                      器具有一个卡舌, 该卡舌将与插槽中的间隙对齐, 因此不会被错
+   孔时, MOD MANUAL 控件用作 MOD 输入电平控件。
+                                                                                                      误地插入。 如果电源没有键控插座, 请确保将插针 1 (-12 V) 的方
+2. VCO OUT – 通过 3.5 mm TS 电缆将 VCO 信号发送到另一个信号源。                                                       向与电缆上的红色条纹对准。
+3. WAVEFORM – 为 VCO 选择三角波， 锯齿波或脉冲波形。
+4. MOD MANUAL – 设置脉搏波的上部和下部之间的比率。
+5. RES – 增强使用 CUTOFF FREQ 滑块选择的共振频率, 有可能导致
+   VCF 振荡。                                                                                         安装
+6. CUTOFF FREQ – 调整低通滤波器的截止频率。                                                                     模块随附了必要的螺钉, 用于将其安装在 Eurorack 箱中。 安装前,            将模块靠在 Eurorack 导轨上, 以使每个安装孔都与螺纹导轨或
+7. RANGE – 以八度为单位设置VCO 的音高范围。                                                                      请先连接电源线。                                         螺纹板对齐。 从头开始固定螺丝, 在对齐时可以对位置进行细微
+                                                                                                                                                    调整。 确定最终位置后, 拧紧螺钉。
+8. PITCH – 微调音高。                                                                                   根据机架机箱的不同, 可能会有一系列沿机箱长度方向相距 2 HP
+                                                                                                   的固定孔, 或者是一条允许单个螺纹板沿机箱长度方向滑动的
+9. VCF/VCA SIG IN – 通过 3.5 mm TS 电缆连接输入信号。                                                         导轨。 可以自由移动的螺纹板可以精确定位模块, 但是在安装螺钉
+                                                                                                   i之前, 应将每个板的位置与模块上的安装孔大致成一定关系。
+28     110 VCO/VCF/VCA                                                                                                               Quick Start Guide   29
+
+
+Specifications                                                                   技术参数
+ Inputs                                                                          输入项
+
+ Pulse width mod                                                                 脉宽调制
+    Type                                 3.5 mm TS jack, DC coupled               类型           3.5 mm TS 插孔, 直流耦合
+    Impedance                            >70 kΩ, unbalanced                       阻抗           >70 kΩ, 不平衡
+    Maximum input level                  0 V to +10 V, 4% per volt                最大输入电平       0 V 至 +10 V, 每伏 4%
+                                                                                 信号输入
+ Signal input
+    Type                                 4 x 3.5 mm TS jacks, AC coupled
+                                                                                  类型           4 x 3.5 mm TS 插孔, 交流耦合
+                                                                                  阻抗           >50 kΩ, 不平衡
+    Impedance                            >50 kΩ, unbalanced
+                                                                                  最大输入电平       +17 dBu @ 单位增益
+    Max input level                      +17 dBu @ unity gain
+                                                                                 VCO Mod 输入
+ VCO mod input
+                                                                                  类型           2 个 3.5 mm TS 插孔, 总结
+    Type                                 2 x 3.5 mm TS jacks, summed
+                                                                                  阻抗           >50 kΩ, 不平衡
+    Impedance                            >50 kΩ, unbalanced
+                                                                                  简历范围         0 V 至 +10 V, 1 V /八度
+    CV range                             0 V to +10 V, 1 V/oct
+                                                                                 VCF 模组输入
+ VCF mod input
+                                                                                  类型           2 个 3.5 mm TS 插孔, 总结
+    Type                                 2 x 3.5 mm TS jacks, summed
+                                                                                  阻抗           >50 kΩ, 不平衡
+    Impedance                            >50 kΩ, unbalanced
+                                                                                  简历范围         0 V 至 +10 V, 1 V /八度
+    CV range                             0 V to +10 V, 1 V/oct
+                                                                                 VCA Mod 输入
+ VCA mod input                                                                    类型           2 个 3.5 mm TS 插孔, 总结
+    Type                                 2 x 3.5 mm TS jacks, summed              阻抗           >50 kΩ, 不平衡
+    Impedance                            >50 kΩ, unbalanced                       简历范围         0 V 至 +10 V, 通常为 1 V 每 10 dB
+    CV range                             0 V to +10 V, typically 1 V per 10 dB
+                                                                                 产出
+ Outputs
+                                                                                 VCO 输出
+ VCO output                                                                       类型           3.5 mm TS 插孔, 直流耦合
+   Type                                  3.5 mm TS jack, DC coupled               阻抗           1 kΩ, 不平衡
+   Impedance                             1 kΩ, unbalanced                         最大输出水平       10 V p-p
+   Max output level                      10 V p-p                                 频率范围无外部简历    <10 Hz 至 500 Hz
+   Frequency range with no external CV   <10 Hz to 500 Hz                         频率范围使用外部简历   <1 Hz 至 30 kHz
+   Frequency range using external CV     <1 Hz to 30 kHz                         VCA 输出
+ VCA output                                                                       类型           2 x 3.5 mm TS 插孔, 交流电耦合的
+   Type                                  2 x 3.5 mm TS jacks, AC coupled          高阻抗          1 kΩ, 不平衡
+   High impedance                        1 kΩ, unbalanced                         低阻抗          3 kΩ, 不平衡
+   Low impedance                         3 kΩ, unbalanced                         高最大输出水平      +18 dBu
+   High max output level                 +18 dBu                                  低最大输出水平      -2 dBu
+   Low max output level                  -2 dBu                                   高输出噪音        <-60 dBu, 22 Hz - 22 kHz
+   High output noise                     <-60 dBu, 22 Hz -22 kHz                  低输出噪音        <-80 dBu, 22 Hz - 22 kHz
+   Low output noise                      <-80 dBu, 22 Hz -22 kHz                 控制项
+ Controls                                                                         脉冲宽度手册       50% 至分钟
+     Pulse width manual                  50% to min                               波形图          三角形, 锯齿形, 脉冲
+     Waveform                            Triangle, sawtooth, pulse                范围           32', 16', 8', 4', 2'
+     Range                               32’, 16’, 8’, 4’, 2’                     沥青           2 个八度音程
+     Pitch                               2 octave range                           截止频率         20 Hz 至 20 kHz
+                                                                                  谐振           产生自振荡
+     Cutoff frequency                    20 Hz to 20 kHz
+                                                                                  信号等级         -∞ 至单位增益
+     Resonance                           Off to self oscillation
+                                                                                  模组水平         -∞ 至单位增益
+     Sig in level                        -∞ to unity gain
+                                                                                  VCA 初始增益     -∞ 至单位增益
+     Mod in level                        -∞ to unity gain
+                                                                                 力量
+     VCA initial gain                    -∞ to unity gain
+                                                                                  电源供应         欧陆架
+ Power                                                                            电流消耗         80 mA (+12 V), 50 mA (-12 V)
+     Power supply                        Eurorack                                身体的
+     Current draw                        80 mA (+12 V), 50 mA (-12 V)
+                                                                                  方面           81 x 129 x 46 mm (3.2 x 5.1 x 1.8")
+ Physical                                                                         机架单位         16 HP
+     Dimensions                          81 x 129 x 46 mm (3.2 x 5.1 x 1.8")      重量           0.19 kg (0.42 lbs)
+     Rack units                          16 HP
+     Weight                              0.19 kg (0.42 lbs)
+30     110 VCO/VCF/VCA                                                                                                                                                               Quick Start Guide   31
+
+FEDERAL COMMUNICATIONS                                                                                           Correct disposal of this product: This symbol indicates that this
+                                                                                                                 product must not be disposed of with household waste,
+COMMISSION COMPLIANCE                                                                                            according to the WEEE Directive (2012/19/EU) and your
+                                                                                                                 national law. This product should be taken to a collection
+INFORMATION                                                                                                      center licensed for the recycling of waste electrical and
+                                                                                                                 electronic equipment (EEE). The mishandling of this type of
+                                                                                                                 waste could have a possible negative impact on the
+                                                                                                                 environment and human health due to potentially hazardous
+     Behringer                                                                                                   substances that are generally associated with EEE. At the same
+                                                                                         time, your cooperation in the correct disposal of this product will contribute to the
+     110 VCO/VCF/VCA                                                                     efficient use of natural resources. For more information about where you can take
+                                                                                         your waste equipment for recycling, please contact your local city office, or your
+                                                                                         household waste collection service.
+Responsible Party Name:              Music Tribe Commercial NV Inc.
+Address:                             122 E. 42nd St.1,                                   型号: 110 VCO/VCF/VCA
+                                     8th Floor NY, NY 10168,                             合成器与采样器
+                                     United States
+                                                                                         制造商: Empower Tribe Commercial FZE
+Email Address:                       legal@musictribe.com                                Made in China 中国制造
+                                                                                         CAN ICES–003 (B)/NMB–003 (B)
+110 VCO/VCF/VCA
+This equipment has been tested and found to comply with the limits for a Class B
+digital device, pursuant to part 15 of the FCC Rules. These limits are designed
+to provide reasonable protection against harmful interference in a residential
+installation. This equipment generates, uses and can radiate radio frequency
+energy and, if not installed and used in accordance with the instructions, may cause
+harmful interference to radio communications. However, there is no guarantee that
+interference will not occur in a particular installation. If this equipment does cause
+harmful interference to radio or television reception, which can be determined
+by turning the equipment off and on, the user is encouraged to try to correct the
+interference by one or more of the following measures:
+• Reorient or relocate the receiving antenna.
+• Increase the separation between the equipment and receiver.
+• Connect the equipment into an outlet on a circuit different from that to which the
+  receiver is connected.
+• Consult the dealer or an experienced radio/TV technician for help.
+
+This equipment complies with Part 15 of the FCC rules. Operation is subject to the
+following two conditions:
+(1) this device may not cause harmful interference, and
+(2) this device must accept any interference received, including interference that may
+cause undesired operation.
+Important information:
+Changes or modifications to the equipment not expressly approved by Music Tribe
+can void the user’s authority to use the equipment.
+
+
+
+
+Hereby, Music Tribe declares that this product is in compliance with General Product
+Safety Regulation (EU) 2023/988, Directive 2014/30/EU, Directive 2011/65/EU and
+Amendment 2015/863/EU, Directive 2012/19/EU, Regulation 519/2012 REACH SVHC
+and Directive 1907/2006/EC.
+Full text of EU DoC is available at https://community.musictribe.com/
+EU Representative: Music Tribe Brands DK A/S
+Address: Gammel Strand 44, DK-1202 København K, Denmark
+UK Representative: Music Tribe Brands UK Ltd.
+Address: 8th Floor, 20 Farringdon Street London EC4A 4AB, United Kingdom
+We Hear You
+

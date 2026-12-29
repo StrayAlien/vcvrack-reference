@@ -1,0 +1,131 @@
+Quick Start Guide
+110 VCO/VCF/VCA                                                      (9)     VCF/VCA SIG IN – Connect incoming signals via 3.5 mm
+                                                                             TS cables.
+
+Legendary Analog VCO/VCF/VCA                                         (10)    SIG LEVEL – Adjust the level of the signals connected to
+                                                                             the inputs.
+Module for Eurorack
+                                                                     (11)    VCA OUT – Sends the VCA signal via 3.5 mm TS cable with
+                                                                             either high or low signal levels.
+Controls
+                                                                     (12)    INITIAL GAIN – Adjusts the initial gain level when there is
+                                                                             no control voltage present. The adjacent LEDs will light to
+           (1) (2)                      (9)                                  indicate signal (green) and overload (red).
+                                                                     (13)    MOD LEVEL – Adjusts the level of the signal connected to
+                                                                             the associated MOD IN jack.
+                                                                     (14)    MOD IN – Accepts voltages that control or modulate the
+                                                                             VCO, VCF or VCA.
+(3)
+(4)                                                                  Power Connection
+(5)                                                           (10)
+(6)
+(7)                                                           (11)
+
+(8)                                                           (12)
+                                                                     The module comes with the required power cable for connecting
+                                                              (13)   to a standard Eurorack power supply system. Follow these
+                                                                     steps to connect power to the module. It is easier to make
+                                                                     these connections before the module has been mounted into
+                                                                     a rack case.
+                                                              (14)   1.     Turn the power supply or rack case power off and
+                                                                            disconnect the power cable.
+(1)     PW MOD – Accepts a voltage from another module               2.     Insert the 16-pin connector on the power cable into the
+        to control the pulse width. When a jack is inserted the             socket on the power supply or rack case. The connector has
+        MOD MANUAL control acts as a MOD input level control.               a tab that will align with the gap in the socket, so it cannot
+(2)     VCO OUT – Send the VCO signal to another source via                 be inserted incorrectly. If the power supply does not have
+        3.5 mm TS cable.                                                    a keyed socket, be sure to orient pin 1 (-12 V) with the red
+                                                                            stripe on the cable.
+(3)     WAVEFORM – Select triangle, sawtooth or pulse
+        waveforms for the VCO.                                       3.     Insert the 10-pin connector into the socket on the back of
+                                                                            the module. The connector has a tab that will align with the
+(4)     MOD MANUAL – Sets the ratio between the upper and                   socket for correct orientation.
+        lower portions of the pulse wave.
+                                                                     4.     After both ends of the power cable have been securely
+(5)     RES – Boosts the resonance frequencies selected with the            attached, you may mount the module in a case and turn on
+        CUTOFF FREQ slider, potentially causing VCF oscillation.            the power supply.
+(6)     CUTOFF FREQ – Adjusts the cutoff frequency of the
+        low-pass filter.
+(7)     RANGE – Sets the pitch range of the VCO in octave steps.
+(8)     PITCH – Fine tunes the pitch.
+
+
+
+V 1.0
+2      110 VCO/VCF/VCA
+
+Installation                                                          Outputs
+                                                                      VCO output
+The necessary screws are included with the module for mounting
+in a Eurorack case. Connect the power cable before mounting.           Type                      3.5 mm TS jack, DC coupled
+Depending on the rack case, there may be a series of fixed holes       Impedance                 1 kΩ, unbalanced
+spaced 2 HP apart along the length of the case, or a track that
+allows individual threaded plates to slide along the length            Max output level          10 V p-p
+of the case. The free-moving threaded plates allow precise
+positioning of the module, but each plate should be positioned in      Frequency range with no   <10 Hz to 500 Hz
+                                                                       external CV
+the approximate relation to the mounting holes in your module
+before attaching the screws.                                           Frequency range using     <1 Hz to 30 kHz
+Hold the module against the Eurorack rails so that each of the         external CV
+mounting holes are aligned with a threaded rail or threaded           VCA output
+plate. Attach the screws part way to start, which will allow
+small adjustments to the positioning while you get them all                                      2 x 3.5 mm TS jacks, AC
+                                                                       Type
+aligned. After the final position has been established, tighten the                              coupled
+screws down.
+                                                                       High impedance            1 kΩ, unbalanced
+
+Specifications                                                         Low impedance             3 kΩ, unbalanced
+                                                                       High max output level     +18 dBu
+    Inputs
+    Pulse width mod                                                    Low max output level      -2 dBu
+
+     Type                            3.5 mm TS jack, DC coupled        High output noise         <-60 dBu, 22 Hz -22 kHz
+
+     Impedance                       >70 kΩ, unbalanced                Low output noise          <-80 dBu, 22 Hz -22 kHz
+                                                                      Controls
+     Maximum input level             0 V to +10 V, 4% per volt
+                                                                       Pulse width manual        50% to min
+    Signal input
+                                                                       Waveform                  Triangle, sawtooth, pulse
+                                     4 x 3.5 mm TS jacks,
+     Type                                                              Range                     32’, 16’, 8’, 4’, 2’
+                                     AC coupled
+     Impedance                       >50 kΩ, unbalanced                Pitch                     2 octave range
+     Max input level                 +17 dBu @ unity gain              Cutoff frequency          20 Hz to 20 kHz
+    VCO mod input                                                      Resonance                 Off to self oscillation
+                                     2 x 3.5 mm TS jacks,              Sig in level              -∞ to unity gain
+     Type                            summed
+                                                                       Mod in level              -∞ to unity gain
+     Impedance                       >50 kΩ, unbalanced
+                                                                       VCA initial gain          -∞ to unity gain
+     CV range                        0 V to +10 V, 1 V/oct
+                                                                      Power
+    VCF mod input                                                      Power supply              Eurorack
+                                     2 x 3.5 mm TS jacks,              Current draw              80 mA (+12 V), 50 mA
+     Type                            summed                                                      (-12 V)
+     Impedance                       >50 kΩ, unbalanced               Physical
+     CV range                        0 V to +10 V, 1 V/oct                                       81 x 129 x 46 mm
+                                                                       Dimensions                (3.2 x 5.1 x 1.8")
+    VCA mod input
+                                                                       Rack units                16 HP
+                                     2 x 3.5 mm TS jacks,
+     Type                            summed                            Weight                    0.19 kg (0.42 lbs)
+     Impedance                       >50 kΩ, unbalanced
+     CV range                        0 V to +10 V, typically 1 V
+                                     per 10 dB
+                                                                                                                                  Quick Start Guide            3
+
+
+
+
+LEGAL DISCLAIMER
+Music Tribe accepts no liability for any loss which may be suffered by any person who relies either wholly or in part upon any description, photograph,
+or statement contained herein. Technical specifications, appearances and other information are subject to change without notice. All trademarks are the property
+of their respective owners. Midas, Klark Teknik, Lab Gruppen, Lake, Tannoy, Turbosound, TC Electronic, TC Helicon, Behringer, Bugera, Auratone and Coolaudio are
+trademarks or registered trademarks of Music Tribe Global Brands Ltd. © Music Tribe Global Brands Ltd. 2020 All rights reserved.
+
+
+LIMITED WARRANTY
+For the applicable warranty terms and conditions and additional information regarding Music Tribe’s Limited Warranty, please see complete details online at
+musictribe.com/warranty.
+

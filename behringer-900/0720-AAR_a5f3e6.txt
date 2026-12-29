@@ -1,0 +1,385 @@
+Quick Start Guide
+902 VOLTAGE                                                         Power Connection
+CONTROLLED AMPLIFIER                                                The 902 VCA comes with the required power cable for connecting
+                                                                    to a standard Eurorack power supply system. Follow these steps
+                                                                    to connect power to the module. It is easier to make these
+Legendary Analog VCA Module                                         connections before the module has been mounted into a rack case.
+for Eurorack
+
+Controls
+
+
+
+                                                                    1.    Turn the power supply or rack case power off and
+                                                  (1)                     disconnect the power cable.
+                                                                    2.    Insert the 16-pin connector on the power cable into the
+                                                                          socket on the power supply or rack case. The connector has
+                                                                          a tab that will align with the gap in the socket, so it cannot
+                                                  (2)                     be inserted incorrectly. If the power supply does not have
+                                                                          a keyed socket, be sure to orient pin 1 (-12 V) with the
+                                                                          red stripe on the cable.
+                                                                    3.    Insert the 10-pin connector into the socket on the back of
+            (3)                                   (4)                     the module. The connector has a tab that will align with the
+                                                                          socket for correct orientation.
+                                                                    4.    After both ends of the power cable have been securely
+                                                  (5)                     attached, you may mount the module in a case and turn on
+                                                                          the power supply.
+
+
+                                                                    Installation
+                                                                    The necessary screws are included with the module for mounting
+(1)     CONTROL MODE (LIN/EXP) rocker switch toggles                in a Eurorack case. Connect the power cable before mounting.
+        between linear and logarithmic response modes.
+                                                                    Depending on the rack case, there may be a series of fixed holes
+(2)     FIXED CONTROL VOLTAGE knob allows you to manually           spaced 2 HP apart along the length of the case, or a track that
+        set a control voltage.                                      allows individual threaded plates to slide along the length
+                                                                    of the case. The free-moving threaded plates allow precise
+(3)     SIG IN input jacks accept audio and control signals over
+                                                                    positioning of the module, but each plate should be positioned in
+        cables with 3.5 mm TS connectors. These dual inputs
+                                                                    the approximate relation to the mounting holes in your module
+        allow the unit to amplify two signals simultaneously.
+                                                                    before attaching the screws.
+(4)     SIG OUT output jacks send out amplified audio and control
+                                                                    Hold the module against the Eurorack rails so that each of the
+        signals over cables with 3.5 mm TS connectors.
+                                                                    mounting holes are aligned with a threaded rail or threaded plate.
+(5)     CONTROL INPUTS accept control voltage signals from          Attach the screws part way to start, which will allow small
+        other modules to change the amplification level.            adjustments to the positioning while you get them all aligned.
+                                                                    After the final position has been established, tighten the
+                                                                    screws down.
+
+
+
+
+V 1.0
+2     902 VOLTAGE CONTROLLED AMPLIFIER                                                                                                                                                                                                                   Quick Start Guide           3
+
+(ES) Controles                                                      Conexión eléctrica                                                      (FR) Réglages                                                      Connexion électrique
+                                                                    El 902 VCA viene con el cable de alimentación necesario para                                                                               Le 902 VCA est livré avec le câble d’alimentation requis pour la
+                                                                    conectarse a un sistema de suministro de energía Eurorack                                                                                  connexion à un système d’alimentation standard Eurorack. Suivez
+                                                                    estándar. Siga estos pasos para conectar la alimentación al                                                                                ces étapes pour connecter l’alimentation au module. Il est plus
+                                                                    módulo. Es más fácil realizar estas conexiones antes de que el                                                                             facile d’effectuer ces connexions avant que le module n’ait été
+                                                                    módulo se haya montado en una caja de rack.                                                                                                monté dans un boîtier en rack.
+                                                (1)                                                                                                                                         (1)
+
+
+                                                (2)                                                                                                                                         (2)
+
+
+           (3)                                  (4)                 1.     Apague la fuente de alimentación o la caja del bastidor                    (3)                                   (4)                1.     Mettez le bloc d’alimentation ou le boîtier de rack hors
+                                                                           y desconecte el cable de alimentación.                                                                                                     tension et débranchez le câble d’alimentation.
+                                                                    2.     Inserte el conector de 16 clavijas del cable de alimentación                                                                        2.     Insérez le connecteur à 16 broches du câble d’alimentation
+                                                (5)                        en la toma de la fuente de alimentación o en la caja del                                                         (5)                       dans la prise du bloc d’alimentation ou du boîtier du rack.
+                                                                           bastidor. El conector tiene una pestaña que se alineará                                                                                    Le connecteur a une languette qui s’alignera avec l’espace
+                                                                           con el espacio en el zócalo, por lo que no se puede insertar                                                                               dans la prise, de sorte qu’il ne peut pas être inséré de
+                                                                           incorrectamente. Si la fuente de alimentación no tiene un                                                                                  manière incorrecte. Si le bloc d’alimentation n’a pas de
+                                                                           enchufe con llave, asegúrese de orientar el pin 1 (-12 V)                                                                                  prise à clé, veillez à orienter la broche 1 (-12 V) avec la
+                                                                           con la raya roja en el cable.                                                                                                              bande rouge sur le câble.
+(1)    MODO DE CONTROL (LIN / EXP) El interruptor basculante                                                                                (1)   MODE DE CONTRÔLE (LIN / EXP) l’interrupteur à
+                                                                    3.     Inserte el conector de 10 pines en el zócalo en la parte                                                                            3.     Insérez le connecteur à 10 broches dans la prise à l’arrière
+       alterna entre los modos de respuesta lineal y logarítmica.                                                                                 bascule bascule entre les modes de réponse linéaire
+                                                                           posterior del módulo. El conector tiene una pestaña que se                                                                                 du module. Le connecteur a une languette qui s’alignera
+                                                                                                                                                  et logarithmique.
+(2)    VOLTAJE DE CONTROL FIJO La perilla le permite                       alineará con el enchufe para una orientación correcta.                                                                                     avec la prise pour une orientation correcte.
+       configurar manualmente un voltaje de control.                                                                                        (2)   TENSION DE CONTRÔLE FIXE Le bouton vous permet
+                                                                    4.     Una vez que ambos extremos del cable de alimentación se                                                                             4.     Une fois que les deux extrémités du câble d’alimentation
+                                                                                                                                                  de régler manuellement une tension de commande.
+(3)    SIG INLas tomas de entrada aceptan señales de audio y               hayan conectado de forma segura, puede montar el módulo                                                                                    ont été solidement fixées, vous pouvez monter le module
+       control a través de cables con conectores TS de 3,5 mm.             en una caja y encender la fuente de alimentación.                (3)   SIG INLes prises d’entrée acceptent les signaux audio et            dans un boîtier et allumer l’alimentation.
+       Estas entradas duales permiten que la unidad amplifique                                                                                    de contrôle via des câbles avec connecteurs TS de 3,5 mm.
+       dos señales simultáneamente.                                                                                                               Ces doubles entrées permettent à l’unité d’amplifier deux
+                                                                    Instalación                                                                   signaux simultanément.                                       Installation
+(4)    SIG OUT Las tomas de salida envían señales de control
+       y audio amplificadas a través de cables con conectores       Los tornillos necesarios se incluyen con el módulo para el montaje      (4)   SIG OUT les prises de sortie envoient des signaux audio et   Les vis nécessaires sont incluses avec le module pour le montage
+       TS de 3,5 mm.                                                en una caja Eurorack. Conecte el cable de alimentación antes                  de contrôle amplifiés via des câbles dotés de connecteurs    dans un boîtier Eurorack. Connectez le câble d’alimentation avant
+                                                                    del montaje.                                                                  TS de 3,5 mm.                                                le montage.
+(5)    ENTRADAS DE CONTROL Acepte señales de voltaje
+       de control de otros módulos para cambiar el nivel            Dependiendo de la caja del bastidor, puede haber una serie de           (5)   CONTRÔLE DES ENTRÉES accepter les signaux                    Selon le cas de rack, il peut y avoir une série de trous fixes espacés
+       de amplificación.                                            orificios fijos separados 2 HP a lo largo de la caja, o una pista que         de tension de commande d’autres modules pour                 de 2 HP sur la longueur du cas, ou une piste qui permet aux
+                                                                    permita que las placas roscadas individuales se deslicen a lo largo           modifier le niveau d’amplification.                          plaques filetées individuelles de glisser le long de la longueur
+                                                                    de la caja. Las placas roscadas de movimiento libre permiten                                                                               du cas. Les plaques filetées à déplacement libre permettent un
+                                                                    un posicionamiento preciso del módulo, pero cada placa debe                                                                                positionnement précis du module, mais chaque plaque doit être
+                                                                    colocarse en una relación aproximada con los orificios de montaje                                                                          positionnée approximativement par rapport aux trous de montage
+                                                                    en su módulo antes de colocar los tornillos.                                                                                               de votre module avant de fixer les vis.
+                                                                    Sostenga el módulo contra los rieles Eurorack de modo que cada                                                                             Maintenez le module contre les rails Eurorack de sorte que
+                                                                    uno de los orificios de montaje esté alineado con un riel o placa                                                                          chacun des trous de montage soit aligné avec un rail fileté ou une
+                                                                    roscada. Coloque los tornillos parcialmente para comenzar, lo                                                                              plaque filetée. Fixez les vis partiellement pour commencer, ce qui
+                                                                    que permitirá pequeños ajustes en la posición mientras los alinea                                                                          permettra de petits ajustements au positionnement pendant que
+                                                                    todos. Una vez establecida la posición final, apriete los tornillos.                                                                       vous les alignerez tous. Une fois la position finale établie, serrez
+                                                                                                                                                                                                               les vis vers le bas.
+4     902 VOLTAGE CONTROLLED AMPLIFIER                                                                                                                                                                                                           Quick Start Guide         5
+
+(DE) Bedienelemente                                            Netzanschluss                                                         (PT) Controles                                                    Conexão de força
+                                                                Der 902 VCA wird mit dem erforderlichen Stromkabel für den                                                                              O 902 VCA vem com o cabo de alimentação necessário para
+                                                                Anschluss an ein Standard-Eurorack-Stromversorgungssystem                                                                               conectar a um sistema de fonte de alimentação Eurorack padrão.
+                                                                geliefert. Befolgen Sie diese Schritte, um das Modul mit Strom zu                                                                       Siga estas etapas para conectar a alimentação ao módulo. É mais
+                                                                versorgen. Es ist einfacher, diese Verbindungen herzustellen,                                                                           fácil fazer essas conexões antes que o módulo seja montado em
+                                                                bevor das Modul in ein Rackgehäuse eingebaut wurde.                                                                                     um gabinete de rack.
+                                               (1)                                                                                                                                    (1)
+
+
+                                               (2)                                                                                                                                    (2)
+
+
+           (3)                                 (4)              1.    Schalten Sie das Netzteil oder das Rackgehäuse aus und                    (3)                                   (4)               1.    Desligue a fonte de alimentação ou o gabinete do rack e
+                                                                      ziehen Sie das Netzkabel ab.                                                                                                            desconecte o cabo de alimentação.
+                                                                2.    Stecken Sie den 16-poligen Stecker am Netzkabel in die                                                                            2.    Insira o conector de 16 pinos do cabo de alimentação no
+                                               (5)                    Buchse am Netzteil oder im Rack-Gehäuse. Der Anschluss                                                          (5)                     soquete da fonte de alimentação ou no gabinete do rack. O
+                                                                      verfügt über eine Lasche, die an der Lücke in der Buchse                                                                                conector possui uma aba que se alinhará com a lacuna no
+                                                                      ausgerichtet ist, sodass sie nicht falsch eingeführt werden                                                                             soquete, portanto, não pode ser inserido incorretamente.
+                                                                      kann. Wenn das Netzteil keine Schlüsselbuchse hat, achten                                                                               Se a fonte de alimentação não tiver um soquete chaveado,
+                                                                      Sie darauf, Pin 1 (-12 V) mit dem roten Streifen am Kabel                                                                               certifique-se de orientar o pino 1 (-12 V) com a faixa
+                                                                      auszurichten.                                                                                                                           vermelha no cabo.
+(1)    STEUERUNGSMODUS (LIN / EXP) Der Wippschalter                                                                                   (1)   MODO DE CONTROLE (LIN / EXP) A chave basculante
+                                                                3.    Stecken Sie den 10-poligen Stecker in die Buchse auf der                                                                          3.    Insira o conector de 10 pinos no soquete na parte traseira
+       schaltet zwischen linearen und logarithmischen                                                                                       alterna entre os modos de resposta linear e logarítmico.
+                                                                      Rückseite des Moduls. Der Anschluss verfügt über eine                                                                                   do módulo. O conector tem uma guia que se alinha ao
+       Antwortmodi um.
+                                                                      Lasche, die zur korrekten Ausrichtung an der Buchse             (2)   TENSÃO DE CONTROLE FIX O botão permite que você                   soquete para orientação correta.
+(2)    FESTE STEUERSPANNUNG Mit dem Knopf können Sie                  ausgerichtet wird.                                                    defina manualmente uma tensão de controle.
+                                                                                                                                                                                                        4.    Depois que ambas as extremidades do cabo de alimentação
+       manuell eine Steuerspannung einstellen.
+                                                                4.    Nachdem beide Enden des Netzkabels fest angeschlossen           (3)   SIG IN os conectores de entrada aceitam sinais de áudio e         forem conectadas com segurança, você pode montar o
+(3)    ANMELDENEingangsbuchsen akzeptieren Audio- und                 wurden, können Sie das Modul in einem Gehäuse                         controle através de cabos com conectores TS de 3,5 mm.            módulo em uma caixa e ligar a fonte de alimentação.
+       Steuersignale über Kabel mit 3,5-mm-TS-Anschlüssen.            montieren und die Stromversorgung einschalten.                        Essas entradas duplas permitem que a unidade amplifique
+       Über diese beiden Eingänge kann das Gerät zwei Signale                                                                               dois sinais simultaneamente.
+       gleichzeitig verstärken.                                                                                                                                                                         Instalação
+                                                                Installation                                                          (4)   SIG OUT os conectores de saída enviam áudio amplificado e
+                                                                                                                                                                                                        Os parafusos necessários estão incluídos com o módulo para
+(4)    ABMELDEN Ausgangsbuchsen senden verstärkte                                                                                           sinais de controle por cabos com conectores TS de 3,5 mm.
+       Audio- und Steuersignale über Kabel mit                  Die erforderlichen Schrauben sind im Lieferumfang des Moduls für                                                                        montagem em uma caixa Eurorack. Conecte o cabo de alimentação
+                                                                die Montage in einem Eurorack-Gehäuse enthalten. Schließen Sie        (5)   ENTRADAS DE CONTROLE aceitar sinais de tensão               antes da montagem.
+       3,5-mm-TS-Anschlüssen.
+                                                                das Netzkabel vor der Montage an.                                           de controle de outros módulos para alterar o nível
+(5)    STEUEREINGÄNGE Akzeptieren                                                                                                           de amplificação.                                            Dependendo da caixa do rack, pode haver uma série de orifícios
+       Sie Steuerspannungssignale von anderen Modulen,          Abhängig vom Rack-Gehäuse kann es eine Reihe von festen                                                                                 fixos espaçados de 2 HP ao longo do comprimento da caixa, ou um
+       um den Verstärkungspegel zu ändern.                      Löchern geben, die entlang der Länge des Gehäuses 2 PS                                                                                  trilho que permite que placas roscadas individuais deslizem ao longo
+                                                                voneinander entfernt sind, oder eine Schiene, mit der einzelne                                                                          do comprimento da caixa. As placas roscadas de movimento livre
+                                                                Gewindeplatten entlang der Länge des Gehäuses gleiten können.                                                                           permitem o posicionamento preciso do módulo, mas cada placa
+                                                                Die frei beweglichen Gewindeplatten ermöglichen eine präzise                                                                            deve ser posicionada em uma relação aproximada com os orifícios de
+                                                                Positionierung des Moduls. Jede Platte sollte jedoch in der                                                                             montagem em seu módulo antes de prender os parafusos.
+                                                                ungefähren Beziehung zu den Befestigungslöchern in Ihrem
+                                                                                                                                                                                                        Segure o módulo contra os trilhos Eurorack de modo que cada um
+                                                                Modul positioniert werden, bevor Sie die Schrauben anbringen.
+                                                                                                                                                                                                        dos orifícios de montagem estejam alinhados com um trilho ou placa
+                                                                Halten Sie das Modul so gegen die Eurorack-Schienen, dass jedes                                                                         rosqueada. Prenda os parafusos parcialmente para começar, o que
+                                                                der Befestigungslöcher mit einer Gewindeschiene oder einer                                                                              permitirá pequenos ajustes no posicionamento enquanto você os
+                                                                Gewindeplatte ausgerichtet ist. Bringen Sie die Schrauben teilweise                                                                     alinha. Depois de estabelecida a posição final, aperte os parafusos.
+                                                                an, um zu beginnen. Dadurch können Sie die Position geringfügig
+                                                                anpassen, während Sie alle ausrichten. Ziehen Sie die Schrauben
+                                                                fest, nachdem die endgültige Position festgelegt wurde.
+6     902 VOLTAGE CONTROLLED AMPLIFIER                                                                                                                                                                                                                 Quick Start Guide         7
+
+(IT) Controlli                                                        Connessione di alimentazione                                              (NL) Bediening                                                 Stroomaansluiting
+                                                                      Il 902 VCA viene fornito con il cavo di alimentazione necessario per                                                                     De 902 VCA wordt geleverd met de benodigde voedingskabel voor
+                                                                      il collegamento a un sistema di alimentazione Eurorack standard.                                                                         aansluiting op een standaard Eurorack-voedingssysteem. Volg
+                                                                      Seguire questi passaggi per collegare l’alimentazione al modulo. È                                                                       deze stappen om de module van stroom te voorzien. Het is
+                                                                      più facile effettuare questi collegamenti prima che il modulo sia                                                                        gemakkelijker om deze aansluitingen te maken voordat de module
+                                                                      stato montato in un case rack.                                                                                                           in een rekbehuizing is gemonteerd.
+                                                  (1)                                                                                                                                          (1)
+
+
+                                                  (2)                                                                                                                                          (2)
+
+
+           (3)                                    (4)                 1.     Spegnere l’alimentatore o il case del rack e scollegare il                   (3)                                  (4)             1.    Schakel de voeding of de rekbehuizing uit en koppel
+                                                                             cavo di alimentazione.                                                                                                                  de voedingskabel los.
+                                                                      2.     Inserire il connettore a 16 pin del cavo di alimentazione                                                                         2.    Steek de 16-pins connector van de voedingskabel in de
+                                                  (5)                        nella presa sull’alimentatore o sul case del rack. Il                                                             (5)                   aansluiting op de voedingseenheid of rekbehuizing. De
+                                                                             connettore ha una linguetta che si allineerà con lo spazio                                                                              connector heeft een lipje dat wordt uitgelijnd met de
+                                                                             nella presa, quindi non può essere inserito in modo errato.                                                                             opening in de socket, zodat deze niet verkeerd kan worden
+                                                                             Se l’alimentatore non dispone di una presa con chiave,                                                                                  geplaatst. Als de voeding geen contactdoos met sleutel
+                                                                             assicurarsi di orientare il pin 1 (-12 V) con la striscia rossa                                                                         heeft, zorg er dan voor dat pen 1 (-12 V) met de rode streep
+                                                                             sul cavo.                                                                                                                               op de kabel wordt georiënteerd.
+(1)    L’interruttore a bilanciere CONTROL MODE (LIN / EXP)                                                                                     (1)   BESTURINGSMODUS (LIN / EXP) tuimelschakelaar
+                                                                      3.     Inserire il connettore a 10 pin nella presa sul retro del                                                                         3.    Steek de 10-pins connector in de aansluiting aan de
+       alterna tra le modalità di risposta lineare e logaritmica.                                                                                     schakelt tussen lineaire en logaritmische responsmodi.
+                                                                             modulo. Il connettore ha una linguetta che si allineerà con                                                                             achterkant van de module. De connector heeft een lipje dat
+(2)    La manopola TENSIONE DI CONTROLLO FISSA consente                      la presa per il corretto orientamento.                             (2)   VASTE STUURSPANNING Met de knop kunt u handmatig               uitgelijnd is met de aansluiting voor de juiste oriëntatie.
+       di impostare manualmente una tensione di controllo.                                                                                            een stuurspanning instellen.
+                                                                      4.     Dopo che entrambe le estremità del cavo di alimentazione                                                                          4.    Nadat beide uiteinden van de voedingskabel stevig zijn
+(3)    I jack di ingresso SIG IN accettano segnali audio e di                sono state fissate saldamente, è possibile montare il              (3)   SIG IN ingangsaansluitingen accepteren audio-                  bevestigd, kunt u de module in een hoesje monteren en de
+       controllo su cavi con connettori TS da 3,5 mm. Questi                 modulo in una custodia e accendere l’alimentatore.                       en besturingssignalen via kabels met 3,5 mm                    voeding inschakelen.
+       doppi ingressi consentono all’unità di amplificare due                                                                                         TS-connectoren. Dankzij deze dubbele ingangen kan het
+       segnali contemporaneamente.                                                                                                                    apparaat twee signalen tegelijkertijd versterken.
+                                                                      Installazione                                                                                                                            Installatie
+(4)    I jack di uscita SIG OUT inviano audio amplificato e segnali                                                                             (4)   SIG UIT uitgangsaansluitingen zenden versterkte
+       di controllo su cavi con connettori TS da 3,5 mm.              Le viti necessarie sono incluse con il modulo per il montaggio                  audio- en besturingssignalen uit via kabels met 3,5 mm   De benodigde schroeven worden bij de module geleverd voor montage
+                                                                      in una custodia Eurorack. Collegare il cavo di alimentazione prima              TS-connectoren.                                          in een Eurorack-koffer. Sluit de voedingskabel aan voor montage.
+(5)    INGRESSI DI CONTROLLO accettano segnali                        del montaggio.
+       di tensione di controllo da altri moduli per modificare                                                                                  (5)   BESTURINGSINGANGEN accepteer                             Afhankelijk van de rackbehuizing kan er een reeks vaste gaten zijn
+       il livello di amplificazione.                                  A seconda del case del rack, potrebbero esserci una serie di fori               stuurspanningssignalen van andere modules                die 2 HP uit elkaar liggen over de lengte van de behuizing, of een
+                                                                      fissi distanziati di 2 HP l’uno dall’altro lungo la lunghezza del case,         om het versterkingsniveau te wijzigen.                   rail waardoor individuele platen met schroefdraad langs de lengte
+                                                                      o un binario che consente alle singole piastre filettate di scorrere                                                                     van de behuizing kunnen schuiven. De vrij bewegende plaatjes
+                                                                      lungo la lunghezza del case. Le piastre filettate a movimento libero                                                                     met schroefdraad maken een nauwkeurige positionering van de
+                                                                      consentono un posizionamento preciso del modulo, ma ciascuna                                                                             module mogelijk, maar elke plaat moet ongeveer in verhouding
+                                                                      piastra deve essere posizionata in relazione approssimativa con i fori                                                                   tot de montagegaten in uw module worden geplaatst voordat u
+                                                                      di montaggio nel modulo prima di fissare le viti.                                                                                        de schroeven bevestigt.
+                                                                      Tenere il modulo contro le guide Eurorack in modo che ciascuno dei                                                                       Houd de module tegen de Eurorack-rails zodat elk van de
+                                                                      fori di montaggio sia allineato con una guida filettata o una piastra                                                                    montagegaten is uitgelijnd met een rail met schroefdraad of een
+                                                                      filettata. Attaccare le viti in parte per iniziare, il che consentirà                                                                    plaat met schroefdraad. Bevestig de schroeven halverwege om
+                                                                      piccoli aggiustamenti al posizionamento mentre le si allineano tutte.                                                                    te beginnen, waardoor kleine aanpassingen aan de positionering
+                                                                      Dopo aver stabilito la posizione finale, serrare le viti.                                                                                mogelijk zijn terwijl u ze allemaal uitgelijnd krijgt. Nadat de
+                                                                                                                                                                                                               definitieve positie is bepaald, draait u de schroeven vast.
+8     902 VOLTAGE CONTROLLED AMPLIFIER                                                                                                                                                                                                              Quick Start Guide        9
+
+(SE) Kontroller                                                        Strömanslutning                                                         (PL) Sterownica                                               Podłączenie zasilania
+                                                                       902 VCA levereras med den strömkabel som krävs för att ansluta                                                                        Model 902 VCA jest dostarczany z wymaganym kablem
+                                                                       till ett vanligt Eurorack-nätaggregat. Följ dessa steg för att                                                                        zasilającym do podłączenia do standardowego systemu zasilania
+                                                                       ansluta ström till modulen. Det är lättare att göra dessa                                                                             Eurorack. Wykonaj poniższe czynności, aby podłączyć zasilanie do
+                                                                       anslutningar innan modulen har monterats i ett rackfodral.                                                                            modułu. Łatwiej jest wykonać te połączenia przed
+                                                                                                                                                                                                             zamontowaniem modułu w obudowie rack.
+                                                   (1)                                                                                                                                      (1)
+
+
+                                                   (2)                                                                                                                                      (2)
+
+                                                                       1.    Stäng av strömmen eller rackhöljet och koppla
+                                                                             bort strömkabeln.                                                                                                               1.    Wyłącz zasilacz lub obudowę szafy i odłącz kabel zasilający.
+           (3)                                     (4)                                                                                                   (3)                                (4)
+                                                                       2.    Sätt i den 16-poliga kontakten på strömkabeln i uttaget på                                                                      2.    Włóż 16-stykowe złącze przewodu zasilającego do gniazda
+                                                                             nätaggregatet eller rackfodralet. Kontaktdonet har en flik                                                                            w zasilaczu lub w szafie typu Rack. Złącze ma wypustkę,
+                                                   (5)                       som kommer i linje med springan i uttaget så att den inte                                                      (5)                    która będzie wyrównana ze szczeliną w gnieździe, więc
+                                                                             kan sättas in felaktigt. Om strömförsörjningen inte har ett                                                                           nie można jej nieprawidłowo włożyć. Jeśli zasilacz nie ma
+                                                                             nyckeluttag, se till att orientera stift 1 (-12 V) med den röda                                                                       gniazda z kluczem, należy zorientować styk 1 (-12 V) z
+                                                                             remsan på kabeln.                                                                                                                     czerwonym paskiem na kablu.
+                                                                       3.    Sätt i 10-polig kontakt i uttaget på baksidan av modulen.                                                                       3.    Włóż 10-pinowe złącze do gniazda z tyłu modułu. Złącze
+                                                                             Kontaktdonet har en flik som kommer i linje med uttaget                                                                               ma wypustkę, która będzie wyrównana z gniazdem, aby
+(1)    KONTROLLÄGE (LIN / EXP) vippomkopplare växlar mellan                  för korrekt orientering.                                          (1)   TRYB STEROWANIA (LIN / EXP)                                   zapewnić prawidłową orientację.
+       linjära och logaritmiska svarslägen.                                                                                                          Przełącznik kołyskowy przełącza między trybami
+                                                                       4.    När båda ändarna av strömkabeln har anslutits                           odpowiedzi liniowej i logarytmicznej.                   4.    Po solidnym zamocowaniu obu końców kabla zasilającego
+(2)    FAST KONTROLLSPÄNNING med ratten kan du manuellt                      ordentligt kan du montera modulen i ett fodral                                                                                        można zamontować moduł w obudowie i włączyć zasilacz.
+       ställa in en styrspänning.                                            och slå på strömförsörjningen.                                    (2)   STAŁE NAPIĘCIE STEROWANIA Pokrętło umożliwia
+                                                                                                                                                     ręczne ustawienie napięcia sterującego.
+       LOGGA INingångar accepterar ljud- och styrsignaler över
+(3)
+       kablar med 3,5 mm TS-kontakter. Dessa dubbla ingångar gör                                                                                     SIG INgniazda wejściowe akceptują sygnały audio
+                                                                                                                                                                                                             Instalacja
+       det möjligt för enheten att förstärka två signaler samtidigt.
+                                                                       Installation                                                            (3)
+                                                                                                                                                     i sterujące przez kable ze złączami TS 3,5 mm. Te       Do modułu dołączone są niezbędne śruby do montażu w skrzynce
+                                                                       De nödvändiga skruvarna ingår i modulen för montering i ett                   podwójne wejścia pozwalają urządzeniu na jednoczesne    Eurorack. Podłącz kabel zasilający przed montażem.
+(4)    SIG OUT utgångar skickar ut förstärkta ljud- och                Eurorack-fodral. Anslut strömkabeln före montering.                           wzmacnianie dwóch sygnałów.                             W zależności od obudowy szafy może występować szereg
+       styrsignaler över kablar med 3,5 mm TS-kontakter.
+                                                                       Beroende på stativhöljet kan det finnas en serie fasta hål som          (4)   SIG OUT gniazda wyjściowe wysyłają wzmocniony sygnał    stałych otworów rozmieszczonych w odstępach 2 HP na całej
+(5)    KONTROLLINGÅNGAR acceptera styrspänningssignaler                är åtskilda 2 hk längs höljets längd eller ett spår som gör att                                                                       długości obudowy lub prowadnica, która umożliwia przesuwanie
+                                                                                                                                                     audio i sygnały sterujące za pomocą kabli ze złączami
+       från andra moduler för att ändra förstärkningsnivån.            enskilda gängade plattor kan glida längs höljets längd. De fritt                                                                      pojedynczych gwintowanych płyt wzdłuż całej obudowy.
+                                                                                                                                                     TS 3,5 mm.
+                                                                       rörliga gängade plattorna möjliggör exakt positionering av                                                                            Swobodnie poruszające się gwintowane płytki umożliwiają
+                                                                       modulen, men varje platta bör placeras i ungefärlig relation till       (5)   WEJŚCIA STERUJĄCE akceptuje sygnały napięcia            precyzyjne ustawienie modułu, ale każda płyta powinna być
+                                                                       monteringshålen i din modul innan skruvarna fästs.                            sterującego z innych modułów w celu zmiany              ustawiona w przybliżeniu w stosunku do otworów montażowych
+                                                                                                                                                     poziomu wzmocnienia.                                    w module przed przykręceniem śrub.
+                                                                       Håll modulen mot Eurorack-skenorna så att var och en av
+                                                                       monteringshålen ligger i linje med en gängad skena eller gängad                                                                       Przytrzymaj moduł na szynach Eurorack, tak aby każdy z otworów
+                                                                       platta. Fäst skruvarna delvis för att börja, vilket gör det möjligt                                                                   montażowych był wyrównany z szyną gwintowaną lub płytą
+                                                                       att justera små positioner medan du justerar dem alla. När den                                                                        gwintowaną. Wkręć śruby częściowo, aby rozpocząć, co pozwoli
+                                                                       slutliga positionen har fastställts drar du åt skruvarna.                                                                             na drobne korekty położenia, gdy wszystkie zostaną wyrównane.
+                                                                                                                                                                                                             Po ustaleniu ostatecznego położenia dokręcić śruby.
+10    902 VOLTAGE CONTROLLED AMPLIFIER                    Quick Start Guide   11
+
+Specifications
+ Controls
+ Control Mode              Rocker switch
+                           Linear / exponential,
+                           switchable
+                           1 x rotary knob
+ Fixed Control Voltage     0 - 6 V, selectable
+ Signal Connections
+ Signal in                 2 x 3.5 mm TS jack, mono
+     Impedance             9 kΩ unbalanced
+ Signal out                2 x 3.5 mm TS jack, mono
+     Impedance             1.1 kΩ unbalanced
+     Output noise          < -78 dBu @ unity gain,
+                           22 Hz - 22 kHz
+ Control inputs            3 x 3.5 mm TS jack, mono
+     Impedance             100 kΩ unbalanced
+     CV input range        -6 V to +6 V
+ Power
+ Power supply              Eurorack
+ Current draw              50 mA (+12 V), 45 mA (-12 V)
+ Physical
+ Dimensions                40 x 129 x 35 mm
+                           (1.6 x 5.1 x 1.4")
+ Rack units                8 HP
+ Weight                    0.09 kg (0.20 lbs)
+12    902 VOLTAGE CONTROLLED AMPLIFIER                                                                                                                                                                                                                            Quick Start Guide        13
+
+LEGAL DISCLAIMER                                                         DÉNI LÉGAL                                                           LEGAL RENUNCIANTE                                                         WETTELIJKE ONTKENNING
+Music Tribe accepts no liability for any loss which may be suffered by   Music Tribe ne peut être tenu pour responsable pour toute            O Music Tribe não se responsabiliza por perda alguma que possa ser        Music Tribe aanvaardt geen aansprakelijkheid voor enig verlies dat
+any person who relies either wholly or in part upon any description,     perte pouvant être subie par toute personne se fiant en partie       sofrida por qualquer pessoa que dependa, seja de maneira completa         kan worden geleden door een persoon die geheel of gedeeltelijk
+photograph, or statement contained herein. Technical specifications,     ou en totalité à toute description, photographie ou affirmation      ou parcial, de qualquer descrição, fotografia, ou declaração              vertrouwt op enige beschrijving, foto of verklaring hierin. Technische
+appearances and other information are subject to change without          contenue dans ce document. Les caractéristiques, l’apparence         aqui contidas. Dados técnicos, aparências e outras informações            specificaties, verschijningen en andere informatie kunnen zonder
+notice. All trademarks are the property of their respective owners.      et d’autres informations peuvent faire l’objet de modifications      estão sujeitas a modificações sem aviso prévio. Todas as marcas           voorafgaande kennisgeving worden gewijzigd. Alle handelsmerken
+Midas, Klark Teknik, Lab Gruppen, Lake, Tannoy, Turbosound,              sans notification. Toutes les marques appartiennent à leurs          são propriedade de seus respectivos donos. Midas, Klark Teknik,           zijn eigendom van hun respectievelijke eigenaren. Midas, Klark Teknik,
+TC Electronic, TC Helicon, Behringer, Bugera, Oberheim, Auratone,        propriétaires respectifs. Midas, Klark Teknik, Lab Gruppen, Lake,    Lab Gruppen, Lake, Tannoy, Turbosound, TC Electronic, TC Helicon,         Lab Gruppen, Lake, Tannoy, Turbosound, TC Electronic, TC Helicon,
+Aston Microphones and Coolaudio are trademarks or registered             Tannoy, Turbosound, TC Electronic, TC Helicon, Behringer, Bugera,    Behringer, Bugera, Oberheim, Auratone, Aston Microphones                  Behringer, Bugera, Oberheim, Auratone, Aston Microphones en
+trademarks of Music Tribe Global Brands Ltd. © Music Tribe               Oberheim, Auratone, Aston Microphones et Coolaudio sont des          e Coolaudio são marcas ou marcas registradas do Music Tribe               Coolaudio zijn handelsmerken of gedeponeerde handelsmerken van
+Global Brands Ltd. 2021 All rights reserved.                             marques ou marques déposées de Music Tribe Global Brands Ltd.        Global Brands Ltd. © Music Tribe Global Brands Ltd. 2021                  Music Tribe Global Brands Ltd. © Music Tribe Global Brands Ltd. 2021
+                                                                         © Music Tribe Global Brands Ltd. 2021 Tous droits réservés.          Todos direitos reservados.                                                Alle rechten voorbehouden.
+
+LIMITED WARRANTY
+                                                                         GARANTIE LIMITÉE                                                     GARANTIA LIMITADA                                                         BEPERKTE GARANTIE
+For the applicable warranty terms and conditions and additional
+information regarding Music Tribe’s Limited Warranty, please see         Pour connaître les termes et conditions de garantie applicables,     Para obter os termos de garantia aplicáveis e condições e                 Voor de toepasselijke garantievoorwaarden en aanvullende
+complete details online at musictribe.com/warranty.                      ainsi que les informations supplémentaires et détaillées sur la      informações adicionais a respeito da garantia limitada do                 informatie met betrekking tot de beperkte garantie van Music Tribe,
+                                                                         Garantie Limitée de Music Tribe, consultez le site Internet          Music Tribe, favor verificar detalhes na íntegra através do               zie de volledige details online op musictribe.com/warranty.
+                                                                         musictribe.com/warranty.                                             website musictribe.com/warranty.
+NEGACIÓN LEGAL
+                                                                                                                                                                                                                        FRISKRIVNINGSKLAUSUL
+Music Tribe no admite ningún tipo de responsabilidad por                 HAFTUNGSAUSSCHLUSS                                                   DISCLAIMER LEGALE
+cualquier daño o pérdida que pudiera sufrir cualquier persona                                                                                                                                                           Music Tribe tar inget ansvar för någon förlust som kan drabbas
+por confiar total o parcialmente en la descripciones, fotografías o      Music Tribe übernimmt keine Haftung für Verluste, die Personen       Music Tribe non si assume alcuna responsabilità per eventuali             av någon person som helt eller delvis förlitar sig på någon
+afirmaciones contenidas en este documento. Las especificaciones          entstanden sind, die sich ganz oder teilweise auf hier enthaltene    danni che possono essere subiti da chiunque si affidi in tutto            beskrivning, fotografi eller uttalande som finns här. Tekniska
+técnicas, imágenes y otras informaciones contenidas en este              Beschreibungen, Fotos oder Aussagen verlassen haben. Technische      o in parte a qualsiasi descrizione, fotografia o dichiarazione            specifikationer, utseenden och annan information kan ändras utan
+documento están sujetas a modificaciones sin previo aviso. Todas         Daten, Erscheinungsbild und andere Informationen können ohne         contenuta qui. Specifiche tecniche, aspetti e altre informazioni          föregående meddelande. Alla varumärken tillhör respektive ägare.
+las marcas comerciales que aparecen aquí son propiedad de sus            vorherige Ankündigung geändert werden. Alle Warenzeichen sind        sono soggette a modifiche senza preavviso. Tutti i marchi sono di         Midas, Klark Teknik, Lab Gruppen, Lake, Tannoy, Turbosound,
+respectivos dueños. Midas, Klark Teknik, Lab Gruppen, Lake, Tannoy,      Eigentum der jeweiligen Inhaber. Midas, Klark Teknik, Lab Gruppen,   proprietà dei rispettivi titolari. Midas, Klark Teknik, Lab Gruppen,      TC Electronic, TC Helicon, Behringer, Bugera, Oberheim,
+Turbosound, TC Electronic, TC Helicon, Behringer, Bugera, Oberheim,      Lake, Tannoy, Turbosound, TC Electronic, TC Helicon, Behringer,      Lake, Tannoy, Turbosound, TC Electronic, TC Helicon, Behringer,           Auratone, Aston Microphones och Coolaudio är varumärken eller
+Auratone, Aston Microphones y Coolaudio son marcas comerciales o         Bugera, Oberheim, Auratone, Aston Microphones und Coolaudio          Bugera, Oberheim, Auratone, Aston Microphones e Coolaudio                 registrerade varumärken som tillhör Music Tribe Global Brands Ltd.
+marcas registradas de Music Tribe Global Brands Ltd. © Music Tribe       sind Warenzeichen oder eingetragene Warenzeichen der Music Tribe     sono marchi o marchi registrati di Music Tribe Global Brands Ltd.         © Music Tribe Global Brands Ltd. 2021 Alla Rättigheter reserverade.
+Global Brands Ltd. 2021 Reservados todos los derechos.                   Global Brands Ltd. © Music Tribe Global Brands Ltd. 2021             © Music Tribe Global Brands Ltd. 2021 Tutti i diritti riservati.
+                                                                         Alle Rechte vorbehalten.
+                                                                                                                                                                                                                        BEGRÄNSAD GARANTI
+GARANTÍA LIMITADA                                                                                                                             GARANZIA LIMITATA
+                                                                         BESCHRÄNKTE GARANTIE                                                                                                                           För tillämpliga garantivillkor och ytterligare information om
+Si quiere conocer los detalles y condiciones aplicables de la                                                                                 Per i termini e le condizioni di garanzia applicabili e le informazioni   Music Tribes begränsade garanti, se fullständig information online
+garantía así como información adicional sobre la Garantía limitada       Die geltenden Garantiebedingungen und zusätzliche Informationen      aggiuntive relative alla garanzia limitata di Music Tribe, consultare     på musictribe.com/warranty.
+de Music Tribe, consulte online toda la información en la web            bezüglich der von Music Tribe gewährten beschränkten Garantie        online i dettagli completi su musictribe.com/warranty.
+musictribe.com/warranty.                                                 finden Sie online unter musictribe.com/warranty.
+14    902 VOLTAGE CONTROLLED AMPLIFIER                              Quick Start Guide   15
+
+ZASTRZEŻENIA PRAWNE
+Music Tribe nie ponosi odpowiedzialności za jakiekolwiek straty,
+które mogą ponieść osoby, które polegają w całości lub w części
+na jakimkolwiek opisie, fotografii lub oświadczeniu zawartym w
+niniejszym dokumencie. Specyfikacje techniczne, wygląd i inne
+informacje mogą ulec zmianie bez powiadomienia. Wszystkie
+znaki towarowe są własnością ich odpowiednich właścicieli.
+Midas, Klark Teknik, Lab Gruppen, Lake, Tannoy, Turbosound,
+TC Electronic, TC Helicon, Behringer, Bugera, Oberheim, Auratone,
+Aston Microphones i Coolaudio są znakami towarowymi lub
+zastrzeżonymi znakami towarowymi firmy Music Tribe Global
+Brands Ltd. © Music Tribe Global Brands Ltd. 2021 Wszystkie
+prawa zastrzeżone.
+
+
+OGRANICZONA GWARANCJA
+Aby zapoznać się z obowiązującymi warunkami gwarancji i
+dodatkowymi informacjami dotyczącymi ograniczonej gwarancji
+Music Tribe, zapoznaj się ze wszystkimi szczegółami w trybie
+online pod adresem musictribe.com/warranty.
+16    902 VOLTAGE CONTROLLED AMPLIFIER                                                                            Quick Start Guide   17
+
+
+
+
+Hereby, Music Tribe declares that this product is in compliance with Directive 2014/30/EU, Directive 2011/65/EU
+and Amendment 2015/863/EU, Directive 2012/19/EU, Regulation 519/2012 REACH SVHC and Directive 1907/2006/EC.
+Full text of EU DoC is available at https://community.musictribe.com/
+EU Representative: Music Tribe Brands DK A/S
+Address: Ib Spang Olsens Gade 17, DK - 8200 Aarhus N, Denmark
+18   902 VOLTAGE CONTROLLED AMPLIFIER   Quick Start Guide   19
+We Hear You
+

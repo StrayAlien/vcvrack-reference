@@ -1,0 +1,924 @@
+Quick Start Guide
+
+
+
+
+305 EQ/MIXER/OUTPUT
+Legendary Analog Parametric EQ, Mixer and Output Module for Eurorack
+
+
+
+
+V 1.0
+2     305 EQ/MIXER/OUTPUT
+
+
+LEGAL DISCLAIMER                                DÉNI LÉGAL                                      LEGAL RENUNCIANTE
+Music Tribe accepts no liability for any loss   Music Tribe ne peut être tenu pour              O Music Tribe não se responsabiliza por
+which may be suffered by any person who         responsable pour toute perte pouvant            perda alguma que possa ser sofrida por
+relies either wholly or in part upon any        être subie par toute personne se fiant en       qualquer pessoa que dependa, seja de
+description, photograph, or statement           partie ou en totalité à toute description,      maneira completa ou parcial, de qualquer
+contained herein. Technical specifications,     photographie ou affirmation contenue            descrição, fotografia, ou declaração aqui
+appearances and other information are           dans ce document. Les caractéristiques,         contidas. Dados técnicos, aparências
+subject to change without notice. All           l’apparence et d’autres informations            e outras informações estão sujeitas a
+trademarks are the property of their            peuvent faire l’objet de modifications          modificações sem aviso prévio. Todas as
+respective owners. Midas, Klark Teknik,         sans notification. Toutes les marques           marcas são propriedade de seus respectivos
+Lab Gruppen, Lake, Tannoy, Turbosound, TC       appartiennent à leurs propriétaires             donos. Midas, Klark Teknik, Lab Gruppen,
+Electronic, TC Helicon, Behringer, Bugera,      respectifs. Midas, Klark Teknik, Lab            Lake, Tannoy, Turbosound, TC Electronic,
+Aston Microphones and Coolaudio are             Gruppen, Lake, Tannoy, Turbosound, TC           TC Helicon, Behringer, Bugera, Aston
+trademarks or registered trademarks of          Electronic, TC Helicon, Behringer, Bugera,      Microphones e Coolaudio são marcas ou
+Music Tribe Global Brands Ltd. © Music Tribe    Aston Microphones et Coolaudio sont des         marcas registradas do Music Tribe Global
+Global Brands Ltd. 2022 All rights reserved.    marques ou marques déposées de Music            Brands Ltd. © Music Tribe Global Brands
+                                                Tribe Global Brands Ltd. © Music Tribe          Ltd. 2022 Todos direitos reservados.
+                                                Global Brands Ltd. 2022 Tous droits réservés.
+LIMITED WARRANTY
+For the applicable warranty terms and                                                           GARANTIA LIMITADA
+conditions and additional information           GARANTIE LIMITÉE                                Para obter os termos de garantia aplicáveis
+regarding Music Tribe’s Limited Warranty,       Pour connaître les termes et conditions         e condições e informações adicionais a
+please see complete details online at           de garantie applicables, ainsi que les          respeito da garantia limitada do Music Tribe,
+community.musictribe.com/pages/                 informations supplémentaires et détaillées      favor verificar detalhes na íntegra através
+support#warranty.                               sur la Garantie Limitée de Music Tribe,         do website community.musictribe.com/
+                                                consultez le site Internet community.           pages/support#warranty.
+                                                musictribe.com/pages/support#warranty.
+NEGACIÓN LEGAL
+Music Tribe no admite ningún tipo de                                                            DISCLAIMER LEGALE
+responsabilidad por cualquier daño o            HAFTUNGSAUSSCHLUSS                              Music Tribe non si assume alcuna
+pérdida que pudiera sufrir cualquier            Music Tribe übernimmt keine Haftung für         responsabilità per eventuali danni che
+persona por confiar total o parcialmente en     Verluste, die Personen entstanden sind, die     possono essere subiti da chiunque si affidi
+la descripciones, fotografías o afirmaciones    sich ganz oder teilweise auf hier enthaltene    in tutto o in parte a qualsiasi descrizione,
+contenidas en este documento. Las               Beschreibungen, Fotos oder Aussagen             fotografia o dichiarazione contenuta
+especificaciones técnicas, imágenes y           verlassen haben. Technische Daten,              qui. Specifiche tecniche, aspetti e altre
+otras informaciones contenidas en este          Erscheinungsbild und andere Informationen       informazioni sono soggette a modifiche
+documento están sujetas a modificaciones        können ohne vorherige Ankündigung               senza preavviso. Tutti i marchi sono di
+sin previo aviso. Todas las marcas              geändert werden. Alle Warenzeichen sind         proprietà dei rispettivi titolari. Midas,
+comerciales que aparecen aquí son               Eigentum der jeweiligen Inhaber. Midas,         Klark Teknik, Lab Gruppen, Lake, Tannoy,
+propiedad de sus respectivos dueños. Midas,     Klark Teknik, Lab Gruppen, Lake, Tannoy,        Turbosound, TC Electronic, TC Helicon,
+Klark Teknik, Lab Gruppen, Lake, Tannoy,        Turbosound, TC Electronic, TC Helicon,          Behringer, Bugera, Aston Microphones
+Turbosound, TC Electronic, TC Helicon,          Behringer, Bugera, Aston Microphones            e Coolaudio sono marchi o marchi
+Behringer, Bugera, Aston Microphones y          und Coolaudio sind Warenzeichen oder            registrati di Music Tribe Global Brands
+Coolaudio son marcas comerciales o marcas       eingetragene Warenzeichen der Music Tribe       Ltd. © Music Tribe Global Brands Ltd.
+registradas de Music Tribe Global Brands        Global Brands Ltd. © Music Tribe Global         2022 Tutti i diritti riservati.
+Ltd. © Music Tribe Global Brands Ltd. 2022      Brands Ltd. 2022 Alle Rechte vorbehalten.
+Reservados todos los derechos.
+                                                                                                GARANZIA LIMITATA
+                                                BESCHRÄNKTE GARANTIE
+GARANTÍA LIMITADA                                                                               Per i termini e le condizioni di garanzia
+                                                Die geltenden Garantiebedingungen und           applicabili e le informazioni aggiuntive
+Si quiere conocer los detalles y condiciones    zusätzliche Informationen bezüglich der         relative alla garanzia limitata di Music Tribe,
+aplicables de la garantía así como              von Music Tribe gewährten beschränkten          consultare online i dettagli completi su
+información adicional sobre la Garantía         Garantie finden Sie online unter                musictribe.com/warranty.
+limitada de Music Tribe, consulte online        community.musictribe.com/pages/
+toda la información en la web community.        support#warranty.
+musictribe.com/pages/support#warranty.
+                                                                                              Quick Start Guide   3
+
+
+WETTELIJKE ONTKENNING                            ZASTRZEŻENIA PRAWNE
+Music Tribe aanvaardt geen                       Music Tribe nie ponosi odpowiedzialności
+aansprakelijkheid voor enig verlies dat          za jakiekolwiek straty, które mogą ponieść
+kan worden geleden door een persoon die          osoby, które polegają w całości lub w
+geheel of gedeeltelijk vertrouwt op enige        części na jakimkolwiek opisie, fotografii
+beschrijving, foto of verklaring hierin.         lub oświadczeniu zawartym w niniejszym
+Technische specificaties, verschijningen         dokumencie. Specyfikacje techniczne,
+en andere informatie kunnen zonder               wygląd i inne informacje mogą ulec zmianie
+voorafgaande kennisgeving worden                 bez powiadomienia. Wszystkie znaki
+gewijzigd. Alle handelsmerken zijn               towarowe są własnością ich odpowiednich
+eigendom van hun respectievelijke                właścicieli. Midas, Klark Teknik, Lab
+eigenaren. Midas, Klark Teknik, Lab              Gruppen, Lake, Tannoy, Turbosound, TC
+Gruppen, Lake, Tannoy, Turbosound,               Electronic, TC Helicon, Behringer, Bugera,
+TC Electronic, TC Helicon, Behringer,            Aston Microphones i Coolaudio są znakami
+Bugera, Aston Microphones en Coolaudio           towarowymi lub zastrzeżonymi znakami
+zijn handelsmerken of gedeponeerde               towarowymi firmy Music Tribe Global
+handelsmerken van Music Tribe Global             Brands Ltd. © Music Tribe Global Brands
+Brands Ltd. © Music Tribe Global Brands Ltd.     Ltd. 2022 Wszystkie prawa zastrzeżone.
+2022 Alle rechten voorbehouden.
+
+                                                 OGRANICZONA
+BEPERKTE GARANTIE                                GWARANCJA
+Voor de toepasselijke garantievoorwaarden        Aby zapoznać się z obowiązującymi
+en aanvullende informatie met betrekking         warunkami gwarancji i dodatkowymi
+tot de beperkte garantie van Music Tribe, zie    informacjami dotyczącymi ograniczonej
+de volledige details online op community.        gwarancji Music Tribe, zapoznaj się ze
+musictribe.com/pages/support#warranty.           wszystkimi szczegółami w trybie online
+                                                 pod adresem community.musictribe.com/
+                                                 pages/support#warranty.
+FRISKRIVNINGSKLAUSUL
+Music Tribe tar inget ansvar för någon
+förlust som kan drabbas av någon person
+som helt eller delvis förlitar sig på någon
+beskrivning, fotografi eller uttalande
+som finns här. Tekniska specifikationer,
+utseenden och annan information kan
+ändras utan föregående meddelande. Alla
+varumärken tillhör respektive ägare. Midas,
+Klark Teknik, Lab Gruppen, Lake, Tannoy,
+Turbosound, TC Electronic, TC Helicon,
+Behringer, Bugera, Aston Microphones och
+Coolaudio är varumärken eller registrerade
+varumärken som tillhör Music Tribe Global
+Brands Ltd. © Music Tribe Global Brands
+Ltd. 2022 Alla Rättigheter reserverade.
+
+
+BEGRÄNSAD GARANTI
+För tillämpliga garantivillkor och ytterligare
+information om Music Tribes begränsade
+garanti, se fullständig information online
+på community.musictribe.com/pages/
+support#warranty.
+4     305 EQ/MIXER/OUTPUT
+
+
+305 EQ/Mixer/Output Controls
+
+                                   (4)                                                              (1)
+                                   (5)
+                                                                                                    (2)
+                                   (6)
+                                   (7)                                                              (3)
+                                   (8)
+                                   (9)                                                              (14)
+                                   (10)                                                             (15)
+
+                                                   (11)              (13)          (12)
+
+(EN) Controls                                (6)          FREQUENCY – Use these knobs            (10)      MIX LEVEL – Use this knob
+                                                          to adjust the placement of each                  to adjust the volume of the
+                                                          EQ filter around the center value                STANDARD OSC output before the
+(1)    MIXER INPUTS (1 / 2 / 3 / 4) –                     shown just above the knob.                       adjusted signal is then sent to the
+       Use these jacks to route audio                                                                      headphone LEVEL control and the
+                                             (7)          IN – Use this input to route                     final MASTER VOLUME control.
+       signals into the OUTPUT MIXER                      external signals into the
+       section via cables with 3.5 mm                     PARAMETRIC EQ section via cables       (11)      FREQ (OFF / 220 / 440 / 880) –
+       connectors. Channel 1 includes a                   with 3.5 mm connectors. The IN                   This sliding switch turns the
+       pre-wired, normalled connection                    jack’s associated signal and clip                onboard oscillator (STANDARD OSC)
+       from the parametric EQ section,                    LEDs read the input signal level                 on or off and chooses the oscillator’s
+       so the PARAMETRIC EQ output can                    when BYP is selected on the EQ/                  frequency. The oscillator’s output
+       directly enter the Channel 1 signal                BYP sliding switch. When EQ is                   goes to the OUTPUT MIXER section
+       path just before the volume slider.                selected on the EQ/BYP sliding                   as a pre-wired parallel connection,
+       If a 3.5 mm connector is inserted                  switch, the LEDs read the EQ                     like an additional fifth mono
+       into the MIXER INPUT 1 jack, the                   output level.                                    channel, that is blended into the
+       EQ output is disconnected and                                                                       mixer section’s output using the
+       replaced by the incoming jack         (8)          EQ/BYP – This sliding switch                     MIX LEVEL control.
+       signal from MIXER INPUT 1.                         turns the PARAMETRIC EQ circuit
+                                                          on or off. When the switch is in the   (12)      MASTER VOLUME – Use this knob
+(2)    VOLUME SLIDERS – Use these                         BYP position, and the EQ circuit                 to make final level adjustments
+       sliders for independent volume                     is inactive, the signal coming in                before the mix goes to the
+       control of each input channel.                     through the IN jack will be passed               MASTER OUTPUTS.
+(3)    PANPOT – These knobs control                       through unaltered to the Channel
+                                                          1 mixer channel.                       (13)      MASTER OUTPUTS – Use these
+       each channel’s placement in the                                                                     outputs to send out the final mix
+       stereo field.                         (9)          EQ OUT (1 / 2) – Use these                       via separate left and right jacks
+(4)    LEVEL (1 / 2 / 3 / 4) – Use these                  parallel output jacks to send                    via cables with either 3.5 mm
+       knobs to cut or boost each of the                  the PARAMETRIC EQ section’s                      or ¼” connectors. For a single
+       PARAMETRIC EQ’s four frequency                     processed signal out for use                     mono output, use only the output
+       bands.                                             elsewhere via cables with 3.5 mm                 labeled L/MONO.
+                                                          connector. When the EQ/BYP
+(5)    BANDWIDTH – These knobs                            switch is in the BYP (bypassed)        (14)      LEVEL (PHONES) – Use this knob
+       control the width or narrowness                    position, the signal coming                      to control the volume level for the
+       of the parabolic filter curve for                  in through the IN jack will be                   PHONES output.
+       each frequency band. Higher                        duplicated at the EQ OUT outputs.      (15)      PHONES – This output sends out
+       values narrow the curve, while                                                                      the final mix for headphones with
+       lower values produce a wider,                                                                       a 1/8" stereo connector.
+       gentler parabolic curve.
+                                                                                                          Quick Start Guide           5
+
+
+
+
+                                            (6)    FRECUENCIA – Utilice estas             (11)   FREQ (APAGADO / 220/440/880) –
+(ES) Controles                                     perillas para ajustar la ubicación            Este interruptor deslizante
+                                                   de cada filtro de ecualización                enciende o apaga el oscilador
+(1)   ENTRADAS DEL MEZCLADOR                       alrededor del valor central que se            integrado (OSC ESTÁNDAR) y
+      (1/2/3/4) – Utilice estas tomas              muestra justo encima de la perilla.           elige la frecuencia del oscilador.
+      para enrutar señales de audio                                                              La salida del oscilador va a la
+                                            (7)    EN – Utilice esta entrada para                sección OUTPUT MIXER como una
+      a la sección OUTPUT MIXER a                  enrutar señales externas a la
+      través de cables con conectores                                                            conexión en paralelo precableada,
+                                                   sección PARAMETRIC EQ a través                como un quinto canal mono
+      de 3,5 mm. El canal 1 incluye una            de cables con conectores de
+      conexión normalizada precableada                                                           adicional, que se mezcla en la
+                                                   3,5 mm. Los LED de clip y de señal            salida de la sección del mezclador
+      desde la sección de ecualización             asociados de la toma IN leen
+      paramétrica, por lo que la salida                                                          usando el control MIX LEVEL.
+                                                   el nivel de la señal de entrada
+      de ecualización paramétrica                  cuando se selecciona BYP en el         (12)   VOLUMEN PRINCIPAL –
+      puede entrar directamente en                 interruptor deslizante EQ / BYP.              Utilice esta perilla para realizar
+      la ruta de señal del canal 1 justo           Cuando se selecciona EQ en el                 los ajustes finales de nivel
+      antes del control deslizante de              interruptor deslizante EQ / BYP, los          antes de que la mezcla vaya a
+      volumen. Si se inserta un conector           LED leen el nivel de salida de EQ.            MASTER OUTPUTS.
+      de 3,5 mm en la toma MIXER INPUT
+      1, la salida EQ se desconecta y se    (8)    EQ / BYP – Este interruptor            (13)   SALIDAS MAESTRAS –
+      reemplaza por la señal de entrada            deslizante enciende o apaga el                Utilice estas salidas para enviar la
+      de la toma MIXER INPUT 1.                    circuito PARAMETRIC EQ. Cuando el             mezcla final a través de conectores
+                                                   interruptor está en la posición               separados izquierdo y derecho a
+(2)   DESLIZADORES DE VOLUMEN –                    BYP y el circuito EQ está inactivo,           través de cables con conectores
+      Utilice estos controles deslizantes          la señal que ingresa a través del             de 3,5 mm o ¼". Para una sola
+      para el control de volumen                   conector IN pasará sin alteraciones           salida mono, use solo la salida
+      independiente de cada canal                  al canal del mezclador del Canal 1.           etiquetada como L / MONO.
+      de entrada.
+                                            (9)    SALIDA EQ (1/2) – Utilice estas        (14)   NIVEL (TELÉFONOS) – Utilice esta
+(3)   PANPOT – Estas perillas controlan            tomas de salida paralelas para                perilla para controlar el nivel de
+      la ubicación de cada canal en el             enviar la señal procesada de la               volumen de la salida PHONES.
+      campo estéreo.                               sección PARAMETRIC EQ para usar
+                                                   en otros lugares a través de cables    (15)   LOS TELEFONOS – Esta salida
+(4)   NIVEL (1/2/3/4) – Utilice estos                                                            envía la mezcla final para
+      mandos para cortar o realzar                 con conector de 3,5 mm. Cuando
+                                                   el interruptor EQ / BYP está en la            auriculares con un conector
+      cada una de las cuatro bandas de                                                           estéreo de 1/8".
+      frecuencia del PARAMETRIC EQ.                posición BYP (anulado), la señal
+                                                   que ingresa a través de la toma IN
+(5)   BANDA ANCHA – Estas perillas                 se duplicará en las salidas EQ OUT.
+      controlan el ancho o la estrechez
+      de la curva del filtro parabólico     (10)   NIVEL DE MEZCLA – Utilice esta
+      para cada banda de frecuencia.               perilla para ajustar el volumen de
+      Los valores más altos estrechan              la salida STANDARD OSC antes de
+      la curva, mientras que los valores           que la señal ajustada se envíe al
+      más bajos producen una curva                 control LEVEL de los auriculares y
+      parabólica más amplia y suave.               al control MASTER VOLUME final.
+6     305 EQ/MIXER/OUTPUT
+
+
+305 EQ/Mixer/Output Controls
+                                               (6)    LA FRÉQUENCE – Utilisez ces               (11)   FREQ (OFF / 220/440/880) –
+(FR) Réglages                                         boutons pour ajuster le placement                Ce commutateur coulissant
+                                                      de chaque filtre d’égalisation                   active ou désactive l’oscillateur
+(1)    ENTRÉES MIXER (1/2/3/4) –                      autour de la valeur centrale                     intégré (STANDARD OSC) et choisit
+       Utilisez ces prises pour acheminer             indiquée juste au-dessus                         la fréquence de l’oscillateur.
+       les signaux audio dans la                      du bouton.                                       La sortie de l’oscillateur va à la
+       section OUTPUT MIXER via des            (7)    DANS – Utilisez cette entrée pour                section OUTPUT MIXER en tant que
+       câbles avec des connecteurs de                 acheminer les signaux externes                   connexion parallèle pré-câblée,
+       3,5 mm. Le canal 1 comprend                    dans la section PARAMETRIC EQ via                comme un cinquième canal mono
+       une connexion normalisée pré-                  des câbles avec des connecteurs                  supplémentaire, qui est mélangée
+       câblée de la section d’égalisation             de 3,5 mm. Les voyants de signal                 dans la sortie de la section de
+       paramétrique, de sorte que la                  et d’écrêtage associés à la prise IN             mixage à l’aide de la commande
+       sortie PARAMETRIC EQ peut                      lisent le niveau du signal d’entrée              MIX LEVEL.
+       directement entrer dans le                     lorsque BYP est sélectionné sur le        (12)   MASTER VOLUME – Utilisez
+       chemin du signal du canal 1 juste              commutateur coulissant EQ / BYP.                 ce bouton pour effectuer les
+       avant le curseur de volume. Si un              Lorsque EQ est sélectionné sur le                derniers réglages de niveau
+       connecteur 3,5 mm est inséré dans              commutateur coulissant EQ / BYP,                 avant que le mixage ne passe aux
+       la prise MIXER INPUT 1, la sortie              les LED lisent le niveau de sortie               MASTER OUTPUTS.
+       EQ est déconnectée et remplacée                de l’égaliseur.
+       par le signal de la prise d’entrée de                                                    (13)   SORTIES MASTER – Utilisez ces
+       MIXER INPUT 1.                          (8)    EQ / BYP – Ce commutateur                        sorties pour envoyer le mixage
+                                                      coulissant active ou désactive le                final via des prises séparées
+(2)    CURSEURS DE VOLUME –                           circuit PARAMETRIC EQ. Lorsque le                gauche et droite via des câbles
+       Utilisez ces curseurs pour contrôler           commutateur est en position BYP                  avec connecteurs 3,5 mm ou
+       indépendamment le volume de                    et que le circuit d’égalisation est              ¼". Pour une seule sortie mono,
+       chaque canal d’entrée.                         inactif, le signal entrant via la prise          utilisez uniquement la sortie
+(3)    PANPOT – Ces boutons contrôlent                IN est transmis sans modification                étiquetée L / MONO.
+       le placement de chaque canal dans              au canal de mixage du canal 1.            (14)   NIVEAU (TÉLÉPHONES) –
+       le champ stéréo.                        (9)    EQ OUT (1/2) – Utilisez ces                      Utilisez ce bouton pour contrôler
+(4)    NIVEAU (1/2/3/4) – Utilisez ces                prises de sortie parallèles pour                 le niveau de volume de la
+       boutons pour couper ou amplifier               envoyer le signal traité de la                   sortie PHONES.
+       chacune des quatre bandes de                   section PARAMETRIC EQ pour une            (15)   TÉLÉPHONE (S) – Cette sortie
+       fréquences du PARAMETRIC EQ.                   utilisation ailleurs via des câbles              envoie le mixage final pour les
+(5)    BANDE PASSANTE – Ces boutons                   avec connecteur 3,5 mm. Lorsque                  écouteurs avec un connecteur
+       contrôlent la largeur ou l’étroitesse          le commutateur EQ / BYP est en                   stéréo 1/8".
+       de la courbe de filtre parabolique             position BYP (contourné), le signal
+       pour chaque bande de fréquences.               entrant via la prise IN est dupliqué
+       Des valeurs plus élevées                       aux sorties EQ OUT.
+       rétrécissent la courbe, tandis que      (10)   NIVEAU DE MÉLANGE –
+       des valeurs plus faibles produisent            Utilisez ce bouton pour régler le
+       une courbe parabolique plus large              volume de la sortie STANDARD OSC
+       et plus douce.                                 avant que le signal ajusté ne soit
+                                                      envoyé à la commande LEVEL du
+                                                      casque et à la commande MASTER
+                                                      VOLUME finale.
+                                                                                                   Quick Start Guide        7
+
+
+
+
+                                         (6)   HÄUFIGKEIT – Verwenden Sie           (10)   MISCHSTUFE – Verwenden Sie
+(DE) Bedienelemente                           diese Regler, um die Platzierung            diesen Knopf, um die Lautstärke
+                                               jedes EQ-Filters um den direkt              des STANDARD OSC-Ausgangs
+(1)   MISCHEREINGÄNGE (1/2/3/4) –              über dem Regler angezeigten                 einzustellen, bevor das
+      Verwenden Sie diese Buchsen,             Mittelwert einzustellen.                    eingestellte Signal an den LEVEL-
+      um Audiosignale über Kabel mit     (7)   IM – Verwenden Sie diesen                   Regler des Kopfhörers und den
+      3,5-mm-Steckern in den OUTPUT            Eingang, um externe Signale über            endgültigen MASTER VOLUME-
+      MIXER-Bereich zu leiten. Kanal           Kabel mit 3,5-mm-Steckern in den            Regler gesendet wird.
+      1 enthält eine vorverdrahtete,           PARAMETRIC EQ-Bereich zu leiten.     (11)   FREQ (AUS / 220/440/880) –
+      normierte Verbindung aus dem             Die zugehörigen Signal- und                 Dieser Schiebeschalter schaltet
+      parametrischen EQ-Bereich,               Clip-LEDs der IN-Buchse lesen               den Onboard-Oszillator
+      sodass der PARAMETRIC                    den Eingangssignalpegel, wenn               (STANDARD OSC) ein oder aus
+      EQ-Ausgang direkt vor dem                BYP am EQ / BYP-Schiebeschalter             und wählt die Frequenz des
+      Lautstärkeregler direkt in den           ausgewählt ist. Wenn EQ am                  Oszillators. Der Ausgang des
+      Signalpfad von Kanal 1 eintreten         EQ / BYP-Schiebeschalter                    Oszillators geht als vorverdrahtete
+      kann. Wenn ein 3,5-mm-Stecker            ausgewählt ist, lesen die LEDs den          Parallelschaltung in den
+      in die Buchse MIXER INPUT                EQ-Ausgangspegel.                           OUTPUT MIXER-Bereich, wie ein
+      1 eingesteckt wird, wird der                                                         zusätzlicher fünfter Monokanal,
+      EQ-Ausgang getrennt und durch      (8)   EQ / BYP – Dieser Schiebeschalter
+                                               schaltet den PARAMETRIC                     der mit dem MIX LEVEL-Regler in
+      das eingehende Buchsensignal von                                                     den Ausgang des Mixer-Abschnitts
+      MIXER INPUT 1 ersetzt.                   EQ-Schaltkreis ein oder aus.
+                                               Wenn sich der Schalter in der               eingemischt wird.
+(2)   BANDSCHIEBER – Verwenden                 BYP-Position befindet und            (12)   MASTER VOLUME – Verwenden
+      Sie diese Schieberegler für die          der EQ-Schaltkreis inaktiv ist,             Sie diesen Regler, um die
+      unabhängige Lautstärkeregelung           wird das über die IN-Buchse                 endgültigen Pegeleinstellungen
+      jedes Eingangskanals.                    eingehende Signal unverändert               vorzunehmen, bevor der Mix zu
+(3)   PANPOT – Diese Regler steuern            an den Mischerkanal von Kanal 1             den MASTER OUTPUTS geht.
+      die Platzierung jedes Kanals             weitergeleitet.                      (13)   MEISTERAUSGÄNGE –
+      im Stereofeld.                     (9)   EQ OUT (1/2) – Verwenden                    Verwenden Sie diese Ausgänge,
+(4)   STUFE (1/2/3/4) – Verwenden              Sie diese parallelen                        um die endgültige Mischung über
+      Sie diese Regler, um jedes               Ausgangsbuchsen, um das                     separate linke und rechte Buchsen
+      der vier Frequenzbänder des              verarbeitete Signal des                     über Kabel mit 3,5-mm- oder
+      PARAMETRIC EQ zu verringern oder         PARAMETRIC EQ-Abschnitts                    ¼-Zoll-Anschlüssen zu senden.
+      zu verstärken.                           über Kabel mit 3,5-mm-Stecker               Verwenden Sie für einen einzelnen
+(5)   BANDBREITE – Diese Regler                zur Verwendung an anderer                   Mono-Ausgang nur den mit L /
+      steuern die Breite oder Enge             Stelle zu senden. Wenn sich der             MONO bezeichneten Ausgang.
+      der Parabelfilterkurve für               EQ / BYP-Schalter in der BYP-        (14)   STUFE (TELEFONE) – Verwenden
+      jedes Frequenzband. Höhere               Position (umgangen) befindet,               Sie diesen Regler, um die
+      Werte verengen die Kurve,                wird das über die IN-Buchse                 Lautstärke für den PHONES-
+      während niedrigere Werte eine            eingehende Signal an den EQ OUT-            Ausgang zu steuern.
+      breitere, sanftere parabolische          Ausgängen dupliziert.
+                                                                                    (15)   TELEFONE – Dieser Ausgang
+      Kurve erzeugen.                                                                      sendet die endgültige Mischung
+                                                                                           für Kopfhörer mit einem
+                                                                                           1/8" Stereoanschluss.
+8     305 EQ/MIXER/OUTPUT
+
+
+305 EQ/Mixer/Output Controls
+                                             (6)    FREQUÊNCIA – Use esses botões         (11)   FREQ (OFF / 220/440/880) –
+(PT) Controles                                      para ajustar o posicionamento de             Esta chave deslizante liga ou
+                                                    cada filtro EQ em torno do valor             desliga o oscilador integrado
+(1)    ENTRADAS DO MISTURADOR                       central mostrado logo acima                  (STANDARD OSC) e escolhe a
+       (1/2/3/4) – Use esses conectores             do botão.                                    frequência do oscilador. A saída
+       para rotear os sinais de áudio na     (7)    DENTRO – Use esta entrada para               do oscilador vai para a seção
+       seção OUTPUT MIXER por meio de               rotear sinais externos na seção              OUTPUT MIXER como uma conexão
+       cabos com conectores de 3,5 mm.              PARAMETRIC EQ por meio de cabos              paralela pré-cabeada, como um
+       O canal 1 inclui uma conexão                 com conectores de 3,5 mm. O sinal            quinto canal mono adicional,
+       normalizada pré-cabeada da                   associado ao conector IN e os LEDs           que é mesclado na saída da
+       seção EQ paramétrica, de modo                de clipe lêem o nível do sinal de            seção do mixer usando o controle
+       que a saída PARAMETRIC EQ pode               entrada quando BYP é selecionado             MIX LEVEL.
+       entrar diretamente no caminho do             na chave deslizante EQ / BYP.         (12)   VOLUME PRINCIPAL – Use este
+       sinal do Canal 1 antes do controle           Quando EQ é selecionado na chave             botão para fazer os ajustes finais
+       deslizante de volume. Se um                  deslizante EQ / BYP, os LEDs leem o          de nível antes que a mixagem vá
+       conector de 3,5 mm for inserido no           nível de saída do EQ.                        para MASTER OUTPUTS.
+       conector MIXER INPUT 1, a saída do
+       EQ será desconectada e substituída    (8)    EQ / BYP – Esta chave deslizante      (13)   SAÍDAS MASTER – Use essas
+       pelo sinal do conector de entrada            liga ou desliga o circuito                   saídas para enviar a mixagem final
+       do MIXER INPUT 1.                            PARAMETRIC EQ. Quando a chave                por meio de conectores esquerdo
+                                                    está na posição BYP e o circuito             e direito separados por meio de
+(2)    SLIDERS DE VOLUME – Use esses                EQ está inativo, o sinal que entra           cabos com conectores de 3,5 mm
+       controles deslizantes para controle          pelo conector IN passa inalterado            ou ¼". Para uma única saída mono,
+       de volume independente de cada               para o canal do mixer do Canal 1.            use apenas a saída identificada
+       canal de entrada.                                                                         como L / MONO.
+                                             (9)    EQ OUT (1/2) – Use esses
+(3)    PANPOT – Esses botões controlam              conectores de saída paralela para     (14)   NÍVEL (TELEFONES) – Use este
+       o posicionamento de cada canal no            enviar o sinal processado da seção           botão para controlar o nível de
+       campo estéreo.                               PARAMETRIC EQ para uso em                    volume da saída PHONES.
+(4)    NÍVEL (1/2/3/4) – Use esses                  outro lugar por meio de cabos com     (15)   TELEFONES – Esta saída envia
+       botões para cortar ou aumentar               conector de 3,5 mm. Quando a                 a mixagem final para fones de
+       cada uma das quatro bandas de                chave EQ / BYP está na posição BYP           ouvido com um conector estéreo
+       frequência do EQ PARAMETRIC.                 (bypassed), o sinal que entra pelo           de 1/8".
+(5)    BANDWIDTH – Esses botões                     conector IN será duplicado nas
+       controlam a largura ou estreiteza            saídas EQ OUT.
+       da curva do filtro parabólico para    (10)   MIX LEVEL – Use este botão
+       cada banda de frequência. Valores            para ajustar o volume da saída
+       mais altos estreitam a curva,                STANDARD OSC antes que o sinal
+       enquanto valores mais baixos                 ajustado seja enviado ao controle
+       produzem uma curva parabólica                LEVEL do fone de ouvido e ao
+       mais ampla e suave.                          controle MASTER VOLUME final.
+                                                                                                            Quick Start Guide         9
+
+
+
+
+                                              (6)   FREQUENZA – Usa queste                  (10)   LIVELLO MISTO – Utilizzare
+(IT) Controlli                                      manopole per regolare la                       questa manopola per regolare
+                                                    posizione di ciascun filtro EQ                 il volume dell’uscita STANDARD
+(1)   INGRESSI MIXER (1/2/3/4) –                    intorno al valore centrale mostrato            OSC prima che il segnale regolato
+      Utilizzare questi jack per                    appena sopra la manopola.                      venga inviato al controllo LEVEL
+      instradare i segnali audio nella        (7)   NEL – Utilizzare questo ingresso               delle cuffie e al controllo MASTER
+      sezione OUTPUT MIXER tramite                  per instradare i segnali esterni               VOLUME finale.
+      cavi con connettori da 3,5 mm.                nella sezione PARAMETRIC EQ             (11)   FREQ (OFF / 220/440/880) –
+      Il canale 1 include una connessione           tramite cavi con connettori da                 Questo interruttore scorrevole
+      precablata e normalizzata dalla               3,5 mm. I LED di segnale e clip                accende o spegne l’oscillatore
+      sezione EQ parametrico, in modo               associati alla presa IN leggono                integrato (OSC STANDARD)
+      che l’uscita PARAMETRIC EQ possa              il livello del segnale di ingresso             e sceglie la frequenza
+      entrare direttamente nel percorso             quando BYP è selezionato                       dell’oscillatore. L’uscita
+      del segnale del canale 1 appena               sull’interruttore a scorrimento EQ             dell’oscillatore va alla sezione
+      prima del cursore del volume.                 / BYP. Quando EQ è selezionato                 OUTPUT MIXER come connessione
+      Se un connettore da 3,5 mm viene              sull’interruttore a scorrimento                parallela precablata, come un
+      inserito nella presa MIXER INPUT              EQ / BYP, i LED leggono il livello di          quinto canale mono aggiuntivo,
+      1, l’uscita EQ viene scollegata e             uscita dell’EQ.                                che viene miscelato all’uscita
+      sostituita dal segnale della presa                                                           della sezione mixer utilizzando il
+      in ingresso da MIXER INPUT 1.           (8)   EQ / BYP – Questo interruttore
+                                                    scorrevole attiva o disattiva                  controllo MIX LEVEL.
+(2)   CURSORI DEL VOLUME –                          il circuito PARAMETRIC EQ.              (12)   VOLUME PRINCIPALE –
+      Usa questi cursori per il controllo           Quando l’interruttore è in                     Usa questa manopola per
+      del volume indipendente di ogni               posizione BYP e il circuito EQ                 effettuare le regolazioni finali del
+      canale di ingresso.                           è inattivo, il segnale in arrivo               livello prima che il mix vada alle
+(3)   PANPOT – Queste manopole                      attraverso il jack IN verrà passato            USCITE MASTER.
+      controllano la posizione di ogni              inalterato al canale del mixer del      (13)   USCITE MASTER – Utilizzare
+      canale nel campo stereo.                      canale 1.                                      queste uscite per inviare il mix
+(4)   LIVELLO (1/2/3/4) – Usa queste          (9)   EQ OUT (1/2) – Utilizzare                      finale tramite jack separati
+      manopole per tagliare o                       questi jack di uscita parallela                sinistro e destro tramite cavi con
+      enfatizzare ciascuna delle                    per inviare il segnale elaborato               connettori da 3,5 mm o ¼". Per
+      quattro bande di frequenza di                 della sezione PARAMETRIC EQ                    una singola uscita mono, utilizzare
+      PARAMETRIC EQ.                                da utilizzare altrove tramite                  solo l’uscita etichettata L / MONO.
+(5)   LARGHEZZA DI BANDA –                          cavi con connettore da 3,5 mm.          (14)   LIVELLO (TELEFONI) –
+      Queste manopole controllano                   Quando l’interruttore EQ / BYP                 Utilizzare questa manopola per
+      l’ampiezza o la ristrettezza della            è in posizione BYP (bypassato),                controllare il livello del volume per
+      curva del filtro parabolico per               il segnale in ingresso attraverso il           l’uscita PHONES.
+      ciascuna banda di frequenza.                  jack IN verrà duplicato alle uscite
+                                                    EQ OUT.                                 (15)   TELEFONI – Questa uscita invia
+      Valori più alti restringono la curva,                                                        il mix finale per le cuffie con un
+      mentre valori più bassi producono                                                            connettore stereo da 1/8".
+      una curva parabolica più ampia
+      e delicata.
+10    305 EQ/MIXER/OUTPUT
+
+
+305 EQ/Mixer/Output Controls
+                                           (6)    FREQUENTIE – Gebruik deze             (11)   FREQ (UIT / 220/440/880) –
+(NL) Bediening                                    knoppen om de plaatsing van elk              Deze schuifschakelaar zet
+                                                  EQ-filter aan te passen rond de              de ingebouwde oscillator
+(1)    MIXER-INGANGEN (1/2/3/4) –                 middenwaarde die net boven de                (STANDARD OSC) aan of uit en kiest
+       Gebruik deze aansluitingen om              knop wordt weergegeven.                      de frequentie van de oscillator.
+       audiosignalen naar de OUTPUT        (7)    IN – Gebruik deze ingang                     De output van de oscillator gaat
+       MIXER-sectie te leiden via kabels          om externe signalen naar                     naar de OUTPUT MIXER-sectie
+       met 3,5 mm-connectoren.                    de PARAMETRIC EQ-sectie                      als een voorbedrade parallelle
+       Kanaal 1 bevat een voorbedrade,            te leiden via kabels met                     verbinding, zoals een extra
+       genormaliseerde verbinding                 3,5 mm-connectoren.                          vijfde monokanaal, die wordt
+       van de parametrische EQ-sectie,            De bijbehorende signaal- en                  gemengd met de output van de
+       zodat de PARAMETRIC EQ-uitgang             clip-LED’s van de IN-aansluiting             mixersectie met behulp van de
+       direct het signaalpad van kanaal           lezen het ingangssignaalniveau               MIX LEVEL-regelaar.
+       1 kan binnengaan net voor de               wanneer BYP is geselecteerd op de     (12)   MEESTER VOLUME –
+       volumeschuifregelaar. Als een              EQ / BYP-schuifschakelaar. Als EQ            Gebruik deze knop om de laatste
+       3,5 mm-connector in de MIXER               is geselecteerd op de EQ / BYP-              niveau-aanpassingen te maken
+       INPUT 1-aansluiting wordt                  schuifschakelaar, lezen de LED’s             voordat de mix naar de MASTER
+       gestoken, wordt de EQ-uitgang              het EQ-uitgangsniveau af.                    OUTPUTS gaat.
+       losgekoppeld en vervangen door
+       het inkomende jack-signaal van      (8)    EQ / BYP – Deze schuifschakelaar      (13)   MASTER-UITGANGEN –
+       MIXER INPUT 1.                             zet het PARAMETRIC EQ-circuit                Gebruik deze uitgangen om de
+                                                  aan of uit. Als de schakelaar in de          eindmix via aparte linker- en
+(2)    VOLUME SLIDERS –                           BYP-stand staat en het EQ-circuit            rechteraansluitingen te verzenden
+       Gebruik deze schuifregelaars voor          is inactief, wordt het signaal dat           via kabels met 3,5 mm of ¼"
+       onafhankelijke volumeregeling              binnenkomt via de IN-aansluiting             -aansluitingen. Gebruik voor een
+       van elk ingangskanaal.                     ongewijzigd doorgestuurd naar                enkele mono-uitgang alleen de
+(3)    PANPOT – Deze knoppen regelen              het kanaal 1 mixerkanaal.                    uitgang met het label L / MONO.
+       de plaatsing van elk kanaal in      (9)    EQ UIT (1/2) – Gebruik deze           (14)   NIVEAU (TELEFOONS) –
+       het stereoveld.                            parallelle uitgangsaansluitingen             Gebruik deze knop om het
+(4)    NIVEAU (1/2/3/4) – Gebruik                 om het verwerkte signaal van de              volumeniveau voor de PHONES-
+       deze knoppen om elk van de                 PARAMETRIC EQ-sectie naar buiten             uitgang te regelen.
+       vier frequentiebanden van de               te sturen voor gebruik elders via     (15)   TELEFOONS – Deze uitgang stuurt
+       PARAMETRIC EQ te verzwakken of             kabels met een 3,5 mm-connector.             de eindmix voor koptelefoons met
+       te versterken.                             Als de EQ / BYP-schakelaar in de             een 1/8" stereoconnector.
+(5)    BANDBREEDTE – Deze knoppen                 BYP-stand (bypassed) staat, wordt
+       regelen de breedte of smalheid             het signaal dat binnenkomt via de
+       van de parabolische filtercurve            IN-aansluiting gedupliceerd naar
+       voor elke frequentieband.                  de EQ OUT-uitgangen.
+       Hogere waarden versmallen de        (10)   MENGNIVEAU – Gebruik deze
+       curve, terwijl lagere waarden een          knop om het volume van de
+       bredere, zachtere parabolische             STANDARD OSC-uitgang aan te
+       curve produceren.                          passen voordat het aangepaste
+                                                  signaal vervolgens naar de LEVEL-
+                                                  regelaar van de hoofdtelefoon
+                                                  en de laatste MASTER VOLUME-
+                                                  regelaar wordt gestuurd.
+                                                                                                        Quick Start Guide       11
+
+
+
+
+                                           (6)    FREKVENS – Använd dessa rattar         (11)   FREKVENS (AV / 220/440/880) –
+(SE) Kontroller                                   för att justera placeringen av varje          Denna skjutbrytare slår på
+                                                  EQ-filter runt mittvärdet som visas           eller stänger av den inbyggda
+                                                  strax ovanför ratten.                         oscillatorn (STANDARD OSC)
+(1)   MIXERINGÅNGAR (1/2/3/4) –                                                                 och väljer oscillatorns frekvens.
+      Använd dessa uttag för att           (7)    I – Använd denna ingång för
+                                                  att dirigera externa signaler till            Oscillatorns utgång går till
+      dirigera ljudsignaler till OUTPUT                                                         OUTPUT MIXER-sektionen som en
+      MIXER-sektionen via kablar                  PARAMETRIC EQ-sektionen via
+                                                  kablar med 3,5 mm-kontakter.                  förkopplad parallellanslutning,
+      med 3,5 mm-kontakter. Kanal                                                               som en ytterligare femte
+      1 inkluderar en förkopplad,                 IN-jackets tillhörande signal-
+                                                  och klipp-lysdioder läser                     monokanal, som blandas in i
+      normalledad anslutning från den                                                           mixersektionens utgång med MIX
+      parametriska EQ-sektionen, så att           ingångssignalnivån när BYP
+                                                  väljs på EQ / BYP-skjutreglaget.              LEVEL-kontrollen.
+      PARAMETRIC EQ-utgången kan
+      gå direkt in i kanal 1-signalvägen          När EQ är valt på EQ / BYP-            (12)   MASTERVOLYM – Använd denna
+      strax före volymreglaget.                   skjutreglaget läser lysdioderna               ratt för att göra justeringar på
+      Om en 3,5 mm-kontakt sätts in i             EQ-utgångsnivån.                              slutnivån innan mixen går till
+      MIXER INPUT 1-uttaget kopplas        (8)    EQ / BYP – Denna skjutbrytare                 MASTER OUTPUTS.
+      EQ-utgången bort och ersätts av             slår på eller av PARAMETRIC            (13)   MASTERUTGÅNGAR – Använd
+      den inkommande uttagsignalen                EQ-kretsen. När omkopplaren                   dessa utgångar för att skicka ut
+      från MIXER INPUT 1.                         är i BYP-läge och EQ-kretsen är               den slutliga mixen via separata
+(2)   VOLYMRÖCKAR – Använd dessa                  inaktiv kommer signalen som                   vänster- och högeruttag via kablar
+      skjutreglage för oberoende                  kommer in genom IN-uttaget att                med antingen 3,5 mm- eller ¼"
+      volymkontroll för varje                     föras genom oförändrad till kanal             -kontakter. För en enda mono-
+      ingångskanal.                               1-mixerkanalen.                               utgång, använd endast utgången
+                                           (9)    EQ OUT (1/2) – Använd dessa                   märkt L / MONO.
+(3)   PANPOT – Dessa knoppar
+      styr varje kanals placering i               parallella utgångar för att skicka     (14)   NIVÅ (TELEFONER) – Använd
+      stereofältet.                               PARAMETRIC EQ-sektionens                      denna ratt för att kontrollera
+                                                  bearbetade signal ut för                      volymnivån för PHONES-
+(4)   NIVÅ (1/2 / 3/4) – Använd dessa             användning någon annanstans                   utgången.
+      vred för att klippa ut eller öka            via kablar med 3,5 mm-kontakt.
+      var och en av PARAMETRIC EQ:                                                       (15)   TELEFONER – Denna utgång
+                                                  När EQ / BYP-omkopplaren är i                 skickar ut den slutliga mixen för
+      s fyra frekvensband.                        BYP-läge (förbikopplad) kommer                hörlurar med en 1/8" stereokontakt.
+(5)   BANDBREDD – Dessa knoppar                   signalen som kommer in genom
+      styr bredden eller smalheten                IN-uttaget att dupliceras vid
+      hos den paraboliska filterkurvan            EQ OUT-utgångarna.
+      för varje frekvensband. Högre        (10)   BLANDA NIVÅ – Använd den här
+      värden begränsar kurvan, medan              ratten för att justera volymen på
+      lägre värden ger en bredare,                STANDARD OSC-utgången innan
+      mildare parabolkurva.                       den justerade signalen sedan
+                                                  skickas till hörlurarnas LEVEL-
+                                                  kontroll och den slutliga MASTER
+                                                  VOLUME-kontrollen.
+12    305 EQ/MIXER/OUTPUT
+
+
+305 EQ/Mixer/Output Controls
+                                            (6)    CZĘSTOTLIWOŚĆ – Użyj tych            (11)   FREQ (WYŁ / 220/440/880) –
+(PL) Sterowanica                                   pokręteł, aby wyregulować                   Ten suwakowy przełącznik
+                                                   położenie każdego filtra EQ wokół           włącza lub wyłącza wbudowany
+(1)    WEJŚCIA MIESZACZA (1/2/3/4) –               środkowej wartości pokazanej tuż            oscylator (STANDARD OSC) i
+       Te gniazda służą do kierowania              nad pokrętłem.                              wybiera częstotliwość oscylatora.
+       sygnałów audio do sekcji             (7)    W – Użyj tego wejścia                       Sygnał wyjściowy oscylatora
+       OUTPUT MIXER za pomocą kabli                do kierowania sygnałów                      trafia do sekcji OUTPUT MIXER
+       ze złączami 3,5 mm. Kanał 1                 zewnętrznych do sekcji                      jako wstępnie okablowane
+       zawiera wstępnie okablowane,                PARAMETRIC EQ za pomocą kabli               połączenie równoległe, podobnie
+       znormalizowane połączenie z                 ze złączami 3,5 mm. Powiązane z             jak dodatkowy piąty kanał mono,
+       sekcji korektora parametrycznego,           gniazdem IN diody LED sygnału i             który jest łączony z wyjściem
+       więc wyjście PARAMETRIC EQ                  przesterowania odczytują poziom             sekcji miksera za pomocą
+       może bezpośrednio wejść na                  sygnału wejściowego po wybraniu             regulatora MIX LEVEL.
+       ścieżkę sygnału Kanału 1 tuż przed          BYP na przełączniku suwakowym        (12)   GŁOŚNOŚĆ – Użyj tego pokrętła,
+       suwakiem głośności. Jeśli złącze            EQ / BYP. Po wybraniu EQ na                 aby dokonać ostatecznych
+       3,5 mm zostanie włożone do                  przełączniku suwakowym EQ /                 regulacji poziomu, zanim mikser
+       gniazda MIXER INPUT 1, wyjście EQ           BYP, diody LED odczytują poziom             przejdzie do WYJŚĆ MASTER.
+       zostanie odłączone i zastąpione             wyjściowy EQ.
+       sygnałem przychodzącym z                                                         (13)   WYJŚCIA GŁÓWNE – Użyj tych
+       gniazda MIXER INPUT 1.               (8)    EQ / BYP – Ten przełącznik                  wyjść do wysłania końcowego
+                                                   suwakowy włącza lub wyłącza                 miksu przez oddzielne lewe i
+(2)    SUWAKI OBJĘTOŚCI – Użyj tych                obwód PARAMETRIC EQ. Gdy                    prawe gniazda za pomocą kabli
+       suwaków do niezależnej                      przełącznik znajduje się w pozycji          ze złączami 3,5 mm lub ¼".
+       regulacji głośności każdego                 BYP, a obwód EQ jest nieaktywny,            W przypadku pojedynczego
+       kanału wejściowego.                         sygnał wchodzący przez gniazdo              wyjścia monofonicznego należy
+(3)    PANPOT – Te pokrętła kontrolują             IN będzie przesyłany niezmieniony           używać tylko wyjścia oznaczonego
+       rozmieszczenie każdego kanału w             do kanału miksera Kanału 1.                 jako L / MONO.
+       polu stereo.                         (9)    EQ OUT (1/2) – Te równoległe         (14)   POZIOM (TELEFONY) – Użyj tego
+(4)    POZIOM (1/2/3/4) – Użyj                     gniazda wyjściowe służą do                  pokrętła do regulacji poziomu
+       tych pokręteł, aby wyciąć lub               wysyłania przetworzonego                    głośności na wyjściu PHONES.
+       podbić każde z czterech pasm                sygnału sekcji PARAMETRIC EQ         (15)   TELEFONY – To wyjście wysyła
+       częstotliwości PARAMETRIC EQ.               w celu wykorzystania w innym                ostateczny miks do słuchawek ze
+(5)    PASMO – Te pokrętła kontrolują              miejscu za pomocą kabli ze                  złączem stereo 1/8".
+       szerokość lub zawężenie krzywej             złączem 3,5 mm. Gdy przełącznik
+       filtra parabolicznego dla każdego           EQ / BYP znajduje się w położeniu
+       pasma częstotliwości. Wyższe                BYP (obejście), sygnał wchodzący
+       wartości zawężają krzywą,                   przez gniazdo IN będzie powielany
+       podczas gdy niższe wartości dają            na wyjściach EQ OUT.
+       szerszą, delikatniejszą krzywą       (10)   POZIOM MIESZANIA – Użyj tego
+       paraboliczną.                               pokrętła, aby wyregulować
+                                                   głośność wyjścia STANDARD OSC,
+                                                   zanim wyregulowany sygnał
+                                                   zostanie przesłany do elementu
+                                                   sterującego LEVEL w słuchawkach
+                                                   i końcowego elementu sterującego
+                                                   MASTER VOLUME.
+                                                                                                                 Quick Start Guide   13
+
+
+Power Connection
+
+
+
+
+The 305 EQ/MIXER/OUTPUT module comes with the required power cable for connecting to a standard Eurorack power supply
+system. Follow these steps to connect power to the module. It is easier to make these connections before the module has been
+mounted into a rack case.
+1.    Turn the power supply or rack case power off and disconnect the power cable.
+2.    Insert the 16-pin connector on the power cable into the socket on the power supply or rack case. The connector has a tab
+      that will align with the gap in the socket, so it cannot be inserted incorrectly. If the power supply does not have a keyed
+      socket, be sure to orient pin 1 (-12 V) with the red stripe on the cable.
+3.    Insert the 10-pin connector into the socket on the back of the module. The connector has a tab that will align with the
+      socket for correct orientation.
+4.    After both ends of the power cable have been securely attached, you may mount the module in a case and turn on the
+      power supply.
+
+
+
+
+Installation
+The necessary screws are included with the module for mounting in a Eurorack case. Connect the power cable before mounting.
+Depending on the rack case, there may be a series of fixed holes spaced 2 HP apart along the length of the case, or a track that
+allows individual threaded plates to slide along the length of the case. The free-moving threaded plates allow precise positioning
+of the module, but each plate should be positioned in the approximate relation to the mounting holes in your module before
+attaching the screws.
+Hold the module against the Eurorack rails so that each of the mounting holes are aligned with a threaded rail or threaded
+plate. Attach the screws part way to start, which will allow small adjustments to the positioning while you get them all aligned.
+After the final position has been established, tighten the screws down.
+14    305 EQ/MIXER/OUTPUT
+
+
+Conexión Eléctrica
+
+
+
+
+El módulo 305 EQ / MIXER / OUTPUT viene con el cable de alimentación necesario para conectarse a un sistema de alimentación
+estándar Eurorack. Siga estos pasos para conectar la alimentación al módulo. Es más fácil realizar estas conexiones antes de que el
+módulo se haya montado en una caja de rack.
+1.     Apague la fuente de alimentación o la caja del bastidor y desconecte el cable de alimentación.
+2.     Inserte el conector de 16 clavijas del cable de alimentación en la toma de la fuente de alimentación o en la caja del bastidor.
+       El conector tiene una pestaña que se alineará con el espacio en el zócalo, por lo que no se puede insertar incorrectamente.
+       Si la fuente de alimentación no tiene un enchufe con llave, asegúrese de orientar el pin 1 (-12 V) con la raya roja en el cable.
+3.     Inserte el conector de 10 pines en el zócalo en la parte posterior del módulo. El conector tiene una pestaña que se alineará
+       con el enchufe para una orientación correcta.
+4.     Una vez que ambos extremos del cable de alimentación se hayan conectado de forma segura, puede montar el módulo en
+       una caja y encender la fuente de alimentación.
+
+
+
+
+Instalación
+Los tornillos necesarios se incluyen con el módulo para su montaje en una caja Eurorack. Conecte el cable de alimentación antes
+del montaje.
+Dependiendo de la caja del bastidor, puede haber una serie de orificios fijos separados 2 HP a lo largo de la caja, o una pista que
+permita que las placas roscadas individuales se deslicen a lo largo de la caja. Las placas roscadas de movimiento libre permiten un
+posicionamiento preciso del módulo, pero cada placa debe colocarse en una relación aproximada con los orificios de montaje en
+su módulo antes de colocar los tornillos.
+Sostenga el módulo contra los rieles Eurorack de modo que cada uno de los orificios de montaje esté alineado con un riel o
+placa roscada. Coloque los tornillos parcialmente para comenzar, lo que permitirá pequeños ajustes en la posición mientras los
+alinea todos. Una vez establecida la posición final, apriete los tornillos.
+                                                                                                                    Quick Start Guide       15
+
+
+Connexion Électrique
+
+
+
+
+Le module 305 EQ / MIXER / OUTPUT est livré avec le câble d’alimentation requis pour la connexion à un système d’alimentation Eurorack
+standard. Suivez ces étapes pour connecter l’alimentation au module. Il est plus facile d’effectuer ces connexions avant que le module
+n’ait été monté dans un boîtier en rack.
+1.     Mettez le bloc d’alimentation ou le boîtier de rack hors tension et débranchez le câble d’alimentation.
+2.     Insérez le connecteur à 16 broches du câble d’alimentation dans la prise du bloc d’alimentation ou du boîtier du rack. Le connecteur
+       a une languette qui s’alignera avec l’espace dans la prise, de sorte qu’il ne peut pas être inséré de manière incorrecte. Si le bloc
+       d’alimentation n’a pas de prise à clé, veillez à orienter la broche 1 (-12 V) avec la bande rouge sur le câble.
+3.     Insérez le connecteur à 10 broches dans la prise à l’arrière du module. Le connecteur a une languette qui s’alignera avec la prise
+       pour une orientation correcte.
+4.     Une fois que les deux extrémités du câble d’alimentation ont été solidement fixées, vous pouvez monter le module dans un boîtier
+       et allumer l’alimentation.
+
+
+
+
+Installation
+Les vis nécessaires sont incluses avec le module pour le montage dans un boîtier Eurorack. Connectez le câble d’alimentation
+avant le montage.
+Selon le cas de rack, il peut y avoir une série de trous fixes espacés de 2 HP sur la longueur du cas, ou une piste qui permet aux
+plaques filetées individuelles de glisser le long de la longueur du cas. Les plaques filetées à déplacement libre permettent un
+positionnement précis du module, mais chaque plaque doit être positionnée approximativement par rapport aux trous de
+montage de votre module avant de fixer les vis.
+Maintenez le module contre les rails Eurorack de sorte que chacun des trous de montage soit aligné avec un rail fileté ou une
+plaque filetée. Fixez les vis partiellement pour commencer, ce qui permettra de petits ajustements au positionnement pendant
+que vous les alignerez tous. Une fois la position finale établie, serrez les vis vers le bas.
+16    305 EQ/MIXER/OUTPUT
+
+
+Netzanschluss
+
+
+
+
+Das 305 EQ / MIXER / OUTPUT-Modul wird mit dem erforderlichen Stromkabel für den Anschluss an ein Standard-Eurorack-
+Stromversorgungssystem geliefert. Befolgen Sie diese Schritte, um das Modul mit Strom zu versorgen. Es ist einfacher,
+diese Verbindungen herzustellen, bevor das Modul in ein Rackgehäuse eingebaut wurde.
+1.    Schalten Sie das Netzteil oder das Rackgehäuse aus und ziehen Sie das Netzkabel ab.
+2.    Stecken Sie den 16-poligen Stecker am Netzkabel in die Buchse am Netzteil oder im Rack-Gehäuse. Der Anschluss verfügt
+      über eine Lasche, die an der Lücke in der Buchse ausgerichtet ist, sodass sie nicht falsch eingesetzt werden kann. Wenn das
+      Netzteil keine Schlüsselbuchse hat, achten Sie darauf, Pin 1 (-12 V) mit dem roten Streifen am Kabel auszurichten.
+3.    Stecken Sie den 10-poligen Stecker in die Buchse auf der Rückseite des Moduls. Der Anschluss verfügt über eine Lasche,
+      die zur korrekten Ausrichtung an der Buchse ausgerichtet wird.
+4.    Nachdem beide Enden des Netzkabels fest angeschlossen wurden, können Sie das Modul in einem Gehäuse montieren und
+      die Stromversorgung einschalten.
+
+
+
+
+Installation
+Die erforderlichen Schrauben sind im Lieferumfang des Moduls für die Montage in einem Eurorack-Gehäuse enthalten. Schließen Sie
+das Netzkabel vor der Montage an.
+Abhängig vom Rack-Gehäuse kann es eine Reihe von festen Löchern geben, die entlang der Länge des Gehäuses 2 PS voneinander
+entfernt sind, oder eine Schiene, mit der einzelne Gewindeplatten entlang der Länge des Gehäuses gleiten können. Die frei
+beweglichen Gewindeplatten ermöglichen eine präzise Positionierung des Moduls. Jede Platte sollte jedoch in der ungefähren
+Beziehung zu den Befestigungslöchern in Ihrem Modul positioniert werden, bevor Sie die Schrauben anbringen.
+Halten Sie das Modul so gegen die Eurorack-Schienen, dass jedes der Befestigungslöcher mit einer Gewindeschiene oder einer
+Gewindeplatte ausgerichtet ist. Bringen Sie die Schrauben teilweise an, um zu beginnen. Dadurch können Sie die Position geringfügig
+anpassen, während Sie alle ausrichten. Ziehen Sie die Schrauben fest, nachdem die endgültige Position festgelegt wurde.
+                                                                                                              Quick Start Guide   17
+
+
+Conexão de Força
+
+
+
+
+O módulo 305 EQ / MIXER / OUTPUT vem com o cabo de alimentação necessário para conexão a um sistema de fonte de
+alimentação Eurorack padrão. Siga estas etapas para conectar a alimentação ao módulo. É mais fácil fazer essas conexões antes
+que o módulo seja montado em um gabinete de rack.
+1.    Desligue a fonte de alimentação ou o gabinete do rack e desconecte o cabo de alimentação.
+2.    Insira o conector de 16 pinos do cabo de alimentação no soquete da fonte de alimentação ou no gabinete do rack.
+      O conector possui uma aba que se alinhará com a lacuna no soquete, portanto, não pode ser inserido incorretamente.
+      Se a fonte de alimentação não tiver um soquete chaveado, certifique-se de orientar o pino 1 (-12 V) com a faixa vermelha
+      no cabo.
+3.    Insira o conector de 10 pinos no soquete na parte traseira do módulo. O conector possui uma guia que se alinha ao soquete
+      para orientação correta.
+4.    Depois que ambas as extremidades do cabo de alimentação forem conectadas com segurança, você pode montar o módulo
+      em uma caixa e ligar a fonte de alimentação.
+
+
+
+Instalação
+Os parafusos necessários estão incluídos com o módulo para montagem em uma caixa Eurorack. Conecte o cabo de alimentação
+antes da montagem.
+Dependendo da caixa do rack, pode haver uma série de orifícios fixos espaçados de 2 HP ao longo do comprimento da caixa,
+ou um trilho que permite que placas roscadas individuais deslizem ao longo do comprimento da caixa. As placas roscadas de
+movimento livre permitem o posicionamento preciso do módulo, mas cada placa deve ser posicionada em relação aproximada
+aos orifícios de montagem em seu módulo antes de prender os parafusos.
+Segure o módulo contra os trilhos Eurorack de forma que cada um dos orifícios de montagem fiquem alinhados com um trilho
+ou placa rosqueada. Prenda os parafusos parcialmente para começar, o que permitirá pequenos ajustes no posicionamento
+enquanto você os alinha. Depois de estabelecida a posição final, aperte os parafusos.
+18    305 EQ/MIXER/OUTPUT
+
+
+Connessione di Alimentazione
+
+
+
+
+Il modulo 305 EQ / MIXER / OUTPUT viene fornito con il cavo di alimentazione necessario per il collegamento a un sistema di
+alimentazione Eurorack standard. Seguire questi passaggi per collegare l’alimentazione al modulo. È più facile effettuare questi
+collegamenti prima che il modulo sia stato montato in un case rack.
+1.     Spegnere l’alimentatore o il case del rack e scollegare il cavo di alimentazione.
+2.     Inserire il connettore a 16 pin del cavo di alimentazione nella presa sull’alimentatore o sulla custodia del rack. Il connettore
+       ha una linguetta che si allineerà con lo spazio nella presa, quindi non può essere inserito in modo errato. Se l’alimentatore
+       non dispone di una presa con chiave, assicurarsi di orientare il pin 1 (-12 V) con la striscia rossa sul cavo.
+3.     Inserire il connettore a 10 pin nella presa sul retro del modulo. Il connettore ha una linguetta che si allineerà con la presa
+       per un corretto orientamento.
+4.     Dopo che entrambe le estremità del cavo di alimentazione sono state fissate saldamente, è possibile montare il modulo in
+       una custodia e accendere l’alimentatore.
+
+
+
+
+Installazione
+Le viti necessarie sono incluse con il modulo per il montaggio in una custodia Eurorack. Collegare il cavo di alimentazione prima
+del montaggio.
+A seconda del case del rack, potrebbero esserci una serie di fori fissi distanziati di 2 HP l’uno dall’altro lungo la lunghezza
+del case, o un binario che consente alle singole piastre filettate di scorrere lungo la lunghezza del case. Le piastre filettate a
+movimento libero consentono un posizionamento preciso del modulo, ma ciascuna piastra deve essere posizionata in relazione
+approssimativa con i fori di montaggio nel modulo prima di fissare le viti.
+Tenere il modulo contro le guide Eurorack in modo che ciascuno dei fori di montaggio sia allineato con una guida filettata o
+una piastra filettata. Attacca le viti in parte per iniziare, il che consentirà piccoli aggiustamenti al posizionamento mentre le fai
+allineare tutte. Dopo aver stabilito la posizione finale, serrare le viti.
+                                                                                                                Quick Start Guide   19
+
+
+Stroomaansluiting
+
+
+
+
+De 305 EQ / MIXER / OUTPUT-module wordt geleverd met de benodigde voedingskabel voor aansluiting op een standaard
+Eurorack-voedingssysteem. Volg deze stappen om de module van stroom te voorzien. Het is gemakkelijker om deze
+aansluitingen te maken voordat de module in een rekbehuizing is gemonteerd.
+1.    Schakel de voeding of de rekbehuizing uit en koppel de voedingskabel los.
+2.    Steek de 16-pins connector van de voedingskabel in de aansluiting op de voedingseenheid of rekbehuizing.
+      De connector heeft een lipje dat wordt uitgelijnd met de opening in de socket, zodat deze niet verkeerd kan worden
+      geplaatst. Als de voeding geen contactdoos met sleutel heeft, zorg er dan voor dat pen 1 (-12 V) met de rode streep op de
+      kabel wordt georiënteerd.
+3.    Steek de 10-pins connector in de aansluiting aan de achterkant van de module. De connector heeft een lipje dat uitgelijnd
+      is met de aansluiting voor de juiste oriëntatie.
+4.    Nadat beide uiteinden van de voedingskabel stevig zijn bevestigd, kunt u de module in een hoesje monteren en de
+      voeding inschakelen.
+
+
+
+Installatie
+De benodigde schroeven worden bij de module geleverd voor montage in een Eurorack-koffer. Sluit de voedingskabel aan
+voor montage.
+Afhankelijk van de rackbehuizing kan er een reeks vaste gaten zijn die 2 HP uit elkaar liggen over de lengte van de behuizing,
+of een rail waarmee afzonderlijke platen met schroefdraad langs de lengte van de behuizing kunnen schuiven. De vrij
+bewegende plaatjes met schroefdraad maken een nauwkeurige positionering van de module mogelijk, maar elke plaat moet
+ongeveer in verhouding tot de montagegaten in uw module worden geplaatst voordat u de schroeven bevestigt.
+Houd de module tegen de Eurorack-rails zodat elk van de montagegaten is uitgelijnd met een rail met schroefdraad of een plaat
+met schroefdraad. Bevestig de schroeven halverwege om te beginnen, waardoor kleine aanpassingen aan de positionering
+mogelijk zijn terwijl u ze allemaal op één lijn krijgt. Nadat de definitieve positie is bepaald, draait u de schroeven vast.
+20    305 EQ/MIXER/OUTPUT
+
+
+Strömanslutning
+
+
+
+
+305 EQ / MIXER / OUTPUT-modulen levereras med den nödvändiga strömkabeln för anslutning till ett vanligt Eurorack-
+nätaggregat. Följ dessa steg för att ansluta ström till modulen. Det är lättare att göra dessa anslutningar innan modulen har
+monterats i ett rackfodral.
+1.    Stäng av strömmen eller rackhöljet och koppla bort strömkabeln.
+2.    Sätt i den 16-poliga kontakten på strömkabeln i uttaget på nätaggregatet eller rackfodralet. Kontaktdonet har en flik
+      som kommer i linje med springan i uttaget så att den inte kan sättas in felaktigt. Om strömförsörjningen inte har ett
+      nyckeluttag, se till att orientera stift 1 (-12 V) med den röda remsan på kabeln.
+3.    Sätt i 10-polig kontakt i uttaget på baksidan av modulen. Kontaktdonet har en flik som kommer i linje med uttaget för
+      korrekt orientering.
+4.    När båda ändarna av strömkabeln har anslutits ordentligt kan du montera modulen i ett fodral och slå
+      på strömförsörjningen.
+
+
+
+
+Installation
+De nödvändiga skruvarna ingår i modulen för montering i ett Eurorack-fodral. Anslut strömkabeln före montering.
+Beroende på stativhöljet kan det finnas en serie fasta hål som är åtskilda 2 hk längs höljets längd eller ett spår som gör att
+enskilda gängade plattor kan glida längs höljets längd. De fritt rörliga gängade plattorna möjliggör exakt positionering av
+modulen, men varje platta bör placeras i ungefärlig relation till monteringshålen i din modul innan skruvarna fästs.
+Håll modulen mot Eurorack-skenorna så att var och en av monteringshålen ligger i linje med en gängad skena eller
+gängad platta. Fäst skruvarna delvis för att börja, vilket gör det möjligt att justera små positioner medan du justerar dem alla.
+När den slutliga positionen har fastställts drar du åt skruvarna.
+                                                                                                           Quick Start Guide   21
+
+
+Podłączenie Zasilania
+
+
+
+
+Moduł 305 EQ / MIXER / OUTPUT jest dostarczany z wymaganym kablem zasilającym do podłączenia do standardowego systemu
+zasilania Eurorack. Wykonaj poniższe czynności, aby podłączyć zasilanie do modułu. Łatwiej jest wykonać te połączenia przed
+zamontowaniem modułu w obudowie rack.
+1.    Wyłącz zasilacz lub obudowę szafy i odłącz kabel zasilający.
+2.    Włóż 16-stykowe złącze przewodu zasilającego do gniazda w zasilaczu lub w szafie typu rack. Złącze ma wypustkę,
+      która będzie wyrównana ze szczeliną w gnieździe, więc nie można jej nieprawidłowo włożyć. Jeśli zasilacz nie ma
+      gniazda z kluczem, należy zorientować styk 1 (-12 V) z czerwonym paskiem na kablu.
+3.    Włóż 10-pinowe złącze do gniazda z tyłu modułu. Złącze ma wypustkę, która będzie wyrównana z gniazdem,
+      aby zapewnić prawidłową orientację.
+4.    Po solidnym zamocowaniu obu końców kabla zasilającego można zamontować moduł w obudowie i włączyć zasilacz.
+
+
+
+
+Instalacja
+Do modułu dołączone są niezbędne śruby do montażu w skrzynce Eurorack. Podłącz kabel zasilający przed montażem.
+W zależności od obudowy szafy może występować szereg stałych otworów rozmieszczonych w odstępach 2 HP na całej
+długości obudowy lub prowadnica, która umożliwia przesuwanie pojedynczych gwintowanych płyt wzdłuż całej obudowy.
+Swobodnie poruszające się gwintowane płytki umożliwiają precyzyjne ustawienie modułu, ale każda płyta powinna być
+ustawiona w przybliżeniu w stosunku do otworów montażowych w module przed przykręceniem śrub.
+Przytrzymaj moduł na szynach Eurorack, tak aby każdy z otworów montażowych był wyrównany z szyną gwintowaną lub
+płytą gwintowaną. Wkręć śruby częściowo, aby rozpocząć, co pozwoli na drobne korekty położenia, gdy wszystkie zostaną
+wyrównane. Po ustaleniu ostatecznego położenia dokręcić śruby.
+22      305 EQ/MIXER/OUTPUT
+
+
+Specifications
+ Inputs                                                               Controls
+ EQ input                                                              EQ level               ±12 dB, 0 dB center detent
+     Type                        3.5 mm TS jack, AC coupled            EQ bandwidth Q range   0.9 to 9
+     Impedance                   40 kΩ, unbalanced                     EQ frequency range 1   20 Hz to 200 Hz
+     Max input level             +18 dBu                               EQ frequency range 2   100 Hz to 1 kHz
+ Mixer input                                                           EQ frequency range 3   500 Hz to 5 kHz
+     Type                        4 x 3.5 mm TS jacks, AC coupled       EQ frequency range 4   2 kHz to 20 kHz
+     Impedance                   > 25 kΩ, unbalanced                   EQ bypass switch       Off / on
+     Max input level             +21 dBu                               OSC frequency switch   Off / 220 Hz / 440 Hz / 880 Hz
+ Outputs                                                               OSC mix level          -∞ to unity gain
+ EQ output                                                             Mixer input fader      -∞ to unity gain
+     Type                        2 x 3.5 mm TS jacks, DC coupled       Mixer panpot           -∞ to unity gain, -3 dB center detent
+     Impedance                   330 Ω, unbalanced                     Master volume          -∞ to -10 dBu
+     Max output level            +18 dBu                               Phones level           -∞ to +10 dBu
+     Noise with EQ set flat      < -90 dBu, 22 Hz to 22 kHz           Power
+ Master output                                                         Power supply           Eurorack
+     Type                        2 x 3.5 mm TS jacks                   Current draw           120 mA (+12 V), 100 mA (-12 V)
+                                 2 x 1/4" TS jacks
+                                 AC coupled                           Physical
+     Impedance                   700 Ω, unbalanced                     Dimensions             53 x 122 x 129 mm
+                                                                                              (2.1 x 4.8 x 5.1")
+     Max output level            +8 dBu
+                                                                       Rack units             24 HP
+     Noise with 1 channel open   < -100 dBu, 22 Hz - 22 kHz
+                                                                       Weight                 0.28 kg (0.62 lbs)
+ Phones output
+     Type                        3.5 mm TRS stereo jack, AC coupled
+     Impedance                   50 Ω, unbalanced
+     Max output level            +18 dBu
+                                                                                 Quick Start Guide   23
+
+
+
+
+Hereby, Music Tribe declares that this product is in compliance with Directive
+2014/30/EU, Directive 2011/65/EU and Amendment 2015/863/EU, Directive 2012/19/
+EU, Regulation 519/2012 REACH SVHC and Directive 1907/2006/EC.
+Full text of EU DoC is available at https://community.musictribe.com/
+EU Representative: Music Tribe Brands DK A/S
+Address: Gammel Strand 44, DK-1202 København K, Denmark
+UK Representative: Music Tribe Brands UK Ltd.
+Address: 6 Lloyds Avenue, Unit 4CL London EC3N 3AX, United Kingdom
+We Hear You
+

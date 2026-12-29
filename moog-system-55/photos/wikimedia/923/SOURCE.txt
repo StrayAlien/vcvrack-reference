@@ -1,0 +1,6 @@
+Wikimedia Commons, 2015 NAMM Show photos of Moog's reissued System 35 and System 15 (each carries a 923).
+Downloaded 2026-12-29 via https://commons.wikimedia.org/wiki/Special:FilePath/<file name>:
+  Moog_System_35_-_2015_NAMM_Show.jpg          (the whole 923 panel, unobstructed: used to measure the dial marks and layout)
+  Moog_System_15_-_2015_NAMM_Show.jpg          (second measurement of the dial marks; agrees within 0.01 of travel)
+  Moog_System_35_Filters_-_2015_NAMM_Show.jpg  (titled "Filters", but it shows the System 35's 907A, 904B, 904A and 902, not the 923: not used)
+Licences as on each file's Commons page (Creative Commons, attribution required). Reference only; not redistributed.

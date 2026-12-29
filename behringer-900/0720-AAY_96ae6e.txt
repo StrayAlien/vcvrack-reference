@@ -1,0 +1,275 @@
+Quick Start Guide
+
+
+
+
+995 ATTENUATORS
+Legendary Analog Attenuator Module for Eurorack
+
+
+
+
+V 1.0
+2     995 ATTENUATORS                                                                                                                                                                                                                               Quick Start Guide   3
+
+
+LEGAL DISCLAIMER                                 DÉNI LÉGAL                                      LEGAL RENUNCIANTE                                 WETTELIJKE ONTKENNING                            ZASTRZEŻENIA PRAWNE
+Music Tribe accepts no liability for any loss    Music Tribe ne peut être tenu pour              O Music Tribe não se responsabiliza por           Music Tribe aanvaardt geen                       Music Tribe nie ponosi odpowiedzialności
+which may be suffered by any person who          responsable pour toute perte pouvant            perda alguma que possa ser sofrida por            aansprakelijkheid voor enig verlies dat          za jakiekolwiek straty, które mogą ponieść
+relies either wholly or in part upon any         être subie par toute personne se fiant en       qualquer pessoa que dependa, seja de              kan worden geleden door een persoon die          osoby, które polegają w całości lub w
+description, photograph, or statement            partie ou en totalité à toute description,      maneira completa ou parcial, de qualquer          geheel of gedeeltelijk vertrouwt op enige        części na jakimkolwiek opisie, fotografii
+contained herein. Technical specifications,      photographie ou affirmation contenue            descrição, fotografia, ou declaração aqui         beschrijving, foto of verklaring hierin.         lub oświadczeniu zawartym w niniejszym
+appearances and other information are            dans ce document. Les caractéristiques,         contidas. Dados técnicos, aparências              Technische specificaties, verschijningen         dokumencie. Specyfikacje techniczne,
+subject to change without notice. All            l’apparence et d’autres informations            e outras informações estão sujeitas a             en andere informatie kunnen zonder               wygląd i inne informacje mogą ulec zmianie
+trademarks are the property of their             peuvent faire l’objet de modifications          modificações sem aviso prévio. Todas              voorafgaande kennisgeving worden                 bez powiadomienia. Wszystkie znaki
+respective owners. Midas, Klark Teknik,          sans notification. Toutes les marques           as marcas são propriedade de seus                 gewijzigd. Alle handelsmerken zijn               towarowe są własnością ich odpowiednich
+Lab Gruppen, Lake, Tannoy, Turbosound,           appartiennent à leurs propriétaires             respectivos donos. Midas, Klark Teknik,           eigendom van hun respectievelijke                właścicieli. Midas, Klark Teknik,
+TC Electronic, TC Helicon, Behringer, Bugera,    respectifs. Midas, Klark Teknik, Lab Gruppen,   Lab Gruppen, Lake, Tannoy, Turbosound,            eigenaren. Midas, Klark Teknik, Lab              Lab Gruppen, Lake, Tannoy, Turbosound,
+Oberheim, Auratone, Aston Microphones,           Lake, Tannoy, Turbosound, TC Electronic,        TC Electronic, TC Helicon, Behringer, Bugera,     Gruppen, Lake, Tannoy, Turbosound,               TC Electronic, TC Helicon, Behringer, Bugera,
+Aston Microphones and Coolaudio are              TC Helicon, Behringer, Bugera, Oberheim,        Oberheim, Auratone, Aston Microphones             TC Electronic, TC Helicon, Behringer, Bugera,    Oberheim, Auratone, Aston Microphones
+trademarks or registered trademarks of           Auratone, Aston Microphones et Coolaudio        e Coolaudio são marcas ou marcas                  Oberheim, Auratone, Aston Microphones            i Coolaudio są znakami towarowymi lub
+Music Tribe Global Brands Ltd. © Music Tribe     sont des marques ou marques déposées de         registradas do Music Tribe Global Brands          en Coolaudio zijn handelsmerken of               zastrzeżonymi znakami towarowymi firmy
+Global Brands Ltd. 2021 All rights reserved.     Music Tribe Global Brands Ltd. © Music Tribe    Ltd. © Music Tribe Global Brands Ltd.             gedeponeerde handelsmerken van Music             Music Tribe Global Brands Ltd. © Music Tribe
+                                                 Global Brands Ltd. 2021 Tous droits réservés.   2021 Todos direitos reservados.                   Tribe Global Brands Ltd. © Music Tribe           Global Brands Ltd. 2021 Wszystkie prawa
+                                                                                                                                                   Global Brands Ltd. 2021 Alle rechten             zastrzeżone.
+LIMITED WARRANTY                                                                                                                                   voorbehouden.
+                                                 GARANTIE LIMITÉE                                GARANTIA LIMITADA
+For the applicable warranty terms and                                                                                                                                                               OGRANICZONA
+conditions and additional information            Pour connaître les termes et conditions         Para obter os termos de garantia aplicáveis       BEPERKTE GARANTIE                                GWARANCJA
+regarding Music Tribe’s Limited Warranty,        de garantie applicables, ainsi que les          e condições e informações adicionais a
+please see complete details online at            informations supplémentaires et                 respeito da garantia limitada do Music Tribe,     Voor de toepasselijke garantievoorwaarden        Aby zapoznać się z obowiązującymi
+musictribe.com/warranty.                         détaillées sur la Garantie Limitée de           favor verificar detalhes na íntegra através do    en aanvullende informatie met betrekking         warunkami gwarancji i dodatkowymi
+                                                 Music Tribe, consultez le site Internet         website musictribe.com/warranty.                  tot de beperkte garantie van Music Tribe,        informacjami dotyczącymi ograniczonej
+                                                 musictribe.com/warranty.                                                                          zie de volledige details online op               gwarancji Music Tribe, zapoznaj się ze
+NEGACIÓN LEGAL                                                                                                                                     musictribe.com/warranty.                         wszystkimi szczegółami w trybie online pod
+                                                                                                 DISCLAIMER LEGALE                                                                                  adresem musictribe.com/warranty.
+Music Tribe no admite ningún tipo de             HAFTUNGSAUSSCHLUSS
+responsabilidad por cualquier daño o                                                             Music Tribe non si assume alcuna                  FRISKRIVNINGSKLAUSUL
+pérdida que pudiera sufrir cualquier persona     Music Tribe übernimmt keine Haftung für         responsabilità per eventuali danni che
+por confiar total o parcialmente en la           Verluste, die Personen entstanden sind, die     possono essere subiti da chiunque si affidi       Music Tribe tar inget ansvar för någon
+descripciones, fotografías o afirmaciones        sich ganz oder teilweise auf hier enthaltene    in tutto o in parte a qualsiasi descrizione,      förlust som kan drabbas av någon person
+contenidas en este documento. Las                Beschreibungen, Fotos oder Aussagen             fotografia o dichiarazione contenuta              som helt eller delvis förlitar sig på någon
+especificaciones técnicas, imágenes y            verlassen haben. Technische Daten,              qui. Specifiche tecniche, aspetti e altre         beskrivning, fotografi eller uttalande
+otras informaciones contenidas en este           Erscheinungsbild und andere Informationen       informazioni sono soggette a modifiche            som finns här. Tekniska specifikationer,
+documento están sujetas a modificaciones         können ohne vorherige Ankündigung               senza preavviso. Tutti i marchi sono di           utseenden och annan information kan
+sin previo aviso. Todas las marcas comerciales   geändert werden. Alle Warenzeichen sind         proprietà dei rispettivi titolari. Midas,         ändras utan föregående meddelande. Alla
+que aparecen aquí son propiedad de sus           Eigentum der jeweiligen Inhaber. Midas,         Klark Teknik, Lab Gruppen, Lake, Tannoy,          varumärken tillhör respektive ägare. Midas,
+respectivos dueños. Midas, Klark Teknik,         Klark Teknik, Lab Gruppen, Lake, Tannoy,        Turbosound, TC Electronic, TC Helicon,            Klark Teknik, Lab Gruppen, Lake, Tannoy,
+Lab Gruppen, Lake, Tannoy, Turbosound,           Turbosound, TC Electronic, TC Helicon,          Behringer, Bugera, Oberheim, Auratone,            Turbosound, TC Electronic, TC Helicon,
+TC Electronic, TC Helicon, Behringer, Bugera,    Behringer, Bugera, Oberheim, Auratone,          Aston Microphones e Coolaudio sono marchi         Behringer, Bugera, Oberheim, Auratone,
+Oberheim, Auratone, Aston Microphones            Aston Microphones und Coolaudio                 o marchi registrati di Music Tribe Global         Aston Microphones och Coolaudio är
+y Coolaudio son marcas comerciales o             sind Warenzeichen oder eingetragene             Brands Ltd. © Music Tribe Global Brands           varumärken eller registrerade varumärken
+marcas registradas de Music Tribe Global         Warenzeichen der Music Tribe Global Brands      Ltd. 2021 Tutti i diritti riservati.              som tillhör Music Tribe Global Brands Ltd.
+Brands Ltd. © Music Tribe Global Brands Ltd.     Ltd. © Music Tribe Global Brands Ltd. 2021                                                        © Music Tribe Global Brands Ltd. 2021 Alla
+2021 Reservados todos los derechos.              Alle Rechte vorbehalten.                                                                          Rättigheter reserverade.
+                                                                                                 GARANZIA LIMITATA
+
+GARANTÍA LIMITADA                                BESCHRÄNKTE GARANTIE                            Per i termini e le condizioni di garanzia         BEGRÄNSAD GARANTI
+                                                                                                 applicabili e le informazioni aggiuntive
+Si quiere conocer los detalles y condiciones     Die geltenden Garantiebedingungen und           relative alla garanzia limitata di Music Tribe,   För tillämpliga garantivillkor och ytterligare
+aplicables de la garantía así como               zusätzliche Informationen bezüglich der         consultare online i dettagli completi su          information om Music Tribes begränsade
+información adicional sobre la Garantía          von Music Tribe gewährten beschränkten          musictribe.com/warranty.                          garanti, se fullständig information online på
+limitada de Music Tribe, consulte online         Garantie finden Sie online unter                                                                  musictribe.com/warranty.
+toda la información en la web                    musictribe.com/warranty.
+musictribe.com/warranty.
+4   995 ATTENUATORS                                                                     Quick Start Guide   5
+
+
+995 ATTENUATORS
+                      (EN) Controls    Attenuator knobs – Adjust the level of
+                                       the input signal passively from -∞ to unity
+                                       (0 dB).
+
+                                       IN and OUT jacks – A single input
+                                       connected to the top attenuator will pass
+                                       to all 3 outputs when all the attenuators
+                                       are open. Additional inputs in the lower
+                                       attenuators will break the chain so that input
+                                       1 (top) will only feed output 1, input 2 will
+                                       only feed output 2 and input 3 will only feed
+                                       output 3.
+
+
+
+                      (ES) Controles   Perillas atenuadoras – Ajuste el nivel de la
+                                       señal de entrada de forma pasiva de -∞ a la
+                                       unidad (0 dB).
+
+                                       Tomas IN y OUT – Una sola entrada
+                                       conectada al atenuador superior pasará a
+                                       las 3 salidas cuando todos los atenuadores
+                                       estén abiertos. Las entradas adicionales
+                                       en los atenuadores inferiores romperán la
+                                       cadena de modo que la entrada 1 (superior)
+                                       solo alimentará la salida 1, la entrada 2 solo
+                                       alimentará la salida 2 y la entrada 3 solo
+                                       alimentará la salida 3.
+
+
+
+                      (FR) Réglages    Boutons d’atténuateur – Ajustez
+                                       passivement le niveau du signal d’entrée de
+                                       -∞ à l’unité (0 dB).
+
+                                       Prises IN et OUT – Une seule entrée
+                                       connectée à l’atténuateur supérieur passera
+                                       aux 3 sorties lorsque tous les atténuateurs
+                                       sont ouverts. Des entrées supplémentaires
+                                       dans les atténuateurs inférieurs briseront la
+                                       chaîne de sorte que l’entrée 1 (supérieure)
+                                       alimentera uniquement la sortie 1, l’entrée 2
+                                       alimentera uniquement la sortie 2 et l’entrée
+                                       3 alimentera uniquement la sortie 3.
+6   995 ATTENUATORS                                                                                                                        Quick Start Guide   7
+
+
+995 ATTENUATORS
+(DE) Bedienelemente   Dämpfungsknöpfe – Stellen Sie den Pegel         (NL) Bediening     Verzwakkingsknoppen – Pas het niveau
+                       des Eingangssignals passiv von -∞ auf Eins                         van het ingangssignaal passief aan van -∞
+                       (0 dB) ein.                                                        tot eenheid (0 dB).
+
+                       IN- und OUT-Buchsen – Ein einzelner                                IN- en OUT-aansluitingen – Een enkele
+                       Eingang, der an das obere Dämpfungsglied                           ingang die is aangesloten op de bovenste
+                       angeschlossen ist, wird an alle drei Ausgänge                      verzwakker, gaat naar alle 3 de uitgangen
+                       weitergeleitet, wenn alle Dämpfungsglieder                         wanneer alle verzwakkers open zijn. Extra
+                       geöffnet sind. Zusätzliche Eingänge in den                         inputs in de onderste verzwakkers zullen
+                       unteren Dämpfungsgliedern unterbrechen                             de ketting verbreken zodat input 1 (boven)
+                       die Kette, so dass Eingang 1 (oben) nur                            alleen output 1 zal voeden, input 2 zal alleen
+                       Ausgang 1, Eingang 2 nur Ausgang 2 und                             output 2 voeden en input 3 zal alleen output
+                       Eingang 3 nur Ausgang 3 speist.                                    3 voeden.
+
+
+
+(PT) Controles         Botões do atenuador – Ajuste o nível            (SE) Kontroller    Dämpningsknappar – Justera insignalens
+                       do sinal de entrada passivamente de -∞ à                           nivå passivt från -∞ till enhet (0 dB).
+                       unidade (0 dB).
+                                                                                          IN- och UT-uttag – En enda ingång
+                       Conectores IN e OUT – Uma única entrada                            ansluten till toppdämparen passerar till alla
+                       conectada ao atenuador superior passará                            3 utgångarna när alla dämpare är öppna.
+                       para todas as 3 saídas quando todos os                             Ytterligare ingångar i de nedre dämparna
+                       atenuadores estiverem abertos. Entradas                            kommer att bryta kedjan så att ingång 1
+                       adicionais nos atenuadores inferiores                              (överst) bara matar utgång 1, ingång 2 matar
+                       quebrarão a cadeia de modo que a entrada                           endast utgång 2 och ingång 3 matar endast
+                       1 (topo) irá alimentar apenas a saída 1, a                         utgång 3.
+                       entrada 2 irá alimentar apenas a saída 2 e a
+                       entrada 3 irá alimentar apenas a saída 3.
+
+                                                                                          Pokrętła tłumika – Regulacja poziomu
+                                                                       (PL) Sterowanica   sygnału wejściowego pasywnie od -∞
+                       Manopole dell’attenuatore – Regola il                              do jedności (0 dB).
+(IT) Controlli         livello del segnale in ingresso passivamente
+                       da -∞ a unità (0 dB).                                              Gniazda IN i OUT – Pojedyncze wejście
+                                                                                          podłączone do górnego tłumika przejdzie do
+                       Jack IN e OUT – Un singolo ingresso                                wszystkich 3 wyjść, gdy wszystkie tłumiki
+                       collegato all’attenuatore superiore passerà                        są otwarte. Dodatkowe wejścia w dolnych
+                       a tutte e 3 le uscite quando tutti gli                             tłumikach przerywają łańcuch tak, że wejście
+                       attenuatori sono aperti. Ingressi aggiuntivi                       1 (górne) będzie zasilać tylko wyjście 1,
+                       negli attenuatori inferiori interromperanno                        wejście 2 będzie zasilać tylko wyjście 2, a
+                       la catena in modo che l’ingresso 1 (in alto)                       wejście 3 będzie zasilać tylko wyjście 3.
+                       alimenterà solo l’uscita 1, l’ingresso 2
+                       alimenterà solo l’uscita 2 e l’ingresso 3
+                       alimenterà solo l’uscita 3.
+8     995 ATTENUATORS                                                                                                                                                                                                                                               Quick Start Guide           9
+
+
+Installation                                                                                                                                   Instalação
+The necessary screws are included with the module for mounting in a Eurorack case. Connect the power cable before mounting.                    Os parafusos necessários estão incluídos com o módulo para montagem em uma caixa Eurorack. Conecte o cabo de alimentação antes
+                                                                                                                                               da montagem.
+Depending on the rack case, there may be a series of fixed holes spaced 2 HP apart along the length of the case, or a track that allows
+individual threaded plates to slide along the length of the case. The free-moving threaded plates allow precise positioning of the module,     Dependendo da caixa do rack, pode haver uma série de orifícios fixos espaçados de 2 HP ao longo do comprimento da caixa, ou um
+but each plate should be positioned in the approximate relation to the mounting holes in your module before attaching the screws.              trilho que permite que placas roscadas individuais deslizem ao longo do comprimento da caixa. As placas roscadas de movimento livre
+                                                                                                                                               permitem o posicionamento preciso do módulo, mas cada placa deve ser posicionada em uma relação aproximada com os orifícios de
+Hold the module against the Eurorack rails so that each of the mounting holes are aligned with a threaded rail or threaded plate. Attach
+                                                                                                                                               montagem em seu módulo antes de prender os parafusos.
+the screws part way to start, which will allow small adjustments to the positioning while you get them all aligned. After the final position
+has been established, tighten the screws down.                                                                                                 Segure o módulo contra os trilhos Eurorack de forma que cada um dos orifícios de montagem fique alinhado com um trilho ou placa
+                                                                                                                                               rosqueada. Prenda os parafusos parcialmente para começar, o que permitirá pequenos ajustes no posicionamento enquanto você os
+                                                                                                                                               alinha. Depois de estabelecida a posição final, aperte os parafusos.
+
+
+Instalación
+Los tornillos necesarios se incluyen con el módulo para el montaje en una caja Eurorack. Conecte el cable de alimentación antes
+                                                                                                                                               Installazione
+del montaje.
+                                                                                                                                               Le viti necessarie sono incluse con il modulo per il montaggio in una custodia Eurorack. Collegare il cavo di alimentazione prima
+Dependiendo de la caja del bastidor, puede haber una serie de orificios fijos separados 2 HP a lo largo de la caja, o una pista que permita
+                                                                                                                                               del montaggio.
+que las placas roscadas individuales se deslicen a lo largo de la caja. Las placas roscadas de movimiento libre permiten un posicionamiento
+preciso del módulo, pero cada placa debe colocarse en una relación aproximada con los orificios de montaje en su módulo antes de colocar       A seconda del case del rack, potrebbe esserci una serie di fori fissi distanziati di 2 HP l’uno dall’altro lungo la lunghezza del case, o
+los tornillos.                                                                                                                                 un binario che consente alle singole piastre filettate di scorrere lungo la lunghezza del case. Le piastre filettate a movimento libero
+                                                                                                                                               consentono un posizionamento preciso del modulo, ma ciascuna piastra deve essere posizionata in relazione approssimativa con i fori di
+Sostenga el módulo contra los rieles Eurorack de modo que cada uno de los orificios de montaje esté alineado con un riel o placa roscada.
+                                                                                                                                               montaggio nel modulo prima di fissare le viti.
+Coloque los tornillos parcialmente para comenzar, lo que permitirá pequeños ajustes en la posición mientras los alinea todos. Una vez
+establecida la posición final, apriete los tornillos.                                                                                          Tenere il modulo contro le guide Eurorack in modo che ciascuno dei fori di montaggio sia allineato con una guida filettata o una piastra
+                                                                                                                                               filettata. Fissare le viti in parte per iniziare, il che consentirà piccoli aggiustamenti al posizionamento mentre le si allineano tutte. Dopo
+                                                                                                                                               aver stabilito la posizione finale, serrare le viti.
+
+
+Installation
+Les vis nécessaires sont incluses avec le module pour le montage dans un boîtier Eurorack. Connectez le câble d’alimentation avant
+                                                                                                                                               Installatie
+le montage.
+                                                                                                                                               De benodigde schroeven worden bij de module geleverd voor montage in een Eurorack-koffer. Sluit de voedingskabel aan voor montage.
+Selon le cas de rack, il peut y avoir une série de trous fixes espacés de 2 HP sur la longueur du cas, ou une piste qui permet aux plaques
+filetées individuelles de glisser le long de la longueur du cas. Les plaques filetées à déplacement libre permettent un positionnement         Afhankelijk van de rackbehuizing kan er een reeks vaste gaten zijn die 2 HP uit elkaar liggen over de lengte van de behuizing, of een
+précis du module, mais chaque plaque doit être positionnée approximativement par rapport aux trous de montage de votre module avant            rail waardoor individuele platen met schroefdraad langs de lengte van de behuizing kunnen schuiven. De vrij bewegende plaatjes met
+de fixer les vis.                                                                                                                              schroefdraad maken een nauwkeurige positionering van de module mogelijk, maar elke plaat moet ongeveer in verhouding tot de
+                                                                                                                                               montagegaten in uw module worden geplaatst voordat u de schroeven bevestigt.
+Maintenez le module contre les rails Eurorack de sorte que chacun des trous de montage soit aligné avec un rail fileté ou une plaque
+filetée. Fixez les vis partiellement pour commencer, ce qui permettra de petits ajustements au positionnement pendant que vous les             Houd de module tegen de Eurorack-rails zodat elk van de montagegaten is uitgelijnd met een rail met schroefdraad of een plaat met
+alignerez tous. Une fois la position finale établie, serrez les vis vers le bas.                                                               schroefdraad. Bevestig de schroeven halverwege om te beginnen, waardoor kleine aanpassingen aan de positionering mogelijk zijn
+                                                                                                                                               terwijl u ze allemaal uitgelijnd krijgt. Nadat de definitieve positie is bepaald, draait u de schroeven vast.
+
+
+
+Installation
+                                                                                                                                               Installation
+Die erforderlichen Schrauben sind im Lieferumfang des Moduls für die Montage in einem Eurorack-Gehäuse enthalten. Schließen Sie das
+Netzkabel vor der Montage an.                                                                                                                  De nödvändiga skruvarna ingår i modulen för montering i ett Eurorack-fodral. Anslut strömkabeln före montering.
+Abhängig vom Rack-Gehäuse kann es eine Reihe von festen Löchern geben, die entlang der Länge des Gehäuses 2 PS voneinander                     Beroende på stativhöljet kan det finnas en serie fasta hål som är åtskilda 2 hk längs höljets längd eller ett spår som gör att enskilda
+entfernt sind, oder eine Schiene, mit der einzelne Gewindeplatten entlang der Länge des Gehäuses gleiten können. Die frei beweglichen          gängade plattor kan glida längs höljets längd. De fritt rörliga gängade plattorna möjliggör exakt positionering av modulen, men varje
+Gewindeplatten ermöglichen eine präzise Positionierung des Moduls. Jede Platte sollte jedoch in der ungefähren Beziehung zu den                platta bör placeras i ungefärlig relation till monteringshålen i din modul innan skruvarna fästs.
+Befestigungslöchern in Ihrem Modul positioniert werden, bevor Sie die Schrauben anbringen.
+                                                                                                                                               Håll modulen mot Eurorack-skenorna så att var och en av monteringshålen ligger i linje med en gängad skena eller gängad platta. Fäst
+Halten Sie das Modul so gegen die Eurorack-Schienen, dass jedes der Befestigungslöcher mit einer Gewindeschiene oder einer                     skruvarna delvis för att börja, vilket gör det möjligt att justera små positioner medan du justerar dem alla. När den slutliga positionen har
+Gewindeplatte ausgerichtet ist. Bringen Sie die Schrauben teilweise an, um zu beginnen. Dadurch können Sie die Position geringfügig            fastställts drar du åt skruvarna.
+anpassen, während Sie alle ausrichten. Ziehen Sie die Schrauben fest, nachdem die endgültige Position festgelegt wurde.
+10     995 ATTENUATORS                                                                                                                                                                                                Quick Start Guide   11
+
+
+Instalacja
+Do modułu dołączone są niezbędne śruby do montażu w skrzynce Eurorack. Podłącz kabel zasilający przed montażem.
+W zależności od obudowy szafy może występować szereg stałych otworów rozmieszczonych w odstępach 2 HP na całej długości
+obudowy lub prowadnica, która umożliwia przesuwanie pojedynczych gwintowanych płyt wzdłuż całej obudowy. Swobodnie
+poruszające się gwintowane płytki umożliwiają precyzyjne ustawienie modułu, ale każda płyta powinna być ustawiona w przybliżeniu w   Hereby, Music Tribe declares that this product is in compliance with Directive
+stosunku do otworów montażowych w module przed przykręceniem śrub.                                                                   2014/30/EU, Directive 2011/65/EU and Amendment 2015/863/EU, Directive 2012/19/
+Przytrzymaj moduł na szynach Eurorack, tak aby każdy z otworów montażowych był wyrównany z szyną gwintowaną lub płytą                EU, Regulation 519/2012 REACH SVHC and Directive 1907/2006/EC.
+gwintowaną. Wkręć śruby częściowo, aby rozpocząć, co pozwoli na drobne korekty położenia, gdy wszystkie zostaną wyrównane. Po
+ustaleniu ostatecznej pozycji dokręcić śruby.
+                                                                                                                                     Full text of EU DoC is available at https://community.musictribe.com/
+                                                                                                                                     EU Representative: Music Tribe Brands DK A/S
+                                                                                                                                     Address: Ib Spang Olsens Gade 17, DK - 8200 Aarhus N, Denmark
+
+Specifications
+  Signal Input
+     Type                          3.5 mm jack, half
+                                   normalled, DC coupled
+     Impedance                     < 25 kΩ, unbalanced
+     Maximum input level           +20 dBu
+
+  Signal Output
+     Type                          3.5 mm jack, DC coupled
+     Impedance                     < 25 kΩ, unbalanced
+     Maximum output level          +20 dBu
+
+  Controls
+     Attenuators                   -∞ to unity gain, passive
+
+  Physical
+     Dimensions                    35 x 40 x 129 mm
+                                   (1.4 x 1.6 x 5.1")
+     Rack units                    8 HP
+     Weight                        0.08 kg (0.18 lbs)
+We Hear You
+

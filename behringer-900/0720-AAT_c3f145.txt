@@ -1,0 +1,1312 @@
+Quick Start Guide
+
+
+
+
+904B VOLTAGE
+CONTROLLED HIGH
+PASS FILTER
+Legendary Analog High Pass
+VCF Module for Eurorack
+
+
+
+
+V 4.0
+2      904B VOLTAGE CONTROLLED HIGH PASS FILTER                                                 Quick Start Guide            3
+
+(EN) Safety Instruction                                         (ES) Instrucción de seguridad
+1. Please read and follow all instructions.                     1. Por favor, lea y siga todas las instrucciones.
+2. Keep the apparatus away from water, except for               2. Mantenga el aparato alejado del agua, excepto para
+outdoor products.                                               productos destinados al uso en exteriores.
+3. Clean only with a dry cloth.                                 3. Limpie solo con un paño seco.
+4. Do not block any ventilation openings. Install in            4. No bloquee ninguna abertura de ventilación.
+accordance with the manufacturer’s instructions.                Instale de acuerdo con las instrucciones del fabricante.
+5. Do not install near any heat sources such as                 5. No instale cerca de fuentes de calor como radiadores,
+radiators, heat registers, stoves or other apparatus            registros de calor, estufas u otros aparatos
+(including amplifiers) that produce heat.                       (incluyendo amplificadores) que generen calor.
+6. Use only attachments/accessories specified by                6. Utilice solo accesorios especificados por el fabricante.
+the manufacturer.                                                                7. Use solo carros, soportes, trípodes,
+                 7. Use only specified carts, stands,                            soportes o mesas especificados.
+                 tripods, brackets, or tables. Use caution to                    Tenga precaución para evitar el vuelco al
+                 prevent tip-over when moving the cart/                          mover la combinación carro/aparato.
+                 apparatus combination.                         8. Evite la instalación en espacios confinados
+8. Avoid installing in confined spaces like bookcases.          como estanterías.
+9. Do not place near naked flame sources,                       9. No colocar cerca de fuentes de llama desnuda,
+such as lighted candles.                                        como velas encendidas.
+10. Operating temperature range 5° to 45°C                      10. Rango de temperatura de funcionamiento de
+(41° to 113°F).                                                 5° a 45°C (41° a 113° F).
+
+
+LEGAL DISCLAIMER                                                NEGACIÓN LEGAL
+Music Tribe accepts no liability for any loss which may         Music Tribe no admite ningún tipo de responsabilidad
+be suffered by any person who relies either wholly or in        por cualquier daño o pérdida que pudiera sufrir
+part upon any description, photograph, or statement             cualquier persona por confiar total o parcialmente en la
+contained herein. Technical specifications, appearances         descripciones, fotografías o afirmaciones contenidas en
+and other information are subject to change                     este documento. Las especificaciones técnicas, imágenes
+without notice. All trademarks are the property of their        y otras informaciones contenidas en este documento
+respective owners. Midas, Klark Teknik, Lab Gruppen, Lake,      están sujetas a modificaciones sin previo aviso. Todas las
+Tannoy, Turbosound, TC Electronic, TC Helicon, Behringer,       marcas comerciales que aparecen aquí son propiedad de
+Bugera, Aston Microphones and Coolaudio are trademarks          sus respectivos dueños. Midas, Klark Teknik, Lab Gruppen,
+or registered trademarks of Music Tribe Global Brands Ltd.      Lake, Tannoy, Turbosound, TC Electronic, TC Helicon,
+© Music Tribe Global Brands Ltd. 2024 All rights reserved.      Behringer, Bugera, Aston Microphones y Coolaudio son
+                                                                marcas comerciales o marcas registradas de Music Tribe
+LIMITED WARRANTY                                                Global Brands Ltd. © Music Tribe Global Brands Ltd.
+For the applicable warranty terms and conditions and            2024 Reservados todos los derechos.
+additional information regarding Music Tribe’s Limited
+Warranty, please see complete details online at community.      GARANTÍA LIMITADA
+musictribe.com/support.                                         Si quiere conocer los detalles y condiciones aplicables de la
+                                                                garantía así como información adicional sobre la Garantía
+                                                                limitada de Music Tribe, consulte online toda la información
+                                                                en la web community.musictribe.com/support.
+4       904B VOLTAGE CONTROLLED HIGH PASS FILTER                                                  Quick Start Guide          5
+
+(FR) Consignes de sécurité                                         (DE) Wichtige Sicherheitshinweise
+1. Veuillez lire et suivre toutes les instructions.                1. Bitte lesen Sie alle Anweisungen sorgfältig durch und
+2. Gardez l'appareil éloigné de l'eau, sauf pour les               befolgen Sie diese.
+produits destinés à une utilisation en extérieur.                  2. Halten Sie das Gerät von Wasser fern, außer für
+3. Nettoyez uniquement avec un chiffon sec.                        Produkte, die für den Außeneinsatz vorgesehen sind.
+4. Ne bloquez aucune ouverture de ventilation.                     3. Reinigen Sie es nur mit einem trockenen Tuch.
+Installez conformément aux instructions du fabricant.              4. Blockieren Sie keine Belüftungsöffnungen. Installieren
+5. N'installez pas près de sources de chaleur telles que           Sie gemäß den Anweisungen des Herstellers.
+radiateurs, grilles de chaleur, cuisinières ou autres appareils    5. Installieren Sie nicht in der Nähe von Wärmequellen
+(y compris les amplificateurs) qui produisent de la chaleur.       wie Heizkörpern, Heizregistern, Öfen oder anderen Geräten
+6. Utilisez uniquement les accessoires spécifiés                   (einschließlich Verstärkern), die Wärme erzeugen.
+par le fabricant.                                                  6. Verwenden Sie nur Zubehörteile, die vom Hersteller
+                  7. Utilisez uniquement des chariots, des         angegeben sind.
+                  supports, des trépieds, des supports ou des                       7. Verwenden Sie nur spezifizierte
+                  tables spécifiés. Faites attention pour éviter                    Wagen, Ständer, Stative, Halterungen oder
+                  le renversement lors du déplacement de la                         Tische. Achten Sie darauf, beim Bewegen
+combinaison chariot/appareil.                                                       der Wagen-Geräte-Kombination ein
+8. Évitez l'installation dans des espaces confinés comme           Umkippen zu vermeiden.
+les bibliothèques.                                                 8. Vermeiden Sie die Installation in beengten Räumen
+9. Ne pas placer près de sources de flamme nue, telles             wie Bücherregalen.
+que des bougies allumées.                                          9. Nicht in der Nähe von offenen Flammenquellen
+10. Plage de température de fonctionnement de                      platzieren, wie brennende Kerzen.
+5° à 45°C (41° à 113°F).                                           10. Betriebstem-peraturbereich von 5° bis 45°C
+                                                                   (41° bis 113°F).
+
+DÉNI LÉGAL
+Music Tribe ne peut être tenu pour responsable pour                HAFTUNGSAUSSCHLUSS
+toute perte pouvant être subie par toute personne                  Music Tribe übernimmt keine Haftung für Verluste, die
+se fiant en partie ou en totalité à toute description,             Personen entstanden sind, die sich ganz oder teilweise
+photographie ou affirmation contenue dans ce document.             auf hier enthaltene Beschreibungen, Fotos oder Aussagen
+Les caractéristiques, l’apparence et d’autres informations         verlassen haben. Technische Daten, Erscheinungsbild
+peuvent faire l’objet de modifications sans notification.          und andere Informationen können ohne vorherige
+Toutes les marques appartiennent à leurs propriétaires             Ankündigung geändert werden. Alle Warenzeichen sind
+respectifs. Midas, Klark Teknik, Lab Gruppen, Lake, Tannoy,        Eigentum der jeweiligen Inhaber. Midas, Klark Teknik,
+Turbosound, TC Electronic, TC Helicon, Behringer, Bugera,          Lab Gruppen, Lake, Tannoy, Turbosound, TC Electronic,
+Aston Microphones et Coolaudio sont des marques ou                 TC Helicon, Behringer, Bugera, Aston Microphones
+marques déposées de Music Tribe Global Brands Ltd.                 und Coolaudio sind Warenzeichen oder eingetragene
+© Music Tribe Global Brands Ltd. 2024 Tous droits réservés.        Warenzeichen der Music Tribe Global Brands Ltd. © Music
+                                                                   Tribe Global Brands Ltd. 2024 Alle Rechte vorbehalten.
+GARANTIE LIMITÉE
+Pour connaître les termes et conditions de garantie                BESCHRÄNKTE GARANTIE
+applicables, ainsi que les informations supplémentaires et         Die geltenden Garantiebedingungen und zusätzliche
+détaillées sur la Garantie Limitée de Music Tribe, consultez       Informationen bezüglich der von Music Tribe gewährten
+le site Internet community.musictribe.com/support.                 beschränkten Garantie finden Sie online unter community.
+                                                                   musictribe.com/support.
+6      904B VOLTAGE CONTROLLED HIGH PASS FILTER                                                 Quick Start Guide              7
+
+(PT) Instruções de Seguranç                                   (IT) Istruzioni di sicurezza importanti
+Importantes                                                   1. Per favore, leggere e seguire tutte le istruzioni.
+1. Por favor, leia e siga todas as instruções.                2. Mantenere l'apparecchio lontano dall'acqua,
+2. Mantenha o aparelho longe da água, exceto para             tranne per i prodotti destinati all'uso all'aperto.
+produtos destinados ao uso externo.                           3. Pulire solo con un panno asciutto.
+3. Limpe apenas com um pano seco.                             4. Non ostruire alcuna apertura di ventilazione.
+4. Não bloqueie nenhuma abertura de ventilação.               Installare in conformità alle istruzioni del produttore.
+Instale de acordo com as instruções do fabricante.            5. Non installare vicino a fonti di calore come
+5. Não instale próximo a fontes de calor, como                termosifoni, bocchette di calore, fornelli o altri apparecchi
+radiadores, grelhas de calor, fogões ou outros aparelhos      (compresi gli amplificatori) che producono calore.
+(incluindo amplificadores) que gerem calor.                   6. Utilizzare solo accessori specificati dal produttore.
+6. Use apenas acessórios especificados pelo fabricante.                        7. Usare solo carrelli, supporti,
+                 7. Use apenas carrinhos, suportes, tripés,                    treppiedi, staffe o tavoli specificati.
+                 suportes ou mesas especificados. Tenha                        Prestare attenzione per evitare il
+                 cuidado para evitar tombamentos ao mover                      ribaltamento durante lo spostamento della
+                 a combinação carrinho/aparelho.              combinazione carrello/apparecchio.
+8. Evite instalar em espaços confinados, como estantes.       8. Evitare l'installazione in spazi confinati come librerie.
+9. Não coloque perto de fontes de chama nua, como             9. Non posizionare vicino a fonti di fiamma nude, come
+velas acesas.                                                 candele accese.
+10. Intervalo de temperatura de operação de                   10. Intervallo di temperatura di funzionamento da
+5° a 45°C (41° a 113° F).                                     5° a 45°C (41° a 113°F).
+
+
+LEGAL RENUNCIANTE                                             DISCLAIMER LEGALE
+O Music Tribe não se responsabiliza por perda alguma          Music Tribe non si assume alcuna responsabilità per
+que possa ser sofrida por qualquer pessoa que dependa,        eventuali danni che possono essere subiti da chiunque si
+seja de maneira completa ou parcial, de qualquer              affidi in tutto o in parte a qualsiasi descrizione, fotografia
+descrição, fotografia, ou declaração aqui contidas. Dados     o dichiarazione contenuta qui. Specifiche tecniche, aspetti
+técnicos, aparências e outras informações estão sujeitas      e altre informazioni sono soggette a modifiche senza
+a modificações sem aviso prévio. Todas as marcas são          preavviso. Tutti i marchi sono di proprietà dei rispettivi
+propriedade de seus respectivos donos. Midas, Klark Teknik,   titolari. Midas, Klark Teknik, Lab Gruppen, Lake, Tannoy,
+Lab Gruppen, Lake, Tannoy, Turbosound, TC Electronic,         Turbosound, TC Electronic, TC Helicon, Behringer, Bugera,
+TC Helicon, Behringer, Bugera, Aston Microphones e            Aston Microphones e Coolaudio sono marchi o marchi
+Coolaudio são marcas ou marcas registradas do Music Tribe     registrati di Music Tribe Global Brands Ltd. © Music Tribe
+Global Brands Ltd. © Music Tribe Global Brands Ltd. 2024      Global Brands Ltd. 2024 Tutti i diritti riservati.
+Todos direitos reservados.
+                                                              GARANZIA LIMITATA
+GARANTIA LIMITADA                                             Per i termini e le condizioni di garanzia applicabili e le
+Para obter os termos de garantia aplicáveis e condições e     informazioni aggiuntive relative alla garanzia limitata
+informações adicionais a respeito da garantia limitada do     di Music Tribe, consultare online i dettagli completi su
+Music Tribe, favor verificar detalhes na íntegra através do   community.musictribe.com/support.
+website community.musictribe.com/support.
+8      904B VOLTAGE CONTROLLED HIGH PASS FILTER                                                    Quick Start Guide            9
+
+(NL) Belangrijke                                                 (SE) Viktiga säkerhetsanvisningar
+veiligheidsvoorschriften                                         1. Vänligen läs och följ alla instruktioner noggrant.
+1. Lees alsjeblieft alle instructies en volg deze op.            2. Håll apparaten borta från vatten, förutom
+2. Houd het apparaat uit de buurt van water, behalve             för utomhusprodukter.
+voor producten die bedoeld zijn voor buitengebruik.              3. Rengör endast med en torr trasa.
+3. Reinig alleen met een droge doek.                             4. Blockera inte några ventilationsöppningar.
+4. Blokker geen ventilatieopeningen. Installeer volgens          Installera enligt tillverkarens anvisningar.
+de instructies van de fabrikant.                                 5. Installera inte nära några värmekällor som element,
+5. Installeer niet in de buurt van warmtebronnen                 värmeregistrar, spisar eller andra apparater
+zoals radiatoren, warmte registers, fornuizen of andere          (inklusive förstärkare) som genererar värme.
+apparaten (inclusief versterkers) die warmte produceren.         6. Använd endast tillbehör som anges av tillverkaren.
+6. Gebruik alleen accessoires die door de fabrikant                               7. Använd endast specificerade vagnar,
+zijn gespecificeerd.                                                              ställ, stativ, fästen eller bord. Var försiktig
+                 7. Gebruik alleen gespecificeerde                                för att undvika att vagnen/
+                 karren, standaards, statieven, beugels of                        apparatkombinationen tippar
+                 tafels. Wees voorzichtig om kantelen te         när den flyttas.
+                 voorkomen bij het verplaatsen van de kar/       8. Undvik installation i trånga utrymmen som bokhyllor.
+apparaatcombinatie.                                              9. Placera inte nära öppen låga, såsom tända ljus.
+8. Vermijd installatie in afgesloten ruimtes zoals               10. Driftstem-peraturområde 5° till 45°C (41° till 113°F).
+boekenkasten.
+9. Plaats niet in de buurt van naakte vlambronnen,
+zoals brandende kaarsen.                                         FRISKRIVNINGSKLAUSUL
+10. Bedrijfstem-peratuurbereik van 5° tot 45°C                   Music Tribe tar inget ansvar för någon förlust som kan
+(41° tot 113°F).                                                 drabbas av någon person som helt eller delvis förlitar sig på
+                                                                 någon beskrivning, fotografi eller uttalande som finns här.
+                                                                 Tekniska specifikationer, utseenden och annan information
+WETTELIJKE ONTKENNING                                            kan ändras utan föregående meddelande. Alla varumärken
+Music Tribe aanvaardt geen aansprakelijkheid voor enig           tillhör respektive ägare. Midas, Klark Teknik, Lab Gruppen,
+verlies dat kan worden geleden door een persoon die              Lake, Tannoy, Turbosound, TC Electronic, TC Helicon,
+geheel of gedeeltelijk vertrouwt op enige beschrijving, foto     Behringer, Bugera, Aston Microphones och Coolaudio är
+of verklaring hierin. Technische specificaties, verschijningen   varumärken eller registrerade varumärken som tillhör
+en andere informatie kunnen zonder voorafgaande                  Music Tribe Global Brands Ltd. © Music Tribe Global Brands
+kennisgeving worden gewijzigd. Alle handelsmerken zijn           Ltd. 2024 Alla Rättigheter reserverade.
+eigendom van hun respectievelijke eigenaren. Midas,
+Klark Teknik, Lab Gruppen, Lake, Tannoy, Turbosound,             BEGRÄNSAD GARANTI
+TC Electronic, TC Helicon, Behringer, Bugera, Aston              För tillämpliga garantivillkor och ytterligare information
+Microphones en Coolaudio zijn handelsmerken of                   om Music Tribes begränsade garanti, se fullständig
+gedeponeerde handelsmerken van Music Tribe Global                information online på community.musictribe.com/support.
+Brands Ltd. © Music Tribe Global Brands Ltd. 2024 Alle
+rechten voorbehouden.
+
+BEPERKTE GARANTIE
+Voor de toepasselijke garantievoorwaarden en aanvullende
+informatie met betrekking tot de beperkte garantie van
+Music Tribe, zie de volledige details online op community.
+musictribe.com/support.
+10     904B VOLTAGE CONTROLLED HIGH PASS FILTER                                             Quick Start Guide     11
+
+(PL) Ważne informacje o                                        (JP) 安全指示
+bezpieczeństwie                                                1. すべての指示を読んで、従ってください。
+1. Proszę przeczytać i ścisłe przestrzegać                     2. 屋外の製品を除き、機器を水から遠ざけ
+wszystkich instrukcji.                                         てください。
+2. Trzymaj urządzenie z dala od wody, z wyjątkiem              3. 乾いた布でのみ清掃してください。
+produktów przeznaczonych do użytku na zewnątrz.                4. 通気口を塞がないでください。メーカーの
+3. Czyść tylko suchą szmatką.                                  指示に従ってインストールしてください。
+4. Nie blokuj żadnych otworów wentylacyjnych.                  5. 暖房器、ヒートレジスター、ストーブなど
+Instaluj zgodnie z instrukcjami producenta.                    の発熱機器（アンプを含む）の近くには取り付
+5. Nie instaluj w pobliżu źródeł ciepła, takich jak            けないでください。
+grzejniki, rejestratory ciepła, kuchenki lub inne urządzenia   6. メーカーが指定したアタッチメント/アク
+(w tym wzmacniacze), które generują ciepło.                    セサリーのみ使用してください。
+6. Używaj tylko akcesoriów określonych                                  7. 指定されたカート、スタン
+przez producenta.                                                       ド、三脚、ブラケット、またはテ
+                  7. Używaj tylko określonych wózków,                   ーブルのみ使用してください。
+                  stojaków, statywów, uchwytów lub stołów.              カート/機器の組み合わせを移動す
+                  Uważaj, aby zapobiec przewróceniu się        る際には、転倒を防ぐよう注意してください。
+                  wózka/aparatu podczas przemieszczania.       8. 書棚などの密閉された空間には設置しない
+8. Unikaj instalacji w ciasnych miejscach, takich jak          でください。
+regały na książki.                                             9. 裸火のような火の元の近くに置かないで
+9. Nie umieszczaj w pobliżu źródeł otwartego ognia,            ください。
+takich jak zapalone świeczki.                                  10. 動作温度範囲は摂氏 5 度から 45 度
+10. Zakres temperatury pracy od 5° do 45°C (41° do 113°F).     (華氏 41 度から 113 度) です｡
+
+
+ZASTRZEŻENIA PRAWNE                                            法的放棄
+Music Tribe nie ponosi odpowiedzialności za jakiekolwiek       ここに含まれる記述、写真、意見の全体または
+straty, które mogą ponieść osoby, które polegają w             一部に依拠して､いかなる人が損害を生じさせ
+całości lub w części na jakimkolwiek opisie, fotografii        た場合にも､Music Tribe は一切の賠償責任を負
+lub oświadczeniu zawartym w niniejszym dokumencie.             いません。技術仕様､外観およびその他の
+Specyfikacje techniczne, wygląd i inne informacje mogą         情報は予告なく変更になる場合があります。
+ulec zmianie bez powiadomienia. Wszystkie znaki                商標はすべて､それぞれの所有者に帰属し
+towarowe są własnością ich odpowiednich właścicieli.           ます。Midas､Klark Teknik､Lab Gruppen､Lake､Tannoy､
+Midas, Klark Teknik, Lab Gruppen, Lake, Tannoy,                Turbosound､TC Electronic､ TC Helicon､Behringer､Bugera､
+Turbosound, TC Electronic, TC Helicon, Behringer, Bugera,      Aston Microphones および Coolaudio は Music Tribe
+Aston Microphones i Coolaudio są znakami towarowymi            Global Brands Ltd. の商標または登録商標です。
+lub zastrzeżonymi znakami towarowymi firmy Music Tribe         © Music Tribe Global Brands Ltd. 2024 無断転用禁止。
+Global Brands Ltd. © Music Tribe Global Brands Ltd.
+2024 Wszystkie prawa zastrzeżone.                              限定保証
+                                                               適用される保証条件と Music Tribe の限定保
+OGRANICZONA GWARANCJA                                          証に関する概要については、オンライン上
+Aby zapoznać się z obowiązującymi warunkami gwarancji          community.musictribe.com/support にて詳細をご確
+i dodatkowymi informacjami dotyczącymi ograniczonej            認ください。
+gwarancji Music Tribe, zapoznaj się ze wszystkimi
+szczegółami w trybie online pod adresem community.
+musictribe.com/support.
+12    904B VOLTAGE CONTROLLED HIGH PASS FILTER         Quick Start Guide   13
+
+(CN) 安全须知
+1. 请阅读, 保存, 遵守所有的说明, 注意所有
+的警示。
+2. 请勿在靠近水的地方使用本产品。
+3. 请用干布清洁本产品。
+4. 请只使用厂家指定的附属设备和配件。 不要
+堵塞任何通风口。 按照制造商的说明进行安装。
+       5. 请只使用厂家指定的或随货
+       销售的手推车, 架子, 三角架, 支架和
+       桌子。 若使用手推车来搬运设备, 请
+       注意安全放置设备, 以避免手推车和
+       设备倾倒而受伤。
+6. 请勿安装在密闭空间, 如书柜或类似装置。
+7. 请勿将本产品安装在热源附近, 如暖气片,
+炉子或其它产生热量的设备 (包括功放器)。 产品上
+不要放置裸露的火焰源, 如点燃的蜡烛。
+8. 如果液体流入或异物落入设备内, 设备遭雨
+淋或受潮, 设备不 能正常运作或被摔坏等, 设备
+受损需进行维修时, 所有维修均须由 合格的维修
+人员进行维修。
+
+
+法律声明
+对于任何因在此说明书提到的全部或部份描
+述、 图片或声明而造成的损失, Music Tribe 不负任
+何责任。 技术参数和外观若有更改, 恕不另行通
+知。 所有的商标均为其各自所有者的财产。 Midas,
+Klark Teknik, Lab Gruppen, Lake, Tannoy, Turbosound,
+TC Electronic, TC Helicon, Behringer, Bugera, Aston
+Microphones 和 Coolaudio 是 Music Tribe Global Brands
+Ltd. 公司的商标或注册商标。 © Music Tribe Global
+Brands Ltd. 2024 版权所有。
+
+保修条款
+有关音乐集团保修的适用条款及其它相关信息,
+请登陆 community.musictribe.com/support 网站查看
+完整的详细信息。
+14   904B VOLTAGE CONTROLLED HIGH PASS FILTER                                Quick Start Guide    15
+
+Controls                                        (EN)   Controls
+                                                1.     FIXED CONTROL VOLTAGE – Also referred
+                                                       to as “cutoff frequency”, this knob manually
+                                                       determines the frequency below which
+                                                       frequencies are attenuated. The resulting
+                                                       frequency will depend on this knob’s
+                                                       setting as well as voltage received from
+                                                       the control inputs.
+                                                2.     FREQUENCY RANGE – Select between Low
+                                                       (4 Hz to 20 kHz) or High (10 Hz to 50 kHz) to
+                                                       set the frequency band in which the fixed
+                                                       control voltage operates.
+     1                                          3.     SIGNAL INPUT – Connect the incoming
+                                                       signal via 3.5 mm TS cable.
+                                                4.     SIGNAL OUTPUT – Send the processed
+                                                       signal to another module via 3.5 mm
+                                                       TS cable.
+     2
+                                                5.     CONTROL INPUTS – Connect control voltage
+                                                       signals from other modules to affect the
+                                                       cutoff frequency. The sum of the voltage
+                                                       received doubles the frequency cutoff point
+                                                       for each 1 V increase.
+
+
+     3                               4
+
+
+                                     5
+16            904B VOLTAGE CONTROLLED HIGH PASS FILTER                                                   Quick Start Guide    17
+
+Power Connection                                                             Installation
+
+2
+     P1
+          1    Red Stripe                  1
+                                               P2
+                                                    2
+                                                                             The necessary screws are included with the
+                                                                             module for mounting in a Eurorack case.
+10        9
+                            200 mm ± 10
+                                          15        16
+                                                         HOT USED
+
+                                                         + 12V      + 12V    Connect the power cable before mounting.
+                                                         GROUND     GROUND
+
+                                                         - 12V      - 12V
+
+                                                                             Depending on the rack case, there may be a series
+ Connect end P1 to the module socket
+ Connect end P2 to the power supply
+                                                                             of fixed holes spaced 2 HP apart along the length
+                                                                             of the case, or a track that allows individual
+The module comes with the required power cable                               threaded plates to slide along the length of the
+for connecting to a standard Eurorack power                                  case. The free-moving threaded plates allow
+supply system. Follow these steps to connect                                 precise positioning of the module, but each plate
+power to the module. It is easier to make these                              should be positioned in the approximate relation
+connections before the module has been mounted                               to the mounting holes in your module before
+into a rack case.                                                            attaching the screws.
+1. Turn the power supply or rack case power off                              Hold the module against the Eurorack rails so
+   and disconnect the power cable.                                           that each of the mounting holes are aligned with
+                                                                             a threaded rail or threaded plate. Attach the
+2. Insert the 16-pin connector on the power cable                            screws part way to start, which will allow small
+   into the socket on the power supply or rack                               adjustments to the positioning while you get
+   case. The connector has a tab that will align                             them all aligned. After the final position has been
+   with the gap in the socket, so it cannot be                               established, tighten the screws down.
+   inserted incorrectly. If the power supply does
+   not have a keyed socket, be sure to orient pin 1
+   (-12 V) with the red stripe on the cable.
+3. Insert the 10-pin connector into the socket on
+   the back of the module. The connector has a
+   tab that will align with the socket for correct
+   orientation.
+4. After both ends of the power cable have been
+   securely attached, you may mount the module
+   in a case and turn on the power supply.
+18   904B VOLTAGE CONTROLLED HIGH PASS FILTER                                Quick Start Guide     19
+
+Controles                                       (ES)   Controles
+                                                1.     FIXED CONTROL VOLTAGE – También
+                                                       conocido como “frecuencia de corte”,
+                                                       este mando determina manualmente la
+                                                       frecuencia por debajo de la cual se atenúan
+                                                       las frecuencias. La frecuencia resultante
+                                                       dependerá de la configuración de esta
+                                                       perilla, así como del voltaje recibido de las
+                                                       entradas de control.
+                                                2.     FREQUENCY RANGE – Seleccione entre Bajo
+                                                       (4 Hz a 20 kHz) o Alto (10 Hz a 50 kHz) para
+                                                       establecer la banda de frecuencia en la que
+                                                       opera el voltaje de control fijo.
+     1
+                                                3.     SIGNAL INPUT – Conecte la señal entrante
+                                                       mediante un cable TS de 3,5 mm.
+                                                4.     SIGNAL OUTPUT – Envíe la señal procesada
+     2                                                 a otro módulo mediante un cable TS de
+                                                       3,5 mm.
+                                                5.     CONTROL INPUTS – Conecte señales de
+                                                       voltaje de control de otros módulos para
+                                                       afectar la frecuencia de corte. La suma del
+                                                       voltaje recibido duplica el punto de corte de
+                                                       frecuencia por cada aumento de 1 V.
+
+     3                               4
+
+
+                                     5
+20            904B VOLTAGE CONTROLLED HIGH PASS FILTER                                                    Quick Start Guide     21
+
+Conexión Eléctrica                                                           Instalación
+                                                                             Los tornillos necesarios se incluyen con el módulo
+2
+     P1
+          1    Red Stripe                  1
+                                               P2
+                                                    2                        para su montaje en una caja Eurorack. Conecte el
+10        9                                              HOT USED
+                                                                             cable de alimentación antes del montaje.
+                                          15        16   + 12V      + 12V
+                            200 mm ± 10
+                                                         GROUND
+
+                                                         - 12V
+                                                                    GROUND
+
+                                                                    - 12V
+                                                                             Dependiendo de la caja del bastidor, puede haber
+                                                                             una serie de orificios fijos separados 2 HP a lo largo
+ Connect end P1 to the module socket
+ Connect end P2 to the power supply                                          de la caja, o una pista que permita que las placas
+                                                                             roscadas individuales se deslicen a lo largo de
+El módulo viene con el cable de alimentación                                 la caja. Las placas roscadas de movimiento libre
+necesario para conectarse a un sistema de                                    permiten un posicionamiento preciso del módulo,
+suministro de energía Eurorack estándar.                                     pero cada placa debe colocarse en una relación
+Siga estos pasos para conectar la alimentación                               aproximada con los orificios de montaje en su
+al módulo. Es más fácil realizar estas conexiones                            módulo antes de colocar los tornillos.
+antes de que el módulo se haya montado en una
+caja de rack.                                                                Sostenga el módulo contra los rieles Eurorack de
+                                                                             modo que cada uno de los orificios de montaje
+1. Apague la fuente de alimentación o la caja del                            esté alineado con un riel o placa roscada. Coloque
+   bastidor y desconecte el cable de alimentación.                           los tornillos parcialmente para comenzar, lo
+2. Inserte el conector de 16 clavijas del cable                              que permitirá pequeños ajustes en la posición
+   de alimentación en la toma de la fuente                                   mientras los alinea todos. Una vez establecida la
+   de alimentación o en la caja del bastidor.                                posición final, apriete los tornillos.
+   El conector tiene una pestaña que se alineará
+   con el espacio en el zócalo, por lo que no se
+   puede insertar incorrectamente. Si la fuente
+   de alimentación no tiene un enchufe con llave,
+   asegúrese de orientar el pin 1 (-12 V) con la
+   raya roja en el cable.
+3. Inserte el conector de 10 pines en el zócalo en
+   la parte posterior del módulo. El conector tiene
+   una pestaña que se alineará con el enchufe
+   para una orientación correcta.
+4. Una vez que ambos extremos del cable de
+   alimentación se hayan conectado de forma
+   segura, puede montar el módulo en una caja y
+   encender la fuente de alimentación.
+22   904B VOLTAGE CONTROLLED HIGH PASS FILTER                               Quick Start Guide    23
+
+Réglages                                        (FR)   Réglages
+                                                1.     FIXED CONTROL VOLTAGE – Aussi appelé
+                                                       «fréquence de coupure», ce bouton
+                                                       détermine manuellement la fréquence en
+                                                       dessous de laquelle les fréquences sont
+                                                       atténuées. La fréquence résultante dépendra
+                                                       du réglage de ce bouton ainsi que de la
+                                                       tension reçue des entrées de commande.
+                                                2.     FREQUENCY RANGE – Sélectionnez entre
+                                                       Low (4 Hz à 20 kHz) ou High (10 Hz à 50 kHz)
+                                                       pour définir la bande de fréquences dans
+                                                       laquelle la tension de commande fixe
+                                                       fonctionne.
+     1
+                                                3.     SIGNAL INPUT – Connectez le signal entrant
+                                                       via un câble TS de 3,5 mm.
+                                                4.     SIGNAL OUTPUT – Envoyez le signal traité à
+     2                                                 un autre module via un câble TS de 3,5 mm.
+                                                5.     CONTROL INPUTS – Connectez les signaux
+                                                       de tension de commande d’autres modules
+                                                       pour affecter la fréquence de coupure.
+                                                       La somme de la tension reçue double le
+                                                       point de coupure de fréquence pour chaque
+                                                       augmentation de 1 V.
+
+     3                               4
+
+
+                                     5
+24            904B VOLTAGE CONTROLLED HIGH PASS FILTER                                                    Quick Start Guide      25
+
+Connexion Électrique                                                         Installation
+                                                                             Les vis nécessaires sont incluses avec le module
+2
+     P1
+          1    Red Stripe                  1
+                                               P2
+                                                    2                        pour le montage dans un boîtier Eurorack.
+10        9                                              HOT USED
+                                                                             Connectez le câble d’alimentation avant
+                            200 mm ± 10
+                                          15        16   + 12V
+
+                                                         GROUND
+                                                                    + 12V
+
+                                                                    GROUND
+                                                                             le montage.
+                                                         - 12V      - 12V
+
+
+
+                                                                             Selon le cas de rack, il peut y avoir une série de
+ Connect end P1 to the module socket
+ Connect end P2 to the power supply                                          trous fixes espacés de 2 HP sur la longueur du
+                                                                             cas, ou une piste qui permet aux plaques filetées
+Le module est livré avec le câble d’alimentation                             individuelles de glisser le long de la longueur
+requis pour la connexion à un système                                        du cas. Les plaques filetées à déplacement
+d’alimentation standard Eurorack. Suivez ces                                 libre permettent un positionnement précis du
+étapes pour connecter l’alimentation au module.                              module, mais chaque plaque doit être positionnée
+Il est plus facile d’effectuer ces connexions avant                          approximativement par rapport aux trous de
+que le module n’ait été monté dans un boîtier                                montage de votre module avant de fixer les vis.
+de rack.
+                                                                             Maintenez le module contre les rails Eurorack
+1. Mettez le bloc d’alimentation ou le boîtier                               de sorte que chacun des trous de montage soit
+   de rack hors tension et débranchez le câble                               aligné avec un rail fileté ou une plaque filetée.
+   d’alimentation.                                                           Fixez les vis partiellement pour commencer,
+                                                                             ce qui permettra de petits ajustements au
+2. Insérez le connecteur à 16 broches du
+                                                                             positionnement pendant que vous les alignerez
+   câble d’alimentation dans la prise du bloc
+                                                                             tous. Une fois la position finale établie, serrez les
+   d’alimentation ou du boîtier du rack.
+                                                                             vis vers le bas.
+   Le connecteur a une languette qui s’alignera
+   avec l’espace dans la prise, de sorte qu’il ne
+   peut pas être inséré de manière incorrecte.
+   Si le bloc d’alimentation n’a pas de prise à clé,
+   veillez à orienter la broche 1 (-12 V) avec la
+   bande rouge sur le câble.
+3. Insérez le connecteur à 10 broches dans la prise
+   à l’arrière du module. Le connecteur a une
+   languette qui s’alignera avec la prise pour une
+   orientation correcte.
+4. Une fois que les deux extrémités du câble
+   d’alimentation ont été solidement fixées, vous
+   pouvez monter le module dans un boîtier et
+   allumer l’alimentation.
+26   904B VOLTAGE CONTROLLED HIGH PASS FILTER                                Quick Start Guide    27
+
+Bedienelemente                                  (DE)   Bedienelemente
+                                                1.     FIXED CONTROL VOLTAGE – Dieser Regler
+                                                       wird auch als „Grenzfrequenz“ bezeichnet
+                                                       und bestimmt manuell die Frequenz, unter
+                                                       der die Frequenzen gedämpft werden.
+                                                       Die resultierende Frequenz hängt von der
+                                                       Einstellung dieses Reglers sowie von der
+                                                       von den Steuereingängen empfangenen
+                                                       Spannung ab.
+                                                2.     FREQUENCY RANGE – Wählen Sie zwischen
+                                                       Niedrig (4 Hz bis 20 kHz) oder Hoch (10 Hz bis
+                                                       50 kHz), um das Frequenzband einzustellen,
+                                                       in dem die feste Steuerspannung arbeitet.
+     1
+                                                3.     SIGNAL INPUT – Schließen Sie das
+                                                       eingehende Signal über ein 3,5 mm
+                                                       TS-Kabel an.
+
+     2                                          4.     SIGNAL OUTPUT – Senden Sie das
+                                                       verarbeitete Signal über ein 3,5 mm
+                                                       TS-Kabel an ein anderes Modul.
+                                                5.     CONTROL INPUTS –
+                                                       Steuerspannungssignale von anderen
+                                                       Modulen anschließen, um die Grenzfrequenz
+                                                       zu beeinflussen. Die Summe der
+                                                       empfangenen Spannung verdoppelt
+     3                               4                 den Frequenzabschaltpunkt für jede
+                                                       Erhöhung um 1 V.
+
+
+                                     5
+28            904B VOLTAGE CONTROLLED HIGH PASS FILTER                                                 Quick Start Guide   29
+
+Netzanschluss                                                                Installation
+                                                                             Die erforderlichen Schrauben sind im
+2
+     P1
+          1    Red Stripe                  1
+                                               P2
+                                                    2                        Lieferumfang des Moduls für die Montage in
+10        9                                              HOT USED
+                                                                             einem Eurorack-Gehäuse enthalten. Schließen Sie
+                            200 mm ± 10
+                                          15        16   + 12V
+
+                                                         GROUND
+                                                                    + 12V
+
+                                                                    GROUND
+                                                                             das Netzkabel vor der Montage an.
+                                                         - 12V      - 12V
+
+
+
+                                                                             Abhängig vom Rack-Gehäuse kann es eine Reihe
+ Connect end P1 to the module socket
+ Connect end P2 to the power supply                                          von festen Löchern geben, die entlang der Länge
+                                                                             des Gehäuses 2 PS voneinander entfernt sind, oder
+Das Modul wird mit dem erforderlichen                                        eine Schiene, mit der einzelne Gewindeplatten
+Stromkabel für den Anschluss an ein Standard-                                entlang der Länge des Gehäuses gleiten können.
+Eurorack-Stromversorgungssystem geliefert.                                   Die frei beweglichen Gewindeplatten ermöglichen
+Befolgen Sie diese Schritte, um das Modul                                    eine präzise Positionierung des Moduls.
+mit Strom zu versorgen. Es ist einfacher, diese                              Jede Platte sollte jedoch in der ungefähren
+Verbindungen herzustellen, bevor das Modul in                                Beziehung zu den Befestigungslöchern in
+ein Rackgehäuse eingebaut wurde.                                             Ihrem Modul positioniert werden, bevor Sie die
+1. Schalten Sie das Netzteil oder das Rackgehäuse                            Schrauben anbringen.
+   aus und ziehen Sie das Netzkabel ab.                                      Halten Sie das Modul so gegen die Eurorack-
+2. Stecken Sie den 16-poligen Stecker am                                     Schienen, dass jedes der Befestigungslöcher mit
+   Netzkabel in die Buchse am Netzteil oder im                               einer Gewindeschiene oder einer Gewindeplatte
+   Rack-Gehäuse. Der Anschluss verfügt über                                  ausgerichtet ist. Bringen Sie die Schrauben
+   eine Lasche, die an der Lücke in der Buchse                               teilweise an, um zu beginnen. Dadurch können
+   ausgerichtet ist, sodass sie nicht falsch                                 Sie die Position geringfügig anpassen, während
+   eingesetzt werden kann. Wenn das Netzteil                                 Sie alle ausrichten. Ziehen Sie die Schrauben
+   keine Schlüsselbuchse hat, achten Sie darauf,                             fest, nachdem die endgültige Position
+   Pin 1 (-12 V) mit dem roten Streifen am                                   festgelegt wurde.
+   Kabel auszurichten.
+3. Stecken Sie den 10-poligen Stecker in die
+   Buchse auf der Rückseite des Moduls.
+   Der Anschluss verfügt über eine Lasche,
+   die zur korrekten Ausrichtung an der Buchse
+   ausgerichtet wird.
+4. Nachdem beide Enden des Netzkabels fest
+   angeschlossen wurden, können Sie das
+   Modul in einem Gehäuse montieren und die
+   Stromversorgung einschalten.
+30   904B VOLTAGE CONTROLLED HIGH PASS FILTER                                Quick Start Guide    31
+
+Controles                                       (PT)   Controles
+                                                1.     FIXED CONTROL VOLTAGE – Também
+                                                       conhecido como “frequência de corte”, este
+                                                       botão determina manualmente a frequência
+                                                       abaixo da qual as frequências são atenuadas.
+                                                       A frequência resultante dependerá da
+                                                       configuração deste botão, bem como da
+                                                       tensão recebida das entradas de controle.
+                                                2.     FREQUENCY RANGE – Selecione entre
+                                                       Baixo (4 Hz a 20 kHz) ou Alto (10 Hz a 50 kHz)
+                                                       para definir a banda de frequência na qual a
+                                                       tensão de controle fixa opera.
+     1                                          3.     SIGNAL INPUT – Conecte o sinal de entrada
+                                                       via cabo TS de 3,5 mm.
+                                                4.     SIGNAL OUTPUT – Envie o sinal processado
+                                                       para outro módulo via cabo TS de 3,5 mm.
+     2                                          5.     CONTROL INPUTS – Conecte os sinais de
+                                                       tensão de controle de outros módulos para
+                                                       afetar a frequência de corte. A soma da
+                                                       tensão recebida dobra o ponto de corte da
+                                                       frequência para cada aumento de 1 V.
+
+
+
+     3                               4
+
+
+                                     5
+32            904B VOLTAGE CONTROLLED HIGH PASS FILTER                                                 Quick Start Guide      33
+
+Conexão de Força                                                             Instalação
+                                                                             Os parafusos necessários estão incluídos com
+2
+     P1
+          1    Red Stripe                  1
+                                               P2
+                                                    2                        o módulo para montagem em uma caixa
+10        9                                              HOT USED
+                                                                             Eurorack. Conecte o cabo de alimentação antes
+                            200 mm ± 10
+                                          15        16   + 12V
+
+                                                         GROUND
+                                                                    + 12V
+
+                                                                    GROUND
+                                                                             da montagem.
+                                                         - 12V      - 12V
+
+
+
+                                                                             Dependendo da caixa do rack, pode haver uma
+ Connect end P1 to the module socket
+ Connect end P2 to the power supply                                          série de orifícios fixos espaçados de 2 HP ao
+                                                                             longo do comprimento da caixa, ou um trilho
+O módulo vem com o cabo de alimentação                                       que permite que placas roscadas individuais
+necessário para conectar a um sistema de fonte de                            deslizem ao longo do comprimento da caixa.
+alimentação Eurorack padrão. Siga estas etapas                               As placas roscadas de movimento livre permitem
+para conectar a alimentação ao módulo. É mais                                o posicionamento preciso do módulo, mas cada
+fácil fazer essas conexões antes que o módulo seja                           placa deve ser posicionada em relação aproximada
+montado em um gabinete de rack.                                              aos orifícios de montagem em seu módulo antes
+1. Desligue a fonte de alimentação ou o gabinete                             de prender os parafusos.
+   do rack e desconecte o cabo de alimentação.                               Segure o módulo contra os trilhos Eurorack de
+2. Insira o conector de 16 pinos do cabo                                     forma que cada um dos orifícios de montagem
+   de alimentação no soquete da fonte de                                     fiquem alinhados com um trilho ou placa
+   alimentação ou no gabinete do rack. O conector                            rosqueada. Prenda os parafusos parcialmente
+   possui uma aba que se alinhará com a lacuna                               para começar, o que permitirá pequenos ajustes
+   no soquete, portanto, não pode ser inserido                               no posicionamento enquanto você os alinha.
+   incorretamente. Se a fonte de alimentação não                             Depois de estabelecida a posição final, aperte
+   tiver um soquete chaveado, certifique-se de                               os parafusos.
+   orientar o pino 1 (-12 V) com a faixa vermelha
+   no cabo.
+3. Insira o conector de 10 pinos no soquete na
+   parte traseira do módulo. O conector possui
+   uma guia que se alinha ao soquete para
+   orientação correta.
+4. Depois que ambas as extremidades do cabo de
+   alimentação forem conectadas com segurança,
+   você pode montar o módulo em uma caixa e
+   ligar a fonte de alimentação.
+34   904B VOLTAGE CONTROLLED HIGH PASS FILTER                                Quick Start Guide    35
+
+Controlli                                       (IT)   Controlli
+                                                1.     FIXED CONTROL VOLTAGE – Denominata
+                                                       anche “frequenza di taglio”, questa
+                                                       manopola determina manualmente la
+                                                       frequenza al di sotto della quale le frequenze
+                                                       vengono attenuate. La frequenza risultante
+                                                       dipenderà dall’impostazione di questa
+                                                       manopola e dalla tensione ricevuta dagli
+                                                       ingressi di controllo.
+                                                2.     FREQUENCY RANGE - Selezionare tra Basso
+                                                       (da 4 Hz a 20 kHz) o Alto (da 10 Hz a 50 kHz)
+                                                       per impostare la banda di frequenza in cui
+                                                       opera la tensione di controllo fissa.
+     1
+                                                3.     SIGNAL INPUT - Collegare il segnale in
+                                                       ingresso tramite cavo TS da 3,5 mm.
+                                                4.     SIGNAL OUTPUT - Inviare il segnale
+     2                                                 elaborato a un altro modulo tramite cavo
+                                                       TS da 3,5 mm.
+                                                5.     CONTROL INPUTS - Collegare i segnali
+                                                       della tensione di controllo da altri moduli
+                                                       per influenzare la frequenza di taglio.
+                                                       La somma della tensione ricevuta raddoppia
+                                                       il punto di taglio della frequenza per ogni
+                                                       aumento di 1 V.
+     3                               4
+
+
+                                     5
+36            904B VOLTAGE CONTROLLED HIGH PASS FILTER                                                     Quick Start Guide      37
+
+Connessione di Alimentazione                                                 Installazione
+                                                                             Le viti necessarie sono incluse con il modulo per il
+2
+     P1
+          1    Red Stripe                  1
+                                               P2
+                                                    2                        montaggio in una custodia Eurorack. Collegare il
+10        9                                              HOT USED
+                                                                             cavo di alimentazione prima del montaggio.
+                                          15        16   + 12V      + 12V
+                            200 mm ± 10
+                                                         GROUND
+
+                                                         - 12V
+                                                                    GROUND
+
+                                                                    - 12V
+                                                                             A seconda del case del rack, potrebbero esserci
+                                                                             una serie di fori fissi distanziati di 2 HP l’uno
+ Connect end P1 to the module socket
+ Connect end P2 to the power supply                                          dall’altro lungo la lunghezza del case, o un binario
+                                                                             che consente alle singole piastre filettate di
+Il modulo viene fornito con il cavo di alimentazione                         scorrere lungo la lunghezza del case. Le piastre
+necessario per il collegamento a un sistema di                               filettate a movimento libero consentono un
+alimentazione Eurorack standard. Seguire questi                              posizionamento preciso del modulo, ma ciascuna
+passaggi per collegare l’alimentazione al modulo.                            piastra deve essere posizionata in relazione
+È più facile effettuare questi collegamenti prima                            approssimativa con i fori di montaggio nel modulo
+che il modulo sia stato montato in un case rack.                             prima di fissare le viti.
+1. Spegnere l’alimentatore o il case del rack e                              Tenere il modulo contro le guide Eurorack in modo
+   scollegare il cavo di alimentazione.                                      che ciascuno dei fori di montaggio sia allineato con
+2. Inserire il connettore a 16 pin del cavo di                               una guida filettata o una piastra filettata. Attacca
+   alimentazione nella presa sull’alimentatore                               le viti in parte per iniziare, il che consentirà piccoli
+   o sulla custodia del rack. Il connettore ha una                           aggiustamenti al posizionamento mentre le fai
+   linguetta che si allineerà con lo spazio nella                            allineare tutte. Dopo aver stabilito la posizione
+   presa, quindi non può essere inserito in modo                             finale, serrare le viti.
+   errato. Se l’alimentatore non dispone di una
+   presa con chiave, assicurarsi di orientare il pin 1
+   (-12 V) con la striscia rossa sul cavo.
+3. Inserire il connettore a 10 pin nella presa
+   sul retro del modulo. Il connettore ha una
+   linguetta che si allineerà con la presa per un
+   corretto orientamento.
+4. Dopo che entrambe le estremità del cavo di
+   alimentazione sono state fissate saldamente, è
+   possibile montare il modulo in una custodia e
+   accendere l’alimentatore.
+38   904B VOLTAGE CONTROLLED HIGH PASS FILTER                               Quick Start Guide      39
+
+Bediening                                       (NL)   Bediening
+                                                1.     FIXED CONTROL VOLTAGE – Ook wel
+                                                       “afsnijfrequentie” genoemd, deze
+                                                       knop bepaalt handmatig de frequentie
+                                                       waaronder frequenties worden verzwakt.
+                                                       De resulterende frequentie is afhankelijk
+                                                       van de instelling van deze knop en van
+                                                       de spanning die wordt ontvangen van
+                                                       de stuuringangen.
+                                                2.     FREQUENCY RANGE – Kies tussen Laag
+                                                       (4 Hz tot 20 kHz) of Hoog (10 Hz tot 50 kHz)
+                                                       om de frequentieband in te stellen waarin de
+                                                       vaste stuurspanning werkt.
+     1
+                                                3.     SIGNAL INPUT – Sluit het inkomende
+                                                       signaal aan via een 3,5 mm TS-kabel.
+                                                4.     SIGNAL OUTPUT – Stuur het verwerkte
+     2                                                 signaal naar een andere module via een
+                                                       3,5 mm TS-kabel.
+                                                5.     CONTROL INPUTS – Sluit
+                                                       stuurspanningssignalen van andere modules
+                                                       aan om de afsnijfrequentie te beïnvloeden.
+                                                       De som van de ontvangen spanning
+                                                       verdubbelt het frequentie-afsnijpunt voor
+                                                       elke toename van 1 V.
+     3                               4
+
+
+                                     5
+40            904B VOLTAGE CONTROLLED HIGH PASS FILTER                                                   Quick Start Guide    41
+
+Stroomaansluiting                                                            Installatie
+                                                                             De benodigde schroeven worden bij de module
+2
+     P1
+          1    Red Stripe                  1
+                                               P2
+                                                    2                        geleverd voor montage in een Eurorack-koffer.
+10        9                                              HOT USED
+                                                                             Sluit de voedingskabel aan voor montage.
+                                          15        16   + 12V      + 12V
+                            200 mm ± 10
+                                                         GROUND
+
+                                                         - 12V
+                                                                    GROUND
+
+                                                                    - 12V
+                                                                             Afhankelijk van de rackbehuizing kan er een
+                                                                             reeks vaste gaten zijn die 2 HP uit elkaar
+ Connect end P1 to the module socket
+ Connect end P2 to the power supply                                          liggen over de lengte van de behuizing, of
+                                                                             een rail waarmee afzonderlijke platen met
+De module wordt geleverd met de benodigde                                    schroefdraad langs de lengte van de behuizing
+voedingskabel voor aansluiting op een standaard                              kunnen schuiven. De vrij bewegende plaatjes
+Eurorack-voedingssysteem. Volg deze stappen                                  met schroefdraad maken een nauwkeurige
+om de module van stroom te voorzien. Het is                                  positionering van de module mogelijk, maar
+gemakkelijker om deze aansluitingen te maken                                 elke plaat moet ongeveer in verhouding tot de
+voordat de module in een rekbehuizing                                        montagegaten in uw module worden geplaatst
+is gemonteerd.                                                               voordat u de schroeven bevestigt.
+1. Schakel de voeding of de rekbehuizing uit en                              Houd de module tegen de Eurorack-rails zodat elk
+   koppel de voedingskabel los.                                              van de montagegaten is uitgelijnd met een rail
+2. Steek de 16-pins connector van de                                         met schroefdraad of een plaat met schroefdraad.
+   voedingskabel in de aansluiting op de                                     Bevestig de schroeven halverwege om te
+   voedingseenheid of rekbehuizing.                                          beginnen, waardoor kleine aanpassingen aan de
+   De connector heeft een lipje dat wordt                                    positionering mogelijk zijn terwijl u ze allemaal
+   uitgelijnd met de opening in de socket,                                   op één lijn krijgt. Nadat de definitieve positie is
+   zodat deze niet verkeerd kan worden                                       bepaald, draait u de schroeven vast.
+   geplaatst. Als de voeding geen contactdoos
+   met sleutel heeft, zorg er dan voor dat pen 1
+   (-12 V) met de rode streep op de kabel
+   wordt georiënteerd.
+3. Steek de 10-pins connector in de aansluiting
+   aan de achterkant van de module.
+   De connector heeft een lipje dat uitgelijnd is
+   met de aansluiting voor de juiste oriëntatie.
+4. Nadat beide uiteinden van de voedingskabel
+   stevig zijn bevestigd, kunt u de module in een
+   hoesje monteren en de voeding inschakelen.
+42   904B VOLTAGE CONTROLLED HIGH PASS FILTER                                Quick Start Guide     43
+
+Kontroller                                      (SE)   Kontroller
+                                                1.     FIXED CONTROL VOLTAGE – Även kallad
+                                                       “cutofffrekvens”, bestämmer denna
+                                                       ratt manuellt frekvensen under vilken
+                                                       frekvenser dämpas. Den resulterande
+                                                       frekvensen beror på inställningen på
+                                                       denna ratt samt på spänningen från
+                                                       styringångarna.
+                                                2.     FREQUENCY RANGE – Välj mellan Låg (4 Hz
+                                                       till 20 kHz) eller Hög (10 Hz till 50 kHz) för
+                                                       att ställa in det frekvensband där den fasta
+                                                       styrspänningen arbetar.
+     1                                          3.     SIGNAL INPUT – Anslut inkommande signal
+                                                       via 3,5 mm TS-kabel.
+                                                4.     SIGNAL OUTPUT – Skicka den bearbetade
+                                                       signalen till en annan modul via 3,5 mm
+     2                                                 TS-kabel.
+                                                5.     CONTROL INPUTS – Anslut
+                                                       styrspänningssignaler från andra moduler
+                                                       för att påverka avstängningsfrekvensen.
+                                                       Summan av den mottagna spänningen
+                                                       fördubblar frekvensgränspunkten för varje
+                                                       1 V-ökning.
+
+     3                               4
+
+
+                                     5
+44            904B VOLTAGE CONTROLLED HIGH PASS FILTER                                                    Quick Start Guide     45
+
+Strömanslutning                                                              Installation
+                                                                             De nödvändiga skruvarna ingår i modulen
+2
+     P1
+          1    Red Stripe                  1
+                                               P2
+                                                    2                        för montering i ett Eurorack-fodral. Anslut
+10        9                                              HOT USED
+                                                                             strömkabeln före montering.
+                                          15        16   + 12V      + 12V
+                            200 mm ± 10
+                                                         GROUND
+
+                                                         - 12V
+                                                                    GROUND
+
+                                                                    - 12V
+                                                                             Beroende på stativhöljet kan det finnas en serie
+                                                                             fasta hål som är åtskilda 2 hk längs höljets längd
+ Connect end P1 to the module socket
+ Connect end P2 to the power supply                                          eller ett spår som gör att enskilda gängade plattor
+                                                                             kan glida längs höljets längd. De fritt rörliga
+Modulen levereras med den strömkabel som                                     gängade plattorna möjliggör exakt positionering
+krävs för att ansluta till ett vanligt Eurorack-                             av modulen, men varje platta bör placeras i
+nätaggregat. Följ dessa steg för att ansluta                                 ungefärlig relation till monteringshålen i din
+ström till modulen. Det är lättare att göra dessa                            modul innan skruvarna fästs.
+anslutningar innan modulen har monterats
+                                                                             Håll modulen mot Eurorack-skenorna så att var
+i ett rackfodral.
+                                                                             och en av monteringshålen ligger i linje med en
+1. Stäng av strömmen eller rackhöljet och koppla                             gängad skena eller gängad platta. Fäst skruvarna
+   bort strömkabeln.                                                         delvis för att börja, vilket gör det möjligt att
+                                                                             justera små positioner medan du justerar dem
+2. Sätt i den 16-poliga kontakten på strömkabeln
+                                                                             alla. När den slutliga positionen har fastställts drar
+   i uttaget på nätaggregatet eller rackfodralet.
+                                                                             du åt skruvarna.
+   Kontaktdonet har en flik som kommer i linje
+   med springan i uttaget så att den inte kan
+   sättas in felaktigt. Om strömförsörjningen inte
+   har ett nyckeluttag, se till att orientera stift 1
+   (-12 V) med den röda remsan på kabeln.
+3. Sätt i 10-polig kontakt i uttaget på
+   baksidan av modulen. Kontaktdonet har
+   en flik som kommer i linje med uttaget för
+   korrekt orientering.
+4. När båda ändarna av strömkabeln har anslutits
+   ordentligt kan du montera modulen i ett fodral
+   och slå på strömförsörjningen.
+46   904B VOLTAGE CONTROLLED HIGH PASS FILTER                                Quick Start Guide    47
+
+Sterowanica                                     (PL)   Sterowanica
+                                                1.     FIXED CONTROL VOLTAGE – Nazywany
+                                                       również „częstotliwością odcięcia”, to
+                                                       pokrętło ręcznie określa częstotliwość,
+                                                       poniżej której częstotliwości są tłumione.
+                                                       Wynikowa częstotliwość będzie zależeć od
+                                                       ustawienia tego pokrętła, a także napięcia
+                                                       otrzymywanego z wejść sterujących.
+                                                2.     FREQUENCY RANGE – Wybierz pomiędzy
+                                                       Niski (4 Hz do 20 kHz) lub Wysoki (10 Hz do
+                                                       50 kHz), aby ustawić pasmo częstotliwości, w
+                                                       którym działa stałe napięcie sterujące.
+     1                                          3.     SIGNAL INPUT – Podłącz przychodzący
+                                                       sygnał kablem TS 3,5 mm.
+                                                4.     SIGNAL OUTPUT – Prześlij przetworzony
+                                                       sygnał do innego modułu kablem TS 3,5 mm.
+     2                                          5.     CONTROL INPUTS – Podłącz sygnały
+                                                       napięcia sterującego z innych modułów,
+                                                       aby wpłynąć na częstotliwość odcięcia.
+                                                       Suma otrzymanego napięcia podwaja punkt
+                                                       odcięcia częstotliwości na każdy wzrost o 1 V.
+
+
+
+     3                               4
+
+
+                                     5
+48            904B VOLTAGE CONTROLLED HIGH PASS FILTER                                                Quick Start Guide   49
+
+Podłączenie Zasilania                                                        Instalacja
+                                                                             Do modułu dołączone są niezbędne śruby do
+2
+     P1
+          1    Red Stripe                  1
+                                               P2
+                                                    2                        montażu w skrzynce Eurorack. Podłącz kabel
+10        9                                              HOT USED
+                                                                             zasilający przed montażem.
+                                          15        16   + 12V      + 12V
+                            200 mm ± 10
+                                                         GROUND
+
+                                                         - 12V
+                                                                    GROUND
+
+                                                                    - 12V
+                                                                             W zależności od obudowy szafy może występować
+                                                                             szereg stałych otworów rozmieszczonych w
+ Connect end P1 to the module socket
+ Connect end P2 to the power supply                                          odstępach 2 HP na całej długości obudowy lub
+                                                                             prowadnica, która umożliwia przesuwanie
+Do modułu dołączony jest wymagany kabel                                      pojedynczych gwintowanych płyt wzdłuż całej
+zasilający do podłączenia do standardowego                                   obudowy. Swobodnie poruszające się gwintowane
+systemu zasilania Eurorack. Wykonaj poniższe                                 płytki umożliwiają precyzyjne ustawienie
+czynności, aby podłączyć zasilanie do modułu.                                modułu, ale każda płyta powinna być ustawiona w
+Łatwiej jest wykonać te połączenia przed                                     przybliżeniu w stosunku do otworów montażowych
+zamontowaniem modułu w obudowie rack.                                        w module przed przykręceniem śrub.
+1. Wyłącz zasilacz lub obudowę szafy i odłącz                                Przytrzymaj moduł na szynach Eurorack, tak aby
+   kabel zasilający.                                                         każdy z otworów montażowych był wyrównany z
+                                                                             szyną gwintowaną lub płytą gwintowaną. Wkręć
+2. Włóż 16-stykowe złącze przewodu zasilającego
+                                                                             śruby częściowo, aby rozpocząć, co pozwoli na
+   do gniazda w zasilaczu lub w szafie typu rack.
+                                                                             drobne korekty położenia, gdy wszystkie zostaną
+   Złącze ma wypustkę, która będzie wyrównana
+                                                                             wyrównane. Po ustaleniu ostatecznego położenia
+   ze szczeliną w gnieździe, więc nie można jej
+                                                                             dokręcić śruby.
+   nieprawidłowo włożyć. Jeśli zasilacz nie ma
+   gniazda z kluczem, należy zorientować styk 1
+   (-12 V) z czerwonym paskiem na kablu.
+3. Włóż 10-pinowe złącze do gniazda z tyłu
+   modułu. Złącze ma wypustkę, która będzie
+   wyrównana z gniazdem, aby zapewnić
+   prawidłową orientację.
+4. Po solidnym zamocowaniu obu końców kabla
+   zasilającego można zamontować moduł w
+   obudowie i włączyć zasilacz.
+50   904B VOLTAGE CONTROLLED HIGH PASS FILTER                          Quick Start Guide   51
+
+コントロール                                          (JP)   コントロール
+                                                1.     FIXED CONTROL VOLTAGE –「カットオフ
+                                                       周波数」とも呼ばれるこのノブは、
+                                                       周波数が減衰する周波数を手動で決
+                                                       定します。結果として得られる周波数
+                                                       は、このノブの設定と制御入力から受
+                                                       信した電圧に依存します。
+                                                2.     FREQUENCY RANGE – 低 (4 Hz~20 kHz)
+                                                       または高 (10 Hz~50 kHz) から選択し
+                                                       て、固定制御電圧が動作する周波数
+                                                       帯域を設定します。
+                                                3.     SIGNAL INPUT – 3.5 mm TS ケーブルを
+     1                                                 介して入力信号を接続します。
+                                                4.     SIGNAL OUTPUT – 処理された信号を
+                                                       3.5 mm TS ケーブルを介して別のモジ
+                                                       ュールに送信します。
+     2                                          5.     CONTROL INPUTS – 他のモジュールか
+                                                       らの制御電圧信号を接続して、カット
+                                                       オフ周波数に影響を与えます。受信
+                                                       した電圧の合計は、1 V 増加するごと
+                                                       に周波数カットオフポイントを 2 倍
+                                                       にします。
+
+
+     3                               4
+
+
+                                     5
+52            904B VOLTAGE CONTROLLED HIGH PASS FILTER                                  Quick Start Guide   53
+
+電源接続                                                                         取り付け
+                                                                             必要なネジは、ユーロラックケースに取
+2
+     P1
+          1    Red Stripe                  1
+                                               P2
+                                                    2                        り付けるためのモジュールに付属してい
+                                                                             ます。取り付ける前に電源ケーブルを接
+                                                                             続します。
+10        9                                              HOT USED
+
+                                          15        16   + 12V      + 12V
+                            200 mm ± 10
+                                                         GROUND     GROUND
+
+
+
+                                                                             ラックケースによっては、ケースの長さに
+                                                         - 12V      - 12V
+
+
+
+
+ Connect end P1 to the module socket                                         沿って 2 HP 間隔をあけた一連の固定穴
+                                                                             や、個々のねじ板がケースの長さに沿って
+ Connect end P2 to the power supply
+
+
+
+                                                                             スライドできるトラックが存在する場合が
+モジュールには、標準の Eurorack 電源シ
+                                                                             あります。自由に動くねじ板はモジュール
+ステムに接続するために必要な電源ケー
+                                                                             の正確な位置を可能にするが、各版はねじ
+ブルが付属しています。以下の手順に従
+                                                                             を取り付ける前にモジュールの取付け穴に
+って、モジュールを Eurorack ケースに接続
+                                                                             近い関係で置かれるべきである。
+します。
+                                                                             取り付け穴のそれぞれがねじ付きレール
+1.            電源またはラックケースの電源を切
+                                                                             またはねじ板に合うように、ユーロラック
+              り、電源ケーブルを外します。
+                                                                             レールに対してモジュールを保持します。
+2.            電源ケーブルの 16 ピンコネクタを電                                            ねじを途中で取り付けて開始し、位置を
+              源装置またはラックケースのソケット                                              微調整しながら、すべての位置合わせを行
+              に差し込みます。コネクタには、ソケ                                              います。最終的な位置が決まってきた後、
+              ットのギャップに合わせて配置される                                              ネジを締め付けて下ろします。
+              タブがあるため、正しく挿入すること
+              はできません。電源装置にキー付き
+              ソケットがない場合は、ケーブルの赤
+              いストライプをピン 1 (-12 V ) に向け
+              て指定してください。
+3.            モジュール背面のソケットに 10 ピ
+              ンコネクタを挿入します。コネクタ
+              には、正しい方向を取り付けるソケ
+              ットに合わせて配置するタブがあり
+              ます。
+4.            電源ケーブルの両端がしっかりと接
+              続されたら、モジュールをケースに取
+              り付けて電源を入れます。
+54   904B VOLTAGE CONTROLLED HIGH PASS FILTER                          Quick Start Guide   55
+
+控制                                              (CN)   控制
+                                                1.     FIXED CONTROL VOLTAGE – 也称为
+                                                       “截止频率”, 此旋钮可手动确定要衰
+                                                       减到的频率。 产生的频率将取决于此
+                                                       旋钮的设置以及从控制输入端接收
+                                                       到的电压。
+                                                2.     FREQUENCY RANGE – 在低 (4 Hz 至
+                                                       20 kHz) 或高 (10 Hz 至 50 kHz) 之间
+                                                       选择, 以设置固定控制电压工作
+                                                       的频带。
+                                                3.     SIGNAL INPUT – 通过 3. 5 mm TS 电缆连
+                                                       接输入信号。
+     1                                          4.     SIGNAL OUTPUT – 通过 3. 5 mm TS 电缆
+                                                       将处理后的信号发送到另一个模块。
+                                                5.     CONTROL INPUTS – 连接来自其他模
+                                                       块的控制电压信号以影响截止频率。
+     2                                                 每增加 1 V, 接收到的电压之和就会使
+                                                       频率截止点加倍。
+
+
+
+
+     3                               4
+
+
+                                     5
+56            904B VOLTAGE CONTROLLED HIGH PASS FILTER                                     Quick Start Guide   57
+
+电源连接                                                                         安装
+                                                                             必要的螺丝包含在用于安装在欧洲拉克箱
+2
+     P1
+          1    Red Stripe                  1
+                                               P2
+                                                    2
+                                                                             中的模块中。 安装前连接电源线。
+10        9                                              HOT USED            根据机架外壳的不同, 可能会有一系列固
+                                                                             定孔, 沿着机箱的长度间隔 2 HP, 或允许单
+                                          15        16   + 12V      + 12V
+                            200 mm ± 10
+                                                         GROUND     GROUND
+
+                                                         - 12V      - 12V
+                                                                             个螺纹板沿外壳长度滑动的轨道。 自由移
+ Connect end P1 to the module socket                                         动的螺纹板允许模块的精确定位, 但在连
+ Connect end P2 to the power supply
+                                                                             接螺丝之前, 每个板应定位在与模块安装
+                                                                             孔的大致关系中。
+该模块配备了连接到标准 Eurorack 电源系
+统所需的电源线。 按照这些步骤将模块连                                                          将模块与 Eurorack 导轨对立, 以便每个安
+接到您的 Eurorack 案例。                                                            装孔与螺纹导轨或螺纹板对齐。 将螺丝
+                                                                             部分连接以开始, 这将允许在调整它们
+1.            关闭电源或机架外壳电源并断开电                                                时对定位进行小调整。 确定最终位置后,
+              源电缆。                                                           拧紧螺丝。
+2.            将电源线上的 16 针连接器插入电源
+              或机架盒上的插座中。 连接器有一
+              个选项卡, 该选项卡将与插座中的间
+              隙对齐, 因此不能错误地插入该选
+              项卡。 如果电源没有钥匙插座, 请务
+              必将引脚 1 （-12 V ） 定向到电缆上的红
+              色条纹上。
+3.            将 10 针连接器插入模块背面的插
+              座中。 连接器有一个选项卡, 该选项
+              卡将与插座对齐以获得正确的方向。
+4.            电源线的两端牢固连接后, 您可以在
+              情况下安装模块并打开电源。
+58     904B VOLTAGE CONTROLLED HIGH PASS FILTER                        Quick Start Guide      59
+
+Specifications
+ Signal Input                                     Controls
+     Type            3.5 mm jack, DC coupled       Fixed control   ±6 V, summed with
+                                                   voltage         CV inputs
+     Impedance       33 kΩ, unbalanced
+                                                                   Low = < 4 Hz to
+     Maximum                                       Frequency
+                     +10 dBu                                       20 kHz, 24 dB per octave
+     input level                                   range           High = < 10 Hz to
+                                                   selector
+ Signal Output                                                     50 kHz, 24 dB per octave
+     Type            3.5 mm jack, DC coupled      Power
+                                                   Power supply    Eurorack
+     Impedance       620 Ω, unbalanced
+                                                                   55 mA (+12 V),
+     Maximum                                       Current draw
+                     +10 dBu                                       55 mA (-12 V)
+     input level
+                                                  Physical
+                     Typically -70 dBu,
+     Output noise                                                  43 x 40 x 129 mm
+                     22 Hz - 22 kHz                Dimensions      (1.7 x 1.6 x 5.1")
+ Control Inputs
+                                                   Rack units      8 HP
+                     3 x 3.5 mm jacks,
+     Type            summed                        Weight          0.09 kg (0.2 lbs)
+     Impedance       100 kΩ, unbalanced
+                     1 V per octave,
+     CV range        12-octave range
+60   904B VOLTAGE CONTROLLED HIGH PASS FILTER              Quick Start Guide   61
+
+技术参数
+ 信号输入                                           控制项
+
+     类型
+                   3.5 mm 毫米插孔,                 固定控制
+                                                       ±6 V, 与 CV 输入相加
+                   直流耦合                         电压
+     阻抗            33 kΩ, 不平衡                          低 = <4 Hz 至 20 kHz,
+                                                频率范围   每倍频程 24 dB
+     最大输入
+                   +10 dBu                      选择器    高 = <10 Hz 至 50 kHz,
+     电平
+                                                       每倍频程 24 dB
+ 信号输出
+                                                力量
+     类型            3.5 mm 插孔, 直流耦合              电源     欧罗克
+     阻抗            620 Ω, 不平衡                          55 mA (+12 V),
+                                                电流消耗
+     最大输入                                              55 mA (-12 V)
+     电平
+                   +10 dBu
+                                                身体的
+                   通常为 -70 dBu,
+     输出噪音
+                   22 Hz -22 kHz                方面
+                                                       43 x 40 x 129 mm
+                                                       (1.7 x 1.6 x 5.1")
+ 控制输入
+                                                机架单位   8 HP
+     类型            3 个 3.5 mm 插孔, 总计
+                                                重量     0.09 kg (0.2 lbs)
+     阻抗            100 kΩ, 不平衡
+                   每八度 1 V
+     简历范围
+                   12 个八度音程
+62     904B VOLTAGE CONTROLLED HIGH PASS FILTER                                               Quick Start Guide         63
+
+FEDERAL COMMUNICATIONS                                         (1) this device may not cause harmful interference, and
+COMMISSION COMPLIANCE                                          (2) this device must accept any interference received,
+INFORMATION                                                    including interference that may cause undesired operation.
+                                                               Important information:
+  Behringer
+                                                               Changes or modifications to the equipment not expressly
+  904B VOLTAGE CONTROLLED HIGH PASS FILTER                     approved by Music Tribe can void the user’s authority to
+                                                               use the equipment.
+Responsible Party Name:       Music Tribe
+                              Commercial NV Inc.
+         122 E. 42nd St.1,
+Address:	
+         8th Floor NY,                                         Hereby, Music Tribe declares that this product is in
+         NY 10168,                                             compliance with General Product Safety Regulation
+         United States                                         (EU) 2023/988, Directive 2014/30/EU, Directive 2011/65/
+                                                               EU and Amendment 2015/863/EU, Directive 2012/19/
+Email Address:                legal@musictribe.com             EU, Regulation 519/2012 REACH SVHC and Directive
+                                                               1907/2006/EC.
+904B VOLTAGE CONTROLLED                                        Full text of EU DoC is available at https://community.
+HIGH PASS FILTER                                               musictribe.com/
+This equipment has been tested and found to comply             EU Representative: Music Tribe Brands DK A/S
+with the limits for a Class B digital device, pursuant         Address: Gammel Strand 44, DK-1202
+to part 15 of the FCC Rules. These limits are designed         København K, Denmark
+to provide reasonable protection against harmful
+interference in a residential installation. This equipment     UK Representative: Music Tribe Brands UK Ltd.
+generates, uses and can radiate radio frequency energy         Address: 8th Floor, 20 Farringdon Street London EC4A
+and, if not installed and used in accordance with the          4AB, United Kingdom
+instructions, may cause harmful interference to radio
+communications. However, there is no guarantee that                         Correct disposal of this product: This symbol
+interference will not occur in a particular installation. If                indicates that this product must not be
+this equipment does cause harmful interference to radio                     disposed of with household waste, according
+or television reception, which can be determined by                         to the WEEE Directive (2012/19/EU) and
+turning the equipment off and on, the user is encouraged                    your national law. This product should be
+to try to correct the interference by one or more of the       taken to a collection center licensed for the recycling
+following measures:                                            of waste electrical and electronic equipment (EEE). The
+                                                               mishandling of this type of waste could have a possible
+• Reorient or relocate the receiving antenna.                  negative impact on the environment and human health
+• Increase the separation between the equipment                due to potentially hazardous substances that are
+  and receiver.                                                generally associated with EEE. At the same time, your
+                                                               cooperation in the correct disposal of this product will
+• Connect the equipment into an outlet on a                    contribute to the efficient use of natural resources. For
+  circuit different from that to which the receiver            more information about where you can take your waste
+  is connected.                                                equipment for recycling, please contact your local city
+• Consult the dealer or an experienced radio/TV                office, or your household waste collection service.
+  technician for help.                                         型号: 904B VOLTAGE CONTROLLED HIGH PASS FILTER
+This equipment complies with Part 15 of the FCC rules.         成器与采样器
+Operation is subject to the following two conditions:          制造商: Music Tribe Commercial FZE
+                                                               Made in China 中国制造
+                                                               CAN ICES–003 (B)/NMB–003 (B)
+We Hear You
+

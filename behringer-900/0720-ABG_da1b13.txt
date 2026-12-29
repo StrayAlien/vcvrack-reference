@@ -1,0 +1,486 @@
+Quick Start Guide
+
+
+
+
+903A RANDOM SIGNAL GENERATOR
+Legendary Analog Noise Generator Module for Eurorack
+
+
+
+
+V 2.0
+2       903A RANDOM SIGNAL GENERATOR                                                                                                                                                                                                                                                                                                                      Quick Start Guide               3
+
+(EN) Safety Instruction                                        6. Utilice solo accesorios especificados por el fabricante.                                    7. Utilisez uniquement                                       7. Verwenden Sie nur           9. Não coloque perto de fontes de chama nua,                       si affidi in tutto o in parte a qualsiasi descrizione,
+                                                                                               7. Use solo carros,                                           des chariots, des supports,                                   spezifizierte Wagen,           como velas acesas.                                                 fotografia o dichiarazione contenuta qui. Specifiche
+1. Please read and follow all instructions.
+                                                                                               soportes, trípodes,                                           des trépieds, des supports                                    Ständer, Stative,              10. Intervalo de temperatura de operação de 5° a 45°C              tecniche, aspetti e altre informazioni sono soggette
+2. Keep the apparatus away from water, except for                                                                                                            ou des tables spécifiés.                                      Halterungen oder Tische.                                                                          a modifiche senza preavviso. Tutti i marchi sono di
+                                                                                               soportes o mesas                                                                                                                                           (41° a 113° F).
+outdoor products.                                                                                                                                            Faites attention pour éviter                                  Achten Sie darauf, beim
+                                                                                               especificados. Tenga                                                                                                                                                                                                          proprietà dei rispettivi titolari. Midas, Klark Teknik,
+3. Clean only with a dry cloth.                                                                precaución para evitar el                                     le renversement lors du                                       Bewegen der Wagen-                                                                                Lab Gruppen, Lake, Tannoy, Turbosound, TC Electronic,
+4. Do not block any ventilation openings. Install in                                           vuelco al mover la                                            déplacement de la                                             Geräte-Kombination ein                                                                            TC Helicon, Behringer, Bugera, Aston Microphones e
+accordance with the manufacturer’s instructions.                                               combinación carro/                                            combinaison chariot/                                          Umkippen zu vermeiden.         LEGAL RENUNCIANTE                                                  Coolaudio sono marchi o marchi registrati di Music Tribe
+                                                                                               aparato.                                                      appareil.                      8. Vermeiden Sie die Installation in beengten Räumen                                                                             Global Brands Ltd. © Music Tribe Global Brands Ltd.
+5. Do not install near any heat sources such as radiators,                                                                                                                                                                                                O Music Tribe não se responsabiliza por perda
+heat registers, stoves or other apparatus (including           8. Evite la instalación en espacios confinados                8. Évitez l'installation dans des espaces confinés comme       wie Bücherregalen.                                                                                                               2024 Tutti i diritti riservati.
+                                                                                                                             les bibliothèques.                                                                                                           alguma que possa ser sofrida por qualquer pessoa
+amplifiers) that produce heat.                                 como estanterías.                                                                                                            9. Nicht in der Nähe von offenen Flammenquellen
+                                                                                                                                                                                                                                                          que dependa, seja de maneira completa ou parcial,
+6. Use only attachments/accessories specified by               9. No colocar cerca de fuentes de llama desnuda,              9. Ne pas placer près de sources de flamme nue,                platzieren, wie brennende Kerzen.
+                                                                                                                                                                                                                                                          de qualquer descrição, fotografia, ou declaração                   GARANZIA LIMITATA
+the manufacturer.                                              como velas encendidas.                                        telles que des bougies allumées.                               10. Betriebstemperaturbereich von 5° bis 45°C                 aqui contidas. Dados técnicos, aparências e outras
+                                 7. Use only specified         10. Rango de temperatura de funcionamiento de                 10. Plage de température de fonctionnement de                  (41° bis 113°F).                                              informações estão sujeitas a modificações sem aviso                Per i termini e le condizioni di garanzia applicabili e le
+                                 carts, stands, tripods,       5° a 45°C (41° a 113° F).                                     5° à 45°C (41° à 113°F)                                                                                                      prévio. Todas as marcas são propriedade de seus                    informazioni aggiuntive relative alla garanzia limitata
+                                 brackets, or tables. Use                                                                                                                                                                                                 respectivos donos. Midas, Klark Teknik, Lab Gruppen,               di Music Tribe, consultare online i dettagli completi su
+                                                                                                                                                                                            HAFTUNGSAUSSCHLUSS                                                                                                               community.musictribe.com/support.
+                                 caution to prevent tip-over                                                                                                                                                                                              Lake, Tannoy, Turbosound, TC Electronic, TC Helicon,
+                                 when moving the cart/         NEGACIÓN LEGAL                                                                                                               Music Tribe übernimmt keine Haftung für Verluste,             Behringer, Bugera, Aston Microphones e Coolaudio
+                                 apparatus combination.                                                                      DÉNI LÉGAL
+                                                               Music Tribe no admite ningún tipo de responsabilidad                                                                         die Personen entstanden sind, die sich ganz oder              são marcas ou marcas registradas do Music Tribe
+                                                               por cualquier daño o pérdida que pudiera sufrir               Music Tribe ne peut être tenu pour responsable pour            teilweise auf hier enthaltene Beschreibungen,                 Global Brands Ltd. © Music Tribe Global Brands Ltd.
+                                                                                                                             toute perte pouvant être subie par toute personne              Fotos oder Aussagen verlassen haben. Technische Daten,        2024 Todos direitos reservados.                                    (NL) Belangrijke
+8. Avoid installing in confined spaces like bookcases.         cualquier persona por confiar total o parcialmente en la
+                                                                                                                             se fiant en partie ou en totalité à toute description,         Erscheinungsbild und andere Informationen können                                                                                 veiligheidsvoorschriften
+9. Do not place near naked flame sources, such as              descripciones, fotografías o afirmaciones contenidas en
+                                                               este documento. Las especificaciones técnicas, imágenes       photographie ou affirmation contenue dans ce                   ohne vorherige Ankündigung geändert werden. Alle                                                                                 1. Lees alsjeblieft alle instructies en volg deze op.
+lighted candles.                                                                                                                                                                                                                                          GARANTIA LIMITADA
+                                                               y otras informaciones contenidas en este documento            document. Les caractéristiques, l’apparence et d’autres        Warenzeichen sind Eigentum der jeweiligen Inhaber.                                                                               2. Houd het apparaat uit de buurt van water, behalve
+10. Operating temperature range 5° to 45°C                                                                                   informations peuvent faire l’objet de modifications            Midas, Klark Teknik, Lab Gruppen, Lake, Tannoy,                                                                                  voor producten die bedoeld zijn voor buitengebruik.
+                                                               están sujetas a modificaciones sin previo aviso. Todas las                                                                                                                                 Para obter os termos de garantia aplicáveis e condições e
+(41° to 113°F).                                                                                                              sans notification. Toutes les marques appartiennent            Turbosound, TC Electronic, TC Helicon, Behringer, Bugera,
+                                                               marcas comerciales que aparecen aquí son propiedad                                                                                                                                         informações adicionais a respeito da garantia limitada do          3. Reinig alleen met een droge doek.
+                                                               de sus respectivos dueños. Midas, Klark Teknik,               à leurs propriétaires respectifs. Midas, Klark Teknik,         Aston Microphones und Coolaudio sind Warenzeichen             Music Tribe, favor verificar detalhes na íntegra através do
+                                                                                                                             Lab Gruppen, Lake, Tannoy, Turbosound, TC Electronic,          oder eingetragene Warenzeichen der Music Tribe Global                                                                            4. Blokker geen ventilatieopeningen. Installeer volgens
+                                                               Lab Gruppen, Lake, Tannoy, Turbosound, TC Electronic,                                                                                                                                      website community.musictribe.com/support.                          de instructies van de fabrikant.
+                                                               TC Helicon, Behringer, Bugera, Aston Microphones y            TC Helicon, Behringer, Bugera, Aston Microphones et            Brands Ltd. © Music Tribe Global Brands Ltd. 2024 Alle
+LEGAL DISCLAIMER                                                                                                                                                                                                                                                                                                             5. Installeer niet in de buurt van warmtebronnen
+                                                               Coolaudio son marcas comerciales o marcas registradas         Coolaudio sont des marques ou marques déposées de              Rechte vorbehalten.
+Music Tribe accepts no liability for any loss which may                                                                      Music Tribe Global Brands Ltd. © Music Tribe Global                                                                                                                                             zoals radiatoren, warmte registers, fornuizen of andere
+                                                               de Music Tribe Global Brands Ltd. © Music Tribe Global
+be suffered by any person who relies either wholly or in                                                                     Brands Ltd. 2024 Tous droits réservés.                                                                                                                                                          apparaten (inclusief versterkers) die warmte produceren.
+                                                               Brands Ltd. 2024 Reservados todos los derechos.
+part upon any description, photograph, or statement                                                                                                                                         BESCHRÄNKTE GARANTIE                                          (IT) Istruzioni di sicurezza importanti                            6. Gebruik alleen accessoires die door de fabrikant
+contained herein. Technical specifications, appearances                                                                                                                                     Die geltenden Garantiebedingungen und zusätzliche             1. Per favore, leggere e seguire tutte le istruzioni.              zijn gespecificeerd.
+and other information are subject to change without            GARANTÍA LIMITADA                                             GARANTIE LIMITÉE                                                                                                                                                                                                                  7. Gebruik alleen
+                                                                                                                                                                                            Informationen bezüglich der von Music Tribe gewährten         2. Mantenere l'apparecchio lontano dall'acqua, tranne
+notice. All trademarks are the property of their                                                                             Pour connaître les termes et conditions de                     beschränkten Garantie finden Sie online unter                 per i prodotti destinati all'uso all'aperto.                                                         gespecificeerde karren,
+                                                               Si quiere conocer los detalles y condiciones aplicables
+respective owners. Midas, Klark Teknik, Lab Gruppen,                                                                         garantie applicables, ainsi que les informations               community.musictribe.com/support.                                                                                                                                  standaards, statieven,
+                                                               de la garantía así como información adicional sobre                                                                                                                                        3. Pulire solo con un panno asciutto.
+Lake, Tannoy, Turbosound, TC Electronic, TC Helicon,                                                                         supplémentaires et détaillées sur la Garantie                                                                                                                                                                                     beugels of tafels. Wees
+                                                               la Garantía limitada de Music Tribe, consulte online                                                                                                                                       4. Non ostruire alcuna apertura di ventilazione. Installare
+Behringer, Bugera, Aston Microphones and Coolaudio                                                                           Limitée de Music Tribe, consultez le site Internet                                                                                                                                                                                voorzichtig om kantelen te
+                                                               toda la información en la web community.musictribe.                                                                                                                                        in conformità alle istruzioni del produttore.
+are trademarks or registered trademarks of Music                                                                             community.musictribe.com/support.                                                                                                                                                                                                 voorkomen bij het
+                                                               com/support.
+Tribe Global Brands Ltd. © Music Tribe Global Brands                                                                                                                                        (PT) Instruções de Seguranç                                   5. Non installare vicino a fonti di calore come                                                      verplaatsen van de kar/
+Ltd. 2024 All rights reserved.                                                                                                                                                              Importantes                                                   termosifoni, bocchette di calore, fornelli o altri apparecchi                                        apparaatcombinatie.
+                                                                                                                                                                                                                                                          (compresi gli amplificatori) che producono calore.                 8. Vermijd installatie in afgesloten ruimtes
+                                                                                                                                                                                            1. Por favor, leia e siga todas as instruções.
+                                                                                                                                                                                                                                                          6. Utilizzare solo accessori specificati dal produttore.           zoals boekenkasten.
+LIMITED WARRANTY                                               (FR) Consignes de sécurité                                    (DE) Wichtige Sicherheitshinweise                              2. Mantenha o aparelho longe da água, exceto para
+                                                                                                                                                                                            produtos destinados ao uso externo.                                                              7. Usare solo carrelli,         9. Plaats niet in de buurt van naakte vlambronnen,
+For the applicable warranty terms and conditions               1. Veuillez lire et suivre toutes les instructions.           1. Bitte lesen Sie alle Anweisungen sorgfältig durch und                                                                                                       supporti, treppiedi, staffe      zoals brandende kaarsen.
+and additional information regarding Music Tribe’s                                                                           befolgen Sie diese.                                            3. Limpe apenas com um pano seco.
+                                                               2. Gardez l'appareil éloigné de l'eau, sauf pour les                                                                                                                                                                         o tavoli specificati. Prestare   10. Bedrijfstemperatuurbereik
+Limited Warranty, please see complete details online at        produits destinés à une utilisation en extérieur.             2. Halten Sie das Gerät von Wasser fern, außer für             4. Não bloqueie nenhuma abertura de ventilação. Instale                                         attenzione per evitare il        van 5° tot 45°C (41° tot 113°F).
+community.musictribe.com/support.                                                                                            Produkte, die für den Außeneinsatz vorgesehen sind.            de acordo com as instruções do fabricante.                                                      ribaltamento durante lo
+                                                               3. Nettoyez uniquement avec un chiffon sec.
+                                                                                                                             3. Reinigen Sie es nur mit einem trockenen Tuch.               5. Não instale próximo a fontes de calor, como                                                  spostamento della
+                                                               4. Ne bloquez aucune ouverture de ventilation. Installez                                                                     radiadores, grelhas de calor, fogões ou outros aparelhos                                        combinazione carrello/
+                                                               conformément aux instructions du fabricant.                   4. Blockieren Sie keine Belüftungsöffnungen. Installieren                                                                                                      apparecchio.
+                                                                                                                                                                                            (incluindo amplificadores) que gerem calor.                                                                                      WETTELIJKE ONTKENNING
+                                                               5. N'installez pas près de sources de chaleur telles          Sie gemäß den Anweisungen des Herstellers.
+(ES) Instrucción de seguridad                                                                                                                                                               6. Use apenas acessórios especificados pelo fabricante.       8. Evitare l'installazione in spazi confinati come librerie.
+                                                               que radiateurs, grilles de chaleur, cuisinières ou autres     5. Installieren Sie nicht in der Nähe von Wärmequellen                                                                                                                                          Music Tribe aanvaardt geen aansprakelijkheid voor enig
+1. Por favor, lea y siga todas las instrucciones.                                                                                                                                                                            7. Use apenas carrinhos,     9. Non posizionare vicino a fonti di fiamma nude,                  verlies dat kan worden geleden door een persoon die
+                                                               appareils (y compris les amplificateurs) qui produisent de    wie Heizkörpern, Heizregistern, Öfen oder anderen
+2. Mantenga el aparato alejado del agua, excepto para          la chaleur.                                                   Geräten (einschließlich Verstärkern), die Wärme erzeugen.                                       suportes, tripés, suportes   come candele accese.                                               geheel of gedeeltelijk vertrouwt op enige beschrijving,
+productos destinados al uso en exteriores.                                                                                                                                                                                   ou mesas especificados.      10. Intervallo di temperatura di funzionamento da                  foto of verklaring hierin. Technische specificaties,
+                                                               6. Utilisez uniquement les accessoires spécifiés par          6. Verwenden Sie nur Zubehörteile, die vom Hersteller
+3. Limpie solo con un paño seco.                                                                                                                                                                                             Tenha cuidado para evitar    5° a 45°C (41° a 113°F).                                           verschijningen en andere informatie kunnen zonder
+                                                               le fabricant.                                                 angegeben sind.
+                                                                                                                                                                                                                             tombamentos ao mover a                                                                          voorafgaande kennisgeving worden gewijzigd. Alle
+4. No bloquee ninguna abertura de ventilación. Instale                                                                                                                                                                       combinação carrinho/
+de acuerdo con las instrucciones del fabricante.                                                                                                                                                                                                                                                                             handelsmerken zijn eigendom van hun respectievelijke
+                                                                                                                                                                                                                             aparelho.                    DISCLAIMER LEGALE                                                  eigenaren. Midas, Klark Teknik, Lab Gruppen, Lake,
+5. No instale cerca de fuentes de calor como radiadores,
+                                                                                                                                                                                            8. Evite instalar em espaços confinados, como estantes.                                                                          Tannoy, Turbosound, TC Electronic, TC Helicon,
+registros de calor, estufas u otros aparatos (incluyendo                                                                                                                                                                                                  Music Tribe non si assume alcuna responsabilità per
+                                                                                                                                                                                                                                                                                                                             Behringer, Bugera, Aston Microphones en Coolaudio
+amplificadores) que generen calor.                                                                                                                                                                                                                        eventuali danni che possono essere subiti da chiunque
+4       903A RANDOM SIGNAL GENERATOR                                                                                                                                                                                                     Quick Start Guide   5
+
+zijn handelsmerken of gedeponeerde handelsmerken                   (PL) Ważne informacje o                                        (JP) 安全指示                                       (CN) 安全须知
+van Music Tribe Global Brands Ltd. © Music Tribe Global            bezpieczeństwie
+Brands Ltd. 2024 Alle rechten voorbehouden.                                                                                       1. すべての指示を読んで、従ってくだ                             1. 请阅读, 保存, 遵守所有的说明, 注意所
+                                                                   1. Proszę przeczytać i ścisłe przestrzegać                     さい。                                             有的警示。
+                                                                   wszystkich instrukcji.
+                                                                                                                                  2. 屋外の製品を除き、機器を水から遠ざ                            2. 请勿在靠近水的地方使用本产品。
+BEPERKTE GARANTIE                                                  2. Trzymaj urządzenie z dala od wody, z wyjątkiem              けてください。                                         3. 请用干布清洁本产品。
+                                                                   produktów przeznaczonych do użytku na zewnątrz.
+Voor de toepasselijke garantievoorwaarden en                                                                                      3. 乾いた布でのみ清掃してください。                             4. 请只使用厂家指定的附属设备和配件。
+                                                                   3. Czyść tylko suchą szmatką.
+aanvullende informatie met betrekking tot de beperkte                                                                             4. 通気口を塞がないでください。                               不要堵塞任何通风口。按照制造商的说明
+garantie van Music Tribe, zie de volledige details online          4. Nie blokuj żadnych otworów wentylacyjnych.                  メーカーの指示に従ってインストールして                             进行安装。
+op community.musictribe.com/support.                               Instaluj zgodnie z instrukcjami producenta.                    ください。                                                                      5. 请只使用厂家指
+                                                                   5. Nie instaluj w pobliżu źródeł ciepła, takich jak            5. 暖房器、ヒートレジスター、ストーブな                                                      定的或随货销售的
+                                                                   grzejniki, rejestratory ciepła, kuchenki lub inne urządzenia   どの発熱機器（アンプを含む）の近くには                                                        手推车, 架子, 三角
+                                                                   (w tym wzmacniacze), które generują ciepło.                    取り付けないでください。                                                               架, 支架和桌子等。
+(SE) Viktiga säkerhetsanvisningar                                  6. Używaj tylko akcesoriów określonych                         6. メーカーが指定したアタッチメント/                                                       若使用手推车来搬
+1. Vänligen läs och följ alla instruktioner noggrant.              przez producenta.                                              アクセサリーのみ使用してください。                                                          运设备, 请注意安
+                                                                                                     7. Używaj tylko                                                                                         全放置设备, 以避
+2. Håll apparaten borta från vatten, förutom                                                                                                 7. 指定されたカー
+                                                                                                                                                                                                             免手推车和设备倾
+för utomhusprodukter.                                                                                określonych wózków,                     ト、スタンド、三
+                                                                                                                                                                                  倒而受伤。
+3. Rengör endast med en torr trasa.
+                                                                                                     stojaków, statywów,                     脚、ブラケット、ま
+                                                                                                     uchwytów lub stołów.                    たはテーブルのみ                             6. 请勿安装在密闭空间, 如书柜或类似
+4. Blockera inte några ventilationsöppningar.                                                        Uważaj, aby zapobiec                    使用してください。                            装置。
+Installera enligt tillverkarens anvisningar.                                                         przewróceniu się wózka/                 カート/機器の組み                            7. 请勿将本产品安装在热源附近, 如暖气
+5. Installera inte nära några värmekällor som element,                                               aparatu podczas                         合わせを移動する                             片, 炉子或其它产生热量的设备 (包括功放
+värmeregistrar, spisar eller andra apparater (inklusive                                              przemieszczania.                        際には、転倒を防ぐ                            器)。 产品上不要放置裸露的火焰源, 如点
+förstärkare) som genererar värme.                                  8. Unikaj instalacji w ciasnych miejscach, takich jak          よう注意してください。                                     燃的蜡烛。
+6. Använd endast tillbehör som anges av tillverkaren.              regały na książki.                                             8. 書棚などの密閉された空間には設置し                            8. 如果液体流入或异物落入设备内,
+                                  7. Använd endast                 9. Nie umieszczaj w pobliżu źródeł otwartego ognia,            ないでください。                                        设备遭雨淋或受潮, 设备不 能正常运作或
+                                  specificerade vagnar, ställ,     takich jak zapalone świeczki.                                  9. 裸火のような火の元の近くに置かない                            被摔坏等, 设备受损需进行维修时, 所有维
+                                  stativ, fästen eller bord. Var   10. Zakres temperatury pracy od 5° do 45°C                     でください。                                          修均须由 合格的维修人员进行维修。
+                                  försiktig för att undvika att    (41° do 113°F).                                                10. 動作温度範囲は摂氏 5 度から 45
+                                  vagnen/
+                                                                                                                                  度 (華氏 41 度から 113 度) です。                         法律声明
+                                  apparatkombinationen
+                                  tippar när den flyttas.                                                                                                                         对于任何因在此说明书提到的全部或部份
+                                  8. Undvik installation i         ZASTRZEŻENIA PRAWNE                                            法的放棄                                            描述、 图片或声明而造成的损失, Music Tribe
+trånga utrymmen som bokhyllor.                                                                                                                                                    不负任何责任。 技术参数和外观若有更改,
+                                                                   Music Tribe nie ponosi odpowiedzialności za                    ここに含まれる記述、写真、意見の全                               恕不另行通知。 所有的商标均为其各自所
+9. Placera inte nära öppen låga, såsom tända ljus.                 jakiekolwiek straty, które mogą ponieść osoby, które           体または一部に依拠して、いかなる人が                              有者的财产。 Midas, Klark Teknik, Lab Gruppen,
+10. Driftstemperaturområde 5° till 45°C (41° till 113°F).          polegają w całości lub w części na jakimkolwiek opisie,        損害を生じさせた場合にも、Music Tribe                        Lake, Tannoy, Turbosound, TC Electronic, TC Helicon,
+                                                                   fotografii lub oświadczeniu zawartym w niniejszym              は一切の賠償責任を負いません。技術                               Behringer, Bugera, Aston Microphones 和 Coolaudio
+                                                                   dokumencie. Specyfikacje techniczne, wygląd i inne             仕様、外観およびその他の情報は予告                               是 Music Tribe Global Brands Ltd. 公司的商标
+FRISKRIVNINGSKLAUSUL                                               informacje mogą ulec zmianie bez powiadomienia.                なく変更になる場合があります。商標                               或注册商标。 © Music Tribe Global Brands Ltd.
+Music Tribe tar inget ansvar för någon förlust som kan             Wszystkie znaki towarowe są własnością ich                     はすべて、それぞれの所有者に帰属し                               2024 版权所有。
+drabbas av någon person som helt eller delvis förlitar             odpowiednich właścicieli. Midas, Klark Teknik,                 ます。Midas、Klark Teknik、Lab Gruppen、
+sig på någon beskrivning, fotografi eller uttalande som            Lab Gruppen, Lake, Tannoy, Turbosound, TC Electronic,          Lake、Tannoy、Turbosound、TC Electronic、
+finns här. Tekniska specifikationer, utseenden och annan           TC Helicon, Behringer, Bugera, Aston Microphones i             TC Helicon、Behringer、Bugera、Aston Microphones   保修条款
+information kan ändras utan föregående meddelande.                 Coolaudio są znakami towarowymi lub zastrzeżonymi              および Coolaudio は Music Tribe Global Brands       有关音乐集团保修的适用条款及其它相关
+Alla varumärken tillhör respektive ägare. Midas,                   znakami towarowymi firmy Music Tribe Global Brands             Ltd. の商標または登録商標です。© Music                       信息, 请登陆 community.musictribe.com/support
+Klark Teknik, Lab Gruppen, Lake, Tannoy, Turbosound,               Ltd. © Music Tribe Global Brands Ltd. 2024 Wszystkie           Tribe Global Brands Ltd. 2024 無断転用禁止。           网站查看完整的详细信息。
+TC Electronic, TC Helicon, Behringer, Bugera, Aston                prawa zastrzeżone.
+Microphones och Coolaudio är varumärken eller
+registrerade varumärken som tillhör Music Tribe Global                                                                            限定保証
+                                                                   OGRANICZONA GWARANCJA
+Brands Ltd. © Music Tribe Global Brands Ltd. 2024 Alla                                                                            適用される保証条件と Music Tribe の限定
+Rättigheter reserverade.                                           Aby zapoznać się z obowiązującymi warunkami                    保証に関する概要については、オンライ
+                                                                   gwarancji i dodatkowymi informacjami dotyczącymi               ン上 community.musictribe.com/support にて詳
+                                                                   ograniczonej gwarancji Music Tribe, zapoznaj się ze            細をご確認ください。
+BEGRÄNSAD GARANTI                                                  wszystkimi szczegółami w trybie online pod adresem
+För tillämpliga garantivillkor och ytterligare information         community.musictribe.com/support.
+om Music Tribes begränsade garanti, se fullständig
+information online på community.musictribe.
+com/support.
+6   903A RANDOM SIGNAL GENERATOR                                                                                                                                                                                                                                      Quick Start Guide          7
+
+
+903A RANDOM SIGNAL GENERATOR Ouputs                                                                                     Power Connection
+                                   (EN)
+                                   Send a pair of white and/or pink noise signals to other modules via
+                                   3.5 mm TS cable.
+
+                                   (ES)
+                                   Envíe un par de señales de ruido blanco y / o rosa a otros módulos a través
+                                   de un cable TS de 3,5 mm.
+
+                                   (FR)
+                                   Envoyez une paire de signaux de bruit blanc et / ou rose à d’autres modules
+                                   via un câble TS de 3,5 mm.
+
+                                                                                                                        The module comes with the required power cable for connecting to a standard            3. Insert the 10-pin connector into the socket on the back of the module. The
+                                   (DE)                                                                                 Eurorack power supply system. Follow these steps to connect power to the                  connector has a tab that will align with the socket for correct orientation.
+                                   Senden Sie ein Paar weiße und / oder rosa Rauschsignale über ein                     module. It is easier to make these connections before the module has been              4. After both ends of the power cable have been securely attached, you may
+                                   3,5-mm-TS-Kabel an andere Module.                                                    mounted into a rack case.                                                                 mount the module in a case and turn on the power supply.
+                                                                                                                        1. Turn the power supply or rack case power off and disconnect the
+                                   (PT)                                                                                    power cable.
+                                   Envie um par de sinais de ruído branco e / ou rosa para outros módulos via           2. Insert the 16-pin connector on the power cable into the socket on the power
+                                   cabo TS de 3,5 mm.                                                                      supply or rack case. The connector has a tab that will align with the gap in the
+                                                                                                                           socket, so it cannot be inserted incorrectly. If the power supply does not have a
+                                                                                                                           keyed socket, be sure to orient pin 1 (-12 V) with the red stripe on the cable.
+                                   (IT)
+                                   Invia una coppia di segnali di rumore bianco e / o rosa ad altri moduli tramite un
+                                   cavo TS da 3,5 mm.
+
+                                   (NL)
+                                                                                                                        Installation
+                                                                                                                        The necessary screws are included with the module for mounting in a Eurorack           Hold the module against the Eurorack rails so that each of the mounting holes
+                                   Stuur een paar witte en / of roze ruissignalen naar andere modules via een           case. Connect the power cable before mounting.                                         are aligned with a threaded rail or threaded plate. Attach the screws part way
+                                   3,5 mm TS-kabel.                                                                                                                                                            to start, which will allow small adjustments to the positioning while you get
+                                                                                                                        Depending on the rack case, there may be a series of fixed holes spaced 2 HP
+                                                                                                                                                                                                               them all aligned. After the final position has been established, tighten the
+                                                                                                                        apart along the length of the case, or a track that allows individual threaded
+                                   (SE)                                                                                                                                                                        screws down.
+                                                                                                                        plates to slide along the length of the case. The free-moving threaded plates
+                                   Skicka ett par vita och / eller rosa brussignaler till andra moduler via             allow precise positioning of the module, but each plate should be positioned in
+                                   3,5 mm TS-kabel.                                                                     the approximate relation to the mounting holes in your module before attaching
+                                                                                                                        the screws.
+
+                                   (PL)
+                                   Wyślij parę sygnałów szumu białego i / lub różowego do innych modułów
+                                   za pomocą kabla TS 3,5 mm.
+
+                                   (JP)
+                                   3.5 mm TS ケーブルを介して、白またはピンクのノイズ信号のペア
+                                   を他のモジュールに送信します。
+
+
+                                   (CN)
+                                   通过 3.5 mm TS 电缆将一对白噪声和/或粉红噪声信号发送到其他模块。
+8      903A RANDOM SIGNAL GENERATOR                                                                                                                                                                                                                                                                                     Quick Start Guide          9
+
+
+Conexión Eléctrica                                                                                                                                                        Connexion Électrique
+
+
+
+
+El módulo viene con el cable de alimentación necesario para conectarse a un          3. Inserte el conector de 10 pines en el zócalo en la parte posterior del módulo.    Le module est livré avec le câble d’alimentation requis pour la connexion à un         3. Insérez le connecteur à 10 broches dans la prise à l’arrière du module.
+sistema de suministro de energía Eurorack estándar. Siga estos pasos para               El conector tiene una pestaña que se alineará con el enchufe para una             système d’alimentation standard Eurorack. Suivez ces étapes pour connecter                Le connecteur a une languette qui s’alignera avec la prise pour une
+conectar la alimentación al módulo. Es más fácil realizar estas conexiones antes        orientación correcta.                                                             l’alimentation au module. Il est plus facile d’effectuer ces connexions avant que le      orientation correcte.
+de que el módulo se haya montado en una caja de rack.                                4. Una vez que ambos extremos del cable de alimentación se hayan conectado           module n’ait été monté dans un boîtier en rack.                                        4. Une fois que les deux extrémités du câble d’alimentation ont été
+1. Apague la fuente de alimentación o la caja del bastidor y desconecte el cable        de forma segura, puede montar el módulo en una caja y encender la fuente          1. Mettez le bloc d’alimentation ou le boîtier de rack hors tension et                    solidement fixées, vous pouvez monter le module dans un boîtier et
+   de alimentación.                                                                     de alimentación.                                                                     débranchez le câble d’alimentation.                                                    allumer l’alimentation.
+2. Inserte el conector de 16 clavijas del cable de alimentación en la toma de la                                                                                          2. Insérez le connecteur à 16 broches du câble d’alimentation dans la prise du
+   fuente de alimentación o en la caja del bastidor. El conector tiene una pestaña                                                                                           bloc d’alimentation ou du boîtier du rack. Le connecteur a une languette qui
+   que se alineará con el espacio en el zócalo, por lo que no se puede insertar                                                                                              s’alignera avec l’espace dans la prise, de sorte qu’il ne peut pas être inséré de
+   incorrectamente. Si la fuente de alimentación no tiene un enchufe con llave,                                                                                              manière incorrecte. Si le bloc d’alimentation n’a pas de prise à clé, veillez à
+   asegúrese de orientar el pin 1 (-12 V) con la raya roja en el cable.                                                                                                      orienter la broche 1 (-12 V) avec la bande rouge sur le câble.
+
+
+
+Instalación                                                                                                                                                               Installation
+Los tornillos necesarios se incluyen con el módulo para el montaje en una caja       Sostenga el módulo contra los rieles Eurorack de modo que cada uno de los            Les vis nécessaires sont incluses avec le module pour le montage dans un boîtier       Maintenez le module contre les rails Eurorack de sorte que chacun des trous
+Eurorack. Conecte el cable de alimentación antes del montaje.                        orificios de montaje esté alineado con un riel o placa roscada. Coloque los          Eurorack. Connectez le câble d’alimentation avant le montage.                          de montage soit aligné avec un rail fileté ou une plaque filetée. Fixez les vis
+                                                                                     tornillos parcialmente para comenzar, lo que permitirá pequeños ajustes en la                                                                                               partiellement pour commencer, ce qui permettra de petits ajustements au
+Dependiendo de la caja del bastidor, puede haber una serie de orificios fijos                                                                                             Selon le cas de rack, il peut y avoir une série de trous fixes espacés de 2 HP sur
+                                                                                     posición mientras los alinea todos. Una vez establecida la posición final, apriete                                                                                          positionnement pendant que vous les alignerez tous. Une fois la position finale
+separados 2 HP a lo largo de la caja, o una pista que permita que las placas                                                                                              la longueur du cas, ou une piste qui permet aux plaques filetées individuelles
+                                                                                     los tornillos.                                                                                                                                                              établie, serrez les vis vers le bas.
+roscadas individuales se deslicen a lo largo de la caja. Las placas roscadas de                                                                                           de glisser le long de la longueur du cas. Les plaques filetées à déplacement libre
+movimiento libre permiten un posicionamiento preciso del módulo, pero cada                                                                                                permettent un positionnement précis du module, mais chaque plaque doit être
+placa debe colocarse en una relación aproximada con los orificios de montaje en                                                                                           positionnée approximativement par rapport aux trous de montage de votre
+su módulo antes de colocar los tornillos.                                                                                                                                 module avant de fixer les vis.
+10     903A RANDOM SIGNAL GENERATOR                                                                                                                                                                                                                                                                            Quick Start Guide       11
+
+
+Netzanschluss                                                                                                                                                            Conexão de Força
+
+
+
+
+Das Modul wird mit dem erforderlichen Stromkabel für den Anschluss an ein            3. Stecken Sie den 10-poligen Stecker in die Buchse auf der Rückseite des Moduls.   O módulo vem com o cabo de alimentação necessário para conectar a um sistema     3. Insira o conector de 10 pinos no soquete na parte traseira do módulo.
+Standard-Eurorack-Stromversorgungssystem geliefert. Befolgen Sie diese Schritte,        Der Anschluss verfügt über eine Lasche, die zur korrekten Ausrichtung an der     de fonte de alimentação Eurorack padrão. Siga estas etapas para conectar a          O conector tem uma guia que se alinha ao soquete para orientação correta.
+um das Modul mit Strom zu versorgen. Es ist einfacher, diese Verbindungen               Buchse ausgerichtet wird.                                                        alimentação ao módulo. É mais fácil fazer essas conexões antes que o módulo      4. Depois que ambas as extremidades do cabo de alimentação forem conectadas
+herzustellen, bevor das Modul in ein Rackgehäuse eingebaut wurde.                    4. Nachdem beide Enden des Netzkabels fest angeschlossen wurden, können Sie         seja montado em um gabinete de rack.                                                com segurança, você pode montar o módulo em uma caixa e ligar a fonte
+1. Schalten Sie das Netzteil oder das Rackgehäuse aus und ziehen Sie das                das Modul in einem Gehäuse montieren und die Stromversorgung einschalten.        1. Desligue a fonte de alimentação ou o gabinete do rack e desconecte o cabo        de alimentação.
+   Netzkabel ab.                                                                                                                                                            de alimentação.
+2. Stecken Sie den 16-poligen Stecker am Netzkabel in die Buchse am Netzteil                                                                                             2. Insira o conector de 16 pinos do cabo de alimentação no soquete da fonte
+   oder im Rack-Gehäuse. Der Anschluss verfügt über eine Lasche, die an der                                                                                                 de alimentação ou no gabinete do rack. O conector possui uma aba que
+   Lücke in der Buchse ausgerichtet ist, sodass sie nicht falsch eingeführt werden                                                                                          se alinhará com a lacuna no soquete, portanto, não pode ser inserido
+   kann. Wenn das Netzteil keine Schlüsselbuchse hat, achten Sie darauf, Pin 1                                                                                              incorretamente. Se a fonte de alimentação não tiver um soquete chaveado,
+   (-12 V) mit dem roten Streifen am Kabel auszurichten.                                                                                                                    certifique-se de orientar o pino 1 (-12 V) com a faixa vermelha no cabo.
+
+
+
+Installation                                                                                                                                                             Instalação
+Die erforderlichen Schrauben sind im Lieferumfang des Moduls für die Montage         Halten Sie das Modul so gegen die Eurorack-Schienen, dass jedes der                 Os parafusos necessários estão incluídos com o módulo para montagem em uma       Segure o módulo contra os trilhos Eurorack de modo que cada um dos orifícios
+in einem Eurorack-Gehäuse enthalten. Schließen Sie das Netzkabel vor der             Befestigungslöcher mit einer Gewindeschiene oder einer Gewindeplatte                caixa Eurorack. Conecte o cabo de alimentação antes da montagem.                 de montagem estejam alinhados com um trilho ou placa rosqueada. Prenda
+Montage an.                                                                          ausgerichtet ist. Bringen Sie die Schrauben teilweise an, um zu beginnen.                                                                                            os parafusos parcialmente para começar, o que permitirá pequenos ajustes no
+                                                                                                                                                                         Dependendo da caixa do rack, pode haver uma série de orifícios fixos espaçados
+                                                                                     Dadurch können Sie die Position geringfügig anpassen, während Sie alle                                                                                               posicionamento enquanto você os alinha. Depois de estabelecida a posição final,
+Abhängig vom Rack-Gehäuse kann es eine Reihe von festen Löchern geben,                                                                                                   de 2 HP ao longo do comprimento da caixa, ou um trilho que permite que placas
+                                                                                     ausrichten. Ziehen Sie die Schrauben fest, nachdem die endgültige Position                                                                                           aperte os parafusos.
+die entlang der Länge des Gehäuses 2 PS voneinander entfernt sind, oder eine                                                                                             roscadas individuais deslizem ao longo do comprimento da caixa. As placas
+                                                                                     festgelegt wurde.
+Schiene, mit der einzelne Gewindeplatten entlang der Länge des Gehäuses                                                                                                  roscadas de movimento livre permitem o posicionamento preciso do módulo,
+gleiten können. Die frei beweglichen Gewindeplatten ermöglichen eine                                                                                                     mas cada placa deve ser posicionada em uma relação aproximada com os orifícios
+präzise Positionierung des Moduls. Jede Platte sollte jedoch in der ungefähren                                                                                           de montagem em seu módulo antes de prender os parafusos.
+Beziehung zu den Befestigungslöchern in Ihrem Modul positioniert werden,
+bevor Sie die Schrauben anbringen.
+12     903A RANDOM SIGNAL GENERATOR                                                                                                                                                                                                                                                                                     Quick Start Guide        13
+
+
+Connessione di Alimentazione                                                                                                                                                  Stroomaansluiting
+
+
+
+
+Il modulo viene fornito con il cavo di alimentazione necessario per il                3. Inserire il connettore a 10 pin nella presa sul retro del modulo. Il connettore ha   De module wordt geleverd met de benodigde voedingskabel voor aansluiting            3. Steek de 10-pins connector in de aansluiting aan de achterkant van de module.
+collegamento a un sistema di alimentazione Eurorack standard. Seguire questi             una linguetta che si allineerà con la presa per il corretto orientamento.            op een standaard Eurorack-voedingssysteem. Volg deze stappen om de module              De connector heeft een lipje dat uitgelijnd is met de aansluiting voor de
+passaggi per collegare l’alimentazione al modulo. È più facile effettuare questi      4. Dopo che entrambe le estremità del cavo di alimentazione sono state                  van stroom te voorzien. Het is gemakkelijker om deze aansluitingen te maken            juiste oriëntatie.
+collegamenti prima che il modulo sia stato montato in un case rack.                      fissate saldamente, è possibile montare il modulo in una custodia e                  voordat de module in een rekbehuizing is gemonteerd.                                4. Nadat beide uiteinden van de voedingskabel stevig zijn bevestigd, kunt u de
+1. Spegnere l’alimentatore o il case del rack e scollegare il cavo                       accendere l’alimentatore.                                                            1. Schakel de voeding of de rekbehuizing uit en koppel de voedingskabel los.           module in een hoesje monteren en de voeding inschakelen.
+   di alimentazione.                                                                                                                                                          2. Steek de 16-pins connector van de voedingskabel in de aansluiting op de
+2. Inserire il connettore a 16 pin del cavo di alimentazione nella presa                                                                                                         voedingseenheid of rekbehuizing. De connector heeft een lipje dat wordt
+   sull’alimentatore o sul case del rack. Il connettore ha una linguetta che si                                                                                                  uitgelijnd met de opening in de socket, zodat deze niet verkeerd kan worden
+   allineerà con lo spazio nella presa, quindi non può essere inserito in modo                                                                                                   geplaatst. Als de voeding geen contactdoos met sleutel heeft, zorg er dan voor
+   errato. Se l’alimentatore non dispone di una presa con chiave, assicurarsi di                                                                                                 dat pen 1 (-12 V) met de rode streep op de kabel wordt georiënteerd.
+   orientare il pin 1 (-12 V) con la striscia rossa sul cavo.
+
+
+
+Installazione                                                                                                                                                                 Installatie
+                                                                                                                                                                              De benodigde schroeven worden bij de module geleverd voor montage in een            Houd de module tegen de Eurorack-rails zodat elk van de montagegaten
+Le viti necessarie sono incluse con il modulo per il montaggio in una custodia        Tenere il modulo contro le guide Eurorack in modo che ciascuno dei fori                 Eurorack-koffer. Sluit de voedingskabel aan voor montage.                           is uitgelijnd met een rail met schroefdraad of een plaat met schroefdraad.
+Eurorack. Collegare il cavo di alimentazione prima del montaggio.                     di montaggio sia allineato con una guida filettata o una piastra filettata.                                                                                                 Bevestig de schroeven halverwege om te beginnen, waardoor kleine
+                                                                                                                                                                              Afhankelijk van de rackbehuizing kan er een reeks vaste gaten zijn die 2 HP uit
+                                                                                      Attaccare le viti in parte per iniziare, il che consentirà piccoli aggiustamenti al                                                                                         aanpassingen aan de positionering mogelijk zijn terwijl u ze allemaal uitgelijnd
+A seconda del case del rack, potrebbero esserci una serie di fori fissi distanziati                                                                                           elkaar liggen over de lengte van de behuizing, of een rail waardoor individuele
+                                                                                      posizionamento mentre le si allineano tutte. Dopo aver stabilito la posizione                                                                                               krijgt. Nadat de definitieve positie is bepaald, draait u de schroeven vast.
+di 2 HP l’uno dall’altro lungo la lunghezza del case, o un binario che consente                                                                                               platen met schroefdraad langs de lengte van de behuizing kunnen schuiven.
+                                                                                      finale, serrare le viti.
+alle singole piastre filettate di scorrere lungo la lunghezza del case. Le piastre                                                                                            De vrij bewegende plaatjes met schroefdraad maken een nauwkeurige
+filettate a movimento libero consentono un posizionamento preciso del modulo,                                                                                                 positionering van de module mogelijk, maar elke plaat moet ongeveer in
+ma ciascuna piastra deve essere posizionata in relazione approssimativa con i fori                                                                                            verhouding tot de montagegaten in uw module worden geplaatst voordat u de
+di montaggio nel modulo prima di fissare le viti.                                                                                                                             schroeven bevestigt.
+14     903A RANDOM SIGNAL GENERATOR                                                                                                                                                                                                                                                                          Quick Start Guide      15
+
+
+Strömanslutning                                                                                                                                                         Podłączenie Zasilania
+
+
+
+
+Modulen levereras med den strömkabel som krävs för att ansluta till ett vanligt      3. Sätt i 10-polig kontakt i uttaget på baksidan av modulen. Kontaktdonet har en   Do modułu dołączony jest wymagany kabel zasilający do podłączenia do             3. Włóż 10-pinowe złącze do gniazda z tyłu modułu. Złącze ma wypustkę,
+Eurorack-nätaggregat. Följ dessa steg för att ansluta ström till modulen. Det är        flik som kommer i linje med uttaget för korrekt orientering.                    standardowego systemu zasilania Eurorack. Wykonaj poniższe czynności,               która będzie wyrównana z gniazdem, aby zapewnić prawidłową orientację.
+lättare att göra dessa anslutningar innan modulen har monterats i ett rackfodral.    4. När båda ändarna av strömkabeln har anslutits ordentligt kan du montera         aby podłączyć zasilanie do modułu. Łatwiej jest wykonać te połączenia przed      4. Po solidnym zamocowaniu obu końców kabla zasilającego można zamontować
+                                                                                        modulen i ett fodral och slå på strömförsörjningen.                             zamontowaniem modułu w obudowie rack.                                               moduł w obudowie i włączyć zasilacz.
+1. Stäng av strömmen eller rackhöljet och koppla bort strömkabeln.
+2. Sätt i den 16-poliga kontakten på strömkabeln i uttaget på nätaggregatet                                                                                             1. Wyłącz zasilacz lub obudowę szafy i odłącz kabel zasilający.
+   eller rackfodralet. Kontaktdonet har en flik som kommer i linje med springan                                                                                         2. Włóż 16-stykowe złącze przewodu zasilającego do gniazda w zasilaczu lub w
+   i uttaget så att den inte kan sättas in felaktigt. Om strömförsörjningen                                                                                                szafie typu Rack. Złącze ma wypustkę, która będzie wyrównana ze szczeliną
+   inte har ett nyckeluttag, se till att orientera stift 1 (-12 V) med den röda                                                                                            w gnieździe, więc nie można jej nieprawidłowo włożyć. Jeśli zasilacz nie ma
+   remsan på kabeln.                                                                                                                                                       gniazda z kluczem, należy zorientować styk 1 (-12 V) z czerwonym paskiem
+                                                                                                                                                                           na kablu.
+
+
+Installation                                                                                                                                                            Instalacja
+De nödvändiga skruvarna ingår i modulen för montering i ett Eurorack-fodral.         Håll modulen mot Eurorack-skenorna så att var och en av monteringshålen ligger
+Anslut strömkabeln före montering.                                                   i linje med en gängad skena eller gängad platta. Fäst skruvarna delvis för att     Do modułu dołączone są niezbędne śruby do montażu w skrzynce Eurorack.           Przytrzymaj moduł na szynach Eurorack, tak aby każdy z otworów montażowych
+                                                                                     börja, vilket gör det möjligt att justera små positioner medan du justerar dem     Podłącz kabel zasilający przed montażem.                                         był wyrównany z szyną gwintowaną lub płytą gwintowaną. Wkręć śruby
+Beroende på stativhöljet kan det finnas en serie fasta hål som är åtskilda 2
+                                                                                     alla. När den slutliga positionen har fastställts drar du åt skruvarna.                                                                                             częściowo, aby rozpocząć, co pozwoli na drobne korekty położenia, gdy wszystkie
+hk längs höljets längd eller ett spår som gör att enskilda gängade plattor kan                                                                                          W zależności od obudowy szafy może występować szereg stałych otworów
+                                                                                                                                                                                                                                                         zostaną wyrównane. Po ustaleniu ostatecznego położenia dokręcić śruby.
+glida längs höljets längd. De fritt rörliga gängade plattorna möjliggör exakt                                                                                           rozmieszczonych w odstępach 2 HP na całej długości obudowy lub prowadnica,
+positionering av modulen, men varje platta bör placeras i ungefärlig relation till                                                                                      która umożliwia przesuwanie pojedynczych gwintowanych płyt wzdłuż całej
+monteringshålen i din modul innan skruvarna fästs.                                                                                                                      obudowy. Swobodnie poruszające się gwintowane płytki umożliwiają precyzyjne
+                                                                                                                                                                        ustawienie modułu, ale każda płyta powinna być ustawiona w przybliżeniu w
+                                                                                                                                                                        stosunku do otworów montażowych w module przed przykręceniem śrub.
+16    903A RANDOM SIGNAL GENERATOR                                                                                                                Quick Start Guide   17
+
+
+電源接続                                                                             电源连接
+
+
+
+
+モジュールには、標準の Eurorack 電源システムに接続するために       3. モジュールの背面にあるソケットに 10 ピンコネクタを挿入しま     该模块随附所需的电源线， 用于连接到标准 Eurorack 电源系统。       3. 将 10 针连接器插入模块背面的插槽中。 连接器具有一个卡舌,
+必要な電源ケーブルが付属しています。次の手順に従って、モジュ              す。コネクタには、正しい方向に向けてソケットと位置合わせす        请按照以下步骤将电源连接到模块。 在将模块安装到机架盒中之               该卡舌将与插座对齐以正确定向。
+ールに電源を接続します。モジュールをラックケースに取り付ける              るタブがあります。                            前进行这些连接会更容易。
+前に、これらの接続を行う方が簡単です。
+                                                                                                                           4. 在牢固连接电源线的两端之后, 您可以将模块安装在盒中并打
+                                          4. 電源ケーブルの両端をしっかりと取り付けたら、モジュールをケ       1. 关闭电源或机架式机箱的电源, 然后断开电源线的连接。               开电源。
+1. 電源装置またはラックケースの電源を切り、電源ケーブルを              ースに取り付けて電源を入れます。                     2. 将电源线上的 16 针连接器插入电源或机架盒上的插座。 该连接
+     外します。                                                                         器具有一个卡舌, 该卡舌将与插槽中的间隙对齐, 因此不会被错
+2. 電源ケーブルの 16 ピンコネクタを電源装置またはラックケース                                                 误地插入。 如果电源没有键控插座, 请确保将插针 1 （-12 V） 的方
+     のソケットに挿入します。コネクタにはソケットの隙間に合うタ                                                 向与电缆上的红色条纹对准。
+     ブが付いているので、間違って挿入することはできません。電源
+     装置にキー付きソケットがない場合は、必ずピン 1（-12 V）をケー
+     ブルの赤いストライプに向けてください。
+                                                                                 安装
+                                                                                 模块随附了必要的螺钉, 用于将其安装在 Eurorack 箱中。          将模块靠在 Eurorack 导轨上, 以使每个安装孔都与螺纹导轨或螺纹
+インストール                                                                           安装前, 请先连接电源线。
+                                                                                 根据机架机箱的不同, 可能会有一系列沿机箱长度方向相距 2 HP
+                                                                                                                           板对齐。 从头开始固定螺丝, 在对齐时可以对位置进行细微调整。
+                                                                                                                           确定最终位置后, 拧紧螺钉。
+必要なネジは、ユーロラックケースに取り付けるためのモジュー             モジュールを Eurorack レールに押し付けて、各取り付け穴がネジ付   的固定孔, 或者是一条允许单个螺纹板沿机箱长度方向滑动的导轨。
+ルに含まれています。取り付ける前に電源ケーブルを接続してく             きレールまたはネジ付きプレートと揃うようにします。開始の途中         可以自由移动的螺纹板可以精确定位模块, 但是在安装螺钉之前, 应
+ださい。                                      でネジを取り付けます。これにより、すべてのネジを揃えながら、         将每个板的位置与模块上的安装孔大致成一定关系。
+                                          位置を微調整できます。最終位置が決まったら、ネジを締めます。
+ラックケースによっては、ケースの長さに沿って 2 HP 間隔で配置
+された一連の固定穴、または個々のネジ付きプレートをケースの
+長さに沿ってスライドできるトラックが存在する場合があります。
+自由に動くネジ付きプレートにより、モジュールを正確に配置でき
+ますが、ネジを取り付ける前に、各プレートをモジュールの取り付
+け穴とほぼ同じ位置に配置する必要があります。
+18     903A RANDOM SIGNAL GENERATOR                                                                                                                                                                                                                  Quick Start Guide         19
+
+
+Specifications                                              技术参数                                 FEDERAL COMMUNICATIONS                                                                                           Correct disposal of this product: This symbol indicates that this
+                                                                                                                                                                                                                  product must not be disposed of with household waste,
+ Outputs                                                    输出                                   COMMISSION COMPLIANCE                                                                                            according to the WEEE Directive (2012/19/EU) and your
+                                                                                                                                                                                                                  national law. This product should be taken to a collection
+ Noise source, white         2 x 3.5 mm jack , AC coupled    噪声源， 白色    2 x 3.5 mm 插孔， 交流耦合      INFORMATION                                                                                                      center licensed for the recycling of waste electrical and
+     Impedance               700 Ω unbalanced                                                                                                                                                                     electronic equipment (EEE). The mishandling of this type of
+                                                             阻抗         700 Ω 不平衡
+                                                                                                                                                                                                                  waste could have a possible negative impact on the
+     Output level            0 dBu, 22 Hz - 22 kHz           输出电平       0 dBu, 22 Hz - 22 kHz                                                                                                                     environment and human health due to potentially hazardous
+                                                                                                    Behringer                                                                                                     substances that are generally associated with EEE. At the same
+ Noise source, pink          2 x 3.5 mm jack , AC coupled    噪声源， 粉红色   2 x 3.5 mm 插孔， 交流耦合
+                                                                                                                                                                                          time, your cooperation in the correct disposal of this product will contribute to the
+     Impedance               700 Ω unbalanced                阻抗         700 Ω 不平衡                   903A RANDOM SIGNAL GENERATOR                                                          efficient use of natural resources. For more information about where you can take
+     Output level            +4 dBu, 22 Hz - 22 kHz          输出电平       +4 dBu, 22 Hz - 22 kHz                                                                                            your waste equipment for recycling, please contact your local city office, or your
+                                                                                                                                                                                          household waste collection service.
+ Power                                                      电源                                   Responsible Party Name:              Music Tribe Commercial NV Inc.
+                                                                                                                                                                                          型号: 903A RANDOM SIGNAL GENERATOR
+ Power supply                Eurorack                        电源供应       欧拉克                      Address:                             122 E. 42nd St.1,                                   合成器与采样器
+                             25 mA (+12 V),                  电流         25 mA (+12 V),                                                8th Floor NY, NY 10168,
+ Current draw                                                                                                                         United States                                       制造商: Empower Tribe Commercial FZE
+                             35 mA (-12 V)                              35 mA (-12 V)
+                                                                                                                                                                                          Made in China 中国制造
+ Physical                                                   物理                                   Email Address:                       legal@musictribe.com
+                                                                                                                                                                                          CAN ICES–003 (B)/NMB–003 (B)
+                             23 x 20 x 129 mm                尺寸         23 x 20 x 129 mm
+ Dimensions                                                                                      903A RANDOM SIGNAL GENERATOR
+                             (0.9 x 0.8 x 5.1")                         (0.9 x 0.8 x 5.1")
+ Rack units                  4 HP                            机架单位       4 HP                     This equipment has been tested and found to comply with the limits for a Class B
+                                                                                                 digital device, pursuant to part 15 of the FCC Rules. These limits are designed
+ Weight                      0.05 kg (0.11 lbs)              重量         0.05 kg (0.11 lbs)       to provide reasonable protection against harmful interference in a residential
+                                                                                                 installation. This equipment generates, uses and can radiate radio frequency
+                                                                                                 energy and, if not installed and used in accordance with the instructions, may cause
+                                                                                                 harmful interference to radio communications. However, there is no guarantee that
+                                                                                                 interference will not occur in a particular installation. If this equipment does cause
+                                                                                                 harmful interference to radio or television reception, which can be determined
+                                                                                                 by turning the equipment off and on, the user is encouraged to try to correct the
+                                                                                                 interference by one or more of the following measures:
+                                                                                                 • Reorient or relocate the receiving antenna.
+                                                                                                 • Increase the separation between the equipment and receiver.
+                                                                                                 • Connect the equipment into an outlet on a circuit different from that to which the
+                                                                                                   receiver is connected.
+                                                                                                 • Consult the dealer or an experienced radio/TV technician for help.
+
+                                                                                                 This equipment complies with Part 15 of the FCC rules. Operation is subject to the
+                                                                                                 following two conditions:
+                                                                                                 (1) this device may not cause harmful interference, and
+                                                                                                 (2) this device must accept any interference received, including interference that may
+                                                                                                 cause undesired operation.
+                                                                                                 Important information:
+                                                                                                 Changes or modifications to the equipment not expressly approved by Music Tribe
+                                                                                                 can void the user’s authority to use the equipment.
+
+
+
+
+                                                                                                 Hereby, Music Tribe declares that this product is in compliance with General Product
+                                                                                                 Safety Regulation (EU) 2023/988, Directive 2014/30/EU, Directive 2011/65/EU and
+                                                                                                 Amendment 2015/863/EU, Directive 2012/19/EU, Regulation 519/2012 REACH SVHC
+                                                                                                 and Directive 1907/2006/EC.
+                                                                                                 Full text of EU DoC is available at https://community.musictribe.com/
+                                                                                                 EU Representative: Music Tribe Brands DK A/S
+                                                                                                 Address: Gammel Strand 44, DK-1202 København K, Denmark
+                                                                                                 UK Representative: Music Tribe Brands UK Ltd.
+                                                                                                 Address: 8th Floor, 20 Farringdon Street London EC4A 4AB, United Kingdom
+We Hear You
+

@@ -1,0 +1,4 @@
+modularsynthesis.com, Moog Console Panels page, https://modularsynthesis.com/moog/cpanels/cpanels1.htm (downloaded 2026-12-29).
+cp4_variant_trunk_overlay.jpg / cp4_variant_rear.jpg: the site's "cp4a.jpg": NOT the CP4A of fig. 4. A two-voice routing panel
+("CONTROL VOLTAGES" + "TRIGGER ENVELOPE AND VOLTAGES", FROM 1 / FROM 2, LEFT / RIGHT 911 and 902) with a trunk-line overlay
+fitted where its controller jacks were. Used only for the lamp colours (cream triggers, green 902 coupling).

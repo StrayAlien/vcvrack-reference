@@ -1,0 +1,620 @@
+Quick Start Guide
+
+
+
+
+995 ATTENUATORS
+Legendary Analog Attenuator Module for Eurorack
+
+
+
+
+V 4.0
+2     995 ATTENUATORS                                                                                                                                                                                                                 Quick Start Guide       3
+
+(EN) Safety Instruction                      LIMITED WARRANTY                           contenidas en este documento están          8. Évitez l'installation dans             Sie gemäß den Anweisungen                gewährten beschränkten Garantie
+1. Please read and follow all                For the applicable warranty terms          sujetas a modificaciones sin previo         des espaces confinés comme les            des Herstellers.                         finden Sie online unter community.
+instructions.                                and conditions and additional              aviso. Todas las marcas comerciales         bibliothèques.                            5. Installieren Sie nicht in der Nähe    musictribe.com/support.
+2. Keep the apparatus away from              information regarding Music Tribe’s        que aparecen aquí son propiedad             9. Ne pas placer près de sources          von Wärmequellen wie Heizkörpern,
+water, except for outdoor products..         Limited Warranty, please see               de sus respectivos dueños. Midas,           de flamme nue, telles que des             Heizregistern, Öfen oder anderen
+3. Clean only with a dry cloth.              complete details online at community.      Klark Teknik, Lab Gruppen, Lake,            bougies allumées.                         Geräten (einschließlich Verstärkern),
+                                             musictribe.com/support.                    Tannoy, Turbosound, TC Electronic,          10. Plage de température de               die Wärme erzeugen.                      (PT) Instruções de
+4. Do not block any ventilation                                                                                                                                                                                        Seguranç Importantes
+                                                                                        TC Helicon, Behringer, Bugera, Aston        fonctionnement de 5° à 45° C              6. Verwenden Sie nur Zubehörteile,
+openings. Install in accordance with the                                                                                                                                                                               1. Por favor, leia e siga todas as
+                                                                                        Microphones y Coolaudio son marcas          (41° à 113)                               die vom Hersteller angegeben sind.
+manufacturer’s instructions.                                                                                                                                                                                           instruções.
+                                                                                        comerciales o marcas registradas                                                                            7. Verwenden
+5. Do not install near any heat                                                         de Music Tribe Global Brands Ltd.                                                                                              2. Mantenha o aparelho longe da
+sources such as radiators, heat              (ES) Instrucción de seguridad                                                                                                                          Sie nur
+                                             1. Por favor, lea y siga todas las         © Music Tribe Global Brands Ltd.            DÉNI LÉGAL                                                      spezifizierte      água, exceto para produtos destinados
+registers, stoves or other apparatus                                                    2024 Reservados todos los derechos.                                                                                            ao uso externo.
+(including amplifiers) that                  instrucciones.                                                                         Music Tribe ne peut être tenu pour                              Wagen, Ständer,
+produce heat.                                2. Mantenga el aparato alejado                                                         responsable pour toute perte pouvant                            Stative,           3. Limpe apenas com um pano seco.
+6. Use only attachments/accessories          del agua, excepto para productos           GARANTÍA LIMITADA                           être subie par toute personne se                                Halterungen oder   4. Não bloqueie nenhuma abertura
+specified by the manufacturer.               destinados al uso en exteriores.                                                       fiant en partie ou en totalité à          Tische. Achten Sie darauf, beim          de ventilação. Instale de acordo com as
+                                                                                        Si quiere conocer los detalles y            toute description, photographie           Bewegen der Wagen-Geräte-                instruções do fabricante.
+                      7. Use only            3. Limpie solo con un paño seco.
+                                                                                        condiciones aplicables de la garantía       ou affirmation contenue dans ce           Kombination ein Umkippen
+                      specified carts,       4. No bloquee ninguna abertura de                                                                                                                                         5. Não instale próximo a fontes
+                                                                                        así como información adicional sobre        document. Les caractéristiques,           zu vermeiden.
+                      stands, tripods,       ventilación. Instale de acuerdo con las                                                                                                                                   de calor, como radiadores, grelhas
+                                                                                        la Garantía limitada de Music Tribe,        l’apparence et d’autres informations
+                      brackets, or tables.   instrucciones del fabricante.              consulte online toda la información                                                   8. Vermeiden Sie die Installation in     de calor, fogões ou outros aparelhos
+                      Use caution to         5. No instale cerca de fuentes de                                                      peuvent faire l’objet de modifications    beengten Räumen wie Bücherregalen.       (incluindo amplificadores) que
+                                                                                        en la web community.musictribe.             sans notification. Toutes les marques
+                      prevent tip-over       calor como radiadores, registros                                                                                                 9. Nicht in der Nähe von offenen         gerem calor.
+                                                                                        com/support.                                appartiennent à leurs propriétaires
+when moving the cart/apparatus               de calor, estufas u otros aparatos                                                                                               Flammenquellen platzieren,               6. Use apenas acessórios
+combination.                                 (incluyendo amplificadores) que                                                        respectifs. Midas, Klark Teknik,          wie brennende Kerzen.                    especificados pelo fabricante.
+                                             generen calor.                                                                         Lab Gruppen, Lake, Tannoy,                10. Betriebstemperaturbereich von 5°                          7. Use apenas
+8. Avoid installing in confined spaces                                                                                              Turbosound, TC Electronic, TC Helicon,
+like bookcases.                              6. Utilice solo accesorios                 (FR) Consignes de sécurité                                                            bis 45°C (41° bis 113°F).                                     carrinhos,
+                                                                                                                                    Behringer, Bugera, Aston Microphones                                                                    suportes, tripés,
+9. Do not place near naked flame             especificados por el fabricante.           1. Veuillez lire et suivre toutes les       et Coolaudio sont des marques ou
+sources, such as lighted candles.                                  7. Use solo          instructions.                                                                                                                                       suportes ou mesas
+                                                                                                                                    marques déposées de Music Tribe           HAFTUNGSAUSSCHLUSS                                            especificados.
+10. Operating temperature range 5°                                 carros, soportes,    2. Gardez l'appareil éloigné de l'eau,      Global Brands Ltd. © Music Tribe Global
+                                                                   trípodes, soportes   sauf pour les produits destinés à une                                                 Music Tribe übernimmt keine Haftung                           Tenha cuidado
+to 45°C (41° to 113°F).                                                                                                             Brands Ltd. 2024 Tous droits réservés.                                             para evitar tombamentos ao mover a
+                                                                   o mesas              utilisation en extérieur.                                                             für Verluste, die Personen entstanden
+                                                                   especificados.       3. Nettoyez uniquement avec un                                                        sind, die sich ganz oder teilweise auf   combinação carrinho/aparelho.
+LEGAL DISCLAIMER                                                   Tenga precaución     chiffon sec.                                GARANTIE LIMITÉE                          hier enthaltene Beschreibungen,          8. Evite instalar em espaços
+                                             para evitar el vuelco al mover la          4. Ne bloquez aucune ouverture de                                                     Fotos oder Aussagen verlassen haben.     confinados, como estantes.
+Music Tribe accepts no liability for                                                                                                Pour connaître les termes et conditions
+                                             combinación carro/aparato.                 ventilation. Installez conformément         de garantie applicables, ainsi que        Technische Daten, Erscheinungsbild       9. Não coloque perto de fontes de
+any loss which may be suffered by
+                                             8. Evite la instalación en espacios        aux instructions du fabricant.              les informations supplémentaires et       und andere Informationen können          chama nua, como velas acesas.
+any person who relies either wholly
+                                             confinados como estanterías.                                                           détaillées sur la Garantie Limitée de     ohne vorherige Ankündigung               10. Intervalo de temperatura de
+or in part upon any description,                                                        5. N'installez pas près de sources de                                                 geändert werden. Alle Warenzeichen
+photograph, or statement contained           9. No colocar cerca de fuentes de          chaleur telles que radiateurs, grilles de   Music Tribe, consultez le site Internet                                            operação de 5° a 45° C (41° a 113° F).
+                                             llama desnuda, como velas encendidas.                                                  community.musictribe.com/support.         sind Eigentum der jeweiligen
+herein. Technical specifications,                                                       chaleur, cuisinières ou autres appareils                                              Inhaber. Midas, Klark Teknik, Lab
+appearances and other information            10. Rango de temperatura de                (y compris les amplificateurs) qui                                                    Gruppen, Lake, Tannoy, Turbosound,       LEGAL RENUNCIANTE
+are subject to change without notice.        funcionamiento de 5° a 45° C               produisent de la chaleur.                                                             TC Electronic, TC Helicon, Behringer,    O Music Tribe não se responsabiliza
+All trademarks are the property              (41° a 113° F).                            6. Utilisez uniquement les
+                                                                                                                                    (DE) Wichtige                             Bugera, Aston Microphones und            por perda alguma que possa ser
+of their respective owners. Midas,                                                      accessoires spécifiés par le fabricant.
+                                                                                                                                    Sicherheitshinweise                       Coolaudio sind Warenzeichen oder         sofrida por qualquer pessoa que
+Klark Teknik, Lab Gruppen, Lake,                                                                              7. Utilisez
+                                             NEGACIÓN LEGAL                                                                         1. Bitte lesen Sie alle Anweisungen       eingetragene Warenzeichen der            dependa, seja de maneira completa
+Tannoy, Turbosound, TC Electronic,                                                                            uniquement des
+                                                                                                                                    sorgfältig durch und befolgen             Music Tribe Global Brands Ltd.           ou parcial, de qualquer descrição,
+TC Helicon, Behringer, Bugera, Aston         Music Tribe no admite ningún tipo                                chariots, des
+                                                                                                                                    Sie diese.                                © Music Tribe Global Brands Ltd.         fotografia, ou declaração aqui
+Microphones and Coolaudio are                de responsabilidad por cualquier                                 supports, des                                                   2024 Alle Rechte vorbehalten.            contidas. Dados técnicos, aparências
+trademarks or registered trademarks          daño o pérdida que pudiera sufrir                                trépieds, des         2. Halten Sie das Gerät von Wasser
+of Music Tribe Global Brands Ltd.            cualquier persona por confiar total                              supports ou des       fern, außer für Produkte, die für den                                              e outras informações estão sujeitas
+© Music Tribe Global Brands Ltd.             o parcialmente en la descripciones,        tables spécifiés. Faites attention pour     Außeneinsatz vorgesehen sind.             BESCHRÄNKTE GARANTIE                     a modificações sem aviso prévio.
+2024 All rights reserved.                    fotografías o afirmaciones                 éviter le renversement lors du              3. Reinigen Sie es nur mit einem                                                   Todas as marcas são propriedade
+                                                                                                                                                                              Die geltenden Garantiebedingungen        de seus respectivos donos. Midas,
+                                             contenidas en este documento.              déplacement de la combinaison               trockenen Tuch.                           und zusätzliche Informationen
+                                             Las especificaciones técnicas,             chariot/appareil.                           4. Blockieren Sie keine                                                            Klark Teknik, Lab Gruppen, Lake,
+                                                                                                                                                                              bezüglich der von Music Tribe            Tannoy, Turbosound, TC Electronic,
+                                             imágenes y otras informaciones                                                         Belüftungsöffnungen. Installieren
+4     995 ATTENUATORS                                                                                                                                                                                                                           Quick Start Guide     5
+
+TC Helicon, Behringer, Bugera,               DISCLAIMER LEGALE                           bij het verplaatsen van de kar/            5. Installera inte nära några                    (PL) Ważne informacje o                      znakami towarowymi firmy Music
+Aston Microphones e Coolaudio                Music Tribe non si assume alcuna            apparaatcombinatie.                        värmekällor som element,                         bezpieczeństwie                              Tribe Global Brands Ltd. © Music Tribe
+são marcas ou marcas registradas             responsabilità per eventuali danni          8. Vermijd installatie in afgesloten       värmeregistrar, spisar eller andra               1. Proszę przeczytać i ścisłe                Global Brands Ltd. 2024 Wszystkie
+do Music Tribe Global Brands Ltd.            che possono essere subiti da chiunque       ruimtes zoals boekenkasten.                apparater (inklusive förstärkare) som            przestrzegać wszystkich instrukcji.          prawa zastrzeżone.
+© Music Tribe Global Brands Ltd.             si affidi in tutto o in parte a qualsiasi   9. Plaats niet in de buurt                 genererar värme.                                 2. Trzymaj urządzenie z dala
+2024 Todos direitos reservados.              descrizione, fotografia o dichiarazione     van naakte vlambronnen,                    6. Använd endast tillbehör som                   od wody, z wyjątkiem produktów
+                                             contenuta qui. Specifiche tecniche,         zoals brandende kaarsen.                   anges av tillverkaren.                           przeznaczonych do użytku na                  OGRANICZONA GWARANCJA
+                                             aspetti e altre informazioni sono           10. Bedrijfstemperatuurbereik van 5°                               7. Använd                zewnątrz.                                    Aby zapoznać się z obowiązującymi
+GARANTIA LIMITADA
+                                             soggette a modifiche senza preavviso.       tot 45°C (41° tot 113°F).                                          endast                   3. Czyść tylko suchą szmatką.                warunkami gwarancji i dodatkowymi
+Para obter os termos de garantia             Tutti i marchi sono di proprietà                                                                               specificerade            4. Nie blokuj żadnych otworów                informacjami dotyczącymi
+aplicáveis e condições e informações         dei rispettivi titolari. Midas, Klark                                                                          vagnar, ställ, stativ,   wentylacyjnych. Instaluj zgodnie z           ograniczonej gwarancji Music Tribe,
+adicionais a respeito da garantia            Teknik, Lab Gruppen, Lake, Tannoy,          WETTELIJKE ONTKENNING                                              fästen eller bord.       instrukcjami producenta.                     zapoznaj się ze wszystkimi szczegółami
+limitada do Music Tribe, favor verificar     Turbosound, TC Electronic, TC Helicon,                                                                         Var försiktig för att                                                 w trybie online pod adresem
+detalhes na íntegra através do website                                                   Music Tribe aanvaardt geen                                                                  5. Nie instaluj w pobliżu źródeł
+                                             Behringer, Bugera, Aston Microphones        aansprakelijkheid voor enig verlies        undvika att vagnen/                              ciepła, takich jak grzejniki, rejestratory   community.musictribe.com/support.
+community.musictribe.com/support.            e Coolaudio sono marchi o marchi                                                       apparatkombinationen tippar när
+                                                                                         dat kan worden geleden door een                                                             ciepła, kuchenki lub inne urządzenia
+                                             registrati di Music Tribe Global Brands     persoon die geheel of gedeeltelijk         den flyttas.                                     (w tym wzmacniacze), które generują
+                                             Ltd. © Music Tribe Global Brands Ltd.       vertrouwt op enige beschrijving,           8. Undvik installation i trånga                  ciepło.
+                                             2024 Tutti i diritti riservati.             foto of verklaring hierin. Technische      utrymmen som bokhyllor.                                                                       (JP) 安全指示
+(IT) Istruzioni di sicurezza                                                                                                                                                         6. Używaj tylko akcesoriów
+importanti                                                                               specificaties, verschijningen en andere    9. Placera inte nära öppen låga,                 określonych przez producenta.                1. すべての指示を読んで、
+1. Per favore, leggere e seguire tutte       GARANZIA LIMITATA                           informatie kunnen zonder voorafgaande      såsom tända ljus.                                                      7. Używaj tylko        従ってください。
+                                                                                         kennisgeving worden gewijzigd. Alle        10. Driftstemperaturområde 5° till
+le istruzioni.                               Per i termini e le condizioni di garanzia   handelsmerken zijn eigendom van hun
+                                                                                                                                                                                                           określonych            2. 屋外の製品を除き、機器
+                                                                                                                                    45° C (41° till 113° F).                                               wózków, stojaków,
+2. Mantenere l'apparecchio lontano           applicabili e le informazioni aggiuntive    respectievelijke eigenaren. Midas, Klark                                                                                                 を水から遠ざけてください。
+dall'acqua, tranne per i prodotti                                                                                                                                                                          statywów,
+                                             relative alla garanzia limitata di Music    Teknik, Lab Gruppen, Lake, Tannoy,                                                                                uchwytów lub           3. 乾いた布でのみ清掃して
+destinati all'uso all'aperto.                Tribe, consultare online i dettagli         Turbosound, TC Electronic, TC Helicon,     FRISKRIVNINGSKLAUSUL                                                                          ください。
+3. Pulire solo con un panno asciutto.        completi su community.musictribe.                                                                                                                             stołów. Uważaj,
+                                                                                         Behringer, Bugera, Aston Microphones       Music Tribe tar inget ansvar för                 aby zapobiec przewróceniu się wózka/         4. 通気口を塞がないでくだ
+4. Non ostruire alcuna apertura di           com/support.                                en Coolaudio zijn handelsmerken of
+ventilazione. Installare in conformità
+                                                                                                                                    någon förlust som kan drabbas av                 aparatu podczas przemieszczania.             さい。メーカーの指示に従っ
+                                                                                         gedeponeerde handelsmerken van             någon person som helt eller delvis                                                            てインストールしてください。
+alle istruzioni del produttore.                                                                                                                                                      8. Unikaj instalacji w ciasnych
+                                                                                         Music Tribe Global Brands Ltd. © Music     förlitar sig på någon beskrivning,               miejscach, takich jak regały na książki.     5. 暖房器、ヒートレジスタ
+5. Non installare vicino a fonti di                                                      Tribe Global Brands Ltd. 2024 Alle         fotografi eller uttalande som finns här.
+calore come termosifoni, bocchette           (NL) Belangrijke                            rechten voorbehouden.                                                                       9. Nie umieszczaj w pobliżu                  ー、ストーブなどの発熱機器
+                                                                                                                                    Tekniska specifikationer, utseenden              źródeł otwartego ognia, takich jak
+di calore, fornelli o altri apparecchi       veiligheidsvoorschriften                                                               och annan information kan ändras                                                              （アンプを含む）の近くには
+(compresi gli amplificatori) che             1. Lees alsjeblieft alle instructies en                                                                                                 zapalone świeczki.                           取り付けないでください。
+                                                                                         BEPERKTE GARANTIE                          utan föregående meddelande. Alla
+producono calore.                            volg deze op.                                                                                                                           10. Zakres temperatury pracy od 5°
+                                                                                                                                    varumärken tillhör respektive ägare.
+                                                                                                                                                                                     do 45°C (41° do 113°F).                      6. メーカーが指定したアタ
+6. Utilizzare solo accessori specificati     2. Houd het apparaat uit de buurt           Voor de toepasselijke                      Midas, Klark Teknik, Lab Gruppen, Lake,                                                       ッチメント/アクセサリーのみ
+dal produttore.                              van water, behalve voor producten die       garantievoorwaarden en aanvullende         Tannoy, Turbosound, TC Electronic,                                                            使用してください。
+                       7. Usare solo         bedoeld zijn voor buitengebruik.            informatie met betrekking tot de           TC Helicon, Behringer, Bugera,
+                                                                                         beperkte garantie van Music Tribe,                                                          ZASTRZEŻENIA PRAWNE                                    指定され     7.
+                       carrelli, supporti,   3. Reinig alleen met een droge doek.                                                   Aston Microphones och Coolaudio
+                                                                                         zie de volledige details online op                                                          Music Tribe nie ponosi                               たカート、スタ
+                       treppiedi, staffe o   4. Blokker geen ventilatieopeningen.                                                   är varumärken eller registrerade
+                       tavoli specificati.                                               community.musictribe.com/support.          varumärken som tillhör Music Tribe Global        odpowiedzialności za jakiekolwiek                    ンド、三脚、ブ
+                                             Installeer volgens de instructies van de
+                       Prestare                                                                                                     Brands Ltd. © Music Tribe Global Brands          straty, które mogą ponieść osoby,                    ラケット、また
+                                             fabrikant.
+                       attenzione per                                                                                               Ltd. 2024 Alla Rättigheter reserverade.          które polegają w całości lub w                       はテーブルの
+                                             5. Installeer niet in de buurt van                                                                                                      części na jakimkolwiek opisie,                       み使用してく
+evitare il ribaltamento durante lo           warmtebronnen zoals radiatoren,
+spostamento della combinazione                                                           (SE) Viktiga                                                                                fotografii lub oświadczeniu                  ださい。カート/機器の組み合
+                                             warmte registers, fornuizen of andere
+carrello/apparecchio.                        apparaten (inclusief versterkers) die       säkerhetsanvisningar                       BEGRÄNSAD GARANTI                                zawartym w niniejszym dokumencie.            わせを移動する際には、転倒
+8. Evitare l'installazione in spazi          warmte produceren.                          1. Vänligen läs och följ alla              För tillämpliga garantivillkor och               Specyfikacje techniczne, wygląd i            を防ぐよう注意してくだ
+confinati come librerie.                                                                                                            ytterligare information om Music Tribes          inne informacje mogą ulec zmianie            さい。
+                                             6. Gebruik alleen accessoires die           instruktioner noggrant.                                                                     bez powiadomienia. Wszystkie
+9. Non posizionare vicino a fonti di         door de fabrikant zijn gespecificeerd.      2. Håll apparaten borta från vatten,       begränsade garanti, se fullständig
+                                                                                                                                                                                     znaki towarowe są własnością ich             8. 書棚などの密閉された
+fiamma nude, come candele accese.                                                        förutom för utomhusprodukter.              information online på community.                                                              空間には設置しないでくだ
+                                                                  7. Gebruik                                                                                                         odpowiednich właścicieli. Midas,
+10. Intervallo di temperatura                                                                                                       musictribe.com/support.                                                                       さい。
+                                                                  alleen                 3. Rengör endast med en torr trasa.                                                         Klark Teknik, Lab Gruppen, Lake,
+di funzionamento da 5° a 45° C                                    gespecificeerde        4. Blockera inte några                                                                      Tannoy, Turbosound, TC Electronic,           9. 裸火のような火の元の近
+(41° a 113° F)                                                    karren, standaards,    ventilationsöppningar. Installera enligt                                                    TC Helicon, Behringer, Bugera, Aston         くに置かないでください。
+                                                                  statieven, beugels     tillverkarens anvisningar.                                                                  Microphones i Coolaudio są znakami
+                                                                  of tafels. Wees                                                                                                    towarowymi lub zastrzeżonymi
+                                             voorzichtig om kantelen te voorkomen
+6    995 ATTENUATORS                                                          Quick Start Guide   7
+
+10. 動作温度範囲は摂氏 5                      子等。 若使用手推车来搬运设
+度から 45 度 (華氏 41 度から                  备, 请注意安全放置设备, 以
+113 度) です。                           避免手推车和设备倾倒而
+                                     受伤。
+                                     6. 请勿安装在密闭空间, 如书
+法的放棄                                 柜或类似装置。
+ここに含まれる記述、
+                                     7. 请勿将本产品安装在热源
+写真、意見の全体または一
+                                     附近, 如暖气片, 炉子或其它产
+部に依拠して､いかなる人
+                                     生热量的设备 (包括功放器)
+が損害を生じさせた場合に
+                                     。 产品上不要放置裸露的火焰
+も､MUSIC Tribe は一切の賠償
+                                     源, 如点燃的蜡烛。
+責任を負いません。技術仕
+様､外観およびその他の情報                        8. 如果液体流入或异物落入
+は予告なく変更になる場合                         设备内, 设备遭雨淋或受潮, 设
+があります。商標はすべて､                        备不 能正常运作或被摔坏等,
+それぞれの所有者に帰属し                         设备受损需进行维修时, 所有
+ます。Midas､Klark Teknik､               维修均须由 合格的维修人员
+Lab Gruppen､Lake､Tannoy､             进行维修。
+Turbosound､TC Electronic､
+TC Helicon､Behringer､Bugera､Aston    法律声明
+Microphones および Coolaudio は
+Music Tribe Global Brands Ltd. の商標   对于任何因在此说明书提到
+または登録商標です。© Music                    的全部或部份描述、 图片或
+Tribe Global Brands Ltd. 2024 無断転    声明而造成的损失, Music Tribe
+用禁止。                                 不负任何责任。 技术参数和
+                                     外观若有更改, 恕不另行通
+                                     知。 所有的商标均为其各自所
+限定保証                                 有者的财产。 Midas, Klark Teknik,
+                                     Lab Gruppen, Lake, Tannoy,
+適用される保証条件と
+                                     Turbosound, TC Electronic, TC Helicon,
+Music Tribe の限定保証に関
+する概要については、オン                         Behringer, Bugera, Aston Microphones
+ライン上 community.musictribe.           和 Coolaudio 是 Music Tribe Global
+com/support にて詳細をご確認                 Brands Ltd. 公司的商标或注册
+ください。                                商标。 © Music Tribe Global Brands
+                                     Ltd. 2024 版权所有。
+
+
+(CN) 安全须知                            保修条款
+1.请阅读, 保存, 遵守所有
+                                     有关音乐集团保修的适用条
+的说明, 注意所有的警示。
+                                     款及其它相关信息, 请登陆
+2. 请勿在靠近水的地方使用                       community.musictribe.com/support
+本产品。                                 网站查看完整的详细信息。
+3. 请用干布清洁本产品。
+4. 请只使用厂家指定的附属
+设备和配件。 不要堵塞任何
+通风口。按照制造商的说明进
+行安装。
+                 5. 请只使用厂
+                  家指定的或随
+                  货销售的手推
+                  车, 架子, 三角
+                  架, 支架和桌
+8   995 ATTENUATORS                                                                                                                                                                                          Quick Start Guide              9
+
+
+995 ATTENUATORS Controls
+                                                                                                                     (ES) Controles         Attenuator knobs – Ajuste el nivel de la       IN and OUT jacks – Una sola entrada
+                                                                                                                                            señal de entrada de forma pasiva de -∞ a la    conectada al atenuador superior pasará a
+                                                                                                                                            unidad (0 dB).                                 las 3 salidas cuando todos los atenuadores
+                                                                                                                                                                                           estén abiertos. Las entradas adicionales
+                                                                                                                                                                                           en los atenuadores inferiores romperán la
+                                                                                                                                                                                           cadena de modo que la entrada 1 (superior)
+                                                                                                                                                                                           solo alimentará la salida 1, la entrada 2 solo
+                                                                                                                                                                                           alimentará la salida 2 y la entrada 3 solo
+                                                                                                                                                                                           alimentará la salida 3.
+
+
+
+
+                                                                                                                     (FR) Réglages          IN and OUT jacks – Ajustez passivement         IN and OUT jacks – Une seule entrée
+                                                                                                                                            le niveau du signal d’entrée de -∞ à l’unité   connectée à l’atténuateur supérieur passera
+                                                                                                                                            (0 dB).                                        aux 3 sorties lorsque tous les atténuateurs
+                                                                                                                                                                                           sont ouverts. Des entrées supplémentaires
+                                                                                                                                                                                           dans les atténuateurs inférieurs briseront la
+                                                                                                                                                                                           chaîne de sorte que l’entrée 1 (supérieure)
+                                                                                                                                                                                           alimentera uniquement la sortie 1, l’entrée 2
+                                                                                                                                                                                           alimentera uniquement la sortie 2 et l’entrée
+                                                                                                                                                                                           3 alimentera uniquement la sortie 3.
+
+
+
+
+                                                                                                                     (DE) Bedienelemente   Attenuator knobs – Stellen Sie den Pegel       IN and OUT jacks – Ein einzelner
+                                                                                                                                            des Eingangssignals passiv von -∞ auf Eins     Eingang, der an das obere Dämpfungsglied
+                                                                                                                                            (0 dB) ein.                                    angeschlossen ist, wird an alle drei Ausgänge
+                                                                                                                                                                                           weitergeleitet, wenn alle Dämpfungsglieder
+                                                                                                                                                                                           geöffnet sind. Zusätzliche Eingänge in den
+                                                                                                                                                                                           unteren Dämpfungsgliedern unterbrechen
+                                                                                                                                                                                           die Kette, so dass Eingang 1 (oben) nur
+                                                                                                                                                                                           Ausgang 1, Eingang 2 nur Ausgang 2 und
+                      Attenuator knobs – Adjust the level of        IN and OUT jacks – A single input
+(EN) Controls         the input signal passively from -∞ to unity   connected to the top attenuator will pass
+                                                                                                                                                                                           Eingang 3 nur Ausgang 3 speist.
+                      (0 dB).                                       to all 3 outputs when all the attenuators
+                                                                    are open. Additional inputs in the lower
+                                                                    attenuators will break the chain so that input
+                                                                    1 (top) will only feed output 1, input 2 will
+                                                                                                                                            Attenuator knobs – Ajuste o nível do sinal     IN and OUT jacks – Uma única entrada
+                                                                    only feed output 2 and input 3 will only feed    (PT) Controles         de entrada passivamente de -∞ à unidade        conectada ao atenuador superior passará
+                                                                    output 3.
+                                                                                                                                            (0 dB).                                        para todas as 3 saídas quando todos os
+                                                                                                                                                                                           atenuadores estiverem abertos. Entradas
+                                                                                                                                                                                           adicionais nos atenuadores inferiores
+                                                                                                                                                                                           quebrarão a cadeia de modo que a entrada
+                                                                                                                                                                                           1 (topo) irá alimentar apenas a saída 1, a
+                                                                                                                                                                                           entrada 2 irá alimentar apenas a saída 2 e a
+                                                                                                                                                                                           entrada 3 irá alimentar apenas a saída 3.
+10   995 ATTENUATORS                                                                                                                                                    Quick Start Guide   11
+
+
+995 ATTENUATORS Controls
+(IT) Controlli         Attenuator knobs – Regola il livello del    IN and OUT jacks – Un singolo ingresso          (JP) コントロール   Attenuator knobs – 入力信号のレベ   IN and OUT jacks – すべての減衰器
+                       segnale in ingresso passivamente da -∞ a    collegato all’attenuatore superiore passerà                   ルを -∞ から 1 (0 dB) まで受動的に     が開いている場合、上部の減衰器
+                       unità (0 dB).                               a tutte e 3 le uscite quando tutti gli                        調整します。                       に接続された単一の入力が 3 つの
+                                                                   attenuatori sono aperti. Ingressi aggiuntivi                                               出力すべてに渡されます。下部減
+                                                                   negli attenuatori inferiori interromperanno                                                衰器の追加入力はチェーンを切断
+                                                                   la catena in modo che l’ingresso 1 (in alto)                                               するため、入力 1 (上) は出力 1 のみ
+                                                                   alimenterà solo l’uscita 1, l’ingresso 2                                                   を供給し、入力 2 は出力 2 のみを
+                                                                   alimenterà solo l’uscita 2 e l’ingresso 3                                                  供給し、入力 3 は出力 3 のみを供
+                                                                                                                                                              給します。
+                                                                   alimenterà solo l’uscita 3.
+
+
+
+
+                       Attenuator knobs – Pas het niveau van       IN and OUT jacks – Een enkele ingang die                      Attenuator knobs – 将输入信号的电   IN and OUT jacks – 当所有衰减器打
+(NL) Bediening         het ingangssignaal passief aan van -∞ tot   is aangesloten op de bovenste verzwakker,
+                                                                                                                   (CN) 控制       平从-∞被动地调整为单位 (0 dB)。         开时, 连接到顶部衰减器的单个输
+                       eenheid (0 dB).                             gaat naar alle 3 de uitgangen wanneer                                                      入将传递到所有 3 个输出。 下部
+                                                                   alle verzwakkers open zijn. Extra inputs in                                                衰减器中的其他输入将中断链条,
+                                                                   de onderste verzwakkers zullen de ketting                                                  因此输入 1 (顶部) 将仅馈送输出 1,
+                                                                   verbreken zodat input 1 (boven) alleen                                                     输入 2 将仅馈送输出 2, 输入 3 将仅
+                                                                   output 1 zal voeden, input 2 zal alleen                                                    馈送输出 3。
+                                                                   output 2 voeden en input 3 zal alleen output
+                                                                   3 voeden.
+
+
+
+
+                       Attenuator knobs – Justera insignalens      IN and OUT jacks – En enda ingång
+(SE) Kontroller        nivå passivt från -∞ till enhet (0 dB).     ansluten till toppdämparen passerar till alla
+                                                                   3 utgångarna när alla dämpare är öppna.
+                                                                   Ytterligare ingångar i de nedre dämparna
+                                                                   kommer att bryta kedjan så att ingång 1
+                                                                   (överst) bara matar utgång 1, ingång 2 matar
+                                                                   endast utgång 2 och ingång 3 matar endast
+                                                                   utgång 3.
+
+
+
+
+(PL) Sterowanica       Attenuator knobs – Regulacja poziomu        IN and OUT jacks – Pojedyncze wejście
+                       sygnału wejściowego pasywnie od -∞          podłączone do górnego tłumika przejdzie do
+                       do jedności (0 dB).                         wszystkich 3 wyjść, gdy wszystkie tłumiki
+                                                                   są otwarte. Dodatkowe wejścia w dolnych
+                                                                   tłumikach przerywają łańcuch tak, że wejście
+                                                                   1 (górne) będzie zasilać tylko wyjście 1,
+                                                                   wejście 2 będzie zasilać tylko wyjście 2, a
+                                                                   wejście 3 będzie zasilać tylko wyjście 3.
+12    995 ATTENUATORS                                                                                                                                                                                                                                               Quick Start Guide       13
+
+
+Installation                                                                                                                                   Instalação
+The necessary screws are included with the module for mounting in a Eurorack case. Connect the power cable before mounting.                    Os parafusos necessários estão incluídos com o módulo para montagem em uma caixa Eurorack. Conecte o cabo de alimentação antes
+                                                                                                                                               da montagem.
+Depending on the rack case, there may be a series of fixed holes spaced 2 HP apart along the length of the case, or a track that allows
+individual threaded plates to slide along the length of the case. The free-moving threaded plates allow precise positioning of the module,     Dependendo da caixa do rack, pode haver uma série de orifícios fixos espaçados de 2 HP ao longo do comprimento da caixa, ou um
+but each plate should be positioned in the approximate relation to the mounting holes in your module before attaching the screws.              trilho que permite que placas roscadas individuais deslizem ao longo do comprimento da caixa. As placas roscadas de movimento livre
+                                                                                                                                               permitem o posicionamento preciso do módulo, mas cada placa deve ser posicionada em uma relação aproximada com os orifícios de
+Hold the module against the Eurorack rails so that each of the mounting holes are aligned with a threaded rail or threaded plate. Attach
+                                                                                                                                               montagem em seu módulo antes de prender os parafusos.
+the screws part way to start, which will allow small adjustments to the positioning while you get them all aligned. After the final position
+has been established, tighten the screws down.                                                                                                 Segure o módulo contra os trilhos Eurorack de forma que cada um dos orifícios de montagem fique alinhado com um trilho ou placa
+                                                                                                                                               rosqueada. Prenda os parafusos parcialmente para começar, o que permitirá pequenos ajustes no posicionamento enquanto você os
+                                                                                                                                               alinha. Depois de estabelecida a posição final, aperte os parafusos.
+
+
+Instalación
+Los tornillos necesarios se incluyen con el módulo para el montaje en una caja Eurorack. Conecte el cable de alimentación antes
+                                                                                                                                               Installazione
+del montaje.
+                                                                                                                                               Le viti necessarie sono incluse con il modulo per il montaggio in una custodia Eurorack. Collegare il cavo di alimentazione prima
+Dependiendo de la caja del bastidor, puede haber una serie de orificios fijos separados 2 HP a lo largo de la caja, o una pista que permita
+                                                                                                                                               del montaggio.
+que las placas roscadas individuales se deslicen a lo largo de la caja. Las placas roscadas de movimiento libre permiten un posicionamiento
+preciso del módulo, pero cada placa debe colocarse en una relación aproximada con los orificios de montaje en su módulo antes de colocar       A seconda del case del rack, potrebbe esserci una serie di fori fissi distanziati di 2 HP l’uno dall’altro lungo la lunghezza del case, o
+los tornillos.                                                                                                                                 un binario che consente alle singole piastre filettate di scorrere lungo la lunghezza del case. Le piastre filettate a movimento libero
+                                                                                                                                               consentono un posizionamento preciso del modulo, ma ciascuna piastra deve essere posizionata in relazione approssimativa con i fori di
+Sostenga el módulo contra los rieles Eurorack de modo que cada uno de los orificios de montaje esté alineado con un riel o placa roscada.
+                                                                                                                                               montaggio nel modulo prima di fissare le viti.
+Coloque los tornillos parcialmente para comenzar, lo que permitirá pequeños ajustes en la posición mientras los alinea todos. Una vez
+establecida la posición final, apriete los tornillos.                                                                                          Tenere il modulo contro le guide Eurorack in modo che ciascuno dei fori di montaggio sia allineato con una guida filettata o una piastra
+                                                                                                                                               filettata. Fissare le viti in parte per iniziare, il che consentirà piccoli aggiustamenti al posizionamento mentre le si allineano tutte. Dopo
+                                                                                                                                               aver stabilito la posizione finale, serrare le viti.
+
+
+Installation
+Les vis nécessaires sont incluses avec le module pour le montage dans un boîtier Eurorack. Connectez le câble d’alimentation avant
+                                                                                                                                               Installatie
+le montage.
+                                                                                                                                               De benodigde schroeven worden bij de module geleverd voor montage in een Eurorack-koffer. Sluit de voedingskabel aan voor montage.
+Selon le cas de rack, il peut y avoir une série de trous fixes espacés de 2 HP sur la longueur du cas, ou une piste qui permet aux plaques
+filetées individuelles de glisser le long de la longueur du cas. Les plaques filetées à déplacement libre permettent un positionnement         Afhankelijk van de rackbehuizing kan er een reeks vaste gaten zijn die 2 HP uit elkaar liggen over de lengte van de behuizing, of een
+précis du module, mais chaque plaque doit être positionnée approximativement par rapport aux trous de montage de votre module avant            rail waardoor individuele platen met schroefdraad langs de lengte van de behuizing kunnen schuiven. De vrij bewegende plaatjes met
+de fixer les vis.                                                                                                                              schroefdraad maken een nauwkeurige positionering van de module mogelijk, maar elke plaat moet ongeveer in verhouding tot de
+                                                                                                                                               montagegaten in uw module worden geplaatst voordat u de schroeven bevestigt.
+Maintenez le module contre les rails Eurorack de sorte que chacun des trous de montage soit aligné avec un rail fileté ou une plaque
+filetée. Fixez les vis partiellement pour commencer, ce qui permettra de petits ajustements au positionnement pendant que vous les             Houd de module tegen de Eurorack-rails zodat elk van de montagegaten is uitgelijnd met een rail met schroefdraad of een plaat met
+alignerez tous. Une fois la position finale établie, serrez les vis vers le bas.                                                               schroefdraad. Bevestig de schroeven halverwege om te beginnen, waardoor kleine aanpassingen aan de positionering mogelijk zijn
+                                                                                                                                               terwijl u ze allemaal uitgelijnd krijgt. Nadat de definitieve positie is bepaald, draait u de schroeven vast.
+
+
+
+Installation
+                                                                                                                                               Installation
+Die erforderlichen Schrauben sind im Lieferumfang des Moduls für die Montage in einem Eurorack-Gehäuse enthalten. Schließen Sie das
+Netzkabel vor der Montage an.                                                                                                                  De nödvändiga skruvarna ingår i modulen för montering i ett Eurorack-fodral. Anslut strömkabeln före montering.
+Abhängig vom Rack-Gehäuse kann es eine Reihe von festen Löchern geben, die entlang der Länge des Gehäuses 2 PS voneinander                     Beroende på stativhöljet kan det finnas en serie fasta hål som är åtskilda 2 hk längs höljets längd eller ett spår som gör att enskilda
+entfernt sind, oder eine Schiene, mit der einzelne Gewindeplatten entlang der Länge des Gehäuses gleiten können. Die frei beweglichen          gängade plattor kan glida längs höljets längd. De fritt rörliga gängade plattorna möjliggör exakt positionering av modulen, men varje
+Gewindeplatten ermöglichen eine präzise Positionierung des Moduls. Jede Platte sollte jedoch in der ungefähren Beziehung zu den                platta bör placeras i ungefärlig relation till monteringshålen i din modul innan skruvarna fästs.
+Befestigungslöchern in Ihrem Modul positioniert werden, bevor Sie die Schrauben anbringen.
+                                                                                                                                               Håll modulen mot Eurorack-skenorna så att var och en av monteringshålen ligger i linje med en gängad skena eller gängad platta. Fäst
+Halten Sie das Modul so gegen die Eurorack-Schienen, dass jedes der Befestigungslöcher mit einer Gewindeschiene oder einer                     skruvarna delvis för att börja, vilket gör det möjligt att justera små positioner medan du justerar dem alla. När den slutliga positionen har
+Gewindeplatte ausgerichtet ist. Bringen Sie die Schrauben teilweise an, um zu beginnen. Dadurch können Sie die Position geringfügig            fastställts drar du åt skruvarna.
+anpassen, während Sie alle ausrichten. Ziehen Sie die Schrauben fest, nachdem die endgültige Position festgelegt wurde.
+14    995 ATTENUATORS                                                                                                                                                                    Quick Start Guide   15
+
+
+Instalacja                                                                                                                           Specifications
+Do modułu dołączone są niezbędne śruby do montażu w skrzynce Eurorack. Podłącz kabel zasilający przed montażem.
+                                                                                                                                     Signal Input
+W zależności od obudowy szafy może występować szereg stałych otworów rozmieszczonych w odstępach 2 HP na całej długości
+obudowy lub prowadnica, która umożliwia przesuwanie pojedynczych gwintowanych płyt wzdłuż całej obudowy. Swobodnie                    Type                   3.5 mm jack, half
+poruszające się gwintowane płytki umożliwiają precyzyjne ustawienie modułu, ale każda płyta powinna być ustawiona w przybliżeniu w                           normalled, DC coupled
+stosunku do otworów montażowych w module przed przykręceniem śrub.                                                                    Impedance              < 25 kΩ, unbalanced
+Przytrzymaj moduł na szynach Eurorack, tak aby każdy z otworów montażowych był wyrównany z szyną gwintowaną lub płytą                 Maximum input level    +20 dBu
+gwintowaną. Wkręć śruby częściowo, aby rozpocząć, co pozwoli na drobne korekty położenia, gdy wszystkie zostaną wyrównane. Po
+ustaleniu ostatecznej pozycji dokręcić śruby.                                                                                        Signal Output
+                                                                                                                                      Type                   3.5 mm jack, DC coupled
+                                                                                                                                      Impedance              < 25 kΩ, unbalanced
+
+インストール
+                                                                                                                                      Maximum output level   +20 dBu
+                                                                                                                                     Controls
+必要なネジは、ユーロラックケースに取り付けるためのモジュールに含まれています。取り付ける前に電源ケーブル                                                                                  Attenuators            -∞ to unity gain, passive
+を接続してください。
+                                                                                                                                     Physical
+ラックケースによっては、ケースの長さに沿って 2 HP 間隔で配置された一連の固定穴、または個々のネジ付きプレー
+トをケースの長さに沿ってスライドできるトラックが存在する場合があります。自由に動くネジ付きプレートにより、                                                                                 Dimensions             35 x 40 x 129 mm
+モジュールを正確に配置できますが、ネジを取り付ける前に、各プレートをモジュールの取り付け穴とほぼ同じ位置                                                                                                         (1.4 x 1.6 x 5.1")
+に配置する必要があります。
+モジュールを Eurorack レールに押し付けて、各取り付け穴がネジ付きレールまたはネジ付きプレートと揃うようにし
+                                                                                                                                      Rack units             8 HP
+ます。開始の途中でネジを取り付けます。これにより、すべてのネジを揃えながら、位置を微調整できます。最終位                                                                                  Weight                 0.08 kg (0.18 lbs)
+置が決まったら、ネジを締めます。
+
+
+
+
+安装
+模块随附了必要的螺钉, 用于将其安装在 Eurorack 箱中。 安装前, 请先连接电源线。
+根据机架机箱的不同, 可能会有一系列沿机箱长度方向相距 2 HP 的固定孔, 或者是一条允许单个螺纹板沿机箱长度
+方向滑动的导轨。 可以自由移动的螺纹板可以精确定位模块，但是在固定螺钉之前, 应将每个板的位置与模块上的安
+装孔大致成一定关系。
+将模块靠在 Eurorack 导轨上, 以使每个安装孔都与螺纹导轨或螺纹板对齐。 从头开始固定螺丝, 在对齐时可以对位置
+进行细微调整。 确定最终位置后, 拧紧螺钉。
+16   995 ATTENUATORS                                                                                                                                     Quick Start Guide       17
+
+
+技术参数                                        Other important information
+ 信号输入                                                Important information                         Aspectos importantes                           Informations importantes
+     类型                3.5 mm 插孔, 半标准化,
+                       直流耦合
+                                            1. Register online.                          1. Registro online.                            1. Enregistrez-vous
+     阻抗                <25 kΩ, 不平衡          Please register your new Music Tribe         Le recomendamos que registre su nuevo          en ligne. Prenez le temps
+     最大输入电平            +20 dBu              equipment right after you purchase it by     aparato Music Tribe justo después de           d’enregistrer votre produit Music Tribe
+ 信号输出                                       visiting musictribe.com. Registering your    su compra accediendo a la página web           aussi vite que possible sur le site Internet
+     类型                3.5 mm 插孔, 直流耦合      purchase using our simple online             musictribe.com. El registro de su compra       musictribe.com. Le fait d’enregistrer le
+                                            form helps us to process your repair         a través de nuestro sencillo sistema           produit en ligne nous permet de gérer
+     阻抗                <25 kΩ, 不平衡
+                                            claims more quickly and efficiently.         online nos ayudará a resolver cualquier        les réparations plus rapidement et plus
+     最大输出水平            +20 dBu              Also, read the terms and conditions of       incidencia que se presente a la mayor          efficacement. Prenez également le
+ 控制项                                        our warranty, if applicable.                 brevedad posible. Además, aproveche            temps de lire les termes et conditions de
+     衰减器               -∞ 至单位增益, 被动                                                      para leer los términos y condiciones           notre garantie.
+                                            2. Malfunction. Should your
+                                                                                         de nuestra garantía, si es aplicable en
+ 身体的                                        Music Tribe Authorized Reseller not be                                                      2. Dysfonctionnement. Si vous
+                                                                                         su caso.
+     方面                35 x 40 x 129 mm     located in your vicinity, you may contact                                                   n’avez pas de revendeur Music Tribe près
+                       (1.4 x 1.6 x 5.1")   the Music Tribe Authorized Fulfiller for     2. Averías. En el caso de que no               de chez vous, contactez le distributeur
+     机架单位              8 HP                 your country listed under “Support” at       exista un distribuidor Music Tribe en las      Music Tribe de votre pays : consultez la
+     重量                0.08 kg (0.18 lbs)   musictribe.com. Should your country not      inmediaciones, puede ponerse en contacto       liste des distributeurs de votre pays dans
+                                            be listed, please check if your problem      con el distribuidor Music Tribe de su          la page “Support” de notre site Internet
+                                            can be dealt with by our “Online Support”    país, que encontrará dentro del apartado       musictribe.com. Si votre pays n’est pas
+                                            which may also be found under “Support”      “Support” de nuestra página web                dans la liste, essayez de résoudre votre
+                                            at musictribe.com. Alternatively, please     musictribe.com. En caso de que su país no      problème avec notre “aide en ligne”
+                                            submit an online warranty claim at           aparezca en ese listado, acceda a la sección   que vous trouverez également dans la
+                                            musictribe.com BEFORE returning              “Online Support” (que también encontrará       section “Support” du site musictribe.com.
+                                            the product.                                 dentro del apartado “Support” de nuestra       Vous pouvez également nous faire
+                                                                                         página web) y compruebe si su problema         parvenir directement votre demande de
+                                            3. Power Connections.
+                                                                                         aparece descrito y solucionado allí.           réparation sous garantie par Internet sur
+                                            Before plugging the unit into a power
+                                                                                         De forma alternativa, envíenos a través        le site musictribe.com AVANT de nous
+                                            socket, please make sure you are using the
+                                                                                         de la página web una solicitud online de       renvoyer le produit.
+                                            correct mains voltage for your particular
+                                                                                         soporte en periodo de garantía ANTES de
+                                            model. Faulty fuses must be replaced                                                        3. Raccordement au secteur.
+                                                                                         devolvernos el aparato.
+                                            with fuses of the same type and rating                                                      Avant de relier cet équipement au secteur,
+                                            without exception.                           3. Conexiones de corriente.                    assurez-vous que la tension secteur
+                                                                                         Antes de enchufar este aparato a una           de votre région soit compatible avec
+                                                                                         salida de corriente, asegúrese de que          l’appareil. Veillez à remplacer les fusibles
+                                                                                         dicha salida sea del voltaje adecuado          uniquement par des modèles exactement
+                                                                                         para su modelo concreto. En caso de            de même taille et de même valeur
+                                                                                         que deba sustituir un fusible quemado,         électrique — sans aucune exception.
+                                                                                         deberá hacerlo por otro de idénticas
+                                                                                         especificaciones, sin excepción.
+18                                                                                                                                                                                                                                                        Quick Start Guide      19
+
+
+Other important information
+          Weitere wichtige                            Outras Informações
+                                                                                                     Informazioni importanti                         Belangrijke informatie                        Viktig information                              Ważna informacja
+          Informationen                               Importantes
+
+
+1. Online registrieren.                      1. Registre-se online. Por favor,             1. Registratevi online.                          1. Registreer online. Registreer             1. Registrera online. Registrera                 1. Zarejestrować online.
+Bitte registrieren Sie Ihr neues             registre seu novo equipamento                 Vi invitiamo a registrare il nuovo               uw nieuwe Music Tribe-apparatuur             din nya Music Tribe-utrustning direkt            Zarejestruj swój nowy sprzęt Music Tribe
+Music Tribe-Gerät direkt nach dem            Music Tribe logo após a compra visitando      apparecchio Music Tribe subito                   direct nadat u deze hebt gekocht door        efter att du köpt den genom att besöka           zaraz po zakupie na stronie musictribe.
+Kauf auf der Website musictribe.com.         o site musictribe.com Registrar sua           dopo averlo acquistato visitando                 naar musictribe.com te gaan. Door            musictribe.com. Att registrera ditt              com. Zarejestrowanie zakupu za pomocą
+Wenn Sie Ihren Kauf mit unserem              compra usando nosso simples formulário        musictribe.com. La registrazione                 uw aankoop te registreren via ons            köp med vårt enkla onlineformulär                naszego prostego formularza online
+einfachen online Formular registrieren,      online nos ajuda a processar seus             dell'acquisto tramite il nostro semplice         eenvoudige online formulier, kunnen          hjälper oss att behandla dina                    pomaga nam szybciej i efektywniej
+können wir Ihre Reparaturansprüche           pedidos de reparos com maior rapidez          modulo online ci consente di elaborare           wij uw reparatieclaims sneller en            reparationsanspråk snabbare och                  rozpatrywać roszczenia dotyczące
+schneller und effizienter bearbeiten.        e eficiência. Além disso, leia nossos         le richieste di riparazione in modo più          efficiënter verwerken. Lees ook de           mer effektivt. Läs också villkoren i vår         naprawy. Przeczytaj również warunki
+Lesen Sie bitte auch unsere                  termos e condições de garantia,               rapido ed efficiente. Leggete anche              voorwaarden van onze garantie, indien        garanti, om tillämpligt.                         naszej gwarancji, jeśli dotyczy.
+Garantiebedingungen, falls zutreffend.       caso seja necessário.                         i termini e le condizioni della nostra           van toepassing.
+                                                                                                                                                                                         2. Fel. Om din Music Tribe-                      2. Awaria. Jeśli Twój autoryzowany
+                                                                                           garanzia, qualora applicabile.
+2. Funktionsfehler. Sollte sich              2. Funcionamento                                                                               2. Storing. Mocht uw door                    auktoriserade återförsäljare inte finns i        sprzedawca Music Tribe nie znajduje się
+kein Music Tribe Händler in Ihrer Nähe       Defeituoso. Caso seu fornecedor               2. Malfunzionamento. Nel caso                    Music Tribe geautoriseerde wederverkoper     din närhet kan du kontakta Music Tribe           w pobliżu, możesz skontaktować się z
+befinden, können Sie den Music Tribe         Music Tribe não esteja localizado nas         in cui il rivenditore autorizzato Music          niet bij u in de buurt zijn gevestigd, dan   Authorized Fulfiller för ditt land listat        autoryzowanym dostawcą Music Tribe
+Vertrieb Ihres Landes kontaktieren, der      proximidades, você pode contatar              Tribe non si trovi nelle vostre vicinanze,       kunt u contact opnemen met de door           under “Support” på musictribe.com.               dla swojego kraju, wymienionym w
+auf musictribe.com unter „Support“           um distribuidor Music Tribe para o            potete contattare il Music Tribe Authorized      Music Tribe Authorized Fulfiller voor        Om ditt land inte är listat, kontrollera         sekcji „Wsparcie” na stronie musictribe.
+aufgeführt ist. Sollte Ihr Land nicht        seu país listado abaixo de “Suporte”          Fulfiller per il vostro paese, elencato in       uw land vermeld onder “Support” op           om ditt problem kan hanteras av vår              com. Jeśli Twojego kraju nie ma na
+aufgelistet sein, prüfen Sie bitte, ob Ihr   em musictribe.com. Se seu país não estiver    “Support” @ musictribe.com. Se la vostra         musictribe.com. Als uw land niet in de       “Onlinesupport” som också finns under            liście, sprawdź, czy Twój problem może
+Problem von unserem „Online Support“         na lista, favor checar se seu problema pode   nazione non è elencata, controllate se           lijst staat, controleer dan of uw probleem   “Support” på musictribe.com. Alternativt         zostać rozwiązany przez nasze „Wsparcie
+gelöst werden kann, den Sie ebenfalls        ser resolvido com o nosso “Suporte Online”    il problema può essere risolto tramite           kan worden opgelost door onze "Online        kan du skicka in ett online-garantianspråk       online”, które można również znaleźć w
+auf musictribe.com unter „Support“           que também pode ser achado abaixo             il nostro “Online Support”che può                Support", die u ook kunt vinden onder        på musictribe.com INNAN du returnerar            sekcji „Wsparcie” na stronie musictribe.
+finden. Alternativ reichen Sie bitte         de “Suporte”em musictribe.com.                anche essere trovato sotto “Support”             "Support" op musictribe.com. U kunt ook      produkten.                                       com. Alternatywnie, prześlij zgłoszenie
+Ihren Garantieanspruch online auf            Alternativamente, favor enviar uma            @ musictribe.com. In alternativa,                een online garantieclaim indienen op                                                          gwarancyjne online na musictribe.com
+                                                                                                                                                                                         3. Strömanslutningar. Innan du
+musictribe.com ein, BEVOR Sie das            solicitação de garantia online em             inviate una richiesta di garanzia online         musictribe.com VOORDAT u het product                                                          PRZED zwrotem produktu.
+                                                                                                                                                                                         ansluter enheten till ett eluttag, se till att
+Produkt zurücksenden.                        musictribe.com ANTES da devolução             su musictribe.com PRIMA di restituire            retourneert.
+                                                                                                                                                                                         du använder rätt nätspänning för just din        3. Połączenia zasilania. Przed
+                                             do produto.                                   il prodotto.
+3. Stromanschluss. Bevor Sie das                                                                                                            3. Stroomaansluitingen.                      modell. Felaktiga säkringar måste bytas ut       podłączeniem urządzenia do gniazdka
+Gerät an eine Netzsteckdose anschließen,     3. Ligações. Antes de ligar a unidade         3. Collegamento                                  Voordat u het apparaat op een stopcontact    mot säkringar av samma typ och märkning          sieciowego upewnij się, że używasz
+prüfen Sie bitte, ob Sie die korrekte        à tomada, assegure-se de que está a           all'alimentazione. Prima di                      aansluit, moet u ervoor zorgen dat u de      utan undantag.                                   odpowiedniego napięcia sieciowego dla
+Netzspannung für Ihr spezielles Modell       utilizar a voltagem correcta para o modelo    collegare l'unità a una presa di corrente,       juiste netspanning voor uw specifieke                                                         danego modelu. Wadliwe bezpieczniki
+verwenden. Fehlerhafte Sicherungen           em questão. Os fusíveis com defeito           assicuratevi di utilizzare la tensione di rete   model gebruikt. Defecte zekeringen                                                            należy bez wyjątku wymienić na
+müssen ausnahmslos durch Sicherungen         terão de ser substituídos, sem qualquer       corretta per il modello specifico. I fusibili    moeten zonder uitzondering worden                                                             bezpieczniki tego samego typu i wartości.
+des gleichen Typs und Nennwerts              excepção, por fusíveis do mesmo tipo e        guasti devono essere sostituiti, senza           vervangen door zekeringen van hetzelfde
+ersetzt werden.                              corrente nominal.                             eccezioni, con fusibili dello stesso tipo e      type en dezelfde waarde.
+                                                                                           valore nominale.
+20   995 ATTENUATORS                                                                                                                            Quick Start Guide   21
+
+
+Other important information
+       その他の重要な情報                         其他的重要信息
+
+
+1. ヒューズの格納部 / 電圧                  1. 在线注册。 请购买 Music Tribe
+の選択: ユニットをパワーソ                    产品后立即在 musictribe.com 网站
+ケットに接続する前に、各モ                     注册。 网页上有简单的在线注册
+デルに対応した正しい主電源                     表格。 这有助于我们更快更有效
+を使用していることを確認し
+                                  率地处理您维修等事宜。 请阅读
+てください。ユ ニットによっ
+                                  保修的相关条款及条件。
+ては、230 V と 120 V の 2 つの違
+うポジションを切り替えて使                     2. 无法正常工作。 若您的
+う、ヒューズの格納部を備え                     Music Tribe 产品无法正常工作, 我们
+ているものがあります。正し
+                                  会为您尽快修复。 请联系您购买
+くない値のヒューズは、絶対
+                                  产品的销售商。 若你所在地区没有
+に適切な値のヒューズに交換
+されている必要がありま す。                    Music Tribe 销售商, 请联系 musictribe.
+                                  com 网站的 “WHERE TO BUY” 一栏下的
+2. 故障: Music Tribe ディーラー          所列出的子公司或经销商。
+がお客様のお近くにないとき
+は、musictribe.com の “Support” 内    3. 电源连接。 将本设备连接电源
+に列記されている、お客様の国                    前, 请确保使用的电压正确。 保险
+の Music Tribe ディストリビュータ           丝需要更换时, 必须使用相同型号
+ーにコンタクトすることができ                    及定额的保险丝。                           Hereby, Music Tribe declares that this product is in compliance
+                                                                     with Directive 2014/30/EU, Directive 2011/65/EU and Amendment
+ます。お 客様の国がリストにな                                                      2015/863/EU, Directive 2012/19/EU, Regulation 519/2012 REACH
+い場合は、同じ musictribe.com の                                             SVHC and Directive 1907/2006/EC.
+“Support” 内にある “Online Support”                                      Full text of EU DoC is available at https://community.musictribe.com/
+でお客様の問題が処理できない
+                                                                     EU Representative: Music Tribe Brands DK A/S
+か、チェックしてみてくださ                                                        Address: Gammel Strand 44, DK-1202 København K, Denmark
+い。あるいは、商品を返送する
+                                                                     UK Representative: Music Tribe Brands UK Ltd.
+前に、musictribe.com で、オンラ                                              Address: 8th Floor, 20 Farringdon Street London EC4A 4AB,
+インの保証請求を要請してくだ                                                       United Kingdom
+さい。
+                                                                                      Correct disposal of this product: This symbol
+3. 電源接続: 電源ソケットに電                                                                      indicates that this product must not be disposed of
+源コードを接続する前に、本製                                                                         with household waste, according to the WEEE
+品に適切な電圧を使用している                                                                         Directive (2012/19/EU) and your national law.
+ことをご確認ください。不具合                                                                         This product should be taken to a collection center
+                                                                                       licensed for the recycling of waste electrical and
+が発生したヒューズは必ず電圧
+                                                                     electronic equipment (EEE). The mishandling of this type of waste
+および電流、種類が同じヒュー                                                       could have a possible negative impact on the environment and
+ズに交換する必要があります。                                                       human health due to potentially hazardous substances that are
+                                                                     generally associated with EEE. At the same time, your cooperation
+                                                                     in the correct disposal of this product will contribute to the efficient
+                                                                     use of natural resources. For more information about where you can
+                                                                     take your waste equipment for recycling, please contact your local
+                                                                     city office, or your household waste collection service.
+
+                                                                     型 号: 995 ATTENUATORS 合成器与采样器
+                                                                     制造商: Music Tribe Commercial FZE –
+                                                                     Made in China 中国制造
+                                                                     CAN ICES–003 (B)/NMB–003 (B)
+We Hear You
+

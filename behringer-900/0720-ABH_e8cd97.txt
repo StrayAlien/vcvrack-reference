@@ -1,0 +1,1311 @@
+Quick Start Guide
+
+
+
+
+                                                      OUT TO
+                                                      ANOTHER
+                                                      MODULE
+
+
+
+
+960 SEQUENTIAL CONTROLLER
+Legendary Analog Step Sequencer Module for Eurorack
+
+
+
+
+V 4.0
+2       960 SEQUENTIAL CONTROLLER                                                                                                                                                                                                                                                                                                                         Quick Start Guide               3
+
+(EN) Safety Instruction                                        6. Utilice solo accesorios especificados por el fabricante.                                    7. Utilisez uniquement                                       7. Verwenden Sie nur           9. Não coloque perto de fontes de chama nua,                       si affidi in tutto o in parte a qualsiasi descrizione,
+                                                                                               7. Use solo carros,                                           des chariots, des supports,                                   spezifizierte Wagen,           como velas acesas.                                                 fotografia o dichiarazione contenuta qui. Specifiche
+1. Please read and follow all instructions.
+                                                                                               soportes, trípodes,                                           des trépieds, des supports                                    Ständer, Stative,              10. Intervalo de temperatura de operação de 5° a 45°C              tecniche, aspetti e altre informazioni sono soggette
+2. Keep the apparatus away from water, except for                                                                                                            ou des tables spécifiés.                                      Halterungen oder Tische.                                                                          a modifiche senza preavviso. Tutti i marchi sono di
+                                                                                               soportes o mesas                                                                                                                                           (41° a 113° F).
+outdoor products.                                                                                                                                            Faites attention pour éviter                                  Achten Sie darauf, beim
+                                                                                               especificados. Tenga                                                                                                                                                                                                          proprietà dei rispettivi titolari. Midas, Klark Teknik,
+3. Clean only with a dry cloth.                                                                precaución para evitar el                                     le renversement lors du                                       Bewegen der Wagen-                                                                                Lab Gruppen, Lake, Tannoy, Turbosound, TC Electronic,
+4. Do not block any ventilation openings. Install in                                           vuelco al mover la                                            déplacement de la                                             Geräte-Kombination ein                                                                            TC Helicon, Behringer, Bugera, Aston Microphones e
+accordance with the manufacturer’s instructions.                                               combinación carro/                                            combinaison chariot/                                          Umkippen zu vermeiden.         LEGAL RENUNCIANTE                                                  Coolaudio sono marchi o marchi registrati di Music Tribe
+                                                                                               aparato.                                                      appareil.                      8. Vermeiden Sie die Installation in beengten Räumen                                                                             Global Brands Ltd. © Music Tribe Global Brands Ltd.
+5. Do not install near any heat sources such as radiators,                                                                                                                                                                                                O Music Tribe não se responsabiliza por perda
+heat registers, stoves or other apparatus (including           8. Evite la instalación en espacios confinados                8. Évitez l'installation dans des espaces confinés comme       wie Bücherregalen.                                                                                                               2024 Tutti i diritti riservati.
+                                                                                                                             les bibliothèques.                                                                                                           alguma que possa ser sofrida por qualquer pessoa
+amplifiers) that produce heat.                                 como estanterías.                                                                                                            9. Nicht in der Nähe von offenen Flammenquellen
+                                                                                                                                                                                                                                                          que dependa, seja de maneira completa ou parcial,
+6. Use only attachments/accessories specified by               9. No colocar cerca de fuentes de llama desnuda,              9. Ne pas placer près de sources de flamme nue,                platzieren, wie brennende Kerzen.
+                                                                                                                                                                                                                                                          de qualquer descrição, fotografia, ou declaração                   GARANZIA LIMITATA
+the manufacturer.                                              como velas encendidas.                                        telles que des bougies allumées.                               10. Betriebstemperaturbereich von 5° bis 45°C                 aqui contidas. Dados técnicos, aparências e outras
+                                 7. Use only specified         10. Rango de temperatura de funcionamiento de                 10. Plage de température de fonctionnement de                  (41° bis 113°F).                                              informações estão sujeitas a modificações sem aviso                Per i termini e le condizioni di garanzia applicabili e le
+                                 carts, stands, tripods,       5° a 45°C (41° a 113° F).                                     5° à 45°C (41° à 113°F)                                                                                                      prévio. Todas as marcas são propriedade de seus                    informazioni aggiuntive relative alla garanzia limitata
+                                 brackets, or tables. Use                                                                                                                                                                                                 respectivos donos. Midas, Klark Teknik, Lab Gruppen,               di Music Tribe, consultare online i dettagli completi su
+                                                                                                                                                                                            HAFTUNGSAUSSCHLUSS                                                                                                               community.musictribe.com/support.
+                                 caution to prevent tip-over                                                                                                                                                                                              Lake, Tannoy, Turbosound, TC Electronic, TC Helicon,
+                                 when moving the cart/         NEGACIÓN LEGAL                                                                                                               Music Tribe übernimmt keine Haftung für Verluste,             Behringer, Bugera, Aston Microphones e Coolaudio
+                                 apparatus combination.                                                                      DÉNI LÉGAL
+                                                               Music Tribe no admite ningún tipo de responsabilidad                                                                         die Personen entstanden sind, die sich ganz oder              são marcas ou marcas registradas do Music Tribe
+                                                               por cualquier daño o pérdida que pudiera sufrir               Music Tribe ne peut être tenu pour responsable pour            teilweise auf hier enthaltene Beschreibungen,                 Global Brands Ltd. © Music Tribe Global Brands Ltd.
+                                                                                                                             toute perte pouvant être subie par toute personne              Fotos oder Aussagen verlassen haben. Technische Daten,        2024 Todos direitos reservados.                                    (NL) Belangrijke
+8. Avoid installing in confined spaces like bookcases.         cualquier persona por confiar total o parcialmente en la
+                                                                                                                             se fiant en partie ou en totalité à toute description,         Erscheinungsbild und andere Informationen können                                                                                 veiligheidsvoorschriften
+9. Do not place near naked flame sources, such as              descripciones, fotografías o afirmaciones contenidas en
+                                                               este documento. Las especificaciones técnicas, imágenes       photographie ou affirmation contenue dans ce                   ohne vorherige Ankündigung geändert werden. Alle                                                                                 1. Lees alsjeblieft alle instructies en volg deze op.
+lighted candles.                                                                                                                                                                                                                                          GARANTIA LIMITADA
+                                                               y otras informaciones contenidas en este documento            document. Les caractéristiques, l’apparence et d’autres        Warenzeichen sind Eigentum der jeweiligen Inhaber.                                                                               2. Houd het apparaat uit de buurt van water, behalve
+10. Operating temperature range 5° to 45°C                                                                                   informations peuvent faire l’objet de modifications            Midas, Klark Teknik, Lab Gruppen, Lake, Tannoy,                                                                                  voor producten die bedoeld zijn voor buitengebruik.
+                                                               están sujetas a modificaciones sin previo aviso. Todas las                                                                                                                                 Para obter os termos de garantia aplicáveis e condições e
+(41° to 113°F).                                                                                                              sans notification. Toutes les marques appartiennent            Turbosound, TC Electronic, TC Helicon, Behringer, Bugera,
+                                                               marcas comerciales que aparecen aquí son propiedad                                                                                                                                         informações adicionais a respeito da garantia limitada do          3. Reinig alleen met een droge doek.
+                                                               de sus respectivos dueños. Midas, Klark Teknik,               à leurs propriétaires respectifs. Midas, Klark Teknik,         Aston Microphones und Coolaudio sind Warenzeichen             Music Tribe, favor verificar detalhes na íntegra através do
+                                                                                                                             Lab Gruppen, Lake, Tannoy, Turbosound, TC Electronic,          oder eingetragene Warenzeichen der Music Tribe Global                                                                            4. Blokker geen ventilatieopeningen. Installeer volgens
+                                                               Lab Gruppen, Lake, Tannoy, Turbosound, TC Electronic,                                                                                                                                      website community.musictribe.com/support.                          de instructies van de fabrikant.
+                                                               TC Helicon, Behringer, Bugera, Aston Microphones y            TC Helicon, Behringer, Bugera, Aston Microphones et            Brands Ltd. © Music Tribe Global Brands Ltd. 2024 Alle
+LEGAL DISCLAIMER                                                                                                                                                                                                                                                                                                             5. Installeer niet in de buurt van warmtebronnen
+                                                               Coolaudio son marcas comerciales o marcas registradas         Coolaudio sont des marques ou marques déposées de              Rechte vorbehalten.
+Music Tribe accepts no liability for any loss which may                                                                      Music Tribe Global Brands Ltd. © Music Tribe Global                                                                                                                                             zoals radiatoren, warmte registers, fornuizen of andere
+                                                               de Music Tribe Global Brands Ltd. © Music Tribe Global
+be suffered by any person who relies either wholly or in                                                                     Brands Ltd. 2024 Tous droits réservés.                                                                                                                                                          apparaten (inclusief versterkers) die warmte produceren.
+                                                               Brands Ltd. 2024 Reservados todos los derechos.
+part upon any description, photograph, or statement                                                                                                                                         BESCHRÄNKTE GARANTIE                                          (IT) Istruzioni di sicurezza importanti                            6. Gebruik alleen accessoires die door de fabrikant
+contained herein. Technical specifications, appearances                                                                                                                                     Die geltenden Garantiebedingungen und zusätzliche             1. Per favore, leggere e seguire tutte le istruzioni.              zijn gespecificeerd.
+and other information are subject to change without            GARANTÍA LIMITADA                                             GARANTIE LIMITÉE                                                                                                                                                                                                                  7. Gebruik alleen
+                                                                                                                                                                                            Informationen bezüglich der von Music Tribe gewährten         2. Mantenere l'apparecchio lontano dall'acqua, tranne
+notice. All trademarks are the property of their                                                                             Pour connaître les termes et conditions de                     beschränkten Garantie finden Sie online unter                 per i prodotti destinati all'uso all'aperto.                                                         gespecificeerde karren,
+                                                               Si quiere conocer los detalles y condiciones aplicables
+respective owners. Midas, Klark Teknik, Lab Gruppen,                                                                         garantie applicables, ainsi que les informations               community.musictribe.com/support.                                                                                                                                  standaards, statieven,
+                                                               de la garantía así como información adicional sobre                                                                                                                                        3. Pulire solo con un panno asciutto.
+Lake, Tannoy, Turbosound, TC Electronic, TC Helicon,                                                                         supplémentaires et détaillées sur la Garantie                                                                                                                                                                                     beugels of tafels. Wees
+                                                               la Garantía limitada de Music Tribe, consulte online                                                                                                                                       4. Non ostruire alcuna apertura di ventilazione. Installare
+Behringer, Bugera, Aston Microphones and Coolaudio                                                                           Limitée de Music Tribe, consultez le site Internet                                                                                                                                                                                voorzichtig om kantelen te
+                                                               toda la información en la web community.musictribe.                                                                                                                                        in conformità alle istruzioni del produttore.
+are trademarks or registered trademarks of Music                                                                             community.musictribe.com/support.                                                                                                                                                                                                 voorkomen bij het
+                                                               com/support.
+Tribe Global Brands Ltd. © Music Tribe Global Brands                                                                                                                                        (PT) Instruções de Seguranç                                   5. Non installare vicino a fonti di calore come                                                      verplaatsen van de kar/
+Ltd. 2024 All rights reserved.                                                                                                                                                              Importantes                                                   termosifoni, bocchette di calore, fornelli o altri apparecchi                                        apparaatcombinatie.
+                                                                                                                                                                                                                                                          (compresi gli amplificatori) che producono calore.                 8. Vermijd installatie in afgesloten ruimtes
+                                                                                                                                                                                            1. Por favor, leia e siga todas as instruções.
+                                                                                                                                                                                                                                                          6. Utilizzare solo accessori specificati dal produttore.           zoals boekenkasten.
+LIMITED WARRANTY                                               (FR) Consignes de sécurité                                    (DE) Wichtige Sicherheitshinweise                              2. Mantenha o aparelho longe da água, exceto para
+                                                                                                                                                                                            produtos destinados ao uso externo.                                                              7. Usare solo carrelli,         9. Plaats niet in de buurt van naakte vlambronnen,
+For the applicable warranty terms and conditions               1. Veuillez lire et suivre toutes les instructions.           1. Bitte lesen Sie alle Anweisungen sorgfältig durch und                                                                                                       supporti, treppiedi, staffe      zoals brandende kaarsen.
+and additional information regarding Music Tribe’s                                                                           befolgen Sie diese.                                            3. Limpe apenas com um pano seco.
+                                                               2. Gardez l'appareil éloigné de l'eau, sauf pour les                                                                                                                                                                         o tavoli specificati. Prestare   10. Bedrijfstemperatuurbereik
+Limited Warranty, please see complete details online at        produits destinés à une utilisation en extérieur.             2. Halten Sie das Gerät von Wasser fern, außer für             4. Não bloqueie nenhuma abertura de ventilação. Instale                                         attenzione per evitare il        van 5° tot 45°C (41° tot 113°F).
+community.musictribe.com/support.                                                                                            Produkte, die für den Außeneinsatz vorgesehen sind.            de acordo com as instruções do fabricante.                                                      ribaltamento durante lo
+                                                               3. Nettoyez uniquement avec un chiffon sec.
+                                                                                                                             3. Reinigen Sie es nur mit einem trockenen Tuch.               5. Não instale próximo a fontes de calor, como                                                  spostamento della
+                                                               4. Ne bloquez aucune ouverture de ventilation. Installez                                                                     radiadores, grelhas de calor, fogões ou outros aparelhos                                        combinazione carrello/
+                                                               conformément aux instructions du fabricant.                   4. Blockieren Sie keine Belüftungsöffnungen. Installieren                                                                                                      apparecchio.
+                                                                                                                                                                                            (incluindo amplificadores) que gerem calor.                                                                                      WETTELIJKE ONTKENNING
+                                                               5. N'installez pas près de sources de chaleur telles          Sie gemäß den Anweisungen des Herstellers.
+(ES) Instrucción de seguridad                                                                                                                                                               6. Use apenas acessórios especificados pelo fabricante.       8. Evitare l'installazione in spazi confinati come librerie.
+                                                               que radiateurs, grilles de chaleur, cuisinières ou autres     5. Installieren Sie nicht in der Nähe von Wärmequellen                                                                                                                                          Music Tribe aanvaardt geen aansprakelijkheid voor enig
+1. Por favor, lea y siga todas las instrucciones.                                                                                                                                                                            7. Use apenas carrinhos,     9. Non posizionare vicino a fonti di fiamma nude,                  verlies dat kan worden geleden door een persoon die
+                                                               appareils (y compris les amplificateurs) qui produisent de    wie Heizkörpern, Heizregistern, Öfen oder anderen
+2. Mantenga el aparato alejado del agua, excepto para          la chaleur.                                                   Geräten (einschließlich Verstärkern), die Wärme erzeugen.                                       suportes, tripés, suportes   come candele accese.                                               geheel of gedeeltelijk vertrouwt op enige beschrijving,
+productos destinados al uso en exteriores.                                                                                                                                                                                   ou mesas especificados.      10. Intervallo di temperatura di funzionamento da                  foto of verklaring hierin. Technische specificaties,
+                                                               6. Utilisez uniquement les accessoires spécifiés par          6. Verwenden Sie nur Zubehörteile, die vom Hersteller
+3. Limpie solo con un paño seco.                                                                                                                                                                                             Tenha cuidado para evitar    5° a 45°C (41° a 113°F).                                           verschijningen en andere informatie kunnen zonder
+                                                               le fabricant.                                                 angegeben sind.
+                                                                                                                                                                                                                             tombamentos ao mover a                                                                          voorafgaande kennisgeving worden gewijzigd. Alle
+4. No bloquee ninguna abertura de ventilación. Instale                                                                                                                                                                       combinação carrinho/
+de acuerdo con las instrucciones del fabricante.                                                                                                                                                                                                                                                                             handelsmerken zijn eigendom van hun respectievelijke
+                                                                                                                                                                                                                             aparelho.                    DISCLAIMER LEGALE                                                  eigenaren. Midas, Klark Teknik, Lab Gruppen, Lake,
+5. No instale cerca de fuentes de calor como radiadores,
+                                                                                                                                                                                            8. Evite instalar em espaços confinados, como estantes.                                                                          Tannoy, Turbosound, TC Electronic, TC Helicon,
+registros de calor, estufas u otros aparatos (incluyendo                                                                                                                                                                                                  Music Tribe non si assume alcuna responsabilità per
+                                                                                                                                                                                                                                                                                                                             Behringer, Bugera, Aston Microphones en Coolaudio
+amplificadores) que generen calor.                                                                                                                                                                                                                        eventuali danni che possono essere subiti da chiunque
+4       960 SEQUENTIAL CONTROLLER                                                                                                                                                                                                        Quick Start Guide   5
+
+zijn handelsmerken of gedeponeerde handelsmerken                   (PL) Ważne informacje o                                        (JP) 安全指示                                       (CN) 安全须知
+van Music Tribe Global Brands Ltd. © Music Tribe Global            bezpieczeństwie
+Brands Ltd. 2024 Alle rechten voorbehouden.                                                                                       1. すべての指示を読んで、従ってくだ                             1. 请阅读, 保存, 遵守所有的说明, 注意所
+                                                                   1. Proszę przeczytać i ścisłe przestrzegać                     さい。                                             有的警示。
+                                                                   wszystkich instrukcji.
+                                                                                                                                  2. 屋外の製品を除き、機器を水から遠ざ                            2. 请勿在靠近水的地方使用本产品。
+BEPERKTE GARANTIE                                                  2. Trzymaj urządzenie z dala od wody, z wyjątkiem              けてください。                                         3. 请用干布清洁本产品。
+                                                                   produktów przeznaczonych do użytku na zewnątrz.
+Voor de toepasselijke garantievoorwaarden en                                                                                      3. 乾いた布でのみ清掃してください。                             4. 请只使用厂家指定的附属设备和配件。
+                                                                   3. Czyść tylko suchą szmatką.
+aanvullende informatie met betrekking tot de beperkte                                                                             4. 通気口を塞がないでください。                               不要堵塞任何通风口。按照制造商的说明
+garantie van Music Tribe, zie de volledige details online          4. Nie blokuj żadnych otworów wentylacyjnych.                  メーカーの指示に従ってインストールして                             进行安装。
+op community.musictribe.com/support.                               Instaluj zgodnie z instrukcjami producenta.                    ください。                                                                      5. 请只使用厂家指
+                                                                   5. Nie instaluj w pobliżu źródeł ciepła, takich jak            5. 暖房器、ヒートレジスター、ストーブな                                                      定的或随货销售的
+                                                                   grzejniki, rejestratory ciepła, kuchenki lub inne urządzenia   どの発熱機器（アンプを含む）の近くには                                                        手推车, 架子, 三角
+                                                                   (w tym wzmacniacze), które generują ciepło.                    取り付けないでください。                                                               架, 支架和桌子等。
+(SE) Viktiga säkerhetsanvisningar                                  6. Używaj tylko akcesoriów określonych                         6. メーカーが指定したアタッチメント/                                                       若使用手推车来搬
+1. Vänligen läs och följ alla instruktioner noggrant.              przez producenta.                                              アクセサリーのみ使用してください。                                                          运设备, 请注意安
+                                                                                                     7. Używaj tylko                                                                                         全放置设备, 以避
+2. Håll apparaten borta från vatten, förutom                                                                                                 7. 指定されたカー
+                                                                                                                                                                                                             免手推车和设备倾
+för utomhusprodukter.                                                                                określonych wózków,                     ト、スタンド、三
+                                                                                                                                                                                  倒而受伤。
+3. Rengör endast med en torr trasa.
+                                                                                                     stojaków, statywów,                     脚、ブラケット、ま
+                                                                                                     uchwytów lub stołów.                    たはテーブルのみ                             6. 请勿安装在密闭空间, 如书柜或类似
+4. Blockera inte några ventilationsöppningar.                                                        Uważaj, aby zapobiec                    使用してください。                            装置。
+Installera enligt tillverkarens anvisningar.                                                         przewróceniu się wózka/                 カート/機器の組み                            7. 请勿将本产品安装在热源附近, 如暖气
+5. Installera inte nära några värmekällor som element,                                               aparatu podczas                         合わせを移動する                             片, 炉子或其它产生热量的设备 (包括功放
+värmeregistrar, spisar eller andra apparater (inklusive                                              przemieszczania.                        際には、転倒を防ぐ                            器)。 产品上不要放置裸露的火焰源, 如点
+förstärkare) som genererar värme.                                  8. Unikaj instalacji w ciasnych miejscach, takich jak          よう注意してください。                                     燃的蜡烛。
+6. Använd endast tillbehör som anges av tillverkaren.              regały na książki.                                             8. 書棚などの密閉された空間には設置し                            8. 如果液体流入或异物落入设备内,
+                                  7. Använd endast                 9. Nie umieszczaj w pobliżu źródeł otwartego ognia,            ないでください。                                        设备遭雨淋或受潮, 设备不 能正常运作或
+                                  specificerade vagnar, ställ,     takich jak zapalone świeczki.                                  9. 裸火のような火の元の近くに置かない                            被摔坏等, 设备受损需进行维修时, 所有维
+                                  stativ, fästen eller bord. Var   10. Zakres temperatury pracy od 5° do 45°C                     でください。                                          修均须由 合格的维修人员进行维修。
+                                  försiktig för att undvika att    (41° do 113°F).                                                10. 動作温度範囲は摂氏 5 度から 45
+                                  vagnen/
+                                                                                                                                  度 (華氏 41 度から 113 度) です。                         法律声明
+                                  apparatkombinationen
+                                  tippar när den flyttas.                                                                                                                         对于任何因在此说明书提到的全部或部份
+                                  8. Undvik installation i         ZASTRZEŻENIA PRAWNE                                            法的放棄                                            描述、 图片或声明而造成的损失, Music Tribe
+trånga utrymmen som bokhyllor.                                                                                                                                                    不负任何责任。 技术参数和外观若有更改,
+                                                                   Music Tribe nie ponosi odpowiedzialności za                    ここに含まれる記述、写真、意見の全                               恕不另行通知。 所有的商标均为其各自所
+9. Placera inte nära öppen låga, såsom tända ljus.                 jakiekolwiek straty, które mogą ponieść osoby, które           体または一部に依拠して、いかなる人が                              有者的财产。 Midas, Klark Teknik, Lab Gruppen,
+10. Driftstemperaturområde 5° till 45°C (41° till 113°F).          polegają w całości lub w części na jakimkolwiek opisie,        損害を生じさせた場合にも、Music Tribe                        Lake, Tannoy, Turbosound, TC Electronic, TC Helicon,
+                                                                   fotografii lub oświadczeniu zawartym w niniejszym              は一切の賠償責任を負いません。技術                               Behringer, Bugera, Aston Microphones 和 Coolaudio
+                                                                   dokumencie. Specyfikacje techniczne, wygląd i inne             仕様、外観およびその他の情報は予告                               是 Music Tribe Global Brands Ltd. 公司的商标
+FRISKRIVNINGSKLAUSUL                                               informacje mogą ulec zmianie bez powiadomienia.                なく変更になる場合があります。商標                               或注册商标。 © Music Tribe Global Brands Ltd.
+Music Tribe tar inget ansvar för någon förlust som kan             Wszystkie znaki towarowe są własnością ich                     はすべて、それぞれの所有者に帰属し                               2024 版权所有。
+drabbas av någon person som helt eller delvis förlitar             odpowiednich właścicieli. Midas, Klark Teknik,                 ます。Midas、Klark Teknik、Lab Gruppen、
+sig på någon beskrivning, fotografi eller uttalande som            Lab Gruppen, Lake, Tannoy, Turbosound, TC Electronic,          Lake、Tannoy、Turbosound、TC Electronic、
+finns här. Tekniska specifikationer, utseenden och annan           TC Helicon, Behringer, Bugera, Aston Microphones i             TC Helicon、Behringer、Bugera、Aston Microphones   保修条款
+information kan ändras utan föregående meddelande.                 Coolaudio są znakami towarowymi lub zastrzeżonymi              および Coolaudio は Music Tribe Global Brands       有关音乐集团保修的适用条款及其它相关
+Alla varumärken tillhör respektive ägare. Midas,                   znakami towarowymi firmy Music Tribe Global Brands             Ltd. の商標または登録商標です。© Music                       信息, 请登陆 community.musictribe.com/support
+Klark Teknik, Lab Gruppen, Lake, Tannoy, Turbosound,               Ltd. © Music Tribe Global Brands Ltd. 2024 Wszystkie           Tribe Global Brands Ltd. 2024 無断転用禁止。           网站查看完整的详细信息。
+TC Electronic, TC Helicon, Behringer, Bugera, Aston                prawa zastrzeżone.
+Microphones och Coolaudio är varumärken eller
+registrerade varumärken som tillhör Music Tribe Global                                                                            限定保証
+                                                                   OGRANICZONA GWARANCJA
+Brands Ltd. © Music Tribe Global Brands Ltd. 2024 Alla                                                                            適用される保証条件と Music Tribe の限定
+Rättigheter reserverade.                                           Aby zapoznać się z obowiązującymi warunkami                    保証に関する概要については、オンライ
+                                                                   gwarancji i dodatkowymi informacjami dotyczącymi               ン上 community.musictribe.com/support にて詳
+                                                                   ograniczonej gwarancji Music Tribe, zapoznaj się ze            細をご確認ください。
+BEGRÄNSAD GARANTI                                                  wszystkimi szczegółami w trybie online pod adresem
+För tillämpliga garantivillkor och ytterligare information         community.musictribe.com/support.
+om Music Tribes begränsade garanti, se fullständig
+information online på community.musictribe.
+com/support.
+6      960 SEQUENTIAL CONTROLLER                                                                                                                                                                                                                                                                                   Quick Start Guide          7
+
+
+960 SEQUENTIAL CONTROLLER Controls                                                                                                                                     Power Connection
+(EN) Controls
+
+                                (1)                            (8)                                                            (9)
+
+
+
+
+                                                                                                                                                                       The module comes with the required power cable for connecting to a standard              have a keyed socket, be sure to orient pin 1 (-12 V) with the red stripe on
+                                                                                                                                                                       Eurorack power supply system. Follow these steps to connect power to the                 the cable.
+                                                                                                                                                                       module. It is easier to make these connections before the module has been            3. Insert the 10-pin connector into the socket on the back of the
+                                                                                                                                                                       mounted into a rack case.                                                                module. The connector has a tab that will align with the socket for
+                                                                                                                                                                       1. Turn the power supply or rack case power off and disconnect the power cable.          correct orientation.
+                                                                                                                                                                       2. Insert the 16-pin connector on the power cable into the socket on the power      4. After both ends of the power cable have been securely attached, you may
+                                                                                                                                                                           supply or rack case. The connector has a tab that will align with the gap in         mount the module in a case and turn on the power supply.
+                                                                                                                                                                           the socket, so it cannot be inserted incorrectly. If the power supply does not
+                      (2) (3)                                    (4) (5)                 (6) (7)                             (10) (11)
+                                                                                                                                                                       Installation
+1. OSCILLATOR – Select the broad oscillator range with the Frequency Range         8. VOLTAGE CONTROLS – Adjust the voltage for each stage. The associated             The necessary screws are included with the module for mounting in a Eurorack         Hold the module against the Eurorack rails so that each of the mounting holes
+   knob, and fine tune with the Frequency Vernier knob. Engage or disengage            LED will light to indicate the currently-active stage.                          case. Connect the power cable before mounting.                                       are aligned with a threaded rail or threaded plate. Attach the screws part way
+   the oscillator manually with the OSC ON and OFF buttons, or connect             9. OUTPUT SECTION – Send the voltage from the 8 stages to other modules.                                                                                                 to start, which will allow small adjustments to the positioning while you get
+   external gate signals to control the on/off status.                                 The outputs can be scaled with the associated knobs by a factor of 1, 2 or 4.   Depending on the rack case, there may be a series of fixed holes spaced 2 HP apart
+                                                                                                                                                                                                                                                            them all aligned. After the final position has been established, tighten the
+2. CONTROL INPUT – Accepts voltage from another module to control the                                                                                                  along the length of the case, or a track that allows individual threaded plates to
+                                                                                   10. 3RD ROW TIMING – Since many users will run the 960 as an 8-stage or                                                                                                  screws down.
+   oscillator frequency.                                                                                                                                               slide along the length of the case. The free-moving threaded plates allow precise
+                                                                                       16 -stage sequencer (via the 962 module), the 3rd row can alternatively         positioning of the module, but each plate should be positioned in the approximate
+3. OSCILLATOR OUTPUT – Send the oscillator signal via 3.5 mm TS cable.                 be used to control the timing of each stage. Move the switch to the             relation to the mounting holes in your module before attaching the screws.
+4. IN – Activate any stage via an external voltage trigger (V-trig). Note that a       ON position and adjust each stage’s 3rd knob to lengthen or shorten
+   stage IN cannot be patched to another stage OUT.                                    the duration.
+5. OUT – Send the voltage trigger (V-trig) signal to another module.               11. SHIFT – Control the shifting via an external source or manually with
+                                                                                       the button.
+6. SET – Manually activate a stage. In the event of a sequencing error, press
+   any SET button to reset to a stage and restore normal operation.
+7. STAGE MODE – In the Normal setting, the stage runs its cycle and
+   proceeds to the next stage. Selecting the Skip setting will bypass the stage,
+   and selecting Stop will stop the sequence. A 9th stage exists to continue
+   the sequence (Skip) or Stop the sequence at stage 9 which makes the
+   stage 9 output active. Whenever stage 9 becomes active, the oscillator is
+   automatically turned off.
+8      960 SEQUENTIAL CONTROLLER                                                                                                                                       Quick Start Guide   9
+
+
+24-Stage Operation
+
+
+
+
+                                                                                                                                                  OUT TO
+                                                                                                                                                  ANOTHER
+                                                                                                                                                  MODULE
+
+
+
+
+The main purpose of the 962 sequential switch module is to alternately select       5. Fine-tune the 960 oscillator’s low frequency scaling as follows:
+between the 3 output rows of the 960 to create a 24-stage sequence. Patch the           a. Apply exactly -2.0 VDC to the CONTROL INPUT jack (A 921A module
+trigger OUT jack from stage 1 into the SHIFT input of the 962. Patch the 3 output          can be used to supply the -2.00 VDC or use a similar low-impedance
+rows A, B, C from the 960 to the 962's 3 SIG inputs. Now the 962's output will be          stable-voltage source).
+the 24-stage sequencer output, or leave out the C row patch cable for 16 steps.
+                                                                                        b. Trim the 960 LOW END ADJ trimmer to set 25 Hz, then remove the
+                                                                                           -2.00 V input and readjust the 960 FREQ VERNIER to 100 Hz.
+Tuning Procedure                                                                        c. Repeat this cycle until both 100 Hz and 25 Hz are accurate to ±1 Hz
+1. Power up the 960 module and press the OSC ON button. Allow the unit to warm             when the -2.00 VDC is plugged in and out of CONTROL INPUT jack.
+   up for a few minutes.
+2. Prepare the following control settings:                                          6. Set the 960 oscillator’s maximum high frequency as follows:
+    a. Set the 3RD ROW CONTROL OF TIMING switch to off.                                 a. Make sure no jack is connected to the CONTROL INPUT.
+    b. Set the FREQUENCY rotary switch to 6 on the scale.                               b. Set the FREQUENCY VERNIER fully clockwise (10 on the scale).
+    c. Make sure no jack is connected to the oscillator CONTROL INPUT.                  c. Adjust the FREQUENCY ADJUST trimmer to set exactly 500 Hz at the
+                                                                                           OSCILLATOR OUTPUT.
+3. Set the FREQUENCY VERNIER for exactly 100 Hz at the OSCILLATOR OUTPUT                d. Apply exactly +2.0 VDC to the CONTROL INPUT jack (this may stop the
+   measured with an accurate frequency meter and adjust the DUTY CYCLE ADJ for             oscillator running).
+   90% duty cycle.
+                                                                                        e. Adjust the FREQ STOP ADJ trimmer until the oscillator starts running and
+4. Fine-tune the 960 oscillator’s high frequency scaling as follows:                       set the maximum frequency to around 550 Hz.
+    a. Apply exactly +2.0 VDC to the CONTROL INPUT jack (A 921A module                  f.   Disconnect the +2.0 VDC CONTROL INPUT and check the oscillator
+       can be used to supply the +2.0 VDC or use a similar low-impedance                     frequency is 500 Hz. Adjust the FREQUENCY ADJUST trimmer if required.
+       stable-voltage source).
+                                                                                        g. Apply exactly +2.0 VDC to the CONTROL INPUT jack, if the oscillator stays
+    b. Trim the 960 SCALE ADJ trimmer to set 400 Hz, then remove the +2.00 V               running, the trimming is completed. If not, repeat as required.
+       input and readjust the 960 FREQ VERNIER to 100 Hz.
+    c. Repeat this cycle until both 100 Hz and 400 Hz are accurate to ±1 Hz
+       when the +2.00 VDC is plugged in and out of CONTROL INPUT jack.
+10     960 SEQUENTIAL CONTROLLER                                                                                                                                                                                                                                                                                                 Quick Start Guide         11
+
+
+960 SEQUENTIAL CONTROLLER Controles                                                                                                                                                   Conexión Eléctrica
+(ES) Controles
+
+                                   (1)                              (8)                                                                  (9)
+
+
+
+
+                                                                                                                                                                                      El módulo viene con el cable de alimentación necesario para conectarse a un             insertar incorrectamente. Si la fuente de alimentación no tiene un enchufe
+                                                                                                                                                                                      sistema de suministro de energía Eurorack estándar. Siga estos pasos para               con llave, asegúrese de orientar el pin 1 (-12 V) con la raya roja del cable.
+                                                                                                                                                                                      conectar la alimentación al módulo. Es más fácil realizar estas conexiones antes    3. Inserte el conector de 10 pines en el zócalo en la parte posterior del módulo.
+                                                                                                                                                                                      de que el módulo se haya montado en una caja de rack.                                   El conector tiene una pestaña que se alineará con el enchufe para una
+                                                                                                                                                                                      1. Apague la fuente de alimentación o la caja del bastidor y desconecte el cable       orientación correcta.
+                                                                                                                                                                                           de alimentación.                                                               4. Una vez que ambos extremos del cable de alimentación se hayan conectado
+                                                                                                                                                                                      2. Inserte el conector de 16 pines del cable de alimentación en la toma de             firmemente, puede montar el módulo en una caja y encender la fuente
+                                                                                                                                                                                          la fuente de alimentación o en la caja del bastidor. El conector tiene una          de alimentación.
+                                                                                                                                                                                          pestaña que se alineará con el espacio en el zócalo, por lo que no se puede
+                        (2) (3)                                        (4) (5)                  (6) (7)                                 (10) (11)
+
+1. OSCILLATOR – Seleccione el rango amplio del oscilador con la perilla de rango          8. VOLTAGE CONTROLS – Ajuste el voltaje para cada etapa. El LED asociado se                 Instalación
+   de frecuencia y realice un ajuste fino con la perilla de frecuencia vernier. Active        iluminará para indicar la etapa actualmente activa.                                     Los tornillos necesarios se incluyen con el módulo para su montaje en una caja      Sostenga el módulo contra los rieles Eurorack de modo que cada uno de los
+   o desactive el oscilador manualmente con los botones OSC ON y OFF, o conecte           9. OUTPUT SECTION – Enviar la tensión de las 8 etapas a otros módulos. Las salidas          Eurorack. Conecte el cable de alimentación antes del montaje.                       orificios de montaje queden alineados con un riel o placa roscada. Coloque los
+   señales de puerta externas para controlar el estado de encendido / apagado.                se pueden escalar con las perillas asociadas en un factor de 1, 2 o 4.                                                                                                      tornillos parcialmente para comenzar, lo que permitirá pequeños ajustes
+                                                                                                                                                                                      Dependiendo de la caja del bastidor, puede haber una serie de orificios fijos
+2. CONTROL INPUT – Acepta voltaje de otro módulo para controlar la frecuencia             10. 3RD ROW TIMING – Dado que muchos usuarios ejecutarán el 960 como un                                                                                                         en la posición mientras los alinea. Una vez establecida la posición final,
+                                                                                                                                                                                      separados 2 HP a lo largo de la caja, o una pista que permita que las placas
+   del oscilador.                                                                             secuenciador de 8 o 16 etapas (a través del módulo 962), la tercera fila se puede                                                                                           apriete los tornillos.
+                                                                                                                                                                                      roscadas individuales se deslicen a lo largo de la caja. Las placas roscadas de
+3. OSCILLATOR OUTPUT – Enviar la señal del oscilador a través de un cable TS                  utilizar alternativamente para controlar la sincronización de cada etapa. Mueva el      movimiento libre permiten un posicionamiento preciso del módulo, pero cada
+   de 3,5 mm.                                                                                 interruptor a la posición ON y ajuste la tercera perilla de cada etapa para alargar o   placa debe colocarse en una relación aproximada con los orificios de montaje en
+4. IN – Activar cualquier etapa a través de un disparador de voltaje externo (V-trig).        acortar la duración.                                                                    su módulo antes de colocar los tornillos.
+   Tenga en cuenta que una entrada de etapa no se puede asignar a otra salida             11. SHIFT – Controle el cambio a través de una fuente externa o manualmente con
+   de etapa.                                                                                  el botón.
+5. OUT – Envíe la señal del disparador de voltaje (V-trig) a otro módulo.
+6. SET – Activar manualmente un escenario. En caso de un error de secuenciación,
+   presione cualquier botón SET para restablecer a una etapa y restaurar el
+   funcionamiento normal.
+7. STAGE MODE – En el ajuste Normal, la etapa ejecuta su ciclo y pasa a la siguiente
+   etapa. Si selecciona el ajuste Omitir, se omitirá la etapa, y si selecciona Detener,
+   se detendrá la secuencia. Existe una novena etapa para continuar la secuencia
+   (Saltar) o detener la secuencia en la etapa 9 que activa la salida de la etapa 9.
+   Siempre que la etapa 9 se activa, el oscilador se apaga automáticamente.
+12     960 SEQUENTIAL CONTROLLER                                                                                                                                       Quick Start Guide   13
+
+
+Operación de 24 etapas
+
+
+
+
+                                                                                                                                                  OUT TO
+                                                                                                                                                  ANOTHER
+                                                                                                                                                  MODULE
+
+
+
+
+El propósito principal del módulo de conmutación secuencial 962 es seleccionar      5. Ajuste la escala de baja frecuencia del oscilador 960 de la siguiente manera:
+alternativamente entre las 3 filas de salida del 960 para crear una secuencia de        a. Aplique exactamente -2,0 V CC al enchufe CONTROL INPUT (se puede
+24 etapas. Conecta el jack de salida del disparador de la etapa 1 a la entrada             usar un módulo 921A para suministrar -2,00 V CC o usar una fuente
+SHIFT del 962. Conecta las 3 filas de salida A, B, C del 960 a las 3 entradas SIG          similar de voltaje estable de baja impedancia).
+del 962. Ahora la salida del 962 será la salida del secuenciador de 24 etapas,
+o dejará fuera el cable de conexión de la fila C para 16 pasos.                         b. Ajuste el potenciómetro 960 LOW END ADJ a 25 Hz, luego retire la
+                                                                                           entrada de -2,00 V y reajuste el 960 FREQ VERNIER a 100 Hz.
+Procedimiento de ajuste                                                                 c. Repita este ciclo hasta que tanto 100 Hz como 25 Hz tengan una
+                                                                                           precisión de ± 1 Hz cuando el -2,00 VCC esté conectado y desconectado
+1. Encienda el módulo 960 y presione el botón OSC ON. Deje que la unidad se                del enchufe CONTROL INPUT.
+   caliente durante unos minutos.
+2. Prepare los siguientes ajustes de control:                                       6. Configure la frecuencia alta máxima del oscilador 960 de la siguiente manera:
+     a. Ponga el interruptor de CONTROL DE TIEMPO DE 3RD FILA en apagado.               a. Asegúrese de que no haya ningún conector conectado a CONTROL INPUT.
+     b. Coloque el interruptor giratorio de FRECUENCIA en 6 en la escala.               b. Ajuste el FREQUENCY VERNIER completamente en el sentido de las
+                                                                                           agujas del reloj (10 en la escala).
+     c. Asegúrese de que no haya ningún conector conectado a la ENTRADA DE
+        CONTROL del oscilador.                                                          c. Ajuste el trimmer FREQUENCY ADJUST para establecer exactamente
+                                                                                           500 Hz en la SALIDA DEL OSCILADOR.
+3. Configure el VERNIER DE FRECUENCIA para exactamente 100 Hz en la SALIDA              d. Aplique exactamente +2.0 VCC al conector CONTROL INPUT
+   DEL OSCILADOR medida con un medidor de frecuencia preciso y ajuste el                   (esto puede detener el funcionamiento del oscilador).
+   AJUSTE DEL CICLO DE TRABAJO para un ciclo de trabajo del 90%.
+                                                                                        e. Ajuste el potenciómetro FREQ STOP ADJ hasta que el oscilador comience
+4. Ajuste la escala de alta frecuencia del oscilador 960 de la siguiente manera:           a funcionar y establezca la frecuencia máxima en alrededor de 550 Hz.
+     a. Aplique exactamente +2.0 VCC al enchufe CONTROL INPUT (se puede                 f.   Desconecte la ENTRADA DE CONTROL +2.0 VDC y verifique que la
+        usar un módulo 921A para suministrar +2.0 VCC o usar una fuente                      frecuencia del oscilador sea de 500 Hz. Ajuste el potenciómetro
+        similar de voltaje estable de baja impedancia).                                      FREQUENCY ADJUST si es necesario.
+     b. Ajuste el potenciómetro 960 SCALE ADJ a 400 Hz, luego retire la entrada         g. Aplique exactamente +2.0 VCC a la toma CONTROL INPUT, si el oscilador
+        de +2,00 V y reajuste el 960 FREQ VERNIER a 100 Hz.                                permanece funcionando, el recorte está completo. Si no es así,
+     c. Repita este ciclo hasta que tanto 100 Hz como 400 Hz tengan una                    repita según sea necesario.
+        precisión de ± 1 Hz cuando el +2,00 VCC esté conectado y desconectado
+        del enchufe CONTROL INPUT.
+14     960 SEQUENTIAL CONTROLLER                                                                                                                                                                                                                                                                                          Quick Start Guide         15
+
+
+960 SEQUENTIAL CONTROLLER Réglages                                                                                                                                        Connexion Électrique
+(FR) Réglages
+
+                                  (1)                            (8)                                                             (9)
+
+
+
+
+                                                                                                                                                                          Le module est livré avec le câble d’alimentation requis pour la connexion à un             qui s'alignera avec l'espace dans la prise, il ne peut donc pas être inséré de
+                                                                                                                                                                          système d’alimentation standard Eurorack. Suivez ces étapes pour connecter                 manière incorrecte. Si le bloc d'alimentation n'a pas de prise à clé, assurez-vous
+                                                                                                                                                                          l’alimentation au module. Il est plus facile d’effectuer ces connexions avant que le       d'orienter la broche 1 (-12 V) avec la bande rouge sur le câble.
+                                                                                                                                                                          module n’ait été monté dans un boîtier en rack.                                        3. Insérez le connecteur à 10 broches dans la prise à l'arrière du module.
+                                                                                                                                                                          1. Mettez le bloc d'alimentation ou le boîtier de rack hors tension et débranchez         Le connecteur a une languette qui s'alignera avec la prise pour une
+                                                                                                                                                                                le câble d'alimentation.                                                             orientation correcte.
+                                                                                                                                                                          2. Insérez le connecteur à 16 broches du câble d'alimentation dans la prise du        4. Une fois que les deux extrémités du câble d'alimentation ont été solidement
+                                                                                                                                                                              bloc d'alimentation ou du boîtier du rack. Le connecteur a une languette               fixées, vous pouvez monter le module dans un boîtier et allumer l'alimentation.
+                      (2) (3)                                      (4) (5)                  (6) (7)                             (10) (11)
+                                                                                                                                                                          Installation
+1. OSCILLATOR – Sélectionnez la large plage de l'oscillateur avec le bouton           8. VOLTAGE CONTROLS – Ajustez la tension pour chaque étage. La LED associée         Les vis nécessaires sont incluses avec le module pour le montage dans un boîtier       Maintenez le module contre les rails Eurorack de sorte que chacun des trous
+   Frequency Range et effectuez un réglage fin avec le bouton Frequency                   s'allumera pour indiquer l'étape actuellement active.                           Eurorack. Connectez le câble d'alimentation avant le montage.                          de montage soit aligné avec un rail fileté ou une plaque filetée. Fixez les vis
+   Vernier. Activez ou désactivez l'oscillateur manuellement à l'aide des             9. OUTPUT SECTION – Envoyez la tension des 8 étages vers d'autres modules.                                                                                                 partiellement pour commencer, ce qui permettra de petits ajustements au
+   boutons OSC ON et OFF, ou connectez des signaux de porte externes pour                 Les sorties peuvent être mises à l'échelle avec les boutons associés par un     Selon le cas de rack, il peut y avoir une série de trous fixes espacés de 2 HP sur
+                                                                                                                                                                                                                                                                 positionnement pendant que vous les alignerez tous. Une fois la position finale
+   contrôler l'état marche / arrêt.                                                       facteur de 1, 2 ou 4.                                                           la longueur du cas, ou une piste qui permet aux plaques filetées individuelles
+                                                                                                                                                                                                                                                                 établie, serrez les vis.
+2. CONTROL INPUT – Accepte la tension d'un autre module pour contrôler la                                                                                                 de glisser le long de la longueur du cas. Les plaques filetées à déplacement libre
+                                                                                      10. 3RD ROW TIMING – Étant donné que de nombreux utilisateurs utiliseront le        permettent un positionnement précis du module, mais chaque plaque doit être
+   fréquence de l'oscillateur.                                                            960 en tant que séquenceur à 8 ou 16 étages (via le module 962), la 3e rangée   positionnée approximativement par rapport aux trous de montage de votre
+3. OSCILLATOR OUTPUT – Envoyez le signal de l'oscillateur via un câble TS                 peut également être utilisée pour contrôler la synchronisation de chaque        module avant de fixer les vis.
+   de 3,5 mm.                                                                             étape. Mettez l'interrupteur en position ON et ajustez le troisième bouton de
+4. IN – Activez n'importe quel étage via un déclencheur de tension externe                chaque étage pour allonger ou raccourcir la durée.
+   (V-trig). Notez qu'une étape IN ne peut pas être assignée à une autre étape OUT.   11. SHIFT – Contrôlez le décalage via une source externe ou manuellement avec
+5. OUT – Envoyez le signal de déclenchement de tension (V-trig) à un                      le bouton.
+   autre module.
+6. SET – Activez manuellement une étape. En cas d'erreur de séquencement,
+   appuyez sur n'importe quel bouton SET pour réinitialiser à une étape et rétablir
+   le fonctionnement normal.
+7. STAGE MODE – Dans le réglage Normal, l'étape exécute son cycle et passe
+   à l'étape suivante. La sélection du paramètre Skip contournera l'étape et la
+   sélection de Stop arrêtera la séquence. Un 9ème étage existe pour continuer
+   la séquence (Skip) ou arrêter la séquence à l'étape 9 qui rend la sortie de
+   l'étage 9 active. Chaque fois que l'étage 9 devient actif, l'oscillateur est
+   automatiquement désactivé.
+16     960 SEQUENTIAL CONTROLLER                                                                                                                                           Quick Start Guide   17
+
+
+Fonctionnement en 24 étapes
+
+
+
+
+                                                                                                                                                      OUT TO
+                                                                                                                                                      ANOTHER
+                                                                                                                                                      MODULE
+
+
+
+
+El propósito principal del módulo de conmutación secuencial 962 es seleccionar          5. Ajuste la escala de baja frecuencia del oscilador 960 de la siguiente manera:
+alternativamente entre las 3 filas de salida del 960 para crear una secuencia de            a. Aplique exactamente -2,0 V CC al enchufe CONTROL INPUT (se puede
+24 etapas. Conecta el jack de salida del disparador de la etapa 1 a la entrada                 usar un módulo 921A para suministrar -2,00 V CC o usar una fuente
+SHIFT del 962. Conecta las 3 filas de salida A, B, C del 960 a las 3 entradas SIG del          similar de voltaje estable de baja impedancia).
+962. Ahora la salida del 962 será la salida del secuenciador de 24 etapas, o dejará
+fuera el cable de conexión de la fila C para 16 pasos.                                      b. Ajuste el potenciómetro 960 LOW END ADJ a 25 Hz, luego retire la
+                                                                                               entrada de -2,00 V y reajuste el 960 FREQ VERNIER a 100 Hz.
+Procedimiento de ajuste                                                                     c. Repita este ciclo hasta que tanto 100 Hz como 25 Hz tengan una
+                                                                                               precisión de ± 1 Hz cuando el -2,00 VCC esté conectado y desconectado
+1. Encienda el módulo 960 y presione el botón OSC ON. Deje que la unidad se                    del enchufe CONTROL INPUT.
+   caliente durante unos minutos.
+2. Prepare los siguientes ajustes de control:                                           6. Configure la frecuencia alta máxima del oscilador 960 de la siguiente manera:
+     a. Ponga el interruptor de CONTROL DE TIEMPO DE 3RD FILA en apagado.                   a. Asegúrese de que no haya ningún conector conectado a CONTROL INPUT.
+     b. Coloque el interruptor giratorio de FRECUENCIA en 6 en la escala.                   b. Ajuste el FREQUENCY VERNIER completamente en el sentido de las
+                                                                                               agujas del reloj (10 en la escala).
+     c. Asegúrese de que no haya ningún conector conectado a la ENTRADA DE
+        CONTROL del oscilador.                                                              c. Ajuste el trimmer FREQUENCY ADJUST para establecer exactamente 500
+                                                                                               Hz en la SALIDA DEL OSCILADOR.
+3. Configure el VERNIER DE FRECUENCIA para exactamente 100 Hz en la SALIDA                  d. Aplique exactamente +2.0 VCC al conector CONTROL INPUT (esto puede
+   DEL OSCILADOR medida con un medidor de frecuencia preciso y ajuste el                       detener el funcionamiento del oscilador).
+   AJUSTE DEL CICLO DE TRABAJO para un ciclo de trabajo del 90%.
+                                                                                            e. Ajuste el potenciómetro FREQ STOP ADJ hasta que el oscilador comience
+4. Ajuste la escala de alta frecuencia del oscilador 960 de la siguiente manera:               a funcionar y establezca la frecuencia máxima en alrededor de 550 Hz.
+     a. Aplique exactamente +2.0 VCC al enchufe CONTROL INPUT (se puede                     f.   Desconecte la ENTRADA DE CONTROL +2.0 VDC y verifique que la
+        usar un módulo 921A para suministrar +2.0 VCC o usar una fuente                          frecuencia del oscilador sea de 500 Hz. Ajuste el potenciómetro
+        similar de voltaje estable de baja impedancia).                                          FREQUENCY ADJUST si es necesario.
+     b. Ajuste el potenciómetro 960 SCALE ADJ a 400 Hz, luego retire la entrada             g. Aplique exactamente +2.0 VCC a la toma CONTROL INPUT, si el oscilador
+        de +2,00 V y reajuste el 960 FREQ VERNIER a 100 Hz.                                    permanece funcionando, el recorte está completo. Si no es así, repita
+     c. Repita este ciclo hasta que tanto 100 Hz como 400 Hz tengan una                        según sea necesario.
+        precisión de ± 1 Hz cuando el +2,00 VCC esté conectado y desconectado
+        del enchufe CONTROL INPUT.
+18     960 SEQUENTIAL CONTROLLER                                                                                                                                                                                                                                                                                  Quick Start Guide       19
+
+
+960 SEQUENTIAL CONTROLLER Bedienelemente                                                                                                                                     Netzanschluss
+(DE) Bedienelemente
+
+                                  (1)                            (8)                                                              (9)
+
+
+
+
+                                                                                                                                                                             Das Modul wird mit dem erforderlichen Stromkabel für den Anschluss an               uitgelijnd met de opening in de socket, zodat deze niet verkeerd kan worden
+                                                                                                                                                                             ein Standard-Eurorack-Stromversorgungssystem geliefert. Befolgen Sie                geplaatst. Als de voeding geen contactdoos met sleutel heeft, zorg er dan
+                                                                                                                                                                             diese Schritte, um das Modul mit Strom zu versorgen. Es ist einfacher,              voor dat pen 1 (-12 V) met de rode streep op de kabel wordt georiënteerd.
+                                                                                                                                                                             diese Verbindungen herzustellen, bevor das Modul in ein Rackgehäuse             3. Stecken Sie den 10-poligen Stecker in die Buchse auf der Rückseite
+                                                                                                                                                                             eingebaut wurde.                                                                    des Moduls. Der Anschluss verfügt über eine Lasche, die zur korrekten
+                                                                                                                                                                             1. Schalten Sie das Netzteil oder das Rackgehäuse aus und ziehen Sie das           Ausrichtung an der Buchse ausgerichtet wird.
+                                                                                                                                                                                  Netzkabel ab.                                                              4. Nachdem beide Enden des Netzkabels fest angeschlossen wurden,
+                                                                                                                                                                             2. Steek de 16-pins connector van de voedingskabel in de aansluiting op de         können Sie das Modul in einem Gehäuse montieren und die
+                                                                                                                                                                                 voedingseenheid of rekbehuizing. De connector heeft een lipje dat wordt         Stromversorgung einschalten.
+                      (2) (3)                                      (4) (5)                  (6) (7)                              (10) (11)
+
+1. OSCILLATOR – Wählen Sie den breiten Oszillatorbereich mit dem                      8. VOLTAGE CONTROLS – Passen Sie die Spannung für jede Stufe an.                       Installation
+   Frequenzbereichsknopf aus und stellen Sie die Feinabstimmung mit dem                   Die zugehörige LED leuchtet, um die aktuell aktive Stufe anzuzeigen.               Die erforderlichen Schrauben sind im Lieferumfang des Moduls für die Montage    Halten Sie das Modul so gegen die Eurorack-Schienen, dass jedes der
+   Frequenzvernetzungsknopf ein. Aktivieren oder deaktivieren Sie den                 9. OUTPUT SECTION – Senden Sie die Spannung von den 8 Stufen an andere                 in einem Eurorack-Gehäuse enthalten. Schließen Sie das Netzkabel vor der        Befestigungslöcher mit einer Gewindeschiene oder einer Gewindeplatte
+   Oszillator manuell mit den OSC ON- und OFF-Tasten oder schließen Sie                   Module. Die Ausgänge können mit den zugehörigen Reglern um den Faktor              Montage an.                                                                     ausgerichtet ist. Bringen Sie die Schrauben teilweise an, um zu beginnen.
+   externe Gate-Signale an, um den Ein / Aus-Status zu steuern.                           1, 2 oder 4 skaliert werden.                                                                                                                                       Dadurch können Sie die Position geringfügig anpassen, während Sie alle
+                                                                                                                                                                             Abhängig vom Rack-Gehäuse kann es eine Reihe von festen Löchern geben,
+2. CONTROL INPUT – Akzeptiert die Spannung eines anderen Moduls zur                   10. 3RD ROW TIMING – Da viele Benutzer den 960 als 8-stufigen oder 16-stufigen                                                                                         ausrichten. Ziehen Sie die Schrauben fest, nachdem die endgültige Position
+                                                                                                                                                                             die entlang der Länge des Gehäuses 2 PS voneinander entfernt sind, oder eine
+   Steuerung der Oszillatorfrequenz.                                                      Sequenzer (über das 962-Modul) ausführen, kann die 3. Reihe alternativ zur                                                                                         festgelegt wurde.
+                                                                                                                                                                             Schiene, mit der einzelne Gewindeplatten entlang der Länge des Gehäuses
+3. OSCILLATOR OUTPUT – Senden Sie das Oszillatorsignal über ein                           Steuerung des Timings jeder Stufe verwendet werden. Stellen Sie den Schalter auf   gleiten können. Die frei beweglichen Gewindeplatten ermöglichen eine präzise
+   3,5 mm TS-Kabel.                                                                       ON und stellen Sie den 3. Knopf jeder Stufe ein, um die Dauer zu verlängern oder   Positionierung des Moduls. Jede Platte sollte jedoch in ungefährem Verhältnis
+4. IN – Aktivieren Sie eine beliebige Stufe über einen externen Spannungstrigger          zu verkürzen.                                                                      zu den Befestigungslöchern in Ihrem Modul positioniert werden, bevor Sie die
+   (V-Trigger). Beachten Sie, dass eine Stufe IN nicht auf eine andere Stufe OUT      11. SHIFT – Steuern Sie die Schaltung über eine externe Quelle oder manuell mit        Schrauben anbringen.
+   gepatcht werden kann.                                                                  der Taste.
+5. OUT – Senden Sie das Spannungsauslösesignal (V-Trigger) an ein anderes Modul.
+6. SET – Aktivieren Sie eine Bühne manuell. Drücken Sie im Falle eines
+   Sequenzierungsfehlers eine beliebige SET-Taste, um auf eine Stufe zurückzusetzen
+   und den normalen Betrieb wiederherzustellen.
+7. STAGE MODE – In der Einstellung Normal führt die Stufe ihren Zyklus aus und
+   fährt mit der nächsten Stufe fort. Durch Auswahl der Einstellung Überspringen
+   wird die Bühne umgangen, und durch Auswahl von Stopp wird die Sequenz
+   gestoppt. Es gibt eine 9. Stufe, um die Sequenz fortzusetzen (Überspringen) oder
+   die Sequenz in Stufe 9 zu stoppen, wodurch der Ausgang der Stufe 9 aktiv wird.
+   Immer wenn Stufe 9 aktiv wird, wird der Oszillator automatisch ausgeschaltet.
+20     960 SEQUENTIAL CONTROLLER                                                                                                                                   Quick Start Guide   21
+
+
+24-stufiger Betrieb
+
+
+
+
+                                                                                                                                                OUT TO
+                                                                                                                                                ANOTHER
+                                                                                                                                                MODULE
+
+
+
+
+Der Hauptzweck des sequentiellen Schaltmoduls 962 besteht darin, abwechselnd            b. Trimmen Sie den 960 LOW END ADJ-Trimmer auf 25 Hz, entfernen Sie
+zwischen den drei Ausgangszeilen des 960 zu wählen, um eine 24-stufige Sequenz             dann den -2,00 V-Eingangund stellen Sie den 960 FREQ VERNIER erneut
+zu erstellen. Patchen Sie die Trigger-OUT-Buchse von Stufe 1 in den SHIFT-Eingang          auf 100 Hz ein.
+des 962. Patchen Sie die 3 Ausgangsreihen A, B, C vom 960 auf die 3 SIG-Eingänge        c. Wiederholen Sie diesen Zyklus, bis sowohl 100 Hz als auch 25 Hz auf
+des 962. Jetzt ist der Ausgang des 962 der 24-stufige Sequenzerausgang, oder               ± 1 Hz genau sind, wenn die-2,00 VDC in die Buchse CONTROL INPUT
+lassen Sie das Patchkabel der C-Reihe für 16 Schritte weg.                                 eingesteckt und wieder herausgezogen werden.
+
+Abstimmungsverfahren                                                                6. Stellen Sie die maximale Hochfrequenz des 960-Oszillators wie folgt ein:
+1. Schalten Sie das 960-Modul ein und drücken Sie die OSC ON-Taste. Lassen Sie          a. Stellen Sie sicher, dass keine Buchse an den STEUEREINGANG
+   das Gerät einige Minuten warmlaufen.                                                    angeschlossen ist.
+2. Bereiten Sie die folgenden Steuerungseinstellungen vor:                              b. Stellen Sie den FREQUENCY VERNIER vollständig im Uhrzeigersinn ein
+                                                                                           (10 auf der Skala).
+     a. Stellen Sie den Schalter 3RD ROW CONTROL OF TIMING auf OFF.
+                                                                                        c. Stellen Sie den Trimmer FREQUENCY ADJUST so ein, dass am OSCILLATOR
+     b. Stellen Sie den FREQUENCY-Drehschalter auf der Waage auf 6.                        OUTPUT genau 500 Hz eingestellt sind.
+     c. Stellen Sie sicher, dass keine Buchse an den STEUEREINGANG des                  d. Legen Sie genau +2,0 VDC an die CONTROL INPUT-Buchse an (dies kann
+        Oszillators angeschlossen ist.                                                     den Oszillator stoppen).
+3. Stellen Sie den FREQUENCY VERNIER am OSCILLATOR OUTPUT auf genau 100 Hz              e. Stellen Sie den FREQ STOP ADJ-Trimmer so ein, dass der Oszillator
+   ein, gemessen mit einem genauen Frequenzmesser, und stellen Sie den DUTY                zu laufen beginnt, und stellen Sie die maximale Frequenz auf ca.
+   CYCLE ADJ auf 90% Einschaltdauer ein.                                                   550 Hz ein.
+4. Passen Sie die Hochfrequenzskalierung des 960-Oszillators wie folgt an:              f.   Trennen Sie den +2.0 VDC CONTROL INPUT und überprüfen Sie, ob die
+                                                                                             Oszillatorfrequenz 500 Hz beträgt. Passen Sie den Trimmer FREQUENCY
+     a. Legen Sie genau +2,0 VDC an die CONTROL INPUT-Buchse an                              ADJUST bei Bedarf an.
+        (Mit einem 921A-Modul können Sie+2,0 VDC versorgen oder eine
+        ähnliche niederohmige stabile Spannungsquelle verwenden).                       g. Legen Sie genau +2,0 VDC an die CONTROL INPUT- Buchse an.
+                                                                                           Wenn der Oszillator weiterläuft, ist das Trimmen abgeschlossen.
+     b. Trimmen Sie den 960 SCALE ADJ-Trimmer auf 400 Hz, entfernen Sie                    Wenn nicht, wiederholen Sie den Vorgang nach Bedarf.
+        dann den +2,00 V-Eingang und stellen Sie den 960 FREQ VERNIER
+        erneut auf 100 Hz ein.
+     c. Wiederholen Sie diesen Zyklus, bis sowohl 100 Hz als auch 400 Hz auf
+        ± 1 Hz genau sind, wenn die +2,00 VDC in die Buchse CONTROL INPUT
+        eingesteckt und wieder herausgezogen werden.
+
+5. Passen Sie die Niederfrequenzskalierung des 960-Oszillators wie folgt an:
+     a. Legen Sie genau -2,0 VDC an die CONTROL INPUT- Buchse an (Ein 921A-
+        Modul kann zur Versorgungvon -2,00 VDC verwendet werden oder eine
+        ähnliche niederohmige stabile Spannungsquelle verwenden).
+22     960 SEQUENTIAL CONTROLLER                                                                                                                                                                                                                                                                                  Quick Start Guide        23
+
+
+960 SEQUENTIAL CONTROLLER Controles                                                                                                                                     Conexão de Força
+(PT) Controles
+
+                                 (1)                            (8)                                                            (9)
+
+
+
+
+                                                                                                                                                                        O módulo vem com o cabo de alimentação necessário para conectar a um sistema            com a lacuna no soquete, portanto, não pode ser inserido incorretamente. Se a
+                                                                                                                                                                        de fonte de alimentação Eurorack padrão. Siga estas etapas para conectar a              fonte de alimentação não tiver um soquete chaveado, certifique-se de orientar
+                                                                                                                                                                        alimentação ao módulo. É mais fácil fazer essas conexões antes que o módulo             o pino 1 (-12 V) com a faixa vermelha no cabo.
+                                                                                                                                                                        seja montado em um gabinete de rack.                                                3. Insira o conector de 10 pinos no soquete na parte traseira do módulo.
+                                                                                                                                                                        1. Desligue a fonte de alimentação ou o gabinete do rack e desconecte o cabo de        O conector possui uma guia que se alinha ao soquete para orientação correta.
+                                                                                                                                                                             alimentação.                                                                   4. Depois que as duas extremidades do cabo de alimentação estiverem
+                                                                                                                                                                        2. Insira o conector de 16 pinos do cabo de alimentação no soquete da fonte de         firmemente conectadas, você pode montar o módulo em um gabinete e ligar a
+                                                                                                                                                                            alimentação ou no gabinete do rack. O conector possui uma aba que se alinhará       fonte de alimentação.
+                      (2) (3)                                     (4) (5)                 (6) (7)                             (10) (11)
+                                                                                                                                                                        Instalação
+1. OSCILLATOR – Selecione a faixa ampla do oscilador com o botão Faixa de           8. VOLTAGE CONTROLS – Ajuste a tensão para cada estágio. O LED associado            Os parafusos necessários estão incluídos com o módulo para montagem em uma          Segure o módulo contra os trilhos Eurorack de modo que cada um dos orifícios
+   frequência e ajuste com o botão Vernier de frequência. Ative ou desative o           acenderá para indicar o estágio ativo no momento.                               caixa Eurorack. Conecte o cabo de alimentação antes da montagem.                    de montagem estejam alinhados com um trilho ou placa rosqueada. Prenda
+   oscilador manualmente com os botões OSC ON e OFF, ou conecte sinais              9. OUTPUT SECTION – Envie a tensão dos 8 estágios para outros módulos. As saídas                                                                                        os parafusos parcialmente para começar, o que permitirá pequenos ajustes
+   de porta externos para controlar o status ligado / desligado.                        podem ser escaladas com os botões associados por um fator de 1, 2 ou 4.         Dependendo da caixa do rack, pode haver uma série de orifícios fixos espaçados
+                                                                                                                                                                                                                                                            no posicionamento enquanto você os alinha. Após a posição final ter sido
+2. CONTROL INPUT – Aceita tensão de outro módulo para controlar a frequência                                                                                            de 2 HP ao longo do comprimento da caixa, ou uma trilha que permite que placas
+                                                                                    10. 3RD ROW TIMING – Uma vez que muitos usuários irão executar o 960 como um                                                                                            estabelecida, aperte os parafusos.
+   do oscilador.                                                                                                                                                        roscadas individuais deslizem ao longo do comprimento da caixa. As placas
+                                                                                        sequenciador de 8 ou 16 estágios (através do módulo 962), a 3ª linha pode ser   roscadas de movimento livre permitem o posicionamento preciso do módulo,
+3. OSCILLATOR OUTPUT – Envie o sinal do oscilador via cabo TS de 3,5 mm.                usada alternativamente para controlar o tempo de cada estágio. Mova a chave     mas cada placa deve ser posicionada em uma relação aproximada com os orifícios
+4. IN – Ative qualquer estágio por meio de um gatilho de tensão externa (V-trig).       para a posição ON e ajuste o terceiro botão de cada estágio para aumentar ou    de montagem em seu módulo antes de prender os parafusos.
+   Observe que um estágio IN não pode ser patcheado para outro estágio OUT.             diminuir a duração.
+5. OUT – Envie o sinal de disparo de tensão (V-trig) para outro módulo.             11. SHIFT – Controle a mudança através de uma fonte externa ou manualmente
+                                                                                        com o botão.
+6. SET – Ative um estágio manualmente. No caso de um erro de sequenciamento,
+   pressione qualquer botão SET para redefinir para um estágio e restaurar a
+   operação normal.
+7. STAGE MODE – Na configuração Normal, o estágio executa seu ciclo e
+   segue para o próximo estágio. Selecionar a configuração Pular irá ignorar
+   o estágio, e selecionar Parar irá interromper a sequência. Existe um 9 º
+   estágio para continuar a sequência (Pular) ou interromper a sequência no
+   estágio 9, o que torna a saída do estágio 9 ativa. Sempre que o estágio 9 se
+   torna ativo, o oscilador é automaticamente desligado.
+24     960 SEQUENTIAL CONTROLLER                                                                                                                                           Quick Start Guide   25
+
+
+Operação de 24 estágios
+
+
+
+
+                                                                                                                                                      OUT TO
+                                                                                                                                                      ANOTHER
+                                                                                                                                                      MODULE
+
+
+
+
+El propósito principal del módulo de conmutación secuencial 962 es seleccionar          5. Ajuste la escala de baja frecuencia del oscilador 960 de la siguiente manera:
+alternativamente entre las 3 filas de salida del 960 para crear una secuencia de            a. Aplique exactamente -2,0 V CC al enchufe CONTROL INPUT (se puede
+24 etapas. Conecta el jack de salida del disparador de la etapa 1 a la entrada                 usar un módulo 921A para suministrar -2,00 V CC o usar una fuent
+SHIFT del 962. Conecta las 3 filas de salida A, B, C del 960 a las 3 entradas SIG del          similar de voltaje estable de baja impedancia).
+962. Ahora la salida del 962 será la salida del secuenciador de 24 etapas, o dejará
+fuera el cable de conexión de la fila C para 16 pasos.                                      b. Ajuste el potenciómetro 960 LOW END ADJ a 25 Hz, luego retire la
+                                                                                               entrada de -2,00 V y reajuste el 960 FREQ VERNIER a 100 Hz.
+Procedimiento de ajuste                                                                     c. Repita este ciclo hasta que tanto 100 Hz como 25 Hz tengan una
+                                                                                               precisión de ± 1 Hz cuando el -2,00 VCC esté conectado y desconectado
+1. Encienda el módulo 960 y presione el botón OSC ON. Deje que la unidad se                    del enchufe CONTROL INPUT.
+   caliente durante unos minutos.
+2. Prepare los siguientes ajustes de control:                                           6. Configure la frecuencia alta máxima del oscilador 960 de la siguiente manera:
+     a. Ponga el interruptor de CONTROL DE TIEMPO DE 3RD FILA en apagado.                   a. Asegúrese de que no haya ningún conector conectado a CONTROL INPUT.
+     b. Coloque el interruptor giratorio de FRECUENCIA en 6 en la escala.                   b. Ajuste el FREQUENCY VERNIER completamente en el sentido de las
+                                                                                               agujas del reloj (10 en la escala).
+     c. Asegúrese de que no haya ningún conector conectado a la ENTRADA DE
+        CONTROL del oscilador.                                                              c. Ajuste el trimmer FREQUENCY ADJUST para establecer exactamente
+                                                                                               500 Hz en la SALIDA DEL OSCILADOR.
+3. Configure el VERNIER DE FRECUENCIA para exactamente 100 Hz en la SALIDA                  d. Aplique exactamente +2.0 VCC al conector CONTROL INPUT (esto puede
+   DEL OSCILADOR medida con un medidor de frecuencia preciso y ajuste el                       detener el funcionamiento del oscilador).
+   AJUSTE DEL CICLO DE TRABAJO para un ciclo de trabajo del 90%.
+                                                                                            e. Ajuste el potenciómetro FREQ STOP ADJ hasta que el oscilador comience
+4. Ajuste la escala de alta frecuencia del oscilador 960 de la siguiente manera:               a funcionar y establezca la frecuencia máxima en alrededor de 550 Hz.
+     a. Aplique exactamente +2.0 VCC al enchufe CONTROL INPUT (se puede                     f.   Desconecte la ENTRADA DE CONTROL +2.0 VDC y verifique que la
+        usar un módulo 921A para suministrar +2.0 VCC o usar una fuente                          frecuencia del oscilador sea de 500 Hz. Ajuste el potenciómetro
+        similar de voltaje estable de baja impedancia).                                          FREQUENCY ADJUST si es necesario.
+     b. Ajuste el potenciómetro 960 SCALE ADJ a 400 Hz, luego retire la entrada             g. Aplique exactamente +2.0 VCC a la toma CONTROL INPUT, si el oscilador
+        de +2,00 V y reajuste el 960 FREQ VERNIER a 100 Hz.                                    permanece funcionando, el recorte está completo. Si no es así,
+     c. Repita este ciclo hasta que tanto 100 Hz como 400 Hz tengan una                        repita según sea necesario.
+        precisión de ± 1 Hz cuando el +2,00 VCC esté conectado y desconectado
+        del enchufe CONTROL INPUT.
+26     960 SEQUENTIAL CONTROLLER                                                                                                                                                                                                                                                                                        Quick Start Guide          27
+
+
+960 SEQUENTIAL CONTROLLER Controlli                                                                                                                                    Connessione di Alimentazione
+(IT) Controlli
+
+                                 (1)                           (8)                                                            (9)
+
+
+
+
+                                                                                                                                                                       Il modulo viene fornito con il cavo di alimentazione necessario per il collegamento a       errato. Se l'alimentatore non dispone di una presa con chiave, assicurarsi di
+                                                                                                                                                                       un sistema di alimentazione Eurorack standard. Seguire questi passaggi per collegare        orientare il pin 1 (-12 V) con la striscia rossa sul cavo.
+                                                                                                                                                                       l'alimentazione al modulo. È più facile effettuare questi collegamenti prima che il     3. Inserire il connettore a 10 pin nella presa sul retro del modulo. Il connettore
+                                                                                                                                                                       modulo sia stato montato in un case rack.                                                  ha una linguetta che si allineerà con la presa per il corretto orientamento.
+                                                                                                                                                                       1. Spegnere l'alimentatore o il case del rack e scollegare il cavo di alimentazione.   4. Dopo che entrambe le estremità del cavo di alimentazione sono state
+                                                                                                                                                                       2. Inserire il connettore a 16 pin del cavo di alimentazione nella presa                   fissate saldamente, è possibile montare il modulo in una custodia e
+                                                                                                                                                                          sull'alimentatore o sul case del rack. Il connettore ha una linguetta che si            accendere l'alimentatore.
+                                                                                                                                                                          allineerà con lo spazio nella presa, quindi non può essere inserito in modo
+                      (2) (3)                                    (4) (5)                  (6) (7)                            (10) (11)
+                                                                                                                                                                       Installazione
+1. OSCILLATOR – Seleziona l'ampia gamma dell'oscillatore con la manopola            8. VOLTAGE CONTROLS – Regola la tensione per ogni fase. Il LED associato si        Le viti necessarie sono incluse con il modulo per il montaggio in una custodia          Tenere il modulo contro le guide Eurorack in modo che ciascuno dei fori
+   Frequency Range e sintonizza con la manopola Frequency Vernier.                      accenderà per indicare la fase attualmente attiva.                             Eurorack. Collegare il cavo di alimentazione prima del montaggio.                       di montaggio sia allineato con una guida filettata o una piastra filettata.
+   Attiva o disattiva manualmente l'oscillatore con i pulsanti OSC ON e             9. OUTPUT SECTION – Inviare la tensione dagli 8 stadi ad altri moduli.                                                                                                     Attaccare le viti in parte per iniziare, il che consentirà piccole regolazioni al
+   OFF oppure collega segnali di gate esterni per controllare lo stato di               Le uscite possono essere scalate con le manopole associate di un fattore       A seconda del case del rack, potrebbero esserci una serie di fori fissi distanziati
+                                                                                                                                                                                                                                                               posizionamento mentre le si allineano tutte. Dopo aver stabilito la posizione
+   attivazione / disattivazione.                                                        1, 2 o 4.                                                                      di 2 HP l'uno dall'altro lungo la lunghezza del case, o un binario che consente
+                                                                                                                                                                                                                                                               finale, serrare le viti.
+2. CONTROL INPUT – Accetta la tensione da un altro modulo per controllare                                                                                              alle singole piastre filettate di scorrere lungo la lunghezza del case. Le piastre
+                                                                                    10. 3RD ROW TIMING – Poiché molti utenti eseguiranno il 960 come un                filettate a movimento libero consentono un posizionamento preciso del modulo,
+   la frequenza dell'oscillatore.                                                       sequencer a 8 o 16 stadi (tramite il modulo 962), la 3a riga può essere        ma ciascuna piastra deve essere posizionata in relazione approssimativa con i fori
+3. OSCILLATOR OUTPUT – Invia il segnale dell'oscillatore tramite cavo TS                utilizzata in alternativa per controllare i tempi di ogni stadio. Spostare     di montaggio nel modulo prima di fissare le viti.
+   da 3,5 mm.                                                                           l'interruttore in posizione ON e regolare la terza manopola di ogni fase per
+4. IN – Attiva qualsiasi stadio tramite un trigger di tensione esterno (V-trig).        allungare o ridurre la durata.
+   Notare che uno stage IN non può essere assegnato a un altro stage OUT.           11. SHIFT – Controllare il cambio tramite una sorgente esterna o manualmente
+5. OUT – Inviare il segnale di trigger di tensione (V-trig) a un altro modulo.          con il pulsante.
+6. SET – Attiva manualmente una fase. In caso di errore di sequenza, premere
+   un qualsiasi pulsante SET per ripristinare una fase e ripristinare il
+   normale funzionamento.
+7. STAGE MODE – Nell'impostazione Normale, la fase esegue il suo ciclo e
+   procede alla fase successiva. Selezionando l'impostazione Salta si ignora la
+   fase e selezionando Arresta si interromperà la sequenza. Esiste un 9 ° stadio
+   per continuare la sequenza (Salta) o Arresta la sequenza allo stadio 9 che
+   rende attiva l'uscita dello stadio 9. Ogni volta che la fase 9 diventa attiva,
+   l'oscillatore si spegne automaticamente.
+28     960 SEQUENTIAL CONTROLLER                                                                                                                                              Quick Start Guide   29
+
+
+Funzionamento a 24 fasi
+
+
+
+
+                                                                                                                                                       OUT TO
+                                                                                                                                                       ANOTHER
+                                                                                                                                                       MODULE
+
+
+
+
+Lo scopo principale del modulo di commutazione sequenziale 962 è quello                    5. Ottimizza il ridimensionamento delle basse frequenze dell'oscillatore
+di selezionare alternativamente tra le 3 file di uscita del 960 per creare una                960 come segue:
+sequenza a 24 fasi. Collega il jack trigger OUT dallo stadio 1 all'ingresso SHIFT del          a. Applicare esattamente -2,0 V CC alla presa CONTROL INPUT (un modulo
+962. Associa le 3 file di output A, B, C dal 960 ai 3 ingressi SIG del 962. Ora l'uscita          921A può essere utilizzato per fornire -2,00 V CC o utilizzare una
+del 962 sarà l'uscita del sequencer a 24 stadi, oppure tralascia il cavo patch della              sorgente di tensione stabile a bassa impedenza simile).
+riga C per 16 passaggi.
+                                                                                               b. Regolare il trimmer 960 LOW END ADJ per impostare 25 Hz, quindi
+                                                                                                  rimuovere l'ingresso -2,00 V e regolare nuovamente il 960 FREQ VERNIER
+Procedura di sintonizzazione                                                                      su 100 Hz.
+1. Accendere il modulo 960 e premere il pulsante OSC ON. Lasciare che l'unità si               c. Ripetere questo ciclo fino a quando sia 100 Hz che 25 Hz sono precisi a
+   riscaldi per alcuni minuti.                                                                    ± 1 Hz quando il -2,00 VCC è collegato e fuori dalla presa CONTROL INPUT.
+2. Preparare le seguenti impostazioni di controllo:
+                                                                                           6. Impostare l'alta frequenza massima dell'oscillatore 960 come segue:
+     a. Impostare l'interruttore 3RD ROW CONTROL OF TIMING su off.
+                                                                                               a. Assicurati che nessun jack sia collegato a CONTROL INPUT.
+     b. Impostare il selettore rotativo FREQUENZA su 6 sulla scala.
+                                                                                               b. Regolare il CORSOIO DI FREQUENZA completamente in senso orario
+     c. Assicurati che nessun jack sia collegato all'oscillatore CONTROL INPUT.                   (10 sulla scala).
+3. Impostare il CORRIERE DI FREQUENZA per esattamente 100 Hz all'USCITA                        c. Regolare il trimmer FREQUENCY ADJUST per impostare esattamente
+   DELL'OSCILLATORE misurata con un frequenzimetro accurato e regolare DUTY                       500 Hz all'USCILLATOR OUTPUT.
+   CYCLE ADJ per un ciclo di lavoro del 90%.                                                   d. Applicare esattamente +2,0 VCC alla presa CONTROL INPUT
+4. Metti a punto il ridimensionamento delle alte frequenze dell'oscillatore                       (ciò potrebbe arrestare il funzionamento dell'oscillatore).
+   960 come segue:                                                                             e. Regolare il trimmer FREQ STOP ADJ fino a quando l'oscillatore non inizia
+     a. Applicare esattamente +2,0 V CC alla presa CONTROL INPUT (è possibile                     a funzionare e impostare la frequenza massima a circa 550 Hz.
+        utilizzare un modulo 921A per fornire +2,0 V CC o utilizzare una                       f.   Scollegare il +2.0 VDC CONTROL INPUT e verificare che la frequenza
+        sorgente di tensione stabile a bassa impedenza simile).                                     dell'oscillatore sia 500 Hz. Se necessario, regolare il trimmer
+     b. Regolare il trimmer 960 SCALE ADJ per impostare 400 Hz, quindi                              REGOLAZIONE DELLA FREQUENZA.
+        rimuovere l'ingresso +2,00 V e regolare nuovamente il 960 FREQ                         g. Applicare esattamente +2,0 VDC alla presa CONTROL INPUT,
+        VERNIER su 100 Hz.                                                                        se l'oscillatore rimane in funzione, il trimming è completato.
+     c. Ripetere questo ciclo fino a quando sia 100 Hz che 400 Hz sono                            In caso contrario, ripetere come richiesto.
+        precisi a ± 1 Hz quando il +2,00 VCC è collegato e fuori dalla presa
+        CONTROL INPUT.
+30     960 SEQUENTIAL CONTROLLER                                                                                                                                                                                                                                                                                        Quick Start Guide          31
+
+
+960 SEQUENTIAL CONTROLLER Bediening                                                                                                                                      Stroomaansluiting
+(NL) Bediening
+
+                                  (1)                            (8)                                                            (9)
+
+
+
+
+                                                                                                                                                                         De module wordt geleverd met de benodigde voedingskabel voor aansluiting op                  geplaatst. Als de voeding geen contactdoos met sleutel heeft, zorg er dan voor
+                                                                                                                                                                         een standaard Eurorack-voedingssysteem. Volg deze stappen om de module van                   dat pen 1 (-12 V) met de rode streep op de kabel wordt georiënteerd.
+                                                                                                                                                                         stroom te voorzien. Het is gemakkelijker om deze aansluitingen te maken voordat          3. Steek de 10-pins connector in de aansluiting aan de achterkant van de module.
+                                                                                                                                                                         de module in een rekbehuizing is gemonteerd.                                                De connector heeft een lipje dat uitgelijnd is met de aansluiting voor de
+                                                                                                                                                                         1. Schakel de voeding of de rekbehuizing uit en koppel de voedingskabel los.                juiste oriëntatie.
+                                                                                                                                                                         2. Steek de 16-pins connector van de voedingskabel in de aansluiting op de               4. Nadat beide uiteinden van de voedingskabel stevig zijn bevestigd, kunt u de
+                                                                                                                                                                            voedingseenheid of rekbehuizing. De connector heeft een lipje dat wordt                  module in een hoesje monteren en de voeding inschakelen.
+                                                                                                                                                                            uitgelijnd met de opening in de socket, zodat deze niet verkeerd kan worden
+                       (2) (3)                                     (4) (5)                  (6) (7)                            (10) (11)
+                                                                                                                                                                         Installatie
+1. OSCILLATOR – Selecteer het brede oscillatorbereik met de Frequency                 8. VOLTAGE CONTROLS – Pas de spanning voor elke fase aan. De bijbehorende          De benodigde schroeven worden bij de module geleverd voor montage in een                 Houd de module tegen de Eurorack-rails zodat elk van de montagegaten is
+   Range-knop en stem af met de Frequency Vernier-knop. Schakel de oscillator             LED gaat branden om de momenteel actieve fase aan te geven.                    Eurorack-koffer. Sluit de voedingskabel aan voor montage.                                uitgelijnd met een rail met schroefdraad of een plaat met schroefdraad. Bevestig
+   handmatig in of uit met de OSC ON- en OFF-knoppen, of sluit externe                9. OUTPUT SECTION – Stuur de spanning van de 8 trappen naar andere modules.                                                                                                 de schroeven halverwege om te beginnen, waardoor kleine aanpassingen aan
+   poortsignalen aan om de aan / uit-status te regelen.                                   De uitgangen kunnen met de bijbehorende draaiknoppen worden geschaald          Afhankelijk van de rackbehuizing kan er een reeks vaste gaten zijn die 2 HP uit elkaar
+                                                                                                                                                                                                                                                                  de positionering mogelijk zijn terwijl u ze allemaal op één lijn krijgt. Draai de
+2. CONTROL INPUT – Accepteert spanning van een andere module om de                        met een factor 1, 2 of 4.                                                      liggen over de lengte van de behuizing, of een rail waardoor individuele platen met
+                                                                                                                                                                                                                                                                  schroeven vast nadat de definitieve positie is bepaald.
+   oscillatorfrequentie te regelen.                                                                                                                                      schroefdraad langs de lengte van de behuizing kunnen schuiven. De vrij bewegende
+                                                                                      10. 3RD ROW TIMING – Aangezien veel gebruikers de 960 zullen gebruiken             plaatjes met schroefdraad maken een nauwkeurige positionering van de module
+3. OSCILLATOR OUTPUT – Stuur het oscillatorsignaal via een 3,5 mm TS-kabel.               als een 8-traps of 16-traps sequencer (via de 962-module), kan de 3e rij ook   mogelijk, maar elke plaat moet ongeveer in verhouding tot de montagegaten in uw
+4. IN – Activeer een willekeurige trap via een externe spanningstrigger                   worden gebruikt om de timing van elke trap te regelen. Zet de schakelaar in    module worden geplaatst voordat u de schroeven bevestigt.
+   (V-trig). Merk op dat een stage IN niet kan worden gepatcht naar een andere            de ON-positie en pas de 3e knop van elke fase aan om de duur te verlengen of
+   stage OUT.                                                                             te verkorten.
+5. OUT – Stuur het voltage trigger (V-trig) signaal naar een andere module.           11. SHIFT – Bedien het schakelen via een externe bron of handmatig met
+                                                                                          de knop.
+6. SET – Activeer handmatig een podium. In het geval van een sequencing-fout,
+   drukt u op een willekeurige SET-knop om naar een fase te resetten en de
+   normale werking te herstellen.
+7. STAGE MODE – In de instelling Normaal voert de fase zijn cyclus uit en gaat hij
+   verder naar de volgende fase. Als u de instelling Overslaan selecteert, wordt de
+   fase omzeild en als u Stop selecteert, wordt de reeks gestopt. Er is een 9e
+   fase om de reeks voort te zetten (overslaan) of de reeks te stoppen in fase 9,
+   waardoor de uitgang van fase 9 actief wordt. Telkens wanneer trap 9 actief
+   wordt, wordt de oscillator automatisch uitgeschakeld.
+32     960 SEQUENTIAL CONTROLLER                                                                                                                                                Quick Start Guide   33
+
+
+24-Traps Werking
+
+
+
+
+                                                                                                                                                       OUT TO
+                                                                                                                                                       ANOTHER
+                                                                                                                                                       MODULE
+
+
+
+
+Het belangrijkste doel van de 962 sequentiële schakelaarmodule is om afwisselend        5. Verfijn de lagefrequentie-schaling van de 960 oscillator als volgt:
+te kiezen tussen de 3 outputrijen van de 960 om een reeks van 24 stappen te                 a. Pas exact -2,0 VDC toe op de CONTROL INPUT- aansluiting
+creëren. Verbind de trigger OUT-aansluiting van trap 1 met de SHIFT-ingang van                 (een 921A-module kan worden gebruikt om de -2,00 VDC te voeden of
+de 962. Patch de 3 uitgangsrijen A, B, C van de 960 naar de 3 SIG-ingangen van de              gebruik een gelijkaardige laagohmige stabiele spanningsbron).
+962. Nu is de output van de 962 de output van de 24-traps sequencer, of laat de C-rij
+patchkabel 16 stappen weg.                                                                  b. Trim de 960 LOW END ADJ-trimmer om 25 Hz in te stellen,
+                                                                                               verwijder vervolgens de -2,00 V-ingang en stel de 960 FREQ VERNIER
+                                                                                               opnieuw in op 100 Hz.
+Afstemprocedure                                                                             c. Herhaal deze cyclus totdat zowel 100 Hz als 25 Hz nauwkeurig zijn tot
+1. Schakel de 960-module in en druk op de OSC ON-knop. Laat het apparaat een                   op ± 1 Hz wanneer de -2,00 VDC in en uit de CONTROL INPUT-aansluiting
+   paar minuten opwarmen.                                                                      is gestoken.
+2. Bereid de volgende besturingsinstellingen voor:
+                                                                                        6. Stel de maximale hoge frequentie van de 960 oscillator als volgt in:
+     a. Zet de 3RD ROW CONTROL OF TIMING-schakelaar op uit.
+                                                                                            a. Zorg ervoor dat er geen jack is aangesloten op de CONTROL INPUT.
+     a. Zet de FREQUENCY-draaischakelaar op 6 op de schaal.
+                                                                                            b. Zet de FREQUENCY VERNIER volledig met de klok mee (10 op de schaal).
+     a. Zorg ervoor dat er geen jack is aangesloten op de CONTROL INPUT van
+        de oscillator.                                                                      c. Stel de trimmer FREQUENCY ADJUST in om exact 500 Hz in te stellen op
+                                                                                               de OSCILLATOR-UITGANG.
+3. Stel de FREQUENCY VERNIER in op exact 100 Hz op de OSCILLATOR OUTPUT
+   gemeten met een nauwkeurige frequentiemeter en pas de DUTY CYCLE ADJ                     d. Pas precies +2,0 VDC toe op de CONTROL INPUT-aansluiting (hierdoor
+   aan voor 90% inschakelduur.                                                                 kan de oscillator stoppen).
+4. Verfijn de hoogfrequente schaling van de 960 oscillator als volgt:                       e. Pas de trimmer FREQ STOP ADJ aan totdat de oscillator begint te lopen
+                                                                                               en stel de maximale frequentie in op ongeveer 550 Hz.
+     a. Pas precies +2,0 VDC toe op de CONTROL INPUT-aansluiting
+        (een 921A-module kan worden gebruikt om de +2,0 VDC te voeden                       f.   Koppel de +2,0 VDC CONTROL INPUT los en controleer of de
+        of gebruik een vergelijkbare laagohmige stabiele spanningsbron).                         oscillatorfrequentie 500 Hz is. Pas indien nodig de trimmer FREQUENCY
+                                                                                                 ADJUST aan.
+     b. Trim de 960 SCALE ADJ-trimmer om 400 Hz in te stellen, verwijder
+        vervolgens de +2,00 V-ingang en stel de 960 FREQ VERNIER opnieuw in                 g. Pas precies +2,0 VDC toe op de CONTROL INPUT-aansluiting. Als de
+        op 100 Hz.                                                                             oscillator blijft draaien, is het trimmen voltooid. Als dit niet het geval is,
+                                                                                               herhaal dan zoals vereist.
+     c. Herhaal deze cyclus totdat zowel 100 Hz als 400 Hz nauwkeurig
+        zijn tot op ± 1 Hz wanneer de +2,00 VDC in en uit de CONTROL
+        INPUT-aansluiting is gestoken.
+34     960 SEQUENTIAL CONTROLLER                                                                                                                                                                                                                                                                                              Quick Start Guide       35
+
+
+960 SEQUENTIAL CONTROLLER Kontroller                                                                                                                                            Strömanslutning
+(SE) Kontroller
+
+                                   (1)                              (8)                                                                (9)
+
+
+
+
+                                                                                                                                                                                Modulen levereras med den strömkabel som krävs för att ansluta till ett vanligt          ett nyckeluttag, se till att orientera stift 1 (-12 V) med den röda remsan
+                                                                                                                                                                                Eurorack-nätaggregat. Följ dessa steg för att ansluta ström till modulen. Det är         på kabeln.
+                                                                                                                                                                                lättare att göra dessa anslutningar innan modulen har monterats i ett rackfodral.    3. Sätt i 10-polig kontakt i uttaget på baksidan av modulen. Kontaktdonet har en
+                                                                                                                                                                                1. Stäng av strömmen eller rackhöljet och koppla bort strömkabeln.                     flik som kommer i linje med uttaget för korrekt orientering.
+                                                                                                                                                                                2. Sätt i den 16-poliga kontakten på strömkabeln i uttaget på nätaggregatet          4. När båda ändarna av strömkabeln har anslutits ordentligt kan du montera
+                                                                                                                                                                                   eller rackfodralet. Kontaktdonet har en flik som kommer i linje med springan i       modulen i ett fodral och slå på strömförsörjningen.
+                                                                                                                                                                                   uttaget så att den inte kan sättas in felaktigt. Om strömförsörjningen inte har
+
+                       (2) (3)                                        (4) (5)                  (6) (7)                                (10) (11)
+                                                                                                                                                                                Installation
+                                                                                                                                                                                De nödvändiga skruvarna ingår i modulen för montering i ett Eurorack-fodral.         Håll modulen mot Eurorack-skenorna så att var och en av monteringshålen ligger
+1. OSCILLATOR – Välj det breda oscillatorområdet med Frekvensomfångsknappen              8. VOLTAGE CONTROLS – Justera spänningen för varje steg. Den tillhörande               Anslut strömkabeln före montering.                                                   i linje med en gängad skena eller gängad platta. Fäst skruvarna delvis för att
+   och finjustera med Frekvensomvandlaren. Aktivera eller koppla ur oscillatorn              lysdioden tänds för att indikera det aktuella aktiva steget.                                                                                                            börja, vilket gör det möjligt att justera små positioner medan du justerar dem
+   manuellt med OSC PÅ- och AV-knapparna, eller anslut externa grindsignaler för                                                                                                Beroende på stativhöljet kan det finnas en serie fasta hål som är åtskilda 2
+                                                                                         9. OUTPUT SECTION – Skicka spänningen från de 8 stegen till andra moduler.                                                                                                  alla. När den slutliga positionen har fastställts drar du åt skruvarna.
+   att kontrollera på / av-status.                                                                                                                                              hk längs höljets längd eller ett spår som gör att enskilda gängade plattor kan
+                                                                                             Utgångarna kan skalas med tillhörande vred med en faktor 1, 2 eller 4.
+                                                                                                                                                                                glida längs höljets längd. De fritt rörliga gängade plattorna möjliggör exakt
+2. CONTROL INPUT – Accepterar spänning från en annan modul för att styra                 10. 3RD ROW TIMING – Eftersom många användare kommer att köra 960 som                  positionering av modulen, men varje platta bör placeras i ungefärlig relation till
+   oscillatorfrekvensen.                                                                     en 8-stegs eller 16-stegs sequencer (via 962-modulen) kan den tredje raden         monteringshålen i din modul innan skruvarna fästs.
+3. OSCILLATOR OUTPUT – Skicka oscillatorsignalen via 3,5 mm TS-kabel.                        alternativt användas för att styra tidpunkten för varje steg. Flytta omkopplaren
+4. IN – Aktivera alla steg via en extern spänningsutlösare (V-trig). Observera att ett       till ON-läge och justera varje stegs tredje ratt för att förlänga eller förkorta
+   steg IN inte kan lappas till ett annat steg OUT.                                          varaktigheten.
+5. OUT – Skicka spänningsutlösaren (V-trig) -signalen till en annan modul.               11. SHIFT – Styr växlingen via en extern källa eller manuellt med knappen.
+6. SET – Aktivera ett steg manuellt. I händelse av ett sekvenseringsfel, tryck på
+   valfri SET-knapp för att återställa till ett steg och återställa normal drift.
+7. STAGE MODE – I inställningen Normal kör scenen sin cykel och fortsätter till
+   nästa steg. Att välja Skip-inställningen kommer att gå förbi scenen och genom
+   att välja Stop stoppas sekvensen. Det finns ett nionde steg för att fortsätta
+   sekvensen (Skip) eller Stoppa sekvensen vid steg 9 som gör steg 9-utmatningen
+   aktiv. När steg 9 blir aktiv stängs oscillatorn automatiskt av.
+36     960 SEQUENTIAL CONTROLLER                                                                                                                                      Quick Start Guide   37
+
+
+24-Stegs Operation
+
+
+
+
+                                                                                                                                                 OUT TO
+                                                                                                                                                 ANOTHER
+                                                                                                                                                 MODULE
+
+
+
+
+Huvudsyftet med 962 sekventiell switchmodul är att växelvis välja mellan           5. Finjustera 960-oscillatorns lågfrekventa skalning enligt följande:
+de 3 utgångsraderna på 960 för att skapa en 24-stegssekvens. Patch trigger             a. Anslut exakt -2,0 VDC till CONTROL INPUT-uttaget (En 921A-modul
+OUT-uttaget från steg 1 i SHIFT-ingången på 962. Patch de 3 utgångsraderna                kan användas för att mata -2,00 VDC eller använda en liknande
+A, B, C från 960 till 962: s 3 SIG-ingångar. Nu kommer 962-utgången att vara              lågimpedanskälla med stabil spänning).
+24-stegs sequencer-utgången, eller lämna C-raden patchkabel i 16 steg.
+                                                                                       b. Trimma 960 LOW END ADJ-trimmern för att ställa in 25 Hz, ta sedan bort
+                                                                                          -2,00 V-ingången och justera 960 FREQ VERNIER till 100 Hz.
+Justeringsprocedur                                                                     c. Upprepa denna cykel tills både 100 Hz och 25 Hz är korrekta till ± 1 Hz
+1. Starta 960-modulen och tryck på OSC ON-knappen. Låt enheten värmas upp i               när -2,00 VDC är inkopplad och ut ur CONTROL INPUT-uttaget.
+   några minuter.
+2. Förbered följande kontrollinställningar:                                        6. Ställ in 960-oscillatorns högsta höga frekvens enligt följande:
+     a. Ställ 3RD ROW CONTROL OF TIMING-omkopplaren på av.                             a. Se till att inget uttag är anslutet till CONTROL INPUT.
+     b. Ställ FREQUENCY-vridomkopplaren på 6 på vågen.                                 b. Ställ FREQUENCY VERNIER helt medurs (10 på skalan).
+     c. Se till att inget uttag är anslutet till oscillatorn CONTROL INPUT.            c. Justera FREQUENCY ADJUST-trimmern för att ställa in exakt 500 Hz vid
+                                                                                          OSCILLATORUTGÅNG.
+3. Ställ in FREQUENCY VERNIER för exakt 100 Hz vid OSCILLATOR OUTPUT uppmätt           d. Anslut exakt +2,0 VDC till CONTROL INPUT-uttaget (detta kan stoppa
+   med en exakt frekvensmätare och justera DUTY CYCLE ADJ för 90% arbetscykel.            oscillatorn igång).
+4. Finjustera 960-oscillatorns högfrekventa skalning enligt följande:                  e. Justera FREQ STOP ADJ-trimmern tills oscillatorn börjar köra och ställ in
+     a. Anslut exakt +2,0 VDC till CONTROL INPUT-uttaget (En 921A-modul                   maxfrekvensen till cirka 550 Hz.
+        kan användas för att mata +2,0 VDC eller använda en liknande                   f.   Koppla bort +2.0 VDC-INGÅNGEN och kontrollera att oscillatorfrekvensen
+        lågimpedanskälla med stabil spänning).                                              är 500 Hz. Justera FREQUENCY ADJUST trimmer om det behövs.
+     b. Trimma 960 SCALE ADJ-trimmern för att ställa in 400 Hz, ta sedan bort          g. Applicera exakt +2,0 VDC på CONTROL INPUT-uttaget. Om oscillatorn
+        +2,00 V-ingången och justera 960 FREQ VERNIER till 100 Hz.                        förblir igång är beskärningen klar. Om inte, upprepa efter behov.
+     c. Upprepa denna cykel tills både 100 Hz och 400 Hz är korrekta till ± 1 Hz
+        när +2,00 VDC är inkopplad och ut ur CONTROL INPUT-uttaget.
+38     960 SEQUENTIAL CONTROLLER                                                                                                                                                                                                                                                                             Quick Start Guide          39
+
+
+960 SEQUENTIAL CONTROLLER Sterowanica                                                                                                                                   Podłączenie Zasilania
+(PL) Sterowanica
+
+                                 (1)                            (8)                                                            (9)
+
+
+
+
+                                                                                                                                                                        Do modułu dołączony jest wymagany kabel zasilający do podłączenia do                 gniazda z kluczem, należy zorientować styk 1 (-12 V) z czerwonym paskiem
+                                                                                                                                                                        standardowego systemu zasilania Eurorack. Wykonaj poniższe czynności,                na kablu.
+                                                                                                                                                                        aby podłączyć zasilanie do modułu. Łatwiej jest wykonać te połączenia przed      3. Włóż 10-pinowe złącze do gniazda z tyłu modułu. Złącze ma wypustkę, która
+                                                                                                                                                                        zamontowaniem modułu w obudowie rack.                                               będzie dopasowana do gniazda w celu zapewnienia prawidłowej orientacji.
+                                                                                                                                                                        1. Wyłącz zasilacz lub obudowę szafy i odłącz kabel zasilający.                  4. Po solidnym zamocowaniu obu końców kabla zasilającego można zamontować
+                                                                                                                                                                        2. Włóż 16-stykowe złącze przewodu zasilającego do gniazda w zasilaczu lub w        moduł w obudowie i włączyć zasilacz.
+                                                                                                                                                                           szafie typu Rack. Złącze ma wypustkę, która będzie wyrównana ze szczeliną
+                                                                                                                                                                           w gnieździe, więc nie można jej nieprawidłowo włożyć. Jeśli zasilacz nie ma
+                      (2) (3)                                     (4) (5)                 (6) (7)                             (10) (11)
+                                                                                                                                                                        Instalacja
+1. OSCILLATOR – Wybierz szeroki zakres oscylatora za pomocą pokrętła Frequency      8. VOLTAGE CONTROLS – Dostosuj napięcie na każdym etapie. Odpowiednia dioda         Do modułu dołączone są niezbędne śruby do montażu w skrzynce Eurorack.           Przytrzymaj moduł na szynach Eurorack, tak aby każdy z otworów montażowych
+   Range i dostrój go za pomocą pokrętła Frequency Vernier. Włącz lub wyłącz            LED zaświeci się, wskazując aktualnie aktywny etap.                             Podłącz kabel zasilający przed montażem.                                         był wyrównany z szyną gwintowaną lub płytą gwintowaną. Wkręć śruby
+   oscylator ręcznie za pomocą przycisków OSC ON i OFF lub podłącz zewnętrzne       9. OUTPUT SECTION – Prześlij napięcie z 8 stopni do innych modułów. Wyjścia                                                                                          częściowo, aby rozpocząć, co pozwoli na drobne korekty położenia, gdy wszystkie
+   sygnały bramki, aby kontrolować stan włączenia / wyłączenia.                         można skalować za pomocą powiązanych pokręteł o współczynnik 1, 2 lub 4.        W zależności od obudowy szafy może występować szereg stałych otworów
+                                                                                                                                                                                                                                                         zostaną wyrównane. Po ustaleniu ostatecznego położenia dokręcić śruby.
+2. CONTROL INPUT – Akceptuje napięcie z innego modułu w celu sterowania                                                                                                 rozmieszczonych w odstępach 2 HP na całej długości obudowy lub prowadnica,
+                                                                                    10. 3RD ROW TIMING – Ponieważ wielu użytkowników będzie używać 960 jako             która umożliwia przesuwanie pojedynczych gwintowanych płyt wzdłuż całej
+   częstotliwością oscylatora.                                                          8-stopniowego lub 16-stopniowego sekwencera (poprzez moduł 962), trzeci rząd    obudowy. Swobodnie poruszające się gwintowane płytki umożliwiają precyzyjne
+3. OSCILLATOR OUTPUT – Wyślij sygnał z oscylatora kablem TS 3,5 mm.                     może być alternatywnie używany do sterowania synchronizacją każdego etapu.      ustawienie modułu, ale każda płyta powinna być ustawiona w przybliżeniu w
+4. IN – Aktywować dowolny stopień za pomocą zewnętrznego wyzwalacza                     Przesuń przełącznik do pozycji ON i ustaw trzecie pokrętło każdego etapu, aby   stosunku do otworów montażowych w module przed przykręceniem śrub.
+   napięciowego (V-trig). Zauważ, że etap IN nie może być łączony z innym               wydłużyć lub skrócić czas trwania.
+   etapem OUT.                                                                      11. SHIFT – Sterowanie zmianą biegów za pomocą zewnętrznego źródła lub ręcznie
+5. OUT – Wyślij sygnał wyzwalania napięcia (V-trig) do innego modułu.                   za pomocą przycisku.
+6. SET – Ręcznie aktywuj etap. W przypadku błędu sekwencjonowania, naciśnij
+   dowolny przycisk SET, aby zresetować do etapu i przywrócić normalne działanie.
+7. STAGE MODE – W ustawieniu Normalnym etap wykonuje swój cykl i przechodzi
+   do następnego etapu. Wybranie ustawienia Skip spowoduje ominięcie etapu, a
+   wybranie Stop zatrzyma sekwencję. Istnieje dziewiąty stopień, który kontynuuje
+   sekwencję (pomiń) lub zatrzymuje sekwencję na etapie 9, co powoduje
+   uaktywnienie wyjścia stopnia 9. Za każdym razem, gdy stopień 9 staje się
+   aktywny, oscylator jest automatycznie wyłączany.
+40     960 SEQUENTIAL CONTROLLER                                                                                                                                         Quick Start Guide   41
+
+
+Działanie 24-Stopniowe
+
+
+
+
+                                                                                                                                                 OUT TO
+                                                                                                                                                 ANOTHER
+                                                                                                                                                 MODULE
+
+
+
+
+Głównym celem modułu przełącznika sekwencyjnego 962 jest naprzemienne                5. Dostrój skalowanie niskich częstotliwości oscylatora 960 w następujący sposób:
+wybieranie między 3 rzędami wyjściowymi 960 w celu utworzenia 24-stopniowej              a. Podłącz dokładnie -2,0 VDC do gniazda CONTROL INPUT (moduł 921A
+sekwencji. Połącz wyjście wyzwalacza OUT ze stopnia 1 z wejściem SHIFT 962.                 może być użyty do zasilania -2,00 VDC lub użyć podobnego źródła
+Połącz 3 wyjściowe rzędy A, B, C od 960 do 3 wejść SIG 962. Teraz wyjście 962               stabilnego napięcia o niskiej impedancji).
+będzie 24-stopniowym wyjściem sekwencera lub pominąć kabel połączeniowy
+rzędu C dla 16 kroków.                                                                   b. Przytnij trymer 960 LOW END ADJ, aby ustawić 25 Hz, następnie usuń
+                                                                                            wejście -2,00 V i ustaw ponownie 960 FREQ VERNIER na 100 Hz.
+Procedura strojenia                                                                      c. Powtarzaj ten cykl, aż 100 Hz i 25 Hz osiągną dokładność ± 1 Hz, gdy
+                                                                                            -2,00 VDC jest podłączane i odłączane od gniazda CONTROL INPUT.
+1. Włącz moduł 960 i naciśnij przycisk OSC ON. Pozwól urządzeniu się rozgrzać
+   przez kilka minut.                                                                6. Ustaw maksymalną wysoką częstotliwość oscylatora 960 w następujący sposób:
+2. Przygotuj następujące ustawienia sterowania:                                          a. Upewnij się, że do gniazda CONTROL INPUT nie jest podłączone
+     a. Ustaw przełącznik 3RD ROW CONTROL OF TIMING w położeniu wyłączenia.                 żadne gniazdo.
+     b. Przełącznik obrotowy FREQUENCY ustawić na 6 na skali.                            b. Ustaw VERNIER CZĘSTOTLIWOŚCI całkowicie w prawo (10 na skali).
+     c. Upewnij się, że żadne gniazdo nie jest podłączone do WEJŚCIA                     c. Za pomocą trymera FREQUENCY ADJUST ustaw dokładnie 500 Hz na
+        STERUJĄCEGO oscylatora.                                                             OSCILLATOR OUTPUT.
+                                                                                         d. Przyłożyć dokładnie +2,0 VDC do gniazda CONTROL INPUT (może to
+3. Ustaw WERNIER CZĘSTOTLIWOŚCI na dokładnie 100 Hz na WYJŚCIU                              spowodować zatrzymanie pracy oscylatora).
+   OSCYLATORA mierzonym dokładnym miernikiem częstotliwości i wyreguluj
+                                                                                         e. Reguluj trymer FREQ STOP ADJ, aż oscylator zacznie działać i ustaw
+   REGULACJĘ CYKLU PRACY na 90% cyklu pracy.
+                                                                                            maksymalną częstotliwość na około 550 Hz.
+4. Dostrój skalowanie wysokiej częstotliwości oscylatora 960 w następujący sposób:
+                                                                                         f.   Odłącz WEJŚCIE STERUJĄCE +2,0 VDC i sprawdź, czy częstotliwość
+     a. Podłącz dokładnie +2,0 VDC do gniazda CONTROL INPUT (moduł 921A                       oscylatora wynosi 500 Hz. W razie potrzeby wyreguluj trymer
+        może być użyty do zasilania +2,0 VDC lub użyć podobnego źródła                        FREQUENCY ADJUST.
+        stabilnego napięcia o niskiej impedancji).
+                                                                                         g. Przyłożyć dokładnie +2,0 VDC do gniazda CONTROL INPUT, jeśli oscylator
+     b. Przytnij trymer 960 SCALE ADJ, aby ustawić 400 Hz, następnie usuń                   pozostaje uruchomiony, przycinanie jest zakończone. Jeśli nie, powtórz
+        wejście +2,00 V i ustaw ponownie 960 FREQ VERNIER na 100 Hz.                        w razie potrzeby.
+     c. Powtarzaj ten cykl, aż 100 Hz i 400 Hz osiągną dokładność ± 1 Hz,
+        gdy +2,00 VDC jest podłączane i odłączane od gniazda CONTROL INPUT.
+42    960 SEQUENTIAL CONTROLLER                                                                                                                               Quick Start Guide   43
+
+
+960 SEQUENTIAL CONTROLLER コントロール                                                                 電源接続
+(JP) コントロール
+
+                        (1)          (8)                                 (9)
+
+
+
+
+                                                                                                 モジュールには、標準の Eurorack 電源システムに接続するために     タブが付いているので、間違って挿入することはできません。
+                                                                                                 必要な電源ケーブルが付属しています。次の手順に従って、モジュ          電源装置にキー付きソケットがない場合は、必ずピン 1 (-12 V)
+                                                                                                 ールに電源を接続します。モジュールをラックケースに取り付ける          をケーブルの赤いストライプに向けてください。
+                                                                                                 前に、これらの接続を行う方が簡単です。
+                                                                                                                                       3. モジュールの背面にあるソケットに 10 ピンコネクタを挿入しま
+                                                                                                 1. 電源装置またはラックケースの電源を切り、電源ケーブルを外         す。コネクタには、正しい方向に向けてソケットと位置合わせ
+                                                                                                  します。                                   するタブがあります。
+                                                                                                 2. 電源ケーブルの 16 ピンコネクタを電源装置またはラックケー     4. 電源ケーブルの両端をしっかりと取り付けたら、モジュールを
+                                                                                                  スのソケットに挿入します。コネクタにはソケットの隙間に合う          ケースに取り付けて電源を入れます。
+                (2) (3)               (4) (5)       (6) (7)             (10) (11)
+                                                                                                 インストール
+1. OSCILLATOR – Frequency Range ノブで広いオシレーター範囲を   8. VOLTAGE CONTROLS – 各ステージの電圧を調整します。           必要なネジは、ユーロラックケースに取り付けるためのモジュー         モジュールを Eurorack レールに押し付けて、各取り付け穴がネジ
+   選択し、Frequency Vernier ノブで微調整します。OSC のオンボタ        関連する LED が点灯して、現在アクティブなステージ                  ルに含まれています。取り付ける前に電源ケーブルを接続してく         付きレールまたはネジ付きプレートと揃うようにします。開始の
+     ンとオフボタンを使用してオシレータを手動でオンまたはオ                   を示します。                                        ださい。                                  途中でネジを取り付けます。これにより、すべてのネジを揃えな
+     フにするか、外部ゲート信号を接続してオン/オフステータス                                                                                                      がら、位置を微調整できます。最終位置が決まったら、ネジを締
+                                                 9. OUTPUT SECTION – 8 ステージから他のモジュールに電圧を送        ラックケースによっては、ケースの長さに沿って 2 HP 間隔で配置     めます。
+     を制御します。                                        信します。出力は、関連するノブで 1、2 または 4 倍にスケー             された一連の固定穴、または個々のネジ付きプレートをケースの
+2. CONTROL INPUT – 別のモジュールからの電圧を受け入れて、             リングできます。                                      長さに沿ってスライドできるトラックが存在する場合があります。
+     発振器の周波数を制御します。                                                                              自由に動くネジ付きプレートにより、モジュールを正確に配置でき
+                                                 10. 3RD ROW TIMING – 多くのユーザーが 960 を 8 ステージまたは   ますが、ネジを取り付ける前に、各プレートをモジュールの取り付
+3. OSCILLATOR OUTPUT – 3.5 mm TS ケーブルを介して発振器信号       16 ステージのシーケンサーとして（962 モジュールを介して）            け穴とほぼ同じ位置に配置する必要があります。
+     を送信します。                                         実行するため、3 行目を使用して各ステージのタイミングを制
+4. IN – 外部電圧トリガー（V トリガー）を介して任意のステージ                  御することもできます。スイッチを ON の位置に動かし、各ス
+   をアクティブにします。ステージ IN を別のステージ OUT にパ                 テージの 3 番目のノブを調整して、持続時間を長くしたり短く
+     ッチすることはできないことに注意してください。                       したりします。
+5. OUT – 電圧トリガー（V-trig）信号を別のモジュールに送信し            11. SHIFT – 外部ソースを介して、またはボタンを使用して手動で
+     ます。                                           シフトを制御します。
+6. SET – ステージを手動でアクティブ化します。シーケンスエラ
+   ーが発生した場合は、SET ボタンを押してステージにリセット
+     し、通常の操作に戻します。
+7. STAGE MODE – 通常設定では、ステージはそのサイクルを実行
+     し、次のステージに進みます。スキップ設定を選択するとステ
+     ージがバイパスされ、停止を選択するとシーケンスが停止し
+     ます。シーケンスを続行する（スキップ）か、ステージ 9 でシ
+     ーケンスを停止してステージ 9 の出力をアクティブにするた
+     めに、9 番目のステージが存在します。ステージ 9 がアクティ
+     ブになると、オシレータは自動的にオフになります。
+44    960 SEQUENTIAL CONTROLLER                                                                                Quick Start Guide   45
+
+
+24 段階の操作
+
+
+
+                                                                                              OUT TO
+                                                                                              ANOTHER
+                                                                                              MODULE
+
+
+
+
+962 シーケンシャルスイッチモジュールの主な目的は、960 の 3 つ                    5. 次のように、960 オシレータの低周波数スケーリングを微調整
+の出力行から交互に選択して、24 ステージのシーケンスを作成す                           します。
+ることです。ステージ 1 のトリガーOUT ジャックを 962 の SHIFT 入
+力にパッチします。960 から 962 の 3 つの SIG 入力に 3 つの出力                 a. CONTROL INPUT ジャックに正確に -2.0 VDC を適用します
+行 A、B、C をパッチします。これで、962 の出力は 24 ステージのシ                       (921A モジュールを使用して -2.00 VDC を供給するか、同様
+ーケンサー出力になるか、C 列のパッチケーブルを 16 ステップ省                              の低インピーダンスの安定した電圧源を使用できます)。
+略します。                                                     b. 960 LOW END ADJ トリマーをトリムして 25 Hz に設定して
+                                                             から、-2.00 V 入力を取り外し、960 FREQ VERNIER を 100Hz に再調
+                                                               整します。
+チューニング手順                                                  c. -2.00 VDC が CONTROL INPUT ジャックに抜き差しされたと
+                                                             きに、100 Hz と 25 Hz の両方が ±1 Hz まで正確になる
+1. 960 モジュールの電源を入れ、OSC ON ボタンを押します。ユニ                          まで、このサイクルを繰り返します。
+     ットを数分間ウォームアップします。
+2. 次の制御設定を準備します。                                        6. 960 オシレーターの最大高周波を次のように設定します。
+   a. 3RD ROW CONTROL OF TIMING スイッチをオフに設定します。             a. CONTROL INPUT にジャックが接続されていないことを確認し
+     b. スケールの FREQUENCY ロータリースイッチを 6 に設定します。                   てください。
+
+     c. オシレーターの CONTROL INPUT にジャックが接続されてい                b. 周波数バーニアを時計回りに完全に設定します
+       ないことを確認してください。                                        (目盛りで 10 )。
+                                                          c. 周波数調整トリマーを調整して、オシレーター出力で正
+3. 正確な周波数計で測定されたオシレーター出力で周波数バ                                確に 500 Hz を設定します。
+   ーニアを正確に 100 Hz に設定し、デューティサイクル ADJ を                    d. CONTROL INPUT ジャックに正確に + 2.0 VDC を印加します
+   90% のデューティサイクルに調整します。                                       (これにより、発振器の動作が停止する場合があります)。
+4. 960 発振器の高周波スケーリングを次のように微調整します。                         e. オシレーターが動作を開始するまで FREQ STOP ADJ トリマ
+   a. CONTROL INPUT ジャックに正確に + 2.0 VDC を適用します                ーを調整し、最大周波数を約 550 Hz に設定します。
+       (921A モジュールを使用して +2.0 VDC を供給するか、同様                f.   +2.0 VDC CONTROL INPUT を切断し、発振器 周波数が 500 Hz
+       の低インピーダンスの安定した電圧源を使用できます)。                              であることを確認します。必要に応じて、FREQUENCY ADJUST
+     b. 960 SCALE ADJ トリマーをトリミングして 400 Hz に設定して                トリマーを調整します。
+        から、+ 2.00 V 入力を取り外し、960 FREQ VERNIER を 100 Hz     g. CONTROL INPUT ジャックに正確に +2.0 VDC を印加します。
+       に再調整します。                                                発振器が動作し続ける場合は、トリミングが完了していま
+     c. + 2.00 VDC が CONTROL INPUT ジャックに抜き差 しされたと              す。そうでない場合は、必要に応じて繰り返します。
+        きに、100 Hz と 400 Hz の両方が ±1 Hz まで正確になるま
+       で、このサイクルを繰り返します。
+46    960 SEQUENTIAL CONTROLLER                                                                                                                                    Quick Start Guide   47
+
+
+960 SEQUENTIAL CONTROLLER 控制                                                                        电源连接
+(CN) 控制
+
+                        (1)         (8)                                   (9)
+
+
+
+
+                                                                                                    该模块随附所需的电源线, 用于连接到标准 Eurorack 电源系统。     3. 将10针连接器插入模块背面的插槽中。 连接器具有一个卡舌,
+                                                                                                    请按照以下步骤将电源连接到模块。 在将模块安装到机架盒中              该卡舌将与插座对齐以正确定向。
+                                                                                                    之前, 进行这些连接会更容易。
+                                                                                                                                            4. 在牢固连接电源线的两端之后, 您可以将模块安装在盒中并
+                                                                                                    1. 关闭电源或机架式机箱的电源, 然后断开电源线的连接。             打开电源
+                                                                                                    2. 将电源线上的 16 针连接器插入电源或机架盒上的插座。 该连
+                                                                                                      接器具有一个卡口, 该卡口将与插座中的间隙对齐, 因此不会被
+                                                                                                      错误地插入。 如果电源没有键控插座, 请确保将插针 1 (-12 V)
+                                                                                                      对准电缆上的红色条纹。
+
+                (2) (3)              (4) (5)        (6) (7)               (10) (11)
+                                                                                                    安装
+1. OSCILLATOR - 使用 "频率范围" 旋钮选择较宽的振荡器范围,          8. VOLTAGE CONTROLS - 调整每个阶段的电压。 相关的 LED           模块随附了必要的螺钉, 用于将其安装在 Eurorack 箱中。 安装前请   将模块靠在 Eurorack 导轨上, 以使每个安装孔都与螺纹导轨或螺
+   然后使用 "频率游标" 旋钮进行微调。 使用 OSC 的 ON 和 OFF 按         指示灯将点亮以指示当前处于活动状态。                               连接电源线。                                  纹板对齐。 从头开始固定螺丝, 在对齐时可以对位置进行细微调
+     钮手动接合或分离振荡器, 或者连接外部门控信号以控制开/关                                                                                                          整。 确定最终位置后, 拧紧螺钉。
+                                                 9. OUTPUT SECTION - 将电压从 8 级发送到其他模块。 可以使用相         根据机架机箱的不同, 可能会有一系列沿机箱长度方向间隔 2 HP
+     状态。                                             关旋钮按比例缩放输出 1, 2 或 4。                           的固定孔, 或者是一条允许单个螺纹板沿机箱长度滑动的轨道。
+2. CONTROL INPUT - 接受来自另一个模块的电压以控制振荡器                                                               可以自由移动的螺纹板可以精确定位模块, 但是在固定螺钉之前,
+                                                 10. 3RD ROW TIMING - 由于许多用户会将 960 作为 8 级或 16 级音序
+     频率。                                                                                            应将每个板的位置与模块上的安装孔大致成一定关系。
+                                                     器运行 （通过 962 模块）, 因此第三行也可以用来控制每个级的
+3. OSCILLATOR OUTPUT - 通过 3.5 毫米 TS 电缆发送振荡器信号。       时序。 将开关移至 ON 位置, 并调节每个阶段的第 3 个旋钮, 以延
+4. IN - 通过外部电压触发器 （V-TRIG） 激活任何阶段。 注意, 一个阶         长或缩短持续时间。
+   段 IN 不能修补到另一个阶段 OUT。                          11. SHIFT - 通过外部信号源或通过按钮手动控制换档。
+5. OUT - 将电压触发 （V-TRIG） 信号发送到另一个模块。
+6. SET - 手动激活舞台。 如果发生测序错误, 请按任意 SET 按钮以
+     重置到阶段并恢复正常操作。
+7. STAGE MODE -在 "正常" 设置中, 该阶段将运行其循环并进入下
+     一阶段。 选择 "跳过" 设置将绕过舞台, 选择 "停止" 将停止序列。
+     存在第 9 个阶段以继续执行序列 （SKIP） 或在第 9 阶段停止该
+     序列, 使第 9 阶段的输出处于活动状态。 只要阶段 9 变为活动
+     状态, 振荡器就会自动关闭。
+48    960 SEQUENTIAL CONTROLLER                                                                              Quick Start Guide   49
+
+
+24 阶段操作
+
+
+
+
+                                                                                             OUT TO
+                                                                                             ANOTHER
+                                                                                             MODULE
+
+
+
+
+962 顺序开关模块的主要目的是在 960 的 3 个输出行之间交替                      5. 如下微调 960 振荡器的低频缩放比例：
+选择, 以创建 24 级序列。 将第 1 阶段的触发 OUT 插孔插入 962 的
+                                                           a. 精确地将 -2.0 VDC 施加到 CONTROL INPUT 插孔 （可使用 921A
+SHIFT 输入中。 将 960 的 3 个输出行 A , B, C 插入 962 的 3个 SIG
+输入中。 现在 962 的输出将是 24 级音序器输出, 或者省去 C 行跳                        模块来提供 -2.00 VDC 或使用类 似的低阻抗稳定电压源）。
+线电缆 16 步。                                                 b. 修剪 960 LOW END ADJ 微调器以将其设置为 25 Hz, 然后移除
+                                                             -2.00 V 输入并将 960 FREQ VERNIER 重新调整为 100 Hz。
+                                                          c. 重复此循环, 直到将 -2.00 VDC 插入和拔出 CONTROL INPUT
+调整程序                                                         插孔时, 100 Hz 和 25 Hz 都精确到 ±1 Hz。
+
+1. 打开 960 模块的电源, 然后按 OSC ON 按钮。 让本机预热几分钟。
+                                                        6. 如下设置 960 振荡器的最大高频：
+2. 准备以下控件设置：                                               a. 确保没有插孔连接到 CONTROL INPUT。
+   a. 将 3RD ROW TIMING TIMING 开关设置为关闭。                    b. 沿顺时针方向完全设置频率 VERNIER （刻度尺为 10）。
+     b. 将刻度上的 FREQUENCY 旋转开关设置为 6。                        c. 调整 "频率调整" 微调器, 以在振荡器输出端精确设置
+     c. 确保没有插孔连接到振荡器的 CONTROL INPUT。                         500 Hz。
+                                                          d. 精确地在 CONTROL INPUT插孔上施加 +2.0 VDC （这可能会使
+3. 使用精确的频率表在振荡器输出处将 FREQUENCY VERNIER 设置                       振荡器停止运行）。
+   为恰好为 100 Hz, 然后将 DUTY CYCLE ADJ 调整为 90% 占空比。
+                                                          e. 调整 FREQ STOP ADJ 微调器, 直到振荡器开始运行, 并将最
+4. 如下微调 960 振荡器的高频缩放比例：                                      大频率设置为 550 Hz 左右。
+   a. 精确地在 CONTROL INPUT 插孔上施加 +2.0 VDC （可使用 921A         f.   断开 +2.0 VDC CONTROL INPUT 的连接, 并检查振荡器频率为
+      模块来提供 +2.0 VDC 或使用类似的低阻抗稳定电压源）。                          500 Hz。 如果需要, 请调整" 频率调整" 微调器。
+     b. 修剪 960 SCALE ADJ 微调器, 将其设置为 400 Hz, 然后去掉          g. 精确地在 CONTROL INPUT 插孔上施加 +2.0 VDC , 如果振荡器
+        +2.00 V 输入, 并将 960 FREQ VERNIER 重新调整为 100 Hz。          保持运行, 则微调完成。 如果不是, 请按要求重复。
+     c. 重复此循环, 直到将 +2.00 VDC 插入和拔出 CONTROL INPUT
+        插孔时, 100 Hz 和 400 Hz 都精 确到 ±1 Hz。
+50    960 SEQUENTIAL CONTROLLER                                                                                                                                                                            Quick Start Guide       51
+
+
+Specifications                                                                                                                             技术参数
+ Inputs                                                             Controls                                                               输入                                  控制
+ Oscillator on/off                                                                        1 (0.04 to 0.5 Hz),                              振荡器开/关                                        1 (0.04 to 0. 5 Hz),
+                                                                                          2 (2.75 to 30 Hz),                                类型       2 x 3. 5 mm TS 插孔, 交流耦合             2 (2.75 to 30 Hz),
+    Type                          2 x 3.5 mm TS jacks, AC coupled                                                                                                                        3 (0.17 to 2 Hz),
+                                                                                          3 (0.17 to 2 Hz),                                 阻抗       >3 kΩ, 不平衡                 频率范围
+    Impedance                     >3 kΩ, unbalanced                   Frequency range                                                                                                    4 (11 to 130 Hz),
+                                                                                          4 (11 to 130 Hz),
+    Maximum input level           +5 V                                                                                                      最大输入电平   +5 V                                5 (0.7 to 8 Hz),
+                                                                                          5 (0.7 to 8 Hz),                                                                               6 (44 to 500 Hz)
+    Minimum switching threshold   +3.5 V trigger                                          6 (44 to 500 Hz)                                  最小切换阈值   +3. 5 V 触发器
+                                                                                                                                           控制输入
+                                                                                                                                                                                频率游标     调整振荡器范围, 3 个八度范围
+ Control input                                                        Frequency vernier   Tune the oscillator range, 3 octave range
+                                                                                                                                                                                振荡器开/关   手动启动或停止振荡器
+    Type                          3.5 mm TS jack, 1 V/oct             Oscillator on/off   Manually start or stop the oscillator             类型       3. 5 mm TS 插孔, 1 V/oct
+                                                                                                                                                                                电压旋钮     -∞ 设置为范围开关设定的最大电压
+    Impedance                     100 kΩ, unbalanced                  Voltage knobs       -∞ to max voltage set by the range switch         阻抗       100 kΩ, 不平衡
+                                                                                                                                                                                模式开关     跳过阶段, 播放阶段, 停止序列器
+    Maximum input level           ±2 V, vernier set to 5              Mode switch         Skip stage, play stage, stop sequencer            最大输入电平   ±2 V, 游标设置为 5
+                                                                                                                                                                                设定       手动选择阶段
+ Shift input                                                          Set                 Manually select stage                            移位输入
+                                                                                                                                                                                范围开关     X1 (+2 V), X2 (+4 V), X4 (+8 V) 最大输出
+    Type                          3.5 mm TS jack, DC coupled          Range switches      X1 (+2 V), X2 (+4 V), X4 (+8 V) max. output       类型       3. 5 mm TS 插孔, 直流耦合
+                                                                                                                                                                                定时开/关    允许第三排旋钮控制阶段持续时间
+    Impedance                     7 kΩ, unbalanced                    Timing on/off       Allows 3rd row knobs to control stage duration    阻抗       7 kΩ, 不平衡                  移位按钮     手动跳到下一个阶段
+    Maximum input level           ±5 V                                Shift button        Manually skip to next stage                       最大输入电平   ±5 V                      电力
+    Minimum switching threshold   +1.5 V                            Power                                                                   最小切换阈值   +1. 5 V                    电源供应     Eurorack
+                                                                                                                                           阶段触发器
+ Stage triggers                                                       Power supply        Eurorack                                                                              电流消耗     100 mA (+12 V), 50 mA (-12 V)
+                                                                                                                                            类型       8 x 3. 5 mm TS 插孔, 交流耦合
+    Type                          8 x 3.5 mm TS jacks, AC coupled     Current draw        100 mA (+12 V), 50 mA (-12 V)                                                        物理
+                                                                                                                                            阻抗       >3 kΩ, 不平衡
+    Impedance                     >3 kΩ, unbalanced                 Physical                                                                                                    尺寸       284 x 129 x 47 mm (11. 2 x 5.1 x 1.9 ")
+                                                                                                                                            最大输入电平   +5 V
+    Maximum input level           +5 V                                Dimensions          284 x 129 x 47 mm (11.2 x 5.1 x 1.9")                                                 机架单位     56 HP
+                                                                                                                                            最小切换阈值   +3. 5 V 触发器
+    Minimum switching threshold   +3.5 V trigger                      Rack units          56 HP                                                                                 重量       0.64 kg (1.41 lbs)
+                                                                                                                                           输出
+ Output                                                               Weight              0.64 kg (1.41 lbs)
+                                                                                                                                           行输出
+ Row outputs
+                                                                                                                                            类型       6 x 3. 5 mm TS 插孔, 直流耦合
+    Type                          6 x 3.5 mm TS jacks, DC coupled
+                                                                                                                                            阻抗       500 Ω, 不平衡
+    Impedance                     500 Ω, unbalanced
+                                                                                                                                            最大输出电平   +8 V (Range X4)
+    Maximum output level          +8 V (Range X4)
+                                                                                                                                           阶段触发输出
+ Stage trigger outputs                                                                                                                      类型       8 x 3. 5 mm TS 插孔, 直流耦合
+    Type                          8 x 3.5 mm TS jacks, DC coupled                                                                           阻抗       250 Ω, 不平衡
+    Impedance                     250 Ω, unbalanced                                                                                         最大输出电平   +5 V, 高电平有效
+    Maximum output level          +5 V, active high                                                                                        振荡器输出
+ Oscillator output                                                                                                                          类型       3. 5 mm 插孔, 直流耦合
+    Type                          3.5 mm jack, DC coupled                                                                                   阻抗       4 kΩ, 不平衡
+    Impedance                     4 kΩ, unbalanced                                                                                          最大输出电平   + 4 dBu
+    Maximum output level          +4 dBu                                                                                                    占空比      90%
+    Duty cycle                    90%
+52     960 SEQUENTIAL CONTROLLER                                                                                                                                                     Quick Start Guide   53
+
+FEDERAL COMMUNICATIONS                                                                                           Correct disposal of this product: This symbol indicates that this
+                                                                                                                 product must not be disposed of with household waste,
+COMMISSION COMPLIANCE                                                                                            according to the WEEE Directive (2012/19/EU) and your
+                                                                                                                 national law. This product should be taken to a collection
+INFORMATION                                                                                                      center licensed for the recycling of waste electrical and
+                                                                                                                 electronic equipment (EEE). The mishandling of this type of
+                                                                                                                 waste could have a possible negative impact on the
+                                                                                                                 environment and human health due to potentially hazardous
+     Behringer                                                                                                   substances that are generally associated with EEE. At the same
+                                                                                         time, your cooperation in the correct disposal of this product will contribute to the
+     960 SEQUENTIAL CONTROLLER                                                           efficient use of natural resources. For more information about where you can take
+                                                                                         your waste equipment for recycling, please contact your local city office, or your
+                                                                                         household waste collection service.
+Responsible Party Name:              Music Tribe Commercial NV Inc.
+Address:                             122 E. 42nd St.1,                                   型号: 960 SEQUENTIAL CONTROLLER
+                                     8th Floor NY, NY 10168,                             合成器与采样器
+                                     United States
+                                                                                         制造商: Empower Tribe Commercial FZE
+Email Address:                       legal@musictribe.com                                Made in China 中国制造
+                                                                                         CAN ICES–003 (B)/NMB–003 (B)
+960 SEQUENTIAL CONTROLLER
+This equipment has been tested and found to comply with the limits for a Class B
+digital device, pursuant to part 15 of the FCC Rules. These limits are designed
+to provide reasonable protection against harmful interference in a residential
+installation. This equipment generates, uses and can radiate radio frequency
+energy and, if not installed and used in accordance with the instructions, may cause
+harmful interference to radio communications. However, there is no guarantee that
+interference will not occur in a particular installation. If this equipment does cause
+harmful interference to radio or television reception, which can be determined
+by turning the equipment off and on, the user is encouraged to try to correct the
+interference by one or more of the following measures:
+• Reorient or relocate the receiving antenna.
+• Increase the separation between the equipment and receiver.
+• Connect the equipment into an outlet on a circuit different from that to which the
+  receiver is connected.
+• Consult the dealer or an experienced radio/TV technician for help.
+
+This equipment complies with Part 15 of the FCC rules. Operation is subject to the
+following two conditions:
+(1) this device may not cause harmful interference, and
+(2) this device must accept any interference received, including interference that may
+cause undesired operation.
+Important information:
+Changes or modifications to the equipment not expressly approved by Music Tribe
+can void the user’s authority to use the equipment.
+
+
+
+
+Hereby, Music Tribe declares that this product is in compliance with General Product
+Safety Regulation (EU) 2023/988, Directive 2014/30/EU, Directive 2011/65/EU and
+Amendment 2015/863/EU, Directive 2012/19/EU, Regulation 519/2012 REACH SVHC
+and Directive 1907/2006/EC.
+Full text of EU DoC is available at https://community.musictribe.com/
+EU Representative: Music Tribe Brands DK A/S
+Address: Gammel Strand 44, DK-1202 København K, Denmark
+UK Representative: Music Tribe Brands UK Ltd.
+Address: 8th Floor, 20 Farringdon Street London EC4A 4AB, United Kingdom
+We Hear You
+

@@ -1,0 +1,923 @@
+Quick Start Guide
+
+
+
+
+150 RING MOD/NOISE/S&H/LFO
+Legendary Analog Ring Modulator/Noise/S&H/LFO Module for Eurorack
+
+
+
+
+V 3.0
+2     150 RING MOD/NOISE/S&H/LFO                                                                                                                                                                                                      Quick Start Guide       3
+
+(EN) Safety Instruction                      LIMITED WARRANTY                           contenidas en este documento están          8. Évitez l'installation dans             Sie gemäß den Anweisungen                gewährten beschränkten Garantie
+1. Please read and follow all                For the applicable warranty terms          sujetas a modificaciones sin previo         des espaces confinés comme les            des Herstellers.                         finden Sie online unter community.
+instructions.                                and conditions and additional              aviso. Todas las marcas comerciales         bibliothèques.                            5. Installieren Sie nicht in der Nähe    musictribe.com/support.
+2. Keep the apparatus away from              information regarding Music Tribe’s        que aparecen aquí son propiedad             9. Ne pas placer près de sources          von Wärmequellen wie Heizkörpern,
+water, except for outdoor products..         Limited Warranty, please see               de sus respectivos dueños. Midas,           de flamme nue, telles que des             Heizregistern, Öfen oder anderen
+3. Clean only with a dry cloth.              complete details online at community.      Klark Teknik, Lab Gruppen, Lake,            bougies allumées.                         Geräten (einschließlich Verstärkern),
+                                             musictribe.com/support.                    Tannoy, Turbosound, TC Electronic,          10. Plage de température de               die Wärme erzeugen.                      (PT) Instruções de
+4. Do not block any ventilation                                                                                                                                                                                        Seguranç Importantes
+                                                                                        TC Helicon, Behringer, Bugera, Aston        fonctionnement de 5° à 45° C              6. Verwenden Sie nur Zubehörteile,
+openings. Install in accordance with the                                                                                                                                                                               1. Por favor, leia e siga todas as
+                                                                                        Microphones y Coolaudio son marcas          (41° à 113)                               die vom Hersteller angegeben sind.
+manufacturer’s instructions.                                                                                                                                                                                           instruções.
+                                                                                        comerciales o marcas registradas                                                                            7. Verwenden
+5. Do not install near any heat                                                         de Music Tribe Global Brands Ltd.                                                                                              2. Mantenha o aparelho longe da
+sources such as radiators, heat              (ES) Instrucción de seguridad                                                                                                                          Sie nur
+                                             1. Por favor, lea y siga todas las         © Music Tribe Global Brands Ltd.            DÉNI LÉGAL                                                      spezifizierte      água, exceto para produtos destinados
+registers, stoves or other apparatus                                                    2024 Reservados todos los derechos.                                                                                            ao uso externo.
+(including amplifiers) that                  instrucciones.                                                                         Music Tribe ne peut être tenu pour                              Wagen, Ständer,
+produce heat.                                2. Mantenga el aparato alejado                                                         responsable pour toute perte pouvant                            Stative,           3. Limpe apenas com um pano seco.
+6. Use only attachments/accessories          del agua, excepto para productos           GARANTÍA LIMITADA                           être subie par toute personne se                                Halterungen oder   4. Não bloqueie nenhuma abertura
+specified by the manufacturer.               destinados al uso en exteriores.                                                       fiant en partie ou en totalité à          Tische. Achten Sie darauf, beim          de ventilação. Instale de acordo com as
+                                                                                        Si quiere conocer los detalles y            toute description, photographie           Bewegen der Wagen-Geräte-                instruções do fabricante.
+                      7. Use only            3. Limpie solo con un paño seco.
+                                                                                        condiciones aplicables de la garantía       ou affirmation contenue dans ce           Kombination ein Umkippen
+                      specified carts,       4. No bloquee ninguna abertura de                                                                                                                                         5. Não instale próximo a fontes
+                                                                                        así como información adicional sobre        document. Les caractéristiques,           zu vermeiden.
+                      stands, tripods,       ventilación. Instale de acuerdo con las                                                                                                                                   de calor, como radiadores, grelhas
+                                                                                        la Garantía limitada de Music Tribe,        l’apparence et d’autres informations
+                      brackets, or tables.   instrucciones del fabricante.              consulte online toda la información                                                   8. Vermeiden Sie die Installation in     de calor, fogões ou outros aparelhos
+                      Use caution to         5. No instale cerca de fuentes de                                                      peuvent faire l’objet de modifications    beengten Räumen wie Bücherregalen.       (incluindo amplificadores) que
+                                                                                        en la web community.musictribe.             sans notification. Toutes les marques
+                      prevent tip-over       calor como radiadores, registros                                                                                                 9. Nicht in der Nähe von offenen         gerem calor.
+                                                                                        com/support.                                appartiennent à leurs propriétaires
+when moving the cart/apparatus               de calor, estufas u otros aparatos                                                                                               Flammenquellen platzieren,               6. Use apenas acessórios
+combination.                                 (incluyendo amplificadores) que                                                        respectifs. Midas, Klark Teknik,          wie brennende Kerzen.                    especificados pelo fabricante.
+                                             generen calor.                                                                         Lab Gruppen, Lake, Tannoy,                10. Betriebstemperaturbereich von 5°                          7. Use apenas
+8. Avoid installing in confined spaces                                                                                              Turbosound, TC Electronic, TC Helicon,
+like bookcases.                              6. Utilice solo accesorios                 (FR) Consignes de sécurité                                                            bis 45°C (41° bis 113°F).                                     carrinhos,
+                                                                                                                                    Behringer, Bugera, Aston Microphones                                                                    suportes, tripés,
+9. Do not place near naked flame             especificados por el fabricante.           1. Veuillez lire et suivre toutes les       et Coolaudio sont des marques ou
+sources, such as lighted candles.                                  7. Use solo          instructions.                                                                                                                                       suportes ou mesas
+                                                                                                                                    marques déposées de Music Tribe           HAFTUNGSAUSSCHLUSS                                            especificados.
+10. Operating temperature range 5°                                 carros, soportes,    2. Gardez l'appareil éloigné de l'eau,      Global Brands Ltd. © Music Tribe Global
+                                                                   trípodes, soportes   sauf pour les produits destinés à une                                                 Music Tribe übernimmt keine Haftung                           Tenha cuidado
+to 45°C (41° to 113°F).                                                                                                             Brands Ltd. 2024 Tous droits réservés.                                             para evitar tombamentos ao mover a
+                                                                   o mesas              utilisation en extérieur.                                                             für Verluste, die Personen entstanden
+                                                                   especificados.       3. Nettoyez uniquement avec un                                                        sind, die sich ganz oder teilweise auf   combinação carrinho/aparelho.
+LEGAL DISCLAIMER                                                   Tenga precaución     chiffon sec.                                GARANTIE LIMITÉE                          hier enthaltene Beschreibungen,          8. Evite instalar em espaços
+                                             para evitar el vuelco al mover la          4. Ne bloquez aucune ouverture de                                                     Fotos oder Aussagen verlassen haben.     confinados, como estantes.
+Music Tribe accepts no liability for                                                                                                Pour connaître les termes et conditions
+                                             combinación carro/aparato.                 ventilation. Installez conformément         de garantie applicables, ainsi que        Technische Daten, Erscheinungsbild       9. Não coloque perto de fontes de
+any loss which may be suffered by
+                                             8. Evite la instalación en espacios        aux instructions du fabricant.              les informations supplémentaires et       und andere Informationen können          chama nua, como velas acesas.
+any person who relies either wholly
+                                             confinados como estanterías.                                                           détaillées sur la Garantie Limitée de     ohne vorherige Ankündigung               10. Intervalo de temperatura de
+or in part upon any description,                                                        5. N'installez pas près de sources de                                                 geändert werden. Alle Warenzeichen
+photograph, or statement contained           9. No colocar cerca de fuentes de          chaleur telles que radiateurs, grilles de   Music Tribe, consultez le site Internet                                            operação de 5° a 45° C (41° a 113° F).
+                                             llama desnuda, como velas encendidas.                                                  community.musictribe.com/support.         sind Eigentum der jeweiligen
+herein. Technical specifications,                                                       chaleur, cuisinières ou autres appareils                                              Inhaber. Midas, Klark Teknik, Lab
+appearances and other information            10. Rango de temperatura de                (y compris les amplificateurs) qui                                                    Gruppen, Lake, Tannoy, Turbosound,       LEGAL RENUNCIANTE
+are subject to change without notice.        funcionamiento de 5° a 45° C               produisent de la chaleur.                                                             TC Electronic, TC Helicon, Behringer,    O Music Tribe não se responsabiliza
+All trademarks are the property              (41° a 113° F).                            6. Utilisez uniquement les
+                                                                                                                                    (DE) Wichtige                             Bugera, Aston Microphones und            por perda alguma que possa ser
+of their respective owners. Midas,                                                      accessoires spécifiés par le fabricant.
+                                                                                                                                    Sicherheitshinweise                       Coolaudio sind Warenzeichen oder         sofrida por qualquer pessoa que
+Klark Teknik, Lab Gruppen, Lake,                                                                              7. Utilisez
+                                             NEGACIÓN LEGAL                                                                         1. Bitte lesen Sie alle Anweisungen       eingetragene Warenzeichen der            dependa, seja de maneira completa
+Tannoy, Turbosound, TC Electronic,                                                                            uniquement des
+                                                                                                                                    sorgfältig durch und befolgen             Music Tribe Global Brands Ltd.           ou parcial, de qualquer descrição,
+TC Helicon, Behringer, Bugera, Aston         Music Tribe no admite ningún tipo                                chariots, des
+                                                                                                                                    Sie diese.                                © Music Tribe Global Brands Ltd.         fotografia, ou declaração aqui
+Microphones and Coolaudio are                de responsabilidad por cualquier                                 supports, des                                                   2024 Alle Rechte vorbehalten.            contidas. Dados técnicos, aparências
+trademarks or registered trademarks          daño o pérdida que pudiera sufrir                                trépieds, des         2. Halten Sie das Gerät von Wasser
+of Music Tribe Global Brands Ltd.            cualquier persona por confiar total                              supports ou des       fern, außer für Produkte, die für den                                              e outras informações estão sujeitas
+© Music Tribe Global Brands Ltd.             o parcialmente en la descripciones,        tables spécifiés. Faites attention pour     Außeneinsatz vorgesehen sind.             BESCHRÄNKTE GARANTIE                     a modificações sem aviso prévio.
+2024 All rights reserved.                    fotografías o afirmaciones                 éviter le renversement lors du              3. Reinigen Sie es nur mit einem                                                   Todas as marcas são propriedade
+                                                                                                                                                                              Die geltenden Garantiebedingungen        de seus respectivos donos. Midas,
+                                             contenidas en este documento.              déplacement de la combinaison               trockenen Tuch.                           und zusätzliche Informationen
+                                             Las especificaciones técnicas,             chariot/appareil.                           4. Blockieren Sie keine                                                            Klark Teknik, Lab Gruppen, Lake,
+                                                                                                                                                                              bezüglich der von Music Tribe            Tannoy, Turbosound, TC Electronic,
+                                             imágenes y otras informaciones                                                         Belüftungsöffnungen. Installieren
+4     150 RING MOD/NOISE/S&H/LFO                                                                                                                                                                                                                Quick Start Guide     5
+
+TC Helicon, Behringer, Bugera,               DISCLAIMER LEGALE                           bij het verplaatsen van de kar/            5. Installera inte nära några                    (PL) Ważne informacje o                      znakami towarowymi firmy Music
+Aston Microphones e Coolaudio                Music Tribe non si assume alcuna            apparaatcombinatie.                        värmekällor som element,                         bezpieczeństwie                              Tribe Global Brands Ltd. © Music Tribe
+são marcas ou marcas registradas             responsabilità per eventuali danni          8. Vermijd installatie in afgesloten       värmeregistrar, spisar eller andra               1. Proszę przeczytać i ścisłe                Global Brands Ltd. 2024 Wszystkie
+do Music Tribe Global Brands Ltd.            che possono essere subiti da chiunque       ruimtes zoals boekenkasten.                apparater (inklusive förstärkare) som            przestrzegać wszystkich instrukcji.          prawa zastrzeżone.
+© Music Tribe Global Brands Ltd.             si affidi in tutto o in parte a qualsiasi   9. Plaats niet in de buurt                 genererar värme.                                 2. Trzymaj urządzenie z dala
+2024 Todos direitos reservados.              descrizione, fotografia o dichiarazione     van naakte vlambronnen,                    6. Använd endast tillbehör som                   od wody, z wyjątkiem produktów
+                                             contenuta qui. Specifiche tecniche,         zoals brandende kaarsen.                   anges av tillverkaren.                           przeznaczonych do użytku na                  OGRANICZONA GWARANCJA
+                                             aspetti e altre informazioni sono           10. Bedrijfstemperatuurbereik van 5°                               7. Använd                zewnątrz.                                    Aby zapoznać się z obowiązującymi
+GARANTIA LIMITADA
+                                             soggette a modifiche senza preavviso.       tot 45°C (41° tot 113°F).                                          endast                   3. Czyść tylko suchą szmatką.                warunkami gwarancji i dodatkowymi
+Para obter os termos de garantia             Tutti i marchi sono di proprietà                                                                               specificerade            4. Nie blokuj żadnych otworów                informacjami dotyczącymi
+aplicáveis e condições e informações         dei rispettivi titolari. Midas, Klark                                                                          vagnar, ställ, stativ,   wentylacyjnych. Instaluj zgodnie z           ograniczonej gwarancji Music Tribe,
+adicionais a respeito da garantia            Teknik, Lab Gruppen, Lake, Tannoy,          WETTELIJKE ONTKENNING                                              fästen eller bord.       instrukcjami producenta.                     zapoznaj się ze wszystkimi szczegółami
+limitada do Music Tribe, favor verificar     Turbosound, TC Electronic, TC Helicon,                                                                         Var försiktig för att                                                 w trybie online pod adresem
+detalhes na íntegra através do website                                                   Music Tribe aanvaardt geen                                                                  5. Nie instaluj w pobliżu źródeł
+                                             Behringer, Bugera, Aston Microphones        aansprakelijkheid voor enig verlies        undvika att vagnen/                              ciepła, takich jak grzejniki, rejestratory   community.musictribe.com/support.
+community.musictribe.com/support.            e Coolaudio sono marchi o marchi                                                       apparatkombinationen tippar när
+                                                                                         dat kan worden geleden door een                                                             ciepła, kuchenki lub inne urządzenia
+                                             registrati di Music Tribe Global Brands     persoon die geheel of gedeeltelijk         den flyttas.                                     (w tym wzmacniacze), które generują
+                                             Ltd. © Music Tribe Global Brands Ltd.       vertrouwt op enige beschrijving,           8. Undvik installation i trånga                  ciepło.
+                                             2024 Tutti i diritti riservati.             foto of verklaring hierin. Technische      utrymmen som bokhyllor.                                                                       (JP) 安全指示
+(IT) Istruzioni di sicurezza                                                                                                                                                         6. Używaj tylko akcesoriów
+importanti                                                                               specificaties, verschijningen en andere    9. Placera inte nära öppen låga,                 określonych przez producenta.                1. すべての指示を読んで、
+1. Per favore, leggere e seguire tutte       GARANZIA LIMITATA                           informatie kunnen zonder voorafgaande      såsom tända ljus.                                                      7. Używaj tylko        従ってください。
+                                                                                         kennisgeving worden gewijzigd. Alle        10. Driftstemperaturområde 5° till
+le istruzioni.                               Per i termini e le condizioni di garanzia   handelsmerken zijn eigendom van hun
+                                                                                                                                                                                                           określonych            2. 屋外の製品を除き、機器
+                                                                                                                                    45° C (41° till 113° F).                                               wózków, stojaków,
+2. Mantenere l'apparecchio lontano           applicabili e le informazioni aggiuntive    respectievelijke eigenaren. Midas, Klark                                                                                                 を水から遠ざけてください。
+dall'acqua, tranne per i prodotti                                                                                                                                                                          statywów,
+                                             relative alla garanzia limitata di Music    Teknik, Lab Gruppen, Lake, Tannoy,                                                                                uchwytów lub           3. 乾いた布でのみ清掃して
+destinati all'uso all'aperto.                Tribe, consultare online i dettagli         Turbosound, TC Electronic, TC Helicon,     FRISKRIVNINGSKLAUSUL                                                                          ください。
+3. Pulire solo con un panno asciutto.        completi su community.musictribe.                                                                                                                             stołów. Uważaj,
+                                                                                         Behringer, Bugera, Aston Microphones       Music Tribe tar inget ansvar för                 aby zapobiec przewróceniu się wózka/         4. 通気口を塞がないでくだ
+4. Non ostruire alcuna apertura di           com/support.                                en Coolaudio zijn handelsmerken of
+ventilazione. Installare in conformità
+                                                                                                                                    någon förlust som kan drabbas av                 aparatu podczas przemieszczania.             さい。メーカーの指示に従っ
+                                                                                         gedeponeerde handelsmerken van             någon person som helt eller delvis                                                            てインストールしてください。
+alle istruzioni del produttore.                                                                                                                                                      8. Unikaj instalacji w ciasnych
+                                                                                         Music Tribe Global Brands Ltd. © Music     förlitar sig på någon beskrivning,               miejscach, takich jak regały na książki.     5. 暖房器、ヒートレジスタ
+5. Non installare vicino a fonti di                                                      Tribe Global Brands Ltd. 2024 Alle         fotografi eller uttalande som finns här.
+calore come termosifoni, bocchette           (NL) Belangrijke                            rechten voorbehouden.                                                                       9. Nie umieszczaj w pobliżu                  ー、ストーブなどの発熱機器
+                                                                                                                                    Tekniska specifikationer, utseenden              źródeł otwartego ognia, takich jak
+di calore, fornelli o altri apparecchi       veiligheidsvoorschriften                                                               och annan information kan ändras                                                              （アンプを含む）の近くには
+(compresi gli amplificatori) che             1. Lees alsjeblieft alle instructies en                                                                                                 zapalone świeczki.                           取り付けないでください。
+                                                                                         BEPERKTE GARANTIE                          utan föregående meddelande. Alla
+producono calore.                            volg deze op.                                                                                                                           10. Zakres temperatury pracy od 5°
+                                                                                                                                    varumärken tillhör respektive ägare.
+                                                                                                                                                                                     do 45°C (41° do 113°F).                      6. メーカーが指定したアタ
+6. Utilizzare solo accessori specificati     2. Houd het apparaat uit de buurt           Voor de toepasselijke                      Midas, Klark Teknik, Lab Gruppen, Lake,                                                       ッチメント/アクセサリーのみ
+dal produttore.                              van water, behalve voor producten die       garantievoorwaarden en aanvullende         Tannoy, Turbosound, TC Electronic,                                                            使用してください。
+                       7. Usare solo         bedoeld zijn voor buitengebruik.            informatie met betrekking tot de           TC Helicon, Behringer, Bugera,
+                                                                                         beperkte garantie van Music Tribe,                                                          ZASTRZEŻENIA PRAWNE                                    指定され     7.
+                       carrelli, supporti,   3. Reinig alleen met een droge doek.                                                   Aston Microphones och Coolaudio
+                                                                                         zie de volledige details online op                                                          Music Tribe nie ponosi                               たカート、スタ
+                       treppiedi, staffe o   4. Blokker geen ventilatieopeningen.                                                   är varumärken eller registrerade
+                       tavoli specificati.                                               community.musictribe.com/support.          varumärken som tillhör Music Tribe Global        odpowiedzialności za jakiekolwiek                    ンド、三脚、ブ
+                                             Installeer volgens de instructies van de
+                       Prestare                                                                                                     Brands Ltd. © Music Tribe Global Brands          straty, które mogą ponieść osoby,                    ラケット、また
+                                             fabrikant.
+                       attenzione per                                                                                               Ltd. 2024 Alla Rättigheter reserverade.          które polegają w całości lub w                       はテーブルの
+                                             5. Installeer niet in de buurt van                                                                                                      części na jakimkolwiek opisie,                       み使用してく
+evitare il ribaltamento durante lo           warmtebronnen zoals radiatoren,
+spostamento della combinazione                                                           (SE) Viktiga                                                                                fotografii lub oświadczeniu                  ださい。カート/機器の組み合
+                                             warmte registers, fornuizen of andere
+carrello/apparecchio.                        apparaten (inclusief versterkers) die       säkerhetsanvisningar                       BEGRÄNSAD GARANTI                                zawartym w niniejszym dokumencie.            わせを移動する際には、転倒
+8. Evitare l'installazione in spazi          warmte produceren.                          1. Vänligen läs och följ alla              För tillämpliga garantivillkor och               Specyfikacje techniczne, wygląd i            を防ぐよう注意してくだ
+confinati come librerie.                                                                                                            ytterligare information om Music Tribes          inne informacje mogą ulec zmianie            さい。
+                                             6. Gebruik alleen accessoires die           instruktioner noggrant.                                                                     bez powiadomienia. Wszystkie
+9. Non posizionare vicino a fonti di         door de fabrikant zijn gespecificeerd.      2. Håll apparaten borta från vatten,       begränsade garanti, se fullständig
+                                                                                                                                                                                     znaki towarowe są własnością ich             8. 書棚などの密閉された
+fiamma nude, come candele accese.                                                        förutom för utomhusprodukter.              information online på community.                                                              空間には設置しないでくだ
+                                                                  7. Gebruik                                                                                                         odpowiednich właścicieli. Midas,
+10. Intervallo di temperatura                                                                                                       musictribe.com/support.                                                                       さい。
+                                                                  alleen                 3. Rengör endast med en torr trasa.                                                         Klark Teknik, Lab Gruppen, Lake,
+di funzionamento da 5° a 45° C                                    gespecificeerde        4. Blockera inte några                                                                      Tannoy, Turbosound, TC Electronic,           9. 裸火のような火の元の近
+(41° a 113° F)                                                    karren, standaards,    ventilationsöppningar. Installera enligt                                                    TC Helicon, Behringer, Bugera, Aston         くに置かないでください。
+                                                                  statieven, beugels     tillverkarens anvisningar.                                                                  Microphones i Coolaudio są znakami
+                                                                  of tafels. Wees                                                                                                    towarowymi lub zastrzeżonymi
+                                             voorzichtig om kantelen te voorkomen
+6    150 RING MOD/NOISE/S&H/LFO                                               Quick Start Guide   7
+
+10. 動作温度範囲は摂氏 5                      子等。 若使用手推车来搬运设
+度から 45 度 (華氏 41 度から                  备, 请注意安全放置设备, 以
+113 度) です。                           避免手推车和设备倾倒而
+                                     受伤。
+                                     6. 请勿安装在密闭空间, 如书
+法的放棄                                 柜或类似装置。
+ここに含まれる記述、
+                                     7. 请勿将本产品安装在热源
+写真、意見の全体または一
+                                     附近, 如暖气片, 炉子或其它产
+部に依拠して､いかなる人
+                                     生热量的设备 (包括功放器)
+が損害を生じさせた場合に
+                                     。 产品上不要放置裸露的火焰
+も､MUSIC Tribe は一切の賠償
+                                     源, 如点燃的蜡烛。
+責任を負いません。技術仕
+様､外観およびその他の情報                        8. 如果液体流入或异物落入
+は予告なく変更になる場合                         设备内, 设备遭雨淋或受潮, 设
+があります。商標はすべて､                        备不 能正常运作或被摔坏等,
+それぞれの所有者に帰属し                         设备受损需进行维修时, 所有
+ます。Midas､Klark Teknik､               维修均须由 合格的维修人员
+Lab Gruppen､Lake､Tannoy､             进行维修。
+Turbosound､TC Electronic､
+TC Helicon､Behringer､Bugera､Aston    法律声明
+Microphones および Coolaudio は
+Music Tribe Global Brands Ltd. の商標   对于任何因在此说明书提到
+または登録商標です。© Music                    的全部或部份描述、 图片或
+Tribe Global Brands Ltd. 2024 無断転    声明而造成的损失, Music Tribe
+用禁止。                                 不负任何责任。 技术参数和
+                                     外观若有更改, 恕不另行通
+                                     知。 所有的商标均为其各自所
+限定保証                                 有者的财产。 Midas, Klark Teknik,
+                                     Lab Gruppen, Lake, Tannoy,
+適用される保証条件と
+                                     Turbosound, TC Electronic, TC Helicon,
+Music Tribe の限定保証に関
+する概要については、オン                         Behringer, Bugera, Aston Microphones
+ライン上 community.musictribe.           和 Coolaudio 是 Music Tribe Global
+com/support にて詳細をご確認                 Brands Ltd. 公司的商标或注册
+ください。                                商标。 © Music Tribe Global Brands
+                                     Ltd. 2024 版权所有。
+
+
+(CN) 安全须知                            保修条款
+1.请阅读, 保存, 遵守所有
+                                     有关音乐集团保修的适用条
+的说明, 注意所有的警示。
+                                     款及其它相关信息, 请登陆
+2. 请勿在靠近水的地方使用                       community.musictribe.com/support
+本产品。                                 网站查看完整的详细信息。
+3. 请用干布清洁本产品。
+4. 请只使用厂家指定的附属
+设备和配件。 不要堵塞任何
+通风口。按照制造商的说明进
+行安装。
+                 5. 请只使用厂
+                  家指定的或随
+                  货销售的手推
+                  车, 架子, 三角
+                  架, 支架和桌
+8      150 RING MOD/NOISE/S&H/LFO                                                                                                                                                                                                                                Quick Start Guide          9
+
+
+150 RING MOD/NOISE/S&H/LFO Controls
+                                                                      (11)   LAG TIME slider can be used to smooth out the changes             (9)    CLOCK RATE - El control deslizante controla                      (4)    PINK - les prises de sortie offrent deux sorties de bruit
+                         (6) (7) (8) (10)                                    between control voltage values as the slider is raised, similar          la frecuencia de la señal del reloj interno antes de que la             rose blanc pour l’utilisation d’autres modules.
+                                                                             to a portamento or glide effect on a keyboard.                           señal del reloj se enrute a través de la toma CLOCK OUT.
+                                                                                                                                                                                                                       (5)    WHITE - les prises de sortie offrent deux sorties de bruit
+                                                                      (12)   EXT CLOCK IN input jack routes an external clock signal into      (10)   S&H OUT - jack envía la señal S&H (Sample & Hold) final                 blanc à utiliser avec d’autres modules.
+(1)                                                                          the S&H circuit.                                                         a través de cables con conectores TS de 3,5 mm.                  (6)    EXT SIG - La prise d’entrée achemine les signaux externes
+                                                                      (13)   WAVEFORM knob selects between sine, triangle, square,                    LAG TIME - El control deslizante se puede utilizar para                 dans le circuit S&H pour traitement. Utilisez le commutateur
+(2)                                                                          ramp and sawtooth waveforms for the LFO.
+                                                                                                                                               (11)
+                                                                                                                                                                                                                              EXT / LFO / NOISE pour optimiser l’entrée EXT SIG pour
+                                                           (9)                                                                                        suavizar los cambios entre los valores de voltaje de control
+                                                                                                                                                                                                                              différents types de signaux.
+                                                           (11)       (14)   FREQ RANGE sliding switch selects between high (H),                      a medida que se eleva el control deslizante, similar a un
+(3)                                                                          mid (M) and low (L) frequency ranges.                                    portamento o efecto de deslizamiento en un teclado.              (7)    EXT/LFO/NOISE - Le commutateur à glissière optimise EXT
+(4)                                                                                                                                                                                                                           SIG pour une utilisation avec les signaux de commande
+                                                                      (15)   TRIGGER jack allows a control voltage to trigger the LFO          (12)   EXT CLOCK IN - jack de entrada enruta una señal                         (EXT), les signaux d’un oscillateur basse fréquence (LFO)
+                                                                             waveform by resetting the amplitude to 0. The waveform                   de reloj externo al circuito S&H.                                       ou les signaux de bruit (NOISE).
+(5)                                                                          then returns to the original amplitude at a rate set by the
+                                                           (12)              DELAY slider.                                                     (13)   WAVEFORM - La perilla selecciona entre formas                    (8)    CLOCK OUT - Jack envoie un signal d’horloge généré
+                                                                                                                                                      de onda sinusoidal, triangular, cuadrada, rampa y diente                à l’intérieur du circuit S&H.
+                                                           (13)       (16)   FREQ slider fine-adjusts the LFO frequency within the range
+(18)                                                                         chosen by the FREQ RANGE switch.                                         de sierra para el LFO.                                           (9)    CLOCK RATE - Le curseur contrôle la fréquence
+                                                                                                                                                      FREQ RANGE - El interruptor deslizante selecciona entre                 du signal d’horloge interne avant que le signal d’horloge
+(15)                                                                  (17)   DELAY slider controls the amount of time that elapses             (14)
+                                                                                                                                                                                                                              ne soit acheminé via la prise CLOCK OUT.
+                                                           (20)              between the beginning of a new note and the LFO’s                        rangos de frecuencia alta (H), media (M) y baja (L).
+                                                                             amplitude peak.                                                                                                                           (10)   S&H OUT - Jack envoie le signal S&H final (Sample & Hold)
+(14)                                                                                                                                           (15)   TRIGGER - permite que un voltaje de control active la forma             via des câbles avec connecteurs TS 3,5 mm.
+                                                                      (18)   FREQ CV IN input jack allows a control voltage to control the            de onda del LFO restableciendo la amplitud a 0.
+                                                                             LFO frequency in place of the FREQ slider.                               La forma de onda luego regresa a la amplitud original            (11)   LAG TIME - Le curseur peut être utilisé pour lisser les
+                                                                      (19)   OUTPUT LEVEL sliding switch selects between a                            a una velocidad establecida por el control deslizante DELAY.            changements entre les valeurs de tension de commande
+                                                                             full-strength LFO output signal (x1 setting) and a                                                                                               lorsque le curseur est relevé, comme un effet de portamento
+                    (16) (17)        (19)                                    1/10th-strength signal (x 1/10 setting).                          (16)   FREQ - El deslizador ajusta con precisión la frecuencia del             ou de glissement sur un clavier.
+                                                                                                                                                      LFO dentro del rango elegido por el interruptor FREQ RANGE.
+                                                                      (20)   LFO OUT output jacks offer dual LFO outputs for use with                                                                                         EXT CLOCK IN - La prise d’entrée achemine un signal
+(EN) Controls                                                                cables with 3.5 mm TS connectors.                                 (17)   DELAY - El control deslizante controla la cantidad
+                                                                                                                                                                                                                       (12)
+                                                                                                                                                                                                                              d’horloge externe dans le circuit S&H.
+                                                                                                                                                      de tiempo que transcurre entre el comienzo de una nueva
+(1)     EXT SIG X/NOISE jack routes audio signals or noise into the                                                                                   nota y el pico de amplitud del LFO.                              (13)   WAVEFORM - Le bouton sélectionne les formes d’onde
+        ring modulator. The audio signal or noise coming in through   (ES) Controles                                                                                                                                          sinusoïdale, triangulaire, carrée, en rampe et en dents de
+        the EXT SIG X/NOISE jack is combined with and modulated                                                                                (18)   FREQ CV IN - El conector de entrada permite que un voltaje              scie pour le LFO.
+        by the carrier signal routed into the EXT SIG Y/LFO jack.                                                                                     de control controle la frecuencia del LFO en lugar del control
+                                                                      (1)    EXT SIG X / RUIDO - jack enruta las señales de audio
+                                                                             o el ruido al modulador de anillo. La señal de audio o el ruido          deslizante FREQ.                                                 (14)   FREQ RANGE - Le commutateur à glissière sélectionne
+(2)     EXT SIG Y/LFO jack routes the carrier signal into the                                                                                                                                                                 entre les gammes de fréquences hautes (H), moyennes (M)
+        ring modulator. The carrier signal can be in the audio               que entra a través de la toma EXT SIG X / NOISE se combina        (19)   OUTPUT LEVEL - El interruptor deslizante selecciona entre
+        range, such as a 500 Hz sine wave, or a signal from                  y modula por la señal portadora enrutada a la toma                                                                                               et basses (L).
+                                                                                                                                                      una señal de salida LFO de fuerza completa (configuración
+        Low Frequency Oscillator (LFO).                                      EXT SIG Y / LFO.                                                         x1) y una señal de 1/10 de fuerza (configuración x 1/10).        (15)   TRIGGER - permet à une tension de commande de
+(3)     R.M OUT jack sends out the final ring modulator signal.       (2)    EXT SIG Y / LFO - jack enruta la señal portadora al modulador                                                                                    déclencher la forme d’onde du LFO en réinitialisant
+                                                                             de anillo. La señal portadora puede estar en el rango de audio,   (20)   LFO OUT - Las tomas de salida ofrecen salidas LFO dobles                l’amplitude à 0. La forme d’onde revient alors à l’amplitude
+(4)     PINK output jacks offer dual white pink noise outputs for            como una onda sinusoidal de 500 Hz o una señal del oscilador             para usar con cables con conectores TS de 3,5 mm.                       d’origine à une vitesse définie par le curseur DELAY.
+        use other modules.                                                   de baja frecuencia (LFO).
+(5)     WHITE output jacks offer dual white noise outputs for use                                                                                                                                                      (16)   FREQ - le curseur ajuste avec précision la fréquence du LFO
+        with other modules.
+                                                                      (3)    R.M OUT - jack envía la señal del modulador
+                                                                             de anillo final.
+                                                                                                                                               (FR) Réglages                                                                  dans la plage choisie par le commutateur FREQ RANGE.
+(6)     EXT SIG input jack routes external signals into the S&H       (4)    PINK - Los conectores de salida ofrecen salidas dobles                                                                                    (17)   DELAY - Le curseur contrôle le laps de temps qui s’écoule
+        circuit for processing. Use the EXT/LFO/NOISE switch to                                                                                (1)    EXT SIG X/NOISE - jack achemine les signaux audio ou le                 entre le début d’une nouvelle note et le pic d’amplitude
+                                                                             de ruido rosa blanco para usar con otros módulos.                        bruit dans le modulateur en anneau. Le signal audio ou le
+        optimize the EXT SIG input for different types of signals.                                                                                                                                                            du LFO.
+                                                                      (5)    WHITE - Los conectores de salida ofrecen salidas dobles de               bruit provenant de la prise EXT SIG X / NOISE est combiné
+(7)     EXT/LFO/NOISE sliding switch optimizes the EXT SIG for use           ruido blanco para usar con otros módulos.                                et modulé par le signal de porteuse acheminé vers la prise       (18)   FREQ CV IN - La prise d’entrée permet à une tension
+        with control signals (EXT), signals from a Low Frequency                                                                                      EXT SIG Y / LFO.                                                        de contrôle de contrôler la fréquence du LFO à la place
+        Oscillator (LFO) or noise signals (NOISE).                    (6)    EXT SIG - conector de entrada enruta las señales externas
+                                                                             al circuito S&H para su procesamiento. Utilice el interruptor     (2)    EXT SIG Y/LFO - jack achemine le signal porteur dans le                 du curseur FREQ.
+(8)     CLOCK OUT jack sends out a clock signal generated inside             EXT / LFO / NOISE para optimizar la entrada EXT SIG                      modulateur en anneau. Le signal porteur peut être dans la
+        the S&H circuit.                                                                                                                              plage audio, telle qu’une onde sinusoïdale de 500 Hz, ou un      (19)   OUTPUT LEVEL - Le commutateur à glissière sélectionne
+                                                                             para diferentes tipos de señales.                                                                                                                entre un signal de sortie LFO pleine puissance (réglage x1) et
+(9)     CLOCK RATE slider controls the internal clock signal’s rate                                                                                   signal provenant de l’oscillateur basse fréquence (LFO).
+                                                                      (7)    EXT/LFO/NOISE - El interruptor deslizante optimiza                                                                                               un signal de force 1 / 10ème (réglage x 1/10).
+        before the clock signal is routed out through the CLOCK              el EXT SIG para su uso con señales de control (EXT),              (3)    R.M OUT - Jack envoie le signal final du modulateur
+        OUT jack.                                                            señales de un oscilador de baja frecuencia (LFO)                         en anneau.                                                       (20)   LFO OUT - les prises de sortie offrent deux sorties LFO
+(10)    S&H OUT jack sends out the final S&H (Sample & Hold)                 o señales de ruido (NOISE).                                                                                                                      à utiliser avec des câbles avec connecteurs TS de 3,5 mm.
+        signal over cables with 3.5 mm TS connectors.                 (8)    CLOCK OUT - jack envía una señal de reloj generada dentro
+                                                                             del circuito S&H.
+10     150 RING MOD/NOISE/S&H/LFO                                                                                                                                                                                                                          Quick Start Guide         11
+
+
+150 RING MOD/NOISE/S&H/LFO Controls
+(DE) Bedienelemente                                                (17)   DELAY - Der Schieberegler steuert die                          (14)   FREQ RANGE - a chave deslizante seleciona entre as faixas       (11)   LAG TIME - Il cursore può essere utilizzato per appianare
+                                                                           Zeitspanne zwischen dem Beginn einer neuen Note                       de frequência alta (H), média (M) e baixa (L).                         le variazioni tra i valori della tensione di controllo quando
+                                                                           und der Amplitudenspitze des LFO.                                                                                                            il cursore viene sollevato, in modo simile a un effetto di
+(1)     EXT SIG X/NOISE - Die Buchse leitet Audiosignale oder                                                                             (15)   TRIGGER - O conector permite que uma tensão de controle
+                                                                                                                                                                                                                        portamento o scorrimento su una tastiera.
+        Rauschen in den Ringmodulator. Das über die EXT SIG X       (18)   FREQ CV IN - Mit der Eingangsbuchse kann eine                         acione a forma de onda do LFO, redefinindo a amplitude
+        / NOISE-Buchse eingehende Audiosignal oder Rauschen                Steuerspannung anstelle des FREQ-Schiebereglers die                   para 0. A forma de onda então retorna à amplitude original      (12)   EXT CLOCK IN - jack di ingresso indirizza un segnale
+        wird mit dem in die EXT SIG Y / LFO-Buchse geleiteten              LFO-Frequenz steuern.                                                 a uma taxa definida pelo controle deslizante DELAY.                    di clock esterno nel circuito S&H.
+        Trägersignal kombiniert und durch dieses moduliert.
+                                                                    (19)   OUTPUT LEVEL - Der Schiebeschalter wählt zwischen              (16)   FREQ - O controle deslizante ajusta com precisão                (13)   WAVEFORM - la manopola seleziona tra le forme d’onda
+(2)     EXT SIG Y/LFO - Die Buchse leitet das Trägersignal in den          einem LFO-Ausgangssignal mit voller Stärke (Einstellung               a frequência LFO dentro da faixa escolhida pela chave                  sinusoidali, triangolari, quadrate, a rampa
+        Ringmodulator. Das Trägersignal kann im Audiobereich               x1) und einem Signal mit 1/10 Stärke (Einstellung x 1/10).            FREQ RANGE.                                                            e a dente di sega per l’LFO.
+        liegen, z. B. eine 500-Hz-Sinuswelle oder ein Signal vom
+        Niederfrequenzoszillator (LFO).                             (20)   LFO OUT - Ausgangsbuchsen bieten zwei LFO-Ausgänge             (17)   DELAY - O controle deslizante controla a quantidade             (14)   FREQ RANGE - L’interruttore scorrevole seleziona tra le
+                                                                           für Kabel mit 3,5-mm-TS-Anschlüssen.                                  de tempo decorrido entre o início de uma nova nota                     gamme di frequenza alta (H), media (M) e bassa (L).
+(3)     R.M OUT - Die Buchse sendet das endgültige                                                                                               e o pico de amplitude do LFO.
+        Ringmodulatorsignal aus.                                                                                                                                                                                 (15)   TRIGGER - jack consente a una tensione di controllo di
+(4)     PINK - Ausgangsbuchsen bieten zwei weiß-rosa                (PT) Controles                                                        (18)   FREQ CV IN - O conector de entrada permite que uma                     attivare la forma d’onda dell’LFO reimpostando l’ampiezza
+        Rauschausgänge für die Verwendung anderer Module.                                                                                        tensão de controle controle a frequência LFO no lugar                  su 0. La forma d’onda ritorna quindi all’ampiezza originale
+                                                                                                                                                 do controle deslizante FREQ.                                           a una velocità impostata dal cursore DELAY.
+(5)     WHITE - Ausgangsbuchsen bieten zwei Ausgänge für            (1)    EXT SIG X/NOISE - jack roteia sinais de áudio ou ruído
+        weißes Rauschen zur Verwendung mit anderen Modulen.                para o modulador de anel. O sinal de áudio ou ruído que        (19)   OUTPUT LEVEL - a chave deslizante seleciona entre um sinal      (16)   FREQ - il cursore regola con precisione la frequenza
+                                                                           chega pelo conector EXT SIG X / NOISE é combinado                     de saída LFO de força total (configuração x1) e um sinal de            dell’LFO entro la gamma scelta dall’interruttore
+(6)     EXT SIG - Die Eingangsbuchse leitet externe Signale zur            e modulado pelo sinal da portadora roteado para                       força 1/10 (configuração x 1/10).                                      FREQ RANGE.
+        Verarbeitung in die S&H-Schaltung. Verwenden Sie den               o conector EXT SIG Y / LFO.
+        EXT / LFO / NOISE-Schalter, um den EXT SIG-Eingang für                                                                            (20)   LFO OUT - os conectores de saída oferecem saídas LFO            (17)   DELAY - il cursore controlla la quantità di tempo
+        verschiedene Signaltypen zu optimieren.                     (2)    EXT SIG Y / LFO - jack roteia o sinal da portadora para o             duplas para uso com cabos com conectores TS de 3,5 mm.                 che intercorre tra l’inizio di una nuova nota e il picco
+                                                                           modulador de anel. O sinal da portadora pode estar na faixa                                                                                  di ampiezza dell’LFO.
+(7)     EXT/LFO/NOISE - Der Schiebeschalter optimiert die                  de áudio, como uma onda senoidal de 500 Hz ou um sinal
+        EXT SIG für die Verwendung mit Steuersignalen (EXT),               do oscilador de baixa frequência (LFO).                        (IT) Controlli                                                         (18)   FREQ CV IN - jack di ingresso consente a una tensione
+        Signalen von einem Niederfrequenzoszillator (LFO) oder                                                                                                                                                          di controllo di controllare la frequenza dell’LFO al posto
+        Rauschsignalen (NOISE).                                     (3)    R.M OUT - jack envia o sinal do modulador de anel final.                                                                                     del cursore FREQ.
+                                                                    (4)    PINK - os conectores de saída oferecem saídas duplas de        (1)    EXT SIG X/NOISE - EXT SIG X / NOISEjack indirizza i segnali
+(8)     CLOCK OUT - Die Buchse sendet ein Taktsignal aus,                                                                                        audio o il rumore al ring modulator. Il segnale audio o il      (19)   OUTPUT LEVEL - L’interruttore scorrevole seleziona tra un
+        das innerhalb der S&H-Schaltung erzeugt wird.                      ruído rosa branco para uso em outros módulos.
+                                                                                                                                                 rumore che entra attraverso il jack EXT SIG X / NOISE viene            segnale di uscita LFO a piena potenza (impostazione x1) e
+(9)     CLOCK RATE - Der Schieberegler steuert die Rate             (5)    WHITE - os conectores de saída oferecem saídas duplas                 combinato e modulato dal segnale portante indirizzato                  un segnale di 1/10 di forza (impostazione x 1/10).
+        des internen Taktsignals, bevor das Taktsignal über                de ruído branco para uso com outros módulos.                          al jack EXT SIG Y / LFO.
+                                                                                                                                                                                                                 (20)   LFO OUT - i jack di uscita offrono due uscite LFO da utilizzare
+        die CLOCK OUT-Buchse ausgegeben wird.                       (6)    EXT SIG - conector de entrada direciona os sinais externos     (2)    EXT SIG Y/LFO - jack instrada il segnale portante nel ring             con cavi con connettori TS da 3,5 mm.
+(10)    S&H OUT - Die Buchse sendet das endgültige S&H-Signal              para o circuito S&H para processamento. Use a chave EXT /             modulator. Il segnale portante può essere nella gamma
+        (Sample & Hold) über Kabel mit 3,5-mm-TS-Steckern.                 LFO / NOISE para otimizar a entrada EXT SIG para diferentes           audio, come un’onda sinusoidale a 500 Hz o un segnale
+                                                                           tipos de sinais.                                                      dall’oscillatore a bassa frequenza (LFO).                       (NL) Bediening
+(11)    LAG TIME - Der Schieberegler kann verwendet werden,
+        um die Änderungen zwischen den Steuerspannungswerten        (7)    EXT/LFO/NOISE - A chave deslizante otimiza o EXT SIG para      (3)    R.M OUT - jack invia il segnale del ring modulator finale.
+                                                                           uso com sinais de controle (EXT), sinais de um oscilador de                                                                           (1)    EXT SIG X/NOISE - jack stuurt audiosignalen of ruis
+        beim Anheben des Schiebereglers auszugleichen, ähnlich             baixa frequência (LFO) ou sinais de ruído (NOISE).             (4)    PINK - i jack di uscita offrono due uscite con rumore
+        einem Portamento- oder Gleiteffekt auf einer Tastatur.                                                                                   rosa bianco per l’utilizzo di altri moduli.                            naar de ringmodulator. Het audiosignaal of de ruis die
+                                                                    (8)    CLOCK OUT - jack envia um sinal de clock gerado dentro                                                                                       binnenkomt via de EXT SIG X / NOISE-aansluiting wordt
+(12)    EXT CLOCK IN - Die Eingangsbuchse leitet ein externes              do circuito S&H.                                               (5)    WHITE - i jack di uscita offrono due uscite di rumore                  gecombineerd met en gemoduleerd door het dragersignaal
+        Taktsignal in die S&H-Schaltung.                                                                                                         bianco da utilizzare con altri moduli.                                 dat naar de EXT SIG Y / LFO-aansluiting wordt geleid.
+                                                                    (9)    CLOCK RATE - O controle deslizante controla a taxa do sinal
+(13)    WAVEFORM - Der Knopf wählt zwischen Sinus-, Dreieck-,              do relógio interno antes que o sinal do relógio seja roteado   (6)    EXT SIG - il jack di ingresso indirizza i segnali esterni       (2)    EXT SIG Y/LFO - jack stuurt het dragersignaal naar
+        Quadrat-, Rampen- und Sägezahnwellenformen für                     para fora do conector CLOCK OUT.                                      al circuito S&H per l’elaborazione. Utilizzare l’interruttore          de ringmodulator. Het draaggolfsignaal kan zich in het
+        den LFO.                                                                                                                                 EXT / LFO / NOISE per ottimizzare l’ingresso EXT SIG                   audiobereik bevinden, zoals een sinusgolf van 500 Hz,
+                                                                    (10)   S&H OUT - jack envia o sinal final S&H (Sample & Hold)                per diversi tipi di segnali.                                           of een signaal van een Low Frequency Oscillator (LFO).
+(14)    FREQ RANGE - Der Schiebeschalter wählt zwischen hohen              através de cabos com conectores TS de 3,5 mm.
+        (H), mittleren (M) und niedrigen (L) Frequenzbereichen.                                                                           (7)    EXT/LFO/NOISE - L’interruttore scorrevole ottimizza             (3)    R.M OUT - jack zendt het laatste ringmodulator-signaal uit.
+                                                                    (11)   LAG TIME - O controle deslizante pode ser usado para                  EXT SIG per l’uso con segnali di controllo (EXT), segnali da
+                                                                                                                                                 un oscillatore a bassa frequenza (LFO) o segnali                (4)    PINK - uitgangsaansluitingen bieden dubbele witte
+(15)    TRIGGER - Mit der Buchse kann eine Steuerspannung                  suavizar as mudanças entre os valores de tensão de controle                                                                                  roze ruisuitgangen voor gebruik van andere modules.
+        die LFO-Wellenform auslösen, indem die Amplitude auf               conforme o controle deslizante é aumentado, semelhante a              di rumore (NOISE).
+        0 zurückgesetzt wird. Die Wellenform kehrt dann mit                um portamento ou efeito de deslizamento em um teclado.         (8)    CLOCK OUT - jack invia un segnale di clock generato             (5)    WHITE - uitgangsaansluitingen bieden dubbele witte
+        einer vom Schieberegler DELAY festgelegten Rate zur                                                                                                                                                             ruisuitgangen voor gebruik met andere modules.
+                                                                    (12)   EXT CLOCK IN - O conector de entrada direciona um sinal               all’interno del circuito S&H.
+        ursprünglichen Amplitude zurück.                                                                                                                                                                         (6)    EXT SIG - ingangsaansluiting leidt externe signalen naar
+                                                                           de clock externo para o circuito S&H.                          (9)    CLOCK RATE - lo slider controlla la velocità del segnale di
+(16)    FREQ - Mit dem Schieberegler wird die LFO-Frequenz                                                                                                                                                              het S&H-circuit voor verwerking. Gebruik de EXT / LFO /
+                                                                    (13)   WAVEFORM - O botão seleciona entre formas de onda                     clock interno prima che il segnale                                     NOISE-schakelaar om de EXT SIG-ingang te optimaliseren
+        innerhalb des vom FREQ RANGE-Schalter gewählten                                                                                          di clock venga inviato al jack CLOCK OUT.
+        Bereichs fein eingestellt.                                         senoidal, triangular, quadrada, em rampa e dente de serra                                                                                    voor verschillende soorten signalen.
+                                                                           para o LFO.                                                    (10)   S&H OUT - jack invia il segnale finale S&H (Sample & Hold)
+                                                                                                                                                 su cavi con connettori TS da 3,5 mm.
+12     150 RING MOD/NOISE/S&H/LFO                                                                                                                                                                                                                          Quick Start Guide      13
+
+
+150 RING MOD/NOISE/S&H/LFO Controls
+(7)     EXT/LFO/NOISE - schuifschakelaar optimaliseert                  (SE) Kontroller                                                        (18)   FREQ CV IN - ingångsuttaget tillåter en styrspänning för     (15)   TRIGGER - jack pozwala napięciu sterującemu wyzwolić
+        de EXT SIG voor gebruik met stuursignalen (EXT),                                                                                              att styra LFO-frekvensen istället för FREQ-reglaget.                przebieg LFO przez zresetowanie amplitudy do 0. Przebieg
+        signalen van een Low Frequency Oscillator (LFO)                                                                                                                                                                   następnie powraca do pierwotnej amplitudy z szybkością
+        of ruissignalen (NOISE).                                        (1)    EXT SIG X/NOISE - jack leder ljudsignaler eller brus till       (19)   OUTPUT LEVEL - skjutbrytare väljer mellan en
+                                                                                                                                                                                                                          ustawioną za pomocą suwaka DELAY.
+                                                                               ringmodulatorn. Ljudsignalen eller bruset som kommer                   fullstyrka LFO-utgångssignal (x1-inställning) och en
+(8)     CLOCK OUT - jack zendt een kloksignaal uit dat binnen het              in genom EXT SIG X / NOISE-uttaget kombineras med och                  1/10-styrkesignal (x 1/10-inställning).                      (16)   FREQ suwak precyzyjnie dostosowuje częstotliwość
+        S&H-circuit wordt gegenereerd.                                         moduleras av bärarsignalen som dirigeras till EXT SIG Y /                                                                                  LFO w zakresie wybranym przez przełącznik FREQ RANGE.
+                                                                               LFO-uttaget.                                                    (20)   LFO OUT - utgångarna har dubbla LFO-utgångar för
+(9)     CLOCK RATE - schuifregelaar regelt de snelheid van                                                                                            användning med kablar med 3,5 mm TS-kontakter.               (17)   DELAY - suwak kontroluje czas, który upływa między
+        het interne kloksignaal voordat het kloksignaal naar            (2)    EXT SIG Y/LFO - jack dirigerar bärarsignalen in i
+        de CLOCK OUT-aansluiting wordt geleid.                                                                                                                                                                            początkiem nowej nuty a szczytem amplitudy LFO.
+                                                                               ringmodulatorn. Bärsignalen kan vara inom ljudområdet,
+(10)    S&H OUT - jack stuurt het laatste S&H-signaal                          till exempel en sinusvåg på 500 Hz, eller en signal från        (PL) Sterowanica                                                    (18)   FREQ CV IN - gniazdo wejściowe umożliwia napięcie
+                                                                               lågfrekvent oscillator (LFO).                                                                                                              sterujące do sterowania częstotliwością LFO zamiast
+        (Sample & Hold) over kabels met 3,5 mm TS-connectoren.
+                                                                                                                                                                                                                          suwaka FREQ.
+(11)    LAG TIME - schuifregelaar kan worden gebruikt om de             (3)    R.M OUT - jack skickar ut den slutliga ringmodulatorsignalen.   (1)    EXT SIG X / NOISE - Jack kieruje sygnały audio lub szum
+                                                                                                                                                      do modulatora pierścieniowego. Sygnał audio lub szum         (19)   OUTPUT LEVEL - przełącznik suwakowy wybiera
+        veranderingen tussen stuurspanningswaarden af te                (4)    PINK - utgångar har dubbla vita rosa brusutgångar
+                                                                               för användning av andra moduler.                                       przychodzący przez gniazdo EXT SIG X / NOISE jest łączony           pomiędzy sygnałem wyjściowym LFO o pełnej mocy
+        vlakken als de schuifregelaar omhoog wordt bewogen,                                                                                           i modulowany przez sygnał nośnej kierowany do gniazda               (ustawienie x1) a sygnałem o sile 1/10 (ustawienie x 1/10).
+        vergelijkbaar met een portamento- of glij-effect op             (5)    WHITE - utgångar erbjuder dubbla vita brusutgångar för                 EXT SIG Y / LFO.
+        een toetsenbord.                                                       användning med andra moduler.                                                                                                       (20)   LFO OUT - gniazda wyjściowe oferują podwójne wyjścia
+                                                                                                                                               (2)    EXT SIG Y / LFO - jack kieruje sygnał nośnej do modulatora          LFO do użytku z kablami ze złączami TS 3,5 mm.
+(12)    EXT CLOCK IN - ingangsaansluiting leidt een extern              (6)    EXT SIG - ingångsuttaget dirigerar externa signaler till               pierścieniowego. Sygnał nośny może znajdować się
+        kloksignaal naar het S&H-circuit.                                      S&H-kretsen för bearbetning. Använd EXT / LFO / NOISE-                 w zakresie audio, na przykład sinusoida 500 Hz lub sygnał
+(13)    WAVEFORM - knop selecteert tussen sinus-, driehoek-,                   omkopplaren för att optimera EXT SIG-ingången för olika
+                                                                               typer av signaler.
+                                                                                                                                                      z oscylatora niskiej częstotliwości (LFO).
+                                                                                                                                                                                                                   (JP) コントロール
+        vierkant-, helling- en zaagtandgolfvormen voor de LFO.                                                                                 (3)    R.M OUT - Jack wysyła końcowy sygnał
+                                                                        (7)    EXT/LFO/NOISE - skjutbrytare optimerar EXT SIG för                     modulatora pierścieniowego.
+(14)    FREQ RANGE - schuifschakelaar selecteert tussen hoge (H),                                                                                                                                                  (1)    EXT SIG X/NOISE - ジャックはオーディオ信号または
+                                                                               användning med styrsignaler (EXT), signaler från en                                                                                        ノイズをリング変調器にルーティングします。EXT
+        midden (M) en lage (L) frequentiebereiken.                             lågfrekvent oscillator (LFO) eller brussignaler (NOISE).        (4)    PINK - gniazda wyjściowe oferują podwójne biało-różowe
+                                                                                                                                                      wyjścia szumów do użytku z innymi modułami.                         SIG X / NOISE ジャックから入ってくるオーディオ信
+(15)    TRIGGER - jack staat een stuurspanning toe                      (8)    CLOCK OUT - jack skickar ut en klocksignal som genereras                                                                                   号またはノイズは、EXT SIG Y / LFO ジャックにルー
+        om de LFO-golfvorm te triggeren door de amplitude op                   inuti S&H-kretsen.                                              (5)    WHITE - gniazda wyjściowe oferują podwójne wyjścia                  ティングされたキャリア信号と結合され、変調
+        0 te zetten. De golfvorm keert dan terug naar de                                                                                              białego szumu do użytku z innymi modułami.                          されます。
+        oorspronkelijke amplitude met een snelheid die is               (9)    CLOCK RATE - reglaget styr den interna klocksignalens
+                                                                               hastighet innan klocksignalen dirigeras ut genom                (6)    EXT SIG - gniazdo wejściowe kieruje sygnały zewnętrzne       (2)    EXT SIG Y/LFO - ジャックは、キャリア信号をリン
+        ingesteld met de DELAY-schuifregelaar.                                                                                                        do obwodu S&H w celu ich przetworzenia. Użyj przełącznika           グ変調器にルーティングします。搬送波信号
+                                                                               CLOCK OUT-uttaget.
+(16)    FREQ - schuifregelaar past de LFO-frequentie                                                                                                  EXT / LFO / NOISE, aby zoptymalizować wejście EXT SIG               は、500 Hz の正弦波などのオーディオ範囲、
+        nauwkeurig aan binnen het bereik dat is gekozen met             (10)   S&H OUT - jack skickar ut den slutliga S&H (Sample &                   dla różnych typów sygnałów.                                         または低周波発振器（LFO）からの信号にするこ
+        de FREQ RANGE-schakelaar.                                              Hold) -signalen över kablar med 3,5 mm TS-kontakter.            (7)    EXT/LFO/NOISE - przełącznik suwakowy optymalizuje EXT               とができます。
+                                                                        (11)   LAG TIME - skjutreglaget kan användas för att jämna                    SIG do użytku z sygnałami sterującymi (EXT), sygnałami       (3)    R.M OUT - ジャックは最終的なリング変調器信号
+(17)    DELAY - schuifregelaar regelt de hoeveelheid tijd                                                                                             z oscylatora niskiej częstotliwości (LFO) lub sygnałami
+        die verstrijkt tussen het begin van een nieuwe noot en                 ut ändringarna mellan styrspänningsvärden när                                                                                              を送信します。
+                                                                               skjutreglaget höjs, liknar en portamento- eller glideffekt             szumu (NOISE).
+        de amplitudepiek van de LFO.                                                                                                                                                                               (4)    PINK - 出力ジャックは、他のモジュールを使用す
+                                                                               på ett tangentbord.                                             (8)    CLOCK OUT - Jack wysyła sygnał zegarowy generowany                  るためのデュアルホワイトピンクノイズ出力を提
+(18)    FREQ CV IN - ingangsaansluiting maakt een stuurspanning                                                                                       w obwodzie S&H.
+                                                                        (12)   EXT CLOCK IN - ingångsuttaget dirigerar en extern                                                                                          供します。
+        mogelijk om de LFO-frequentie te besturen in plaats van
+        de FREQ-schuifregelaar.                                                klocksignal till S&H-kretsen.                                   (9)    CLOCK RATE - suwak steruje szybkością sygnału                (5)    WHITE - 出力ジャックは、他のモジュールで使用
+                                                                                                                                                      zegara wewnętrznego, zanim sygnał zegara zostanie                   するためのデュアルホワイトノイズ出力を提供
+        OUTPUT LEVEL - schuifschakelaar selecteert tussen               (13)   WAVEFORM - ratten väljer mellan sinus, triangel, kvadrat,              wyprowadzony przez gniazdo CLOCK OUT.
+(19)
+                                                                               ramp och sågtand vågformer för LFO.                                                                                                        します。
+        een LFO-uitgangssignaal van volledige sterkte (instelling x1)
+                                                                                                                                               (10)   S&H OUT - Jack wysyła końcowy sygnał S&H                     (6)    EXT SIG - 入力ジャックは、外部信号を処理のた
+        en een signaal van 1/10 sterkte (instelling x 1/10).            (14)   FREQ RANGE - skjutomkopplare väljer mellan höga (H),                   (Sample & Hold) przez kable ze złączami TS 3,5 mm.                  めに S&H 回路にルーティングします。EXT / LFO /
+        LFO OUT - uitgangsaansluitingen bieden dubbele                         mitten (M) och låga (L) frekvensområden.
+(20)
+                                                                                                                                               (11)   LAG TIME - suwak może być użyty do wygładzenia zmian                NOISE スイッチを使用して、さまざまなタイプの信
+        LFO-uitgangen voor gebruik met kabels met 3,5 mm                (15)   TRIGGER - uttaget tillåter en styrspänning att utlösa                                                                                      号用に EXT SIG 入力を最適化します。
+                                                                                                                                                      między wartościami napięcia sterującego, gdy suwak jest
+        TS-connectoren.                                                        LFO-vågformen genom att återställa amplituden till 0.                  podniesiony, podobnie do efektu portamento lub glide na      (7)    EXT/LFO/NOISE - スライドスイッチは、制御信号
+                                                                               Vågformen återgår sedan till den ursprungliga amplituden               klawiaturze.                                                        (EXT)、低周波発振器（LFO）からの信号、またはノ
+                                                                               med en hastighet inställd av skjutreglaget DELAY.                                                                                          イズ信号（NOISE）で使用するために EXT SIG を最
+                                                                                                                                               (12)   EXT CLOCK IN - gniazdo wejściowe kieruje zewnętrzny
+                                                                        (16)   FREQ - reglaget finjusterar LFO-frekvensen inom det                                                                                        適化します。
+                                                                                                                                                      sygnał zegara do obwodu S&H.
+                                                                               område som valts av FREQ RANGE-omkopplaren.                                                                                         (8)    CLOCK OUT - ジャックは S&H 回路内で生成された
+                                                                                                                                               (13)   WAVEFORM - Pokrętło wybiera przebieg sinusoidalny,                  クロック信号を送信します。
+                                                                        (17)   DELAY - skjutreglaget styr hur mycket tid som går mellan               trójkątny, kwadratowy, rampowy i piłokształtny dla LFO.
+                                                                               början av en ny ton och LFO: s amplitudtopp.                                                                                        (9)    CLOCK RATE - スライダーは、クロック信号が CLOCK
+                                                                                                                                               (14)   FREQ RANGE - przełącznik suwakowy wybiera między                    OUT ジャックを介してルーティングされる前に、
+                                                                                                                                                      wysokim (H), średnim (M) i niskim (L) zakresem                      内部クロック信号のレートを制御します。
+                                                                                                                                                      częstotliwości.
+14     150 RING MOD/NOISE/S&H/LFO                                                                 Quick Start Guide   15
+
+
+150 RING MOD/NOISE/S&H/LFO Controls
+(10)    S&H OUT - ジャックは、3.5 mm TS コネクタを備えた        (7)    EXT/LFO/NOISE - 滑动开关优化了 EXT SIG ， 以与控制
+        ケーブルを介して最終的な S&H（サンプル & ホール                      信号 （EXT)， 来自低频振荡器 （LFO） 的信号或噪声信
+        ド）信号を送信します。                                      号 （NOISE）一起使用。
+(11)    LAG TIME - スライダーは、キーボードのポルタメン             (8)    CLOCK OUT - 插孔发送在 S&H 电路内部生成的时
+        トやグライド効果と同様に、スライダーを上げた                           钟信号。
+        ときの制御電圧値間の変化を滑らかにするため                     (9)    CLOCK RATE - 在时钟信号通过 CLOCK OUT 插孔传送
+        に使用できます。                                         出去之前， 滑块控制内部时钟信号的速率。
+(12)    EXT CLOCK IN - 入力ジャックは、外部クロック信号           (10)   S&H OUT - 插孔通过带有 3.5 毫米 TS 连接器的
+        を S&H 回路にルーティングします。                              电缆发送最终的 S&H （采样和保持）信号。
+(13)    WAVEFORM - ノブは、LFO の正弦、三角形、正方             (11)   LAG TIME - 滑杆升高时， 滑杆可用于平滑控制
+        形、ランプ、のこぎり波から選択します。                              电压值之间的变化， 类似于键盘上的滑音或
+                                                         滑音效果。
+(14)    FREQ RANGE - スライドスイッチは、高（H）、
+        中(M)、低（L）の周波数範囲を選択します。                    (12)   EXT CLOCK IN - 输入插孔将外部时钟信号路由
+                                                         到 S&H 电路。
+(15)    TRIGGER - ジャックを使用すると、制御電圧で振
+        幅を 0 にリセットすることにより、LFO 波形をトリ               (13)   WAVEFORM - 旋钮可在 LFO 的正弦波， 三角波，
+        ガーできます。その後、波形は DELAY スライダー                       方波， 锯齿波和锯齿波之间进行选择。
+        で設定されたレートで元の振幅に戻ります。
+                                                  (14)   FREQ RANGE - 滑动开关可在高 （H）， 中 （M） 和低
+(16)    FREQ - スライダーは、FREQ RANGEスイッチで選択さ                 （L） 频率范围之间进行选择。
+        れた範囲内でLFO周波数を微調整します。
+                                                  (15)   TRIGGER - 插孔允许控制电压通过将振幅重
+(17)    DELAY - スライダーは、新しいノートの開始から                       置为 0 来触发 LFO 波形。 然后， 波形以 DELAY
+        LFO の振幅ピークまでの経過時間を制御します。                         滑块设置的速率返回到原始振幅。
+(18)    FREQ CV IN - 入力ジャックにより、FREQ スライダ          (16)   FREQ - 滑块可在 FREQ RANGE 开关选择的范围内
+        ーの代わりに制御電圧でLFO周波数を制御でき                           微调 LFO 频率。
+        ます。
+                                                  (17)   DELAY - 滑块控制从新音符开始到 LFO 振幅峰
+(19)    OUTPUT LEVEL - スライドスイッチは、フルストレ                   值之间经过的时间。
+        ングスの LFO 出力信号（x1 設定）と 1/10 のスト
+                                                  (18)   FREQ CV IN - 输入插孔允许控制电压代替
+        レングス信号（x 1/10 設定）のどちらかを選択し
+                                                         FREQ 滑块来控制 LFO 频率。
+        ます。
+                                                  (19)   OUTPUT LEVEL - 滑动开关在全强度 LFO 输出信
+(20)    LFO OUT - 出力ジャックは、3.5 mm TS コネクタ付き
+                                                         号 （x1设置） 和 1/10 强度信号 （x 1/10 设置） 之
+        のケーブルで使用するためのデュアル LFO 出力を
+                                                         间进行选择。
+        提供します。
+                                                  (20)   LFO OUT - 输出插孔提供双 LFO 输出， 可用于带
+                                                         有 3.5 毫米 TS 连接器的电缆。
+(CN) 控制
+(1)     EXT SIG X/NOISE - EXT SIG X /噪声插孔将音频信号或
+        噪声路由到环形调制器。 通过 EXT SIG X / NOISE 插孔
+        传入的音频信号或噪声与路由到 EXT SIG Y / LFO 插
+        孔的载波信号合并并由其调制。
+(2)     EXT SIG Y/LFO - 插孔将载波信号路由到环形调制器。
+        载波信号可以在音频范围内， 例如 500 Hz 正弦波，
+        或来自低频振荡器 （LFO） 的信号。
+(3)     R.M OUT - 插孔发送最终的环形调制器信号。
+(4)     PINK - 输出插孔提供双白粉红色噪声输出，
+        供其他模块使用。
+(5)     WHITE - 输出插孔提供双白噪声输出， 可与其
+        他模块一起使用。
+(6)     EXT SIG - 输入插孔将外部信号路由到 S&H 电路进
+        行处理。 使用 EXT / LFO / NOISE 开关针对不同类型
+        的信号优化 EXT SIG 输入。
+16        150 RING MOD/NOISE/S&H/LFO                                                                                                                                                                                                                 Quick Start Guide    17
+
+Power Connection                                                                                                                      Conexión Eléctrica
+     P1                                                           P2                                                                           P1                                                          P2
+ 2        1         Red Stripe                                1        2                                                                   2        1         Red Stripe                               1        2
+
+
+10        9                                                                          HOT USED
+                                                                                                                                      10            9                                                                         HOT USED
+
+                                                            15         16            + 12V               + 12V                                                                                        15        16
+                                 200 mm ± 10                                                                                                                               200 mm ± 10
+                                                                                                                                                                                                                              + 12V               + 12V
+
+                                                                                     GROUND              GROUND                                                                                                               GROUND              GROUND
+
+                                                                                     - 12V               - 12V                                                                                                                - 12V               - 12V
+
+
+
+
+     Connect end P1 to the module socket                                                                                                   Connect end P1 to the module socket
+     Connect end P2 to the power supply                                                                                                    Connect end P2 to the power supply
+
+
+The 150 RING MOD / NOISE / S&H / LFO module comes with the required power cable for connecting to a standard Eurorack                 El módulo 150 RING MOD / NOISE / S&H / LFO viene con el cable de alimentación necesario para conectarse a un sistema
+power supply system. Follow these steps to connect power to the module. It is easier to make these connections before the             de alimentación estándar Eurorack. Siga estos pasos para conectar la alimentación al módulo. Es más fácil realizar estas
+module has been mounted into a rack case.                                                                                             conexiones antes de que el módulo se haya montado en una caja de rack.
+1.        Turn the power supply or rack case power off and disconnect the power cable.                                                1.            Apague la fuente de alimentación o la caja del bastidor y desconecte el cable de alimentación.
+2.        Insert the 16-pin connector on the power cable into the socket on the power supply or rack case. The connector has a        2.            Inserte el conector de 16 clavijas del cable de alimentación en la toma de la fuente de alimentación o en la caja del
+          tab that will align with the gap in the socket, so it cannot be inserted incorrectly. If the power supply does not have a                 bastidor. El conector tiene una pestaña que se alineará con el espacio en el zócalo, por lo que no se puede insertar
+          keyed socket, be sure to orient pin 1 (-12 V) with the red stripe on the cable.                                                           incorrectamente. Si la fuente de alimentación no tiene un enchufe con llave, asegúrese de orientar el pin 1 (-12 V) con
+3.        Insert the 10-pin connector into the socket on the back of the module. The connector has a tab that will align with                       la raya roja en el cable.
+          the socket for correct orientation.                                                                                         3.            Inserte el conector de 10 pines en el zócalo en la parte posterior del módulo. El conector tiene una pestaña que se
+4.        After both ends of the power cable have been securely attached, you may mount the module in a case and turn on                            alineará con el enchufe para una orientación correcta.
+          the power supply.                                                                                                           4.            Una vez que ambos extremos del cable de alimentación se hayan conectado de forma segura, puede montar el
+                                                                                                                                                    módulo en una caja y encender la fuente de alimentación.
+Installation
+The necessary screws are included with the module for mounting in a Eurorack case. Connect the power cable                            Instalación
+before mounting.                                                                                                                      Los tornillos necesarios se incluyen con el módulo para el montaje en una caja Eurorack. Conecte el cable de alimentación
+Depending on the rack case, there may be a series of fixed holes spaced 2 HP apart along the length of the case, or a track           antes del montaje.
+that allows individual threaded plates to slide along the length of the case. The free-moving threaded plates allow precise           Dependiendo de la caja del bastidor, puede haber una serie de orificios fijos separados 2 HP a lo largo de la caja, o una
+positioning of the module, but each plate should be positioned in the approximate relation to the mounting holes in your              pista que permita que las placas roscadas individuales se deslicen a lo largo de la caja. Las placas roscadas de movimiento
+module before attaching the screws.                                                                                                   libre permiten un posicionamiento preciso del módulo, pero cada placa debe colocarse en una relación aproximada con los
+Hold the module against the Eurorack rails so that each of the mounting holes are aligned with a threaded rail or threaded            orificios de montaje en su módulo antes de colocar los tornillos.
+plate. Attach the screws part way to start, which will allow small adjustments to the positioning while you get them all              Sostenga el módulo contra los rieles Eurorack de modo que cada uno de los orificios de montaje esté alineado con un riel o
+aligned. After the final position has been established, tighten the screws down.                                                      placa roscada. Coloque los tornillos parcialmente para comenzar, lo que permitirá pequeños ajustes en la posición mientras
+                                                                                                                                      los alinea todos. Una vez establecida la posición final, apriete los tornillos.
+18        150 RING MOD/NOISE/S&H/LFO                                                                                                                                                                                                                   Quick Start Guide      19
+
+Connexion Électrique                                                                                                                     Netzanschluss
+     P1                                                            P2                                                                             P1                                                          P2
+ 2        1         Red Stripe                                 1        2                                                                     2        1         Red Stripe                               1        2
+
+
+10        9                                                                            HOT USED
+                                                                                                                                         10            9                                                                         HOT USED
+
+                                                             15         16             + 12V               + 12V                                                                                         15        16
+                                 200 mm ± 10                                                                                                                                  200 mm ± 10
+                                                                                                                                                                                                                                 + 12V              + 12V
+
+                                                                                       GROUND              GROUND                                                                                                                GROUND             GROUND
+
+                                                                                       - 12V               - 12V                                                                                                                 - 12V              - 12V
+
+
+
+
+     Connect end P1 to the module socket                                                                                                      Connect end P1 to the module socket
+     Connect end P2 to the power supply                                                                                                       Connect end P2 to the power supply
+
+
+Le module 150 RING MOD / NOISE / S&H / LFO est livré avec le câble d’alimentation requis pour se connecter à un système                  Das 150 RING MOD / NOISE / S&H / LFO-Modul wird mit dem erforderlichen Stromkabel für den Anschluss an ein Standard-
+d’alimentation Eurorack standard. Suivez ces étapes pour connecter l’alimentation au module. Il est plus facile d’effectuer              Eurorack-Stromversorgungssystem geliefert. Befolgen Sie diese Schritte, um das Modul mit Strom zu versorgen. Es ist
+ces connexions avant que le module n’ait été monté dans un boîtier de rack.                                                              einfacher, diese Verbindungen herzustellen, bevor das Modul in ein Rackgehäuse eingebaut wurde.
+1.        Mettez le bloc d’alimentation ou le boîtier de rack hors tension et débranchez le câble d’alimentation.                        1.            Schalten Sie das Netzteil oder das Rackgehäuse aus und ziehen Sie das Netzkabel ab.
+2.        Insérez le connecteur à 16 broches du câble d’alimentation dans la prise du bloc d’alimentation ou du boîtier du rack.         2.            Stecken Sie den 16-poligen Stecker am Netzkabel in die Buchse am Netzteil oder im Rack-Gehäuse. Der Anschluss
+          Le connecteur a une languette qui s’alignera avec l’espace dans la prise, afin qu’il ne puisse pas être inséré de manière                    verfügt über eine Lasche, die an der Lücke in der Buchse ausgerichtet ist, sodass sie nicht falsch eingeführt werden
+          incorrecte. Si le bloc d’alimentation n’a pas de prise à clé, veillez à orienter la broche 1 (-12 V) avec la bande rouge sur                 kann. Wenn das Netzteil keine Schlüsselbuchse hat, achten Sie darauf, Pin 1 (-12 V) mit dem roten Streifen am
+          le câble.                                                                                                                                    Kabel auszurichten.
+3.        Insérez le connecteur à 10 broches dans la prise à l’arrière du module. Le connecteur a une languette qui s’alignera           3.            Stecken Sie den 10-poligen Stecker in die Buchse auf der Rückseite des Moduls. Der Anschluss verfügt über eine
+          avec la prise pour une orientation correcte.                                                                                                 Lasche, die zur korrekten Ausrichtung an der Buchse ausgerichtet wird.
+4.        Une fois que les deux extrémités du câble d’alimentation ont été solidement fixées, vous pouvez monter le module               4.            Nachdem beide Enden des Netzkabels fest angeschlossen wurden, können Sie das Modul in einem Gehäuse
+          dans un boîtier et allumer l’alimentation.                                                                                                   montieren und die Stromversorgung einschalten.
+
+Installation                                                                                                                             Installation
+Les vis nécessaires sont incluses avec le module pour le montage dans un boîtier Eurorack. Connectez le câble                            Die erforderlichen Schrauben sind im Lieferumfang des Moduls für die Montage in einem Eurorack-Gehäuse enthalten.
+d’alimentation avant le montage.                                                                                                         Schließen Sie das Netzkabel vor der Montage an.
+Selon le cas de rack, il peut y avoir une série de trous fixes espacés de 2 HP sur la longueur du cas, ou une piste qui permet           Abhängig vom Rack-Gehäuse kann es eine Reihe von festen Löchern geben, die entlang der Länge des Gehäuses 2 PS
+aux plaques filetées individuelles de glisser le long de la longueur du cas. Les plaques filetées à déplacement libre                    voneinander entfernt sind, oder eine Schiene, mit der einzelne Gewindeplatten entlang der Länge des Gehäuses gleiten
+permettent un positionnement précis du module, mais chaque plaque doit être positionnée approximativement par                            können. Die frei beweglichen Gewindeplatten ermöglichen eine präzise Positionierung des Moduls. Jede Platte sollte
+rapport aux trous de montage de votre module avant de fixer les vis.                                                                     jedoch in der ungefähren Beziehung zu den Befestigungslöchern in Ihrem Modul positioniert werden, bevor Sie die
+Maintenez le module contre les rails Eurorack de sorte que chacun des trous de montage soit aligné avec un rail fileté ou                Schrauben anbringen.
+une plaque filetée. Fixez les vis partiellement pour commencer, ce qui permettra de petits ajustements au positionnement                 Halten Sie das Modul so gegen die Eurorack-Schienen, dass jedes der Befestigungslöcher mit einer Gewindeschiene oder
+pendant que vous les alignerez tous. Une fois la position finale établie, serrez les vis vers le bas.                                    einer Gewindeplatte ausgerichtet ist. Bringen Sie die Schrauben teilweise an, um zu beginnen. Dadurch können Sie die
+                                                                                                                                         Position geringfügig anpassen, während Sie alle ausrichten. Ziehen Sie die Schrauben fest, nachdem die endgültige
+                                                                                                                                         Position festgelegt wurde.
+20        150 RING MOD/NOISE/S&H/LFO                                                                                                                                                                                                             Quick Start Guide     21
+
+Conexão de Força                                                                                                              Connessione di Alimentazione
+     P1                                                         P2                                                                     P1                                                             P2
+ 2        1        Red Stripe                               1        2                                                             2        1         Red Stripe                                  1        2
+
+
+10        9                                                                       HOT USED
+                                                                                                                              10            9                                                                            HOT USED
+
+                                                          15         16           + 12V               + 12V                                                                                     15         16
+                                200 mm ± 10                                                                                                                        200 mm ± 10
+                                                                                                                                                                                                                         + 12V                + 12V
+
+                                                                                  GROUND              GROUND                                                                                                             GROUND               GROUND
+
+                                                                                  - 12V               - 12V                                                                                                              - 12V                - 12V
+
+
+
+
+     Connect end P1 to the module socket                                                                                           Connect end P1 to the module socket
+     Connect end P2 to the power supply                                                                                            Connect end P2 to the power supply
+
+
+O módulo 150 RING MOD / NOISE / S&H / LFO vem com o cabo de alimentação necessário para conexão a um sistema de               Il modulo 150 RING MOD / NOISE / S&H / LFO viene fornito con il cavo di alimentazione necessario per il collegamento a un
+fonte de alimentação Eurorack padrão. Siga estas etapas para conectar a alimentação ao módulo. É mais fácil fazer essas       sistema di alimentazione Eurorack standard. Seguire questi passaggi per collegare l’alimentazione al modulo. È più facile
+conexões antes que o módulo seja montado em um gabinete de rack.                                                              effettuare questi collegamenti prima che il modulo sia stato montato in un case rack.
+1.        Desligue a fonte de alimentação ou o gabinete do rack e desconecte o cabo de alimentação.                           1.            Spegnere l’alimentatore o il case del rack e scollegare il cavo di alimentazione.
+2.        Insira o conector de 16 pinos do cabo de alimentação no soquete da fonte de alimentação ou no gabinete do rack.     2.            Inserire il connettore a 16 pin del cavo di alimentazione nella presa sull’alimentatore o sul case del rack. Il connettore
+          O conector tem uma aba que se alinhará com a lacuna no soquete, portanto, não pode ser inserido incorretamente.                   ha una linguetta che si allineerà con lo spazio nella presa, quindi non può essere inserito in modo errato. Se
+          Se a fonte de alimentação não tiver um soquete chaveado, certifique-se de orientar o pino 1 (-12 V) com a faixa                   l’alimentatore non dispone di una presa con chiave, assicurarsi di orientare il pin 1 (-12 V) con la striscia rossa sul cavo.
+          vermelha no cabo.
+                                                                                                                              3.            Inserire il connettore a 10 pin nella presa sul retro del modulo. Il connettore ha una linguetta che si allineerà con la
+3.        Insira o conector de 10 pinos no soquete na parte traseira do módulo. O conector possui uma guia que se alinha ao                 presa per un corretto orientamento.
+          soquete para orientação correta.
+                                                                                                                              4.            Dopo che entrambe le estremità del cavo di alimentazione sono state fissate saldamente, è possibile montare il
+4.        Depois que ambas as extremidades do cabo de alimentação estiverem firmemente conectadas, você pode montar o                       modulo in una custodia e accendere l’alimentatore.
+          módulo em um gabinete e ligar a fonte de alimentação.
+                                                                                                                              Installazione
+Instalação
+                                                                                                                              Le viti necessarie sono incluse con il modulo per il montaggio in una custodia Eurorack. Collegare il cavo di alimentazione
+Os parafusos necessários estão incluídos com o módulo para montagem em uma caixa Eurorack. Conecte o cabo de                  prima del montaggio.
+alimentação antes da montagem.
+                                                                                                                              A seconda del case del rack, potrebbero esserci una serie di fori fissi distanziati di 2 HP l’uno dall’altro lungo la lunghezza
+Dependendo da caixa do rack, pode haver uma série de orifícios fixos espaçados de 2 HP ao longo do comprimento da caixa,      del case, o un binario che consente alle singole piastre filettate di scorrere lungo la lunghezza del case. Le piastre filettate
+ou um trilho que permite que placas roscadas individuais deslizem ao longo do comprimento da caixa. As placas roscadas        a movimento libero consentono un posizionamento preciso del modulo, ma ciascuna piastra deve essere posizionata in
+de movimento livre permitem o posicionamento preciso do módulo, mas cada placa deve ser posicionada em uma relação            relazione approssimativa con i fori di montaggio nel modulo prima di fissare le viti.
+aproximada com os orifícios de montagem em seu módulo antes de prender os parafusos.
+                                                                                                                              Tenere il modulo contro le guide Eurorack in modo che ciascuno dei fori di montaggio sia allineato con una guida filettata o
+Segure o módulo contra os trilhos Eurorack de forma que cada um dos orifícios de montagem fiquem alinhados com                una piastra filettata. Attacca le viti in parte per iniziare, il che consentirà piccoli aggiustamenti al posizionamento mentre le
+um trilho ou placa rosqueada. Prenda os parafusos parcialmente para começar, o que permitirá pequenos ajustes no              fai allineare tutte. Dopo aver stabilito la posizione finale, serrare le viti.
+posicionamento enquanto você os alinha. Depois de estabelecida a posição final, aperte os parafusos.
+22        150 RING MOD/NOISE/S&H/LFO                                                                                                                                                                                                         Quick Start Guide   23
+
+Stroomaansluiting                                                                                                               Strömanslutning
+     P1                                                         P2                                                                       P1                                                         P2
+ 2        1        Red Stripe                               1        2                                                               2        1        Red Stripe                               1        2
+
+
+10        9                                                                        HOT USED
+                                                                                                                                10            9                                                                       HOT USED
+
+                                                           15        16            + 12V               + 12V                                                                                   15        16
+                                200 mm ± 10                                                                                                                         200 mm ± 10
+                                                                                                                                                                                                                      + 12V               + 12V
+
+                                                                                   GROUND              GROUND                                                                                                         GROUND              GROUND
+
+                                                                                   - 12V               - 12V                                                                                                          - 12V               - 12V
+
+
+
+
+     Connect end P1 to the module socket                                                                                             Connect end P1 to the module socket
+     Connect end P2 to the power supply                                                                                              Connect end P2 to the power supply
+
+
+De 150 RING MOD / NOISE / S&H / LFO-module wordt geleverd met de benodigde voedingskabel voor aansluiting op een                150 RING MOD / NOISE / S&H / LFO-modulen levereras med den nödvändiga strömkabeln för anslutning till ett vanligt
+standaard Eurorack-voedingssysteem. Volg deze stappen om de module van stroom te voorzien. Het is gemakkelijker om              Eurorack-nätaggregat. Följ dessa steg för att ansluta ström till modulen. Det är lättare att göra dessa anslutningar innan
+deze aansluitingen te maken voordat de module in een rekbehuizing is gemonteerd.                                                modulen har monterats i ett rackfodral.
+1.        Schakel de voeding of de rekbehuizing uit en koppel de voedingskabel los.                                             1.            Stäng av strömmen eller rackhöljet och koppla bort strömkabeln.
+2.        Steek de 16-pins connector van de voedingskabel in de aansluiting op de voedingseenheid of rekbehuizing. De           2.            Sätt i den 16-poliga kontakten på strömkabeln i uttaget på nätaggregatet eller rackfodralet. Kontaktdonet har en flik
+          connector heeft een lipje dat wordt uitgelijnd met de opening in de socket, zodat deze niet verkeerd kan worden                     som kommer i linje med springan i uttaget så att den inte kan sättas in felaktigt. Om strömförsörjningen inte har ett
+          geplaatst. Als de voeding geen contactdoos met sleutel heeft, zorg er dan voor dat pen 1 (-12 V) met de rode streep                 nyckeluttag, se till att orientera stift 1 (-12 V) med den röda remsan på kabeln.
+          op de kabel wordt georiënteerd.
+                                                                                                                                3.            Sätt i 10-polig kontakt i uttaget på baksidan av modulen. Kontaktdonet har en flik som kommer i linje med uttaget
+3.        Steek de 10-pins connector in de aansluiting aan de achterkant van de module. De connector heeft een lipje dat                      för korrekt orientering.
+          uitgelijnd is met de aansluiting voor de juiste oriëntatie.
+                                                                                                                                4.            När båda ändarna av strömkabeln har anslutits ordentligt kan du montera modulen i ett fodral och slå på
+4.        Nadat beide uiteinden van de voedingskabel stevig zijn bevestigd, kunt u de module in een hoesje monteren en de                     strömförsörjningen.
+          voeding inschakelen.
+                                                                                                                                Installation
+Installatie
+                                                                                                                                De nödvändiga skruvarna ingår i modulen för montering i ett Eurorack-fodral. Anslut strömkabeln före montering.
+De benodigde schroeven worden bij de module geleverd voor montage in een Eurorack-koffer. Sluit de voedingskabel aan
+voor montage.                                                                                                                   Beroende på stativhöljet kan det finnas en serie fasta hål som är åtskilda 2 hk längs höljets längd eller ett spår som gör att
+                                                                                                                                enskilda gängade plattor kan glida längs höljets längd. De fritt rörliga gängade plattorna möjliggör exakt positionering av
+Afhankelijk van de rackbehuizing kan er een reeks vaste gaten zijn die 2 HP uit elkaar liggen over de lengte van de             modulen, men varje platta bör placeras i ungefärlig relation till monteringshålen i din modul innan skruvarna fästs.
+behuizing, of een rail waarmee afzonderlijke platen met schroefdraad langs de lengte van de behuizing kunnen
+schuiven. De vrij bewegende plaatjes met schroefdraad maken een nauwkeurige positionering van de module mogelijk,               Håll modulen mot Eurorack-skenorna så att var och en av monteringshålen ligger i linje med en gängad skena eller gängad
+maar elke plaat moet ongeveer in verhouding tot de montagegaten in uw module worden geplaatst voordat u de                      platta. Fäst skruvarna delvis för att börja, vilket gör det möjligt att justera små positioner medan du justerar dem alla. När
+schroeven bevestigt.                                                                                                            den slutliga positionen har fastställts drar du åt skruvarna.
+
+Houd de module tegen de Eurorack-rails zodat elk van de montagegaten is uitgelijnd met een rail met schroefdraad of
+een plaat met schroefdraad. Bevestig de schroeven halverwege om te beginnen, waardoor kleine aanpassingen aan
+de positionering mogelijk zijn terwijl u ze allemaal uitgelijnd krijgt. Nadat de definitieve positie is bepaald, draait u de
+schroeven vast.
+24        150 RING MOD/NOISE/S&H/LFO                                                                                                                                                                   Quick Start Guide   25
+
+Podłączenie Zasilania                                                                                                       電源接続
+     P1                                                         P2                                                                   P1                                        P2
+ 2        1        Red Stripe                               1        2                                                           2        1    Red Stripe                  1        2
+
+
+10        9                                                                     HOT USED
+                                                                                                                             10           9                                              HOT USED
+
+                                                           15        16         + 12V             + 12V                                                                   15        16
+                                200 mm ± 10                                                                                                                 200 mm ± 10
+                                                                                                                                                                                         + 12V      + 12V
+
+                                                                                GROUND            GROUND                                                                                 GROUND     GROUND
+
+                                                                                - 12V             - 12V                                                                                  - 12V      - 12V
+
+
+
+
+     Connect end P1 to the module socket                                                                                         Connect end P1 to the module socket
+     Connect end P2 to the power supply                                                                                          Connect end P2 to the power supply
+
+
+Moduł 150 RING MOD / NOISE / S&H / LFO jest dostarczany z wymaganym kablem zasilającym do podłączenia do                    モジュールには、標準の Eurorack 電源システムに接続するために必要な電源ケーブルが付属しています。
+standardowego systemu zasilania Eurorack. Wykonaj poniższe czynności, aby podłączyć zasilanie do modułu. Łatwiej jest       次の手順に従って、モジュールに電源を接続します。モジュールをラックケースに取り付ける前に、これら
+wykonać te połączenia przed zamontowaniem modułu w obudowie rack.                                                           の接続を行う方が簡単です。
+1.        Wyłącz zasilacz lub obudowę szafy i odłącz kabel zasilający.                                                      1.            電源装置またはラックケースの電源を切り、電源ケーブルを外します。
+2.        Włóż 16-stykowe złącze przewodu zasilającego do gniazda w zasilaczu lub w szafie typu Rack. Złącze ma wypustkę,   2.            電源ケーブルの 16 ピンコネクタを電源装置またはラックケースのソケットに挿入します。コネクタ
+          która będzie wyrównana ze szczeliną w gnieździe, więc nie można jej nieprawidłowo włożyć. Jeśli zasilacz nie ma                 にはソケットの隙間に合うタブが付いているので、間違って挿入することはできません。電源装置
+          gniazda z kluczem, należy zorientować styk 1 (-12 V) z czerwonym paskiem na kablu.                                              にキー
+3.        Włóż 10-pinowe złącze do gniazda z tyłu modułu. Złącze ma wypustkę, która będzie wyrównana z gniazdem, aby                      付きソケットがない場合は、必ずピン 1(-12 V) をケーブルの赤いストライプに向けてください。
+          zapewnić prawidłową orientację.                                                                                   3.            モジュールの背面にあるソケットに 10 ピンコネクタを挿入します。コネクタには、正しい方向に向
+4.        Po solidnym zamocowaniu obu końców kabla zasilającego można zamontować moduł w obudowie i włączyć zasilacz.                     けてソケットと位置合わせするタブがあります。
+                                                                                                                            4.            電源ケーブルの両端をしっかりと取り付けたら、モジュールをケースに取り付けて電源を入れます。
+Instalacja
+Do modułu dołączone są niezbędne śruby do montażu w skrzynce Eurorack. Podłącz kabel zasilający przed montażem.             インストール
+W zależności od obudowy szafy może występować szereg stałych otworów rozmieszczonych w odstępach 2 HP na całej              必要なネジは、ユーロラックケースに取り付けるためのモジュールに含まれています。取り付ける前に電
+długości obudowy lub prowadnica, która umożliwia przesuwanie pojedynczych gwintowanych płyt wzdłuż całej obudowy.           源ケーブルを接続してください。
+Swobodnie poruszające się gwintowane płytki umożliwiają precyzyjne ustawienie modułu, ale każda płyta powinna być           ラックケースによっては、ケースの長さに沿って 2 HP 間隔で配置された一連の固定穴、または個々のネ
+ustawiona w przybliżeniu w stosunku do otworów montażowych w module przed przykręceniem śrub.                               ジ付きプレートをケースの長さに沿ってスライドできるトラックが存在する場合があります。自由に動く
+Przytrzymaj moduł na szynach Eurorack, tak aby każdy z otworów montażowych był wyrównany z szyną gwintowaną lub             ネジ付きプレートにより、モジュールを正確に配置できますが、ネジを取り付ける前に、各プレートをモ
+płytą gwintowaną. Wkręć śruby częściowo, aby rozpocząć, co pozwoli na drobne korekty położenia, gdy wszystkie zostaną       ジュールの取り付け穴とほぼ同じ位置に配置する必要があります。
+wyrównane. Po ustaleniu ostatecznego położenia dokręcić śruby.
+                                                                                                                            モジュールを Eurorack レールに押し付けて、各取り付け穴がネジ付きレールまたはネジ付きプレートと揃
+                                                                                                                            うようにします。開始の途中でネジを取り付けます。これにより、すべてのネジを揃えながら、位置を微
+                                                                                                                            調整できます。最終位置が決まったら、ネジを締めます。
+26            150 RING MOD/NOISE/S&H/LFO                                                                                                                          Quick Start Guide         27
+
+电源连接                                                                                Specifications
+         P1                                           P2
+     2        1       Red Stripe                  1        2                        Signal Connections                           Controls
+                                                                                    Ring modulator                               S&H
+10            9                                                 HOT USED             Ext signal X / Y       2 x 3.5 mm jack       Clock rate          1 x slider, 2 Hz - 25 Hz
+                                                 15        16   + 12V      + 12V
+                                                                                           X Impedance      100 kΩ unbalanced     Lag time            1 x slider, 0 - 8 seconds
+                                   200 mm ± 10
+                                                                GROUND     GROUND
+                                                                                           Y impedance      100 kΩ unbalanced     Ext / LFO / noise   3-way sliding switch
+                                                                - 12V      - 12V
+                                                                                           Maximum level    +20 dBu              LFO
+                                                                                     R.M out                1 x 3.5 mm jack       Freq range          3-way sliding switch
+     Connect end P1 to the module socket                                                   Impedance        100 Ω unbalanced                          High / mid / low, selectable
+     Connect end P2 to the power supply                                                                                           Frequency           1 x slider, 0.03 Hz - 30 Hz in 3 ranges
+                                                                                           Maximum level    +15 dBu
+                                                                                    Noise generator                               Delay               1 x slider, 4 ms to 8 seconds
+该模块随附所需的电源线， 用于连接到标准 Eurorack 电源系统。 请按照以下步骤将电源连接到模块。 在将                                                                           Waveform            5-way switch Sine / triangle / square
+                                                                                     White                  2 x 3.5 mm jack
+模块安装到机架盒中之前， 进行这些连接会更容易。                                                                                                                              / sawtooth /inverted sawtooth,
+                                                                                           Impedance        1 kΩ unbalanced                           selectable
+1.            关闭电源或机架式机箱的电源， 然后断开电源线的连接。                                                   Output level     0 dBu                 Output level        2-way sliding switch x1/10 / x1,
+2.            将电源线上的 16 针连接器插入电源或机架盒上的插座。 该连接器具有一个卡舌， 该卡舌将与插槽                        Pink                   2 x 3.5 mm jack                           selectable
+              中的间隙对齐， 因此不会被错误地插入。 如果电源没有键控插座， 请确保将插针 1 (-12 V) 的方向与电                       Impedance        1 kΩ unbalanced      Power
+              缆上的红色条纹对准。                                                                                                          Power supply        Eurorack
+                                                                                           Output level     0 dBu
+3.            将 10 针连接器插入模块背面的插槽中。 连接器具有一个卡舌， 该卡舌将与插座对齐以正确定向。                       S&H                                           Current draw        60 mA (+12 V), 50 mA (-12 V)
+4.            在牢固连接电源线的两端之后， 您可以将模块安装在盒中并打开电源。                                       Ext signal             1 x 3.5 mm jack      Physical
+                                                                                           Impedance        100 kΩ unbalanced     Dimensions          44 x 81 x 129 mm (1.7 x 3.2 x 5.1")
+                                                                                                                                  (H x W x D)
+安装                                                                                         Maximum level    +17 dBu
+                                                                                                                                  Rack units          16 HP
+模块随附了必要的螺钉， 用于将其安装在 Eurorack 箱中。安装前， 请先连接电源线。                                        Ext clock in           1 x 3.5 mm jack
+                                                                                                                                  Weight              0.16 kg (0.35 lbs)
+                                                                                           Impedance        100 kΩ unbalanced
+根据机架机箱的不同， 可能会有一系列沿机箱长度方向相距 2 HP 的固定孔， 或者是一条允许单个螺纹板
+                                                                                           Threshold        >1 V
+沿机箱长度方向滑动的导轨。 可以自由移动的螺纹板可以精确定位模块， 但是在安装螺钉之前， 应将每
+                                                                                     Clock out              1 x 3.5 mm jack
+个板的位置与模块上的安装孔大致成一定关系。
+                                                                                           Impedance        1 kΩ unbalanced
+将模块靠在 Eurorack 导轨上， 以使每个安装孔都与螺纹导轨或螺纹板对齐。 从头开始固定螺丝， 在对齐                               S&H out                1 x 3.5 mm jack
+时可以对位置进行细微调整。 确定最终位置后， 拧紧螺钉。
+                                                                                           Impedance        1 kΩ unbalanced
+                                                                                    LFO
+                                                                                     Freq CV in             1 x 3.5 mm jack
+                                                                                           Impedance        100 kΩ unbalanced
+                                                                                           CV input range   0 V to +10 V
+                                                                                     LFO out                2 x 3.5 mm jack
+                                                                                           Impedance        1 kΩ unbalanced
+                                                                                           Output level     1 V p-p / 10 V p-p
+28    150 RING MOD/NOISE/S&H/LFO                                                                                                                                                                                       Quick Start Guide        29
+
+
+技术参数                                                                                               FEDERAL COMMUNICATIONS
+                                                                                                   COMMISSION COMPLIANCE
+ 信号连接                                      控制                                                      INFORMATION                                                              Hereby, Music Tribe declares that this product is in compliance
+                                                                                                                                                                            with Directive 2014/30/EU, Directive 2011/65/EU and Amendment
+环形调制器                                      取样保持                                                                                                                             2015/863/EU, Directive 2012/19/EU, Regulation 519/2012 REACH
+ 外部信号 X / Y           2 x 3.5 mm 插孔         时钟频率             1 x 滑块, 2 Hz - 25 Hz                     Behringer                                                             SVHC and Directive 1907/2006/EC.
+       X 阻抗           100 kΩ 不平衡            滞后时间             1 x 滑块, 0 - 8 seconds                    150 RING MOD/NOISE/S&H/LFO                                            Full text of EU DoC is available at https://community.musictribe.com/
+       Y 阻抗           100 kΩ 不平衡            外部 / LFO / 噪声    3-向滑动开关                                                                                                        EU Representative: Music Tribe Brands DK A/S
+       最大电平           +20 dBu              LFO                                                                                                                              Address: Gammel Strand 44, DK-1202 København K, Denmark
+                                                                                                   Responsible Party Name:          Music Tribe Commercial NV Inc.
+ R.M 输出               1 x 3.5 mm 插孔         频率范围             3-向滑动开关                                                                                                        UK Representative: Music Tribe Brands UK Ltd.
+                                                             高 / 中 / 低, 可选择                        Address:                         122 E. 42nd St.1,                       Address: 8th Floor, 20 Farringdon Street London EC4A 4AB,
+       阻抗             100 Ω 不平衡                                                                                                     8th Floor NY, NY 10168,
+                                            频率               1 x 滑块, 0.03 Hz - 30 Hz in 3 范围                                                                                United Kingdom
+       最大电平           +15 dBu                                                                                                       United States
+噪声发生器
+                                            延迟               1 x 滑块, 4 ms to 8 seconds             Email Address:                   legal@musictribe.com                                     Correct disposal of this product: This symbol
+ 白色                   2 x 3.5 mm 插孔         波形               5-向开关 正弦波 / 三角波 /                                                                                                                indicates that this product must not be disposed of
+                                                             方波 / 锯齿波 / 反向锯齿波                      150 RING MOD/NOISE/S&H/LFO                                                                 with household waste, according to the WEEE
+       阻抗             1 kΩ 不平衡                                                                                                                                                                Directive (2012/19/EU) and your national law.
+                                            输出电平             2-多向滑动开关 x1/10 / x1,                  This equipment has been tested and found to comply with the
+       输出电平           0 dBu                                  可选择的                                                                                                                             This product should be taken to a collection center
+                                                                                                   limits for a Class B digital device, pursuant to part 15 of the FCC
+ 粉色                   2 x 3.5 mm 插孔                                                                                                                                                           licensed for the recycling of waste electrical and
+                                           电源                                                      Rules. These limits are designed to provide reasonable protection
+                                                                                                                                                                            electronic equipment (EEE). The mishandling of this type of waste
+       阻抗             1 kΩ 不平衡                                                                     against harmful interference in a residential installation. This
+                                            电源供应             Eurorack                                                                                                       could have a possible negative impact on the environment and
+                                                                                                   equipment generates, uses and can radiate radio frequency energy
+       输出电平           0 dBu                 电流消耗             60 mA (+12 V), 50 mA (-12 V)                                                                                   human health due to potentially hazardous substances that are
+                                                                                                   and, if not installed and used in accordance with the instructions,
+                                                                                                                                                                            generally associated with EEE. At the same time, your cooperation
+S&H                                        物理                                                      may cause harmful interference to radio communications. However,
+                                                                                                                                                                            in the correct disposal of this product will contribute to the efficient
+ 外部信号                 1 x 3.5 mm 插孔                                                                there is no guarantee that interference will not occur in a particular
+                                            尺寸 (H x W x D)   44 x 81 x 129 mm (1.7 x 3.2 x 5.1")                                                                            use of natural resources. For more information about where you can
+                                                                                                   installation. If this equipment does cause harmful interference to
+       阻抗             100 kΩ 不平衡                                                                                                                                            take your waste equipment for recycling, please contact your local
+                                            机架单位             16 HP                                 radio or television reception, which can be determined by turning
+                                                                                                                                                                            city office, or your household waste collection service.
+       最大电平           +17 dBu                                                                      the equipment off and on, the user is encouraged to try to correct
+                                            重量               0.16 kg (0.35 lbs)
+                                                                                                   the interference by one or more of the following measures:
+ 外部时钟输入               1 x 3.5 mm 插孔                                                                                                                                         型 号: 150 RING MOD/NOISE/S&H/LFO 合成器与采样器
+       阻抗             100 kΩ 不平衡                                                                   • Reorient or relocate the receiving antenna.
+                                                                                                                                                                            制造商: Music Tribe Commercial FZE –
+       阈值             >1 V                                                                         • Increase the separation between the equipment and receiver.
+                                                                                                                                                                            Made in China 中国制造
+ 时钟输出                 1 x 3.5 mm 插孔                                                                • Connect the equipment into an outlet on a circuit different from
+                                                                                                     that to which the receiver is connected.                               CAN ICES–003 (B)/NMB–003 (B)
+       阻抗             1 kΩ 不平衡
+ S&H 输出               1 x 3.5 mm 插孔                                                                • Consult the dealer or an experienced radio/TV technician for
+                                                                                                     help.
+       阻抗             1 kΩ 不平衡
+                                                                                                   This equipment complies with Part 15 of the FCC rules. Operation is
+LFO                                                                                                subject to the following two conditions:
+ 频率 CV 输入             1 x 3.5 mm 插孔
+                                                                                                   (1) this device may not cause harmful interference, and
+       阻抗             100 kΩ 不平衡                                                                   (2) this device must accept any interference received, including
+     CV 输入范围          0 V to +10 V                                                                 interference that may cause undesired operation.
+ LFO 输出               2 x 3.5 mm 插孔                                                                Important information:
+       阻抗             1 kΩ 不平衡                                                                     Changes or modifications to the equipment not expressly approved
+       输出电平           1 V p-p / 10 V p-p                                                           by Music Tribe can void the user’s authority to use the equipment.
+We Hear You
+

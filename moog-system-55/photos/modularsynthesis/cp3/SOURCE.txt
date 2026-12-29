@@ -1,0 +1,3 @@
+Added 2026-12-29 from https://modularsynthesis.com/moog/cpanels/cpanels1.htm:
+cp3_cabinet_mult.jpg (a second CP3 in a cabinet, a "MULT" label added over the trunk jacks), cp3_cabinet_rear.jpg,
+cp3_mixer_scope.jpg (ramp in, + and - outputs, settings not given).

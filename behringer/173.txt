@@ -1,0 +1,1056 @@
+Quick Start Guide
+
+
+
+
+173 QUAD GATE/MULTIPLES
+Legendary Analog Quad Gate & Multiples Module for Eurorack
+
+
+
+
+V 3.0
+Safety Instruction                                                                                                                                                                                                                                                                                          Safety Instruction
+
+(EN) Safety Instructions                                representations may be updated or modified              5.   Use solo accesorios y complementos               (DE) Sicherheitshinweise                            hier enthaltenen Informationen, Beschreibungen,        3.   Ne bloquez pas les ouvertures de
+                                                        without prior notice in the interest of continuous           recomendados por el fabricante.                                                                      Abbildungen oder technischen Spezifikationen.               ventilation (le cas échéant). N’installez
+Please read these safety instructions carefully         product improvement.                                    6.                           Use solo carros,         Bitte lesen Sie diese Sicherheitshinweise           Empower Tribe übernimmt keine Haftung für                   pas dans un espace confiné. Installez
+and pay close attention to any warning symbols          All third-party trademarks referenced in this                                        soportes, trípodes,      sorgfältig und achten Sie auf alle auf dem          direkte, indirekte, zufällige oder Folgeschäden, die        uniquement conformément aux
+displayed on the product and their related safety       guide are the property of their respective owners.                                   abrazaderas o mesas      Produkt angebrachten Warnsymbole sowie              sich aus dem Vertrauen auf die in diesem Dokument           instructions du fabricant.
+information in this instruction.                        Midas, Klark Teknik, Lab Gruppen, Lake, Tannoy,                                      especificados por el     die zugehörigen Sicherheitsinformationen in         enthaltenen Informationen ergeben, einschließlich,     4.   N’installez pas à proximité de sources de
+                                                        Turbosound, TC Electronic, TC Helicon, Behringer,                                    fabricante o vendidos    dieser Anleitung.
+              Warning                                                                                                                                                                                                     aber nicht beschränkt auf Datenverlust,                     chaleur telles que radiateurs, bouches de
+                                                        Bugera, Aston Microphones, and Coolaudio are                                         con el aparato (si       Warnung                                             Einkommensverluste, Gewinneinbußen oder                     chaleur, cuisinières ou autres appareils
+               This symbol, wherever it appears,        trademarks or registered trademarks of Empower                                       corresponde).
+               alerts you to important operating                                                                                                                                     Dieses Symbol weist – wo immer       entgangene Geschäftsmöglichkeiten. Die Nutzung              (y compris les amplificateurs) produisant
+                                                        Tribe Commercial FZE                                                                 Cuando se utilice un                                                         des Produkts erfolgt ausschließlich auf eigene              de la chaleur. Ne placez pas de sources
+               and maintenance instructions.                                                                         carro, tenga cuidado al mover la                                es erscheint – auf wichtige
+Please read full manual.                                © 2026 Empower Tribe Commercial FZE All                                                                                      Bedienungs- und                      Verantwortung des Benutzers.                                de flamme nue, telles que des bougies
+                                                        rights reserved. No part of this document may be             combinación carro/aparato para evitar                                                                Produkteigenschaften, Design, Spezifikationen               allumées, sur l’appareil.
+                                                                                                                                                                                     Wartungshinweise hin.
+              Warning                                   reproduced, transmitted, or used in any form or              lesiones por vuelco.                                                                                 und visuelle Darstellungen können im Interesse         5.   Utilisez uniquement les accessoires
+                To prevent possible hearing             by any means without prior written permission           7.   Rango de temperatura de funcionamiento:          Bitte lesen Sie das vollständige Handbuch.
+                                                                                                                                                                                                                          der kontinuierlichen Produktverbesserung                    recommandés par le fabricant.
+                damage, do not listen at high           from Empower Tribe.                                          5 °C a 45 °C (41 °F a 113 °F).                   Warnung                                             ohne vorherige Ankündigung aktualisiert oder           6.                           Utilisez uniquement
+                volume levels for long periods. As                                                                                                                                   Um mögliche Hörschäden zu            geändert werden.
+a guide to setting the volume level, check that                                                                                                                                                                                                                                                               les chariots,
+                                                                                                                                                                                     vermeiden, hören Sie nicht über      Alle in diesem Handbuch erwähnten Marken                                            supports, trépieds,
+you can still hear your own voice, when speaking                                                                                                                                     längere Zeit bei hohen
+normally while listening with the headphones.           LIMITED WARRANTY                                        NEGACIÓN LEGAL                                                                                            Dritter sind Eigentum ihrer jeweiligen Inhaber.                                     fixations ou tables
+                                                                                                                                                                                     Lautstärken. Als Richtwert für die   Midas, Klark Teknik, Lab Gruppen, Lake, Tannoy,                                     spécifiés par le
+1.   Read and keep these instructions. Heed all         For the terms, conditions, and limitations              La información contenida en esta Guía de Inicio       Lautstärkeeinstellung gilt, dass Sie Ihre eigene    Turbosound, TC Electronic, TC Helicon, Behringer,                                   fabricant ou vendus
+     warnings and follow all instructions.              applicable to your product, including coverage,         Rápido y el manual adjunto se proporciona             Stimme noch hören können, wenn Sie beim             Bugera, Aston Microphones und Coolaudio sind                                        avec l’appareil (le cas
+                                                        exclusions, and the duration of the limited             únicamente como orientación general. Si bien          Hören mit Kopfhörern normal sprechen.               Marken oder eingetragene Marken von Empower                 échéant). Lorsqu’un chariot est utilisé,
+2.   Do not use this apparatus near water (if           warranty, please refer to the complete Empower          se ha hecho todo lo posible para garantizar                                                               Tribe Commercial FZE                                        faites preuve de prudence lors du
+     applicable). Clean only with dry cloth.                                                                                                                          1. Lesen und bewahren Sie diese
+                                                        Tribe Limited Warranty Policy, available online at:     la exactitud y fiabilidad del contenido en el              Anweisungen auf.Beachten Sie alle              © 2026 Empower Tribe Commercial FZE Alle                    déplacement de l’ensemble chariot/
+3.   Do not block ventilation openings(if               community.musictribe.com/support                        momento de la publicación, Empower Tribe                   Warnhinweise und befolgen Sie alle             Rechte vorbehalten. Kein Teil dieses Dokuments              appareil afin d’éviter tout basculement.
+     applicable). Do not install in a confined          Please retain your proof of purchase,                   Commercial FZE ("Empower Tribe") no hace                   Anweisungen.                                   darf ohne vorherige schriftliche Genehmigung           7.   Plage de température de fonctionnement :
+     space. Install only according to                   as it may be required for warranty service.             declaraciones ni garantías, expresas o implícitas,                                                        von Empower Tribe reproduziert, übertragen oder             5 °C à 45 °C (41 °F à 113 °F).
+     manufacturer's instructions.                                                                               sobre la integridad, exactitud o idoneidad de         2. Verwenden Sie dieses Gerät nicht in
+                                                                                                                                                                           der Nähe von Wasser (falls zutreffend).        in irgendeiner Form oder auf irgendeine Weise
+4.   Do not install near any heat sources such                                                                  la información, descripciones, ilustraciones o                                                            verwendet werden.
+                                                                                                                especificaciones técnicas contenidas en este               Reinigen Sie es nur mit einem trockenen
+     as radiators, heat registers, stoves or other                                                                                                                         Tuch.
+     apparatus (including amplifiers) that              (ES) Instrucciones de                                   documento.                                                                                                                                                       DÉNI LÉGAL
+     produce heat. Do not place naked flame                                                                                                                           3. Blockieren Sie keine Lüftungsöffnungen
+                                                        Seguridad                                               Empower Tribe no asume ninguna responsabilidad
+                                                                                                                                                                           (falls zutreffend). Installieren Sie das       BESCHRÄNKTE GARANTIE                                   Les informations contenues dans ce Guide de
+     sources, such as lighted candles, on the                                                                   por cualquier pérdida o daño directo, indirecto,
+     apparatus.                                         Lea atentamente estas instrucciones de seguridad                                                                   Gerät nicht in engen Räumen. Installieren                                                             démarrage rapide et le manuel joint sont fournies
+                                                                                                                incidental o consecuente derivado de la confianza                                                         Die geltenden Bedingungen, Einschränkungen             uniquement à titre indicatif. Bien que tous les
+                                                        y preste especial atención a cualquier símbolo          en la información contenida en este documento,             Sie es nur gemäß den Anweisungen des
+5.   Use only attachments and accessories                                                                                                                                  Herstellers.                                   und den Umfang Ihrer Produktgarantie,                  efforts aient été faits pour garantir l'exactitude
+     recommended by the manufacturer.                   de advertencia mostrado en el producto y a              incluyendo, pero no limitado a, la pérdida de
+                                                        la información de seguridad relacionada en                                                                    4. Installieren Sie es nicht in der Nähe            einschließlich Abdeckung, Ausschlüsse und              et la fiabilité du contenu au moment de la
+                                                                                                                datos, ingresos, beneficios u oportunidades                                                               Dauer der beschränkten Garantie, finden Sie in         publication, Empower Tribe Commercial FZE
+6.                          Use only specified          este documento.                                         de negocio. El uso del producto sigue siendo               von Wärmequellen wie Heizkörpern,
+                            carts, stands, tripods,                                                                                                                        Warmluftauslässen, Öfen oder anderen           der vollständigen Empower Tribe Garantiepolitik        ("Empower Tribe") ne fait aucune déclaration
+                                                                                                                responsabilidad exclusiva del usuario.
+                            brackets, or tables         Advertencia                                                                                                        Geräten (einschließlich Verstärkern), die      unter: community.musictribe.com/support                ni garantie, expresse ou implicite, quant à
+                            specified by the                            Este símbolo, dondequiera que           Las características del producto, el diseño, las                                                          Bitte bewahren Sie Ihren Kaufbeleg auf, da dieser      l'exhaustivité, l'exactitude ou l'adéquation
+                                                                                                                especificaciones y las representaciones visuales           Wärme erzeugen. Stellen Sie keine offenen
+                            manufacturer, or sold                       aparezca, le alerta sobre                                                                          Flammen, wie z. B. brennende Kerzen, auf       für den Garantieservice erforderlich sein kann.        des informations, descriptions, illustrations ou
+                            with the apparatus (if                      importantes instrucciones de            pueden actualizarse o modificarse sin previo aviso                                                                                                               spécifications techniques contenues dans ce
+                                                                                                                en interés de la mejora continua del producto.             das Gerät.
+                            applicable). When a                         funcionamiento y mantenimiento.                                                                                                                                                                          document.
+     cart is used,                                                                                              Todas las marcas comerciales de terceros              5. Verwenden Sie nur vom Hersteller
+                                                        Por favor, lea el manual completo.                                                                                 empfohlene Anbau- und Zubehörteile.                                                                   Empower Tribe décline toute responsabilité
+     use caution when moving the cart/                                                                          mencionadas en esta guía son propiedad de sus                                                             (FR) Instructions de Sécurité                          pour toute perte ou dommage direct, indirect,
+     apparatus combination to avoid injury from         Advertencia                                             respectivos dueños. Midas, Klark Teknik, Lab          6.                           Verwenden Sie nur                                                             accessoire ou consécutif résultant de la confiance
+     tip-over.                                                          Para evitar posibles daños auditivos,   Gruppen, Lake, Tannoy, Turbosound, TC Electronic,                                  die vom Hersteller     Veuillez lire attentivement ces consignes de           accordée aux informations contenues dans ce
+                                                                        no escuche a niveles de volumen         TC Helicon, Behringer, Bugera, Aston Microphones                                   angegebenen oder       sécurité et prêter une attention particulière à        document, y compris, mais sans s'y limiter,
+7.   Operating temperature range 5° to 45° C                                                                                                                                                                              tous les symboles d’avertissement figurant sur
+                                                                        altos durante períodos prolongados.     y Coolaudio son marcas comerciales o marcas                                        mit dem Gerät                                                                 la perte de données, de revenus, de profits
+     (41° to 113° F).                                                   Como guía para ajustar el volumen,      registradas de Empower Tribe Commercial FZE                                        verkauften Wagen,      le produit ainsi qu’aux informations de sécurité       ou d'opportunités commerciales. L'utilisation
+                                                        verifique que aún pueda escuchar su propia voz al                                                                                          Ständer, Stative,      correspondantes dans ce document.                      du produit reste la seule responsabilité de
+                                                                                                                © 2026 Empower Tribe Commercial FZE Todos
+                                                        hablar normalmente mientras utiliza los                 los derechos reservados. Ninguna parte de este                                     Halterungen oder       Avertissement                                          l'utilisateur.
+                                                        auriculares.                                            documento puede reproducirse, transmitirse o               Tische (falls zutreffend). Wenn ein Wagen
+LEGAL DISCLAIMER                                                                                                                                                           verwendet wird, seien Sie beim Bewegen                         Ce symbole, où qu’il apparaisse,       Les caractéristiques du produit, le design, les
+                                                        1. Lea y conserve estas instrucciones. Preste           utilizarse de ninguna forma o por ningún medio                                                                            vous alerte sur des instructions       spécifications et les représentations visuelles
+                                                                                                                sin el permiso previo por escrito de Empower Tribe.        der Kombination aus Wagen und Gerät
+The information contained in this Quick Start                 atención a todas las advertencias y siga                                                                     vorsichtig, um Verletzungen durch                              importantes relatives au               peuvent être mis à jour ou modifiés sans préavis
+Guide and accompanying manual is provided for                 todas las instrucciones.                                                                                     Umkippen zu vermeiden.                                         fonctionnement et à l’entretien.       dans le cadre de l'amélioration continue du
+general guidance only. While every effort has been                                                                                                                                                                                                                               produit.
+                                                        2. No utilice este aparato cerca del agua (si                                                                 7. Betriebstemperaturbereich: 5 °C bis 45 °C        Veuillez lire le manuel complet.
+made to ensure the accuracy and reliability of                corresponde). Limpie únicamente con un                                                                                                                                                                             Toutes les marques de tiers mentionnées dans
+the content at the time of publication, Empower                                                                 GARANTÍA LIMITADA                                          (41 °F bis 113 °F).                            Avertissement
+                                                              paño seco.                                                                                                                                                                                                         ce guide sont la propriété de leurs détenteurs
+Tribe Commercial FZE (“Empower Tribe”) makes no                                                                 Para conocer los términos, condiciones y                                                                                  Afin de prévenir tout risque de        respectifs. Midas, Klark Teknik, Lab Gruppen,
+representations or warranties, express or implied,      3. No bloquee las aberturas de ventilación                                                                                                                                        perte auditive, n’écoutez pas à des    Lake, Tannoy, Turbosound, TC Electronic, TC
+                                                              (si corresponde). No instale en un                limitaciones aplicables a su producto, incluyendo
+as to the completeness, accuracy, or suitability                                                                la cobertura, exclusiones y duración de la garantía                                                                       niveaux de volume élevés pendant       Helicon, Behringer, Bugera, Aston Microphones
+of the information, descriptions, illustrations, or           espacio confinado. Instale solo según las                                                               HAFTUNGSAUSSCHLUSS
+                                                                                                                limitada, consulte la Política de Garantía Limitada                                                                       de longues périodes. Pour régler       et Coolaudio sont des marques commerciales
+technical specifications herein.                              instrucciones del fabricante.                                                                                                                               le volume, assurez-vous que vous pouvez encore         ou des marques déposées de Empower Tribe
+                                                                                                                de Empower Tribe, disponible en línea en:             Die Informationen in diesem Schnellstart-
+Empower Tribe accepts no liability for any direct,      4. No instale cerca de fuentes de calor como            community.musictribe.com/support                      Handbuch und dem begleitenden Handbuch              entendre votre propre voix lorsque vous parlez         Commercial FZE
+indirect, incidental, or consequential loss or                radiadores, rejillas de calefacción, estufas                                                            dienen ausschließlich als allgemeine                normalement tout en utilisant le casque.               © 2026 Empower Tribe Commercial FZE Tous
+                                                              u otros aparatos (incluidos amplificadores)       Conserve su comprobante de compra, ya que
+damage arising from reliance on the information                                                                 puede ser necesario para el servicio de garantía.     Orientierung. Obwohl alle Anstrengungen             1. Lisez et conservez ces instructions.                droits réservés. Aucune partie de ce document
+contained in this document, including but not                 que produzcan calor. No coloque fuentes                                                                 unternommen wurden, um die Genauigkeit und                Respectez tous les avertissements et suivez      ne peut être reproduite, transmise ou utilisée
+limited to loss of data, income, profits, or business         de llama abierta, como velas encendidas,                                                                Zuverlässigkeit der Inhalte zum Zeitpunkt der             toutes les instructions.                         sous quelque forme ou par quelque moyen que
+opportunities. Use of the product remains the sole            sobre el aparato.                                                                                       Veröffentlichung sicherzustellen, gibt Empower                                                             ce soit sans l'autorisation écrite préalable de
+responsibility of the user.                                                                                                                                           Tribe Commercial FZE („Empower Tribe“)              2. N’utilisez pas cet appareil à proximité
+                                                                                                                                                                                                                                de l’eau (le cas échéant). Nettoyez              Empower Tribe.
+Product features, design, specifications, and visual                                                                                                                  keine ausdrücklichen oder stillschweigenden
+                                                                                                                                                                      Zusicherungen oder Garantien hinsichtlich der             uniquement avec un chiffon sec.
+                                                                                                                                                                      Vollständigkeit, Genauigkeit oder Eignung der
+Safety Instruction                                                                                                                                                                                                                                                                                          Safety Instruction
+
+GARANTIE LIMITÉE                                          DISCLAIMER LEGALE                                         1.   Lees en bewaar deze instructies. Neem           verzonden of gebruikt in welke vorm of op welke     ZASTRZEŻENIA PRAWNE                                 volume, verifique se ainda consegue ouvir a sua
+                                                                                                                         alle waarschuwingen in acht en volg alle        manier dan ook zonder voorafgaande schriftelijke                                                        própria voz ao falar normalmente enquanto
+Pour connaître les termes, conditions et                  Le informazioni contenute in questa Guida                      instructies.                                    toestemming van Empower Tribe.                      Informacje zawarte w niniejszym Podręczniku         utiliza os auscultadores.
+limitations applicables à votre produit, y compris        Rapida e nel manuale allegato sono fornite                                                                                                                         Szybkiego Startu i towarzyszącej instrukcji
+la couverture, les exclusions et la durée de la           esclusivamente a scopo orientativo. Pur avendo            2.   Gebruik dit apparaat niet in de buurt van                                                           obsługi są dostarczane wyłącznie w celach           1. Leia e guarde estas instruções. Observe
+garantie limitée, veuillez consulter la Politique de      fatto ogni sforzo per garantire l'accuratezza e                water (indien van toepassing). Reinig                                                               ogólnych. Pomimo dołożenia wszelkich starań w             todos os avisos e siga todas as instruções.
+Garantie Limitée de Empower Tribe, disponible en          l'affidabilità dei contenuti al momento della                  alleen met een droge doek.
+                                                                                                                                                                         BEPERKTE GARANTIE                                   celu zapewnienia dokładności i wiarygodności        2. Não utilize este aparelho perto da água
+ligne à l'adresse suivante: community.musictribe.         pubblicazione, Empower Tribe Commercial FZE               3.   Blokkeer de ventilatieopeningen niet                                                                treści w momencie publikacji, Empower Tribe               (se aplicável). Limpe apenas com um
+com/support                                               ("Empower Tribe") non rilascia dichiarazioni                   (indien van toepassing). Installeer het         Voor de voorwaarden, beperkingen en                 Commercial FZE („Empower Tribe”) nie składa               pano seco.
+Veuillez conserver votre preuve d'achat, car elle         né garanzie, espresse o implicite, in merito                   apparaat niet in een afgesloten ruimte.         toepasselijke dekking van uw product, inclusief     żadnych oświadczeń ani gwarancji, wyraźnych ani
+                                                                                                                                                                         uitsluitingen en de duur van de beperkte                                                                3. Não bloqueie as aberturas de ventilação
+pourrait être requise pour bénéficier du service          alla completezza, accuratezza o idoneità delle                 Installeer het uitsluitend volgens de                                                               dorozumianych, co do kompletności, dokładności            (se aplicável). Não instale em espaços
+de garantie.                                              informazioni, descrizioni, illustrazioni o specifiche          instructies van de fabrikant.                   garantie, raadpleeg het volledige Empower           lub przydatności zawartych tutaj informacji,
+                                                                                                                                                                         Tribe Garantiebeleid, online beschikbaar                                                                      confinados. Instale apenas de acordo com
+                                                          tecniche qui contenute.                                   4.   Installeer het niet in de buurt van                                                                 opisów, ilustracji czy specyfikacji technicznych.         as instruções do fabricante.
+                                                          Empower Tribe non si assume alcuna                             warmtebronnen zoals radiatoren,                 op: community.musictribe.com/support
+                                                                                                                                                                                                                             Empower Tribe nie ponosi odpowiedzialności          4. Não instale perto de fontes de calor,
+                                                          responsabilità per eventuali perdite o danni                   verwarmingsopeningen, kachels of                Bewaar uw aankoopbewijs, aangezien dit nodig        za jakiekolwiek bezpośrednie, pośrednie,
+(IT) Istruzioni di Sicurezza                                                                                                                                             kan zijn voor garantie service.                                                                               como radiadores, saídas de aquecimento,
+                                                          diretti, indiretti, accidentali o consequenziali               andere apparaten (inclusief versterkers)                                                            przypadkowe lub wynikowe straty lub szkody                fogões ou outros aparelhos (incluindo
+                                                          derivanti dall'affidamento alle informazioni                   die warmte produceren. Plaats geen open                                                             wynikające z polegania na informacjach                    amplificadores) que produzam calor. Não
+Leggere attentamente queste istruzioni di                 contenute in questo documento, inclusa, ma                     vlammen, zoals brandende kaarsen, op                                                                zawartych w tym dokumencie, w tym, ale nie
+sicurezza e prestare particolare attenzione a                                                                                                                                                                                                                                          coloque fontes de chama aberta, como
+                                                          non limitata a, perdita di dati, reddito, profitti o           het apparaat.                                                                                       wyłącznie, za utratę danych, dochodów, zysków             velas acesas, sobre o aparelho.
+qualsiasi simbolo di avvertenza riportato sul             opportunità commerciali. L'uso del prodotto resta         5.   Gebruik alleen door de fabrikant
+                                                                                                                                                                         (PL) Instrukcje bezpieczeństwa                      lub możliwości biznesowych. Korzystanie z
+prodotto e alle informazioni di sicurezza correlate       di esclusiva responsabilità dell'utente.                                                                                                                           produktu pozostaje wyłączną odpowiedzialnością      5. Utilize apenas acessórios recomendados
+in questo documento.                                                                                                     aanbevolen accessoires.                         Prosimy uważnie przeczytać niniejsze instrukcje                                                               pelo fabricante.
+                                                          Le caratteristiche del prodotto, il design, le                                                                                                                     użytkownika.
+                                                                                                                    6.                           Gebruik alleen          bezpieczeństwa i zwrócić szczególną uwagę na
+Avvertenza                                                specifiche e le rappresentazioni visive possono                                                                wszelkie symbole ostrzegawcze umieszczone na        Funkcje produktu, projekt, specyfikacje i           6.                           Utilize apenas
+                                                                                                                                                 wagens, standaards,                                                                                                                                          carrinhos, suportes,
+              Questo simbolo, ovunque compaia,            essere aggiornate o modificate senza preavviso                                         statieven, beugels of   produkcie oraz powiązane informacje dotyczące       wizualizacje mogą zostać zaktualizowane lub
+              richiama l’attenzione su importanti         nell'interesse del miglioramento continuo                                                                      bezpieczeństwa zawarte w tym dokumencie.            zmienione bez wcześniejszego powiadomienia w                                     tripés, braçadeiras
+                                                                                                                                                 tafels die door de                                                                                                                                           ou mesas
+              istruzioni di funzionamento e               del prodotto.                                                                          fabrikant zijn                                                              celu ciągłego doskonalenia produktu.
+              manutenzione.                                                                                                                                              Ostrzeżenie                                                                                                                          especificados pelo
+                                                          Tutti i marchi di terze parti citati in questa guida                                   gespecificeerd of met                                                       Wszystkie znaki towarowe stron trzecich                                          fabricante ou
+Leggere il manuale completo.                              sono di proprietà dei rispettivi titolari. Midas, Klark                                het apparaat worden                  Ten symbol, gdziekolwiek się           wymienione w niniejszym przewodniku należą
+                                                                                                                                                                                      pojawi, ostrzega o ważnych                                                                                              vendidos com o
+                                                          Teknik, Lab Gruppen, Lake, Tannoy, Turbosound,                 verkocht (indien van toepassing). Wees                                                              do ich odpowiednich właścicieli. Midas, Klark
+Avvertenza                                                TC Electronic, TC Helicon, Behringer, Bugera, Aston            voorzichtig bij het verplaatsen van de                       instrukcjach dotyczących obsługi i     Teknik, Lab Gruppen, Lake, Tannoy, Turbosound,
+                                                                                                                                                                                                                                                                                       aparelho (se aplicável). Ao utilizar um
+                 Per evitare possibili danni all’udito,                                                                                                                               konserwacji.                                                                                     carrinho, tenha cuidado ao mover a
+                                                          Microphones e Coolaudio sono marchi o marchi                   combinatie wagen/apparaat om letsel door                                                            TC Electronic, TC Helicon, Behringer, Bugera,             combinação carrinho/aparelho para evitar
+                 non ascoltare a livelli di volume        registrati di Empower Tribe Commercial FZE                     kantelen te voorkomen.                          Prosimy zapoznać się z pełną instrukcją obsługi.    Aston Microphones i Coolaudio to znaki towarowe
+                 elevati per lunghi periodi. Come                                                                                                                                                                                                                                      ferimentos por tombamento.
+                                                          © 2026 Empower Tribe Commercial FZE Tutti                 7.   Bedrijfstemperatuurbereik: 5 °C tot 45 °C       Ostrzeżenie                                         lub zastrzeżone znaki towarowe należące do
+                 guida per impostare il volume,                                                                                                                                                                              Empower Tribe Commercial FZE                        7. Intervalo de temperatura de
+                                                          i diritti riservati. Nessuna parte di questo                   (41 °F tot 113 °F).                                            Aby zapobiec możliwym                                                                          funcionamento: 5 °C a 45 °C (41 °F a 113 °F).
+verificare di poter ancora sentire la propria voce        documento può essere riprodotta, trasmessa
+quando si parla normalmente mentre si                                                                                                                                                   uszkodzeniom słuchu, nie słuchaj     © 2026 Empower Tribe Commercial FZE Wszelkie
+                                                          o utilizzata in qualsiasi forma o con qualsiasi                                                                               na wysokich poziomach głośności      prawa zastrzeżone. Żadna część tego dokumentu
+utilizzano le cuffie.                                     mezzo senza la previa autorizzazione scritta di                                                                               przez dłuższy czas. Jako wskazówkę   nie może być reprodukowana, przesyłana ani
+1. Leggere e conservare queste istruzioni.                Empower Tribe.                                            WETTELIJKE ONTKENNING                                                                                    używana w jakiejkolwiek formie ani w żaden          LEGAL RENUNCIANTE
+      Prestare attenzione a tutte le avvertenze e                                                                                                                        przy ustawianiu głośności sprawdź, czy nadal
+                                                                                                                                                                         możesz słyszeć własny głos, mówiąc normalnie        sposób bez uprzedniej pisemnej zgody Empower
+      seguire tutte le istruzioni.                                                                                  De informatie in deze Snelstartgids en de                                                                Tribe.                                              As informações contidas neste Guia de Início
+                                                                                                                    bijbehorende handleiding wordt uitsluitend           podczas korzystania ze słuchawek.
+2. Non utilizzare questo apparecchio vicino                                                                                                                                                                                                                                      Rápido e no manual correspondente são
+                                                          GARANZIA LIMITATA                                         verstrekt als algemene richtlijn. Hoewel             1. Przeczytaj i zachowaj te instrukcje.                                                                 fornecidas apenas para orientação geral. Embora
+      all’acqua (se applicabile). Pulire solo con un                                                                alle inspanningen zijn geleverd om de
+      panno asciutto.                                                                                                                                                         Przestrzegaj wszystkich ostrzeżeń                                                                  todos os esforços tenham sido feitos para
+                                                          Per i termini, le condizioni e le limitazioni             nauwkeurigheid en betrouwbaarheid van de                  i postępuj zgodnie ze wszystkimi               OGRANICZONA GWARANCJA                               garantir a precisão e confiabilidade do conteúdo
+3. Non ostruire le aperture di ventilazione               applicabili al tuo prodotto, inclusa la copertura,        inhoud ten tijde van publicatie te garanderen,            instrukcjami.                                                                                      no momento da publicação, a Empower Tribe
+      (se applicabile). Non installare in spazi           le esclusioni e la durata della garanzia limitata,        geeft Empower Tribe Commercial FZE ("Empower                                                             Aby zapoznać się z warunkami, ograniczeniami        Commercial FZE ("Empower Tribe") não faz
+      ristretti. Installare solo secondo le               fai riferimento alla Politica di Garanzia Limitata di     Tribe") geen verklaringen of garanties, expliciet    2. Nie używaj tego urządzenia w pobliżu             i zakresem gwarancji na Twój produkt, w tym
+                                                                                                                                                                              wody (jeśli dotyczy). Czyść wyłącznie                                                              declarações ou garantias, expressas ou implícitas,
+      istruzioni del produttore.                          Empower Tribe, disponibile online su: community.          of impliciet, met betrekking tot de volledigheid,                                                        zakresem ochrony, wyłączeniami i czasem             quanto à integridade, precisão ou adequação
+                                                          musictribe.com/support                                    nauwkeurigheid of geschiktheid van de hierin              suchą ściereczką.                              trwania ograniczonej gwarancji, zapoznaj się z
+4. Non installare vicino a fonti di calore come                                                                                                                                                                                                                                  das informações, descrições, ilustrações ou
+                                                          Conserva la prova d'acquisto, poiché potrebbe             opgenomen informatie, beschrijvingen,                3. Nie blokuj otworów wentylacyjnych (jeśli         pełną Polityką Gwarancji Ograniczonej Empower       especificações técnicas aqui contidas.
+      radiatori, bocchette di riscaldamento, stufe                                                                  illustraties of technische specificaties.
+      o altri apparecchi (inclusi amplificatori)          essere richiesta per il servizio di garanzia.                                                                       dotyczy).                                      Tribe, dostępną online na: community.musictribe.
+                                                                                                                                                                                                                             com/support                                         A Empower Tribe não assume nenhuma
+      che producono calore. Non collocare fonti                                                                     Empower Tribe aanvaardt geen aansprakelijkheid       4. Nie instaluj w zamkniętych przestrzeniach.                                                           responsabilidade por qualquer perda ou dano
+      di fiamma libera, come candele accese,                                                                        voor enige directe, indirecte, incidentele of             Instaluj wyłącznie zgodnie z instrukcjami      Zachowaj dowód zakupu, ponieważ może                direto, indireto, incidental ou consequente
+      sull’apparecchio.                                                                                             gevolgschade die voortvloeit uit het vertrouwen           producenta. Nie instaluj w pobliżu źródeł      być wymagany do skorzystania z usług                decorrente da confiança nas informações contidas
+5. Utilizzare solo accessori e componenti
+                                                          (NL) Veiligheidsinstructies                               op de informatie in dit document, inclusief maar          ciepła, takich jak grzejniki, nawiewy          gwarancyjnych.                                      neste documento, incluindo, mas não se limitando
+                                                                                                                    niet beperkt tot verlies van gegevens, inkomsten,         ciepła, piece lub inne urządzenia (w tym                                                           a, perda de dados, renda, lucros ou oportunidades
+      raccomandati dal produttore.                        Lees deze veiligheidsinstructies zorgvuldig en            winst of zakelijke kansen. Het gebruik van het            wzmacniacze) wytwarzające ciepło. Nie                                                              de negócios. O uso do produto permanece de
+6.                             Utilizzare solo            let goed op eventuele waarschuwingssymbolen               product blijft de exclusieve verantwoordelijkheid         umieszczaj na urządzeniu otwartych
+                               carrelli, supporti,        op het product en de bijbehorende                                                                                                                                  (PT) Instruções de Segurança                        responsabilidade exclusiva do usuário.
+                                                                                                                    van de gebruiker.                                         źródeł ognia, takich jak zapalone świece.
+                               treppiedi, staffe o        veiligheidsinformatie in deze handleiding.                                                                                                                                                                             As características do produto, design,
+                                                                                                                    Producteigenschappen, ontwerp, specificaties en      5. Używaj wyłącznie akcesoriów zalecanych           Leia atentamente estas instruções de segurança      especificações e representações visuais podem
+                               tavoli specificati dal     Waarschuwing                                              visuele weergaven kunnen zonder voorafgaande
+                               produttore o venduti                                                                                                                           przez producenta.                              e preste atenção a quaisquer símbolos de            ser atualizadas ou modificadas sem aviso prévio,
+                                                                         Dit symbool, waar het ook                  kennisgeving worden bijgewerkt of gewijzigd in       6.                           Używaj wyłącznie       aviso exibidos no produto e às informações de       visando a melhoria contínua do produto.
+                               con l’apparecchio (se                                                                het belang van continue productverbetering.
+                               applicabile). Quando                      verschijnt, waarschuwt voor                                                                                                  wózków, stojaków,      segurança relacionadas neste documento.
+                                                                         belangrijke bedienings- en                                                                                                                                                                              Todas as marcas registradas de terceiros
+      si utilizza un carrello, prestare attenzione                                                                  Alle in deze gids vermelde handelsmerken van                                      statywów,              Aviso                                               mencionadas neste guia são propriedade de seus
+      nello spostare la combinazione carrello/                           onderhoudsinstructies.                     derden zijn eigendom van hun respectieve                                          uchwytów lub
+                                                                                                                                                                                                                                           Este símbolo, onde quer que           respectivos proprietários. Midas, Klark Teknik, Lab
+      apparecchio per evitare lesioni da                  Lees de volledige handleiding.                            eigenaren. Midas, Klark Teknik, Lab Gruppen,                                      stołów określonych                                                         Gruppen, Lake, Tannoy, Turbosound, TC Electronic,
+      ribaltamento.                                                                                                 Lake, Tannoy, Turbosound, TC Electronic, TC                                       przez producenta lub                 apareça, alerta para instruções
+                                                          Waarschuwing                                                                                                                                                                     importantes de operação e             TC Helicon, Behringer, Bugera, Aston Microphones
+                                                                                                                    Helicon, Behringer, Bugera, Aston Microphones en                                  sprzedawanych z                                                            e Coolaudio são marcas comerciais ou marcas
+7. Intervallo di temperatura di                                                                                     Coolaudio zijn handelsmerken of geregistreerde                                                                         manutenção.
+      funzionamento:                                                     Om mogelijke gehoorschade te                                                                         urządzeniem (jeśli dotyczy). Podczas                                                               registradas da Empower Tribe Commercial FZE
+                                                                         voorkomen, dient u niet langdurig          handelsmerken van Empower Tribe Commercial                korzystania z wózka zachowaj ostrożność        Leia o manual completo.
+      5 °C a 45 °C (41 °F a 113 °F).                                                                                FZE                                                                                                                                                          © 2026 Empower Tribe Commercial FZE Todos
+                                                                         op hoge volumeniveaus te                                                                             przy przemieszczaniu zestawu wózek/
+                                                                         luisteren. Als richtlijn voor het                                                                    urządzenie, aby uniknąć obrażeń                Aviso                                               os direitos reservados. Nenhuma parte deste
+                                                                                                                    © 2026 Empower Tribe Commercial FZE Alle                                                                                                                     documento pode ser reproduzida, transmitida
+                                                          instellen van het volume geldt dat u uw eigen             rechten voorbehouden. Geen enkel deel van                 spowodowanych przewróceniem.                                 Para evitar possíveis danos
+                                                          stem nog kunt horen wanneer u normaal spreekt                                                                                                                                    auditivos, não ouça em níveis de      ou utilizada de qualquer forma ou por qualquer
+                                                                                                                    dit document mag worden gereproduceerd,              7. Zakres temperatury pracy: 5 °C do 45 °C (41                                                          meio sem a permissão prévia por escrito da
+                                                          terwijl u met de hoofdtelefoon luistert.                                                                            °F do 113 °F).                                               volume elevados por longos
+                                                                                                                                                                                                                                           períodos. Como guia para ajustar o    Empower Tribe.
+Safety Instruction                                                                                                                                                                                                                        Safety Instruction
+
+GARANTIA LIMITADA                                         eller underförstådda, angående fullständigheten,            当する場合）。密閉された空間に設                           トからご確認いただけます: community.    法律声明
+                                                          riktigheten eller lämpligheten av den information,          置しないでください。設置はメーカ                           musictribe.com/support
+Para obter informações sobre os termos,                   beskrivningar, illustrationer eller tekniska                ーの指示に従ってください。                                                          本快速入门指南及随附手册中的信息仅
+condições e limitações aplicáveis ao seu produto,                                                                                                                保証サービスを受ける際に購入証明書が          供一般参考。 尽管我们已尽最大努力确
+                                                          specifikationer som finns häri.                        4.   ラジエーター、暖房吹出口、ストー                           必要となる場合がありますので、大切に
+incluindo cobertura, exclusões e duração da                                                                                                                                                  保内容在发布时的准确性和可靠性, 但
+garantia limitada, consulte a Política de Garantia        Empower Tribe tar inget ansvar för någon direkt,            ブ、または熱を発生するその他の機                           保管してください。                   Empower Tribe Commercial FZE （“Empower
+Limitada da Empower Tribe, disponível online              indirekt, tillfällig eller följdskada som uppstår på        器（アンプを含む）の近くに設置し                                                       Tribe”） 不对本文件中包含的信息、 描述、
+em: community.musictribe.com/support                      grund av tillit till informationen i detta dokument,        ないでください。点灯したろうそく                                                       插图或技术规格的完整性、 准确性或适用
+                                                          inklusive men inte begränsat till förlust av                などの裸火を本機の上に置かないで                                                       性作出任何明示或暗示的陈述或保证。
+Guarde o seu comprovante de compra, pois pode             data, inkomst, vinst eller affärsmöjligheter.               ください。                                      (CN) 安全说明
+ser necessário para o serviço de garantia.                Användningen av produkten är helt och hållet                                                                                       Empower Tribe 不对因依赖本文件中的信
+                                                                                                                 5.   メーカーが推奨する付属品および                            请仔细阅读这些安全说明, 并特别注意产
+                                                          användarens ansvar.                                                                                                                息而导致的任何直接、 间接、 附带或后果
+                                                                                                                      アクセサリーのみを使用してくだ                            品上显示的任何警告符号及本说明中的相          性损失或损害承担任何责任, 包括但不
+                                                          Produktens egenskaper, design, specifikationer              さい。                                        关安全信息。                      限于数据丢失、 收入损失、 利润损失或商
+(SV) Säkerhetsanvisningar                                 och visuella representationer kan uppdateras eller     6.           メーカーが指定し                                                       业机会损失。 产品的使用完全由用户自行
+                                                          ändras utan föregående meddelande i syfte att                                                                   此标志提醒您查阅所附的重
+                                                                                                                              た、または本機と                                    要的使用及维修说明。 请阅读     承担责任。
+Läs dessa säkerhetsanvisningar noggrant och               ständigt förbättra produkten.                                       一緒に販売されて
+var uppmärksam på alla varningssymboler                                                                                                                                   有关手册。              产品功能、 设计、 规格和视觉呈现可能会
+                                                          Alla tredjepartsvarumärken som nämns i denna                        いるカート、スタ
+som visas på produkten samt tillhörande                                                                                                                                                      在不事先通知的情况下进行更新或修改,
+                                                          guide tillhör sina respektive ägare. Midas, Klark                   ンド、三脚、ブラ
+säkerhetsinformation i denna instruktion.                                                                                                                        警告                          以实现产品的持续改进。
+                                                          Teknik, Lab Gruppen, Lake, Tannoy, Turbosound,                      ケット、またはテ
+Varning                                                   TC Electronic, TC Helicon, Behringer, Bugera, Aston                 ーブルのみを使用                                    为了防止可能的听力损伤，请勿     本指南中提及的所有第三方商标均为其
+                                                          Microphones och Coolaudio är varumärken eller               してください（該当する場合）。カ                                    长时间以高音量收听。作为音      各自所有者的财产。 Midas、 Klark Teknik、
+               Denna symbol, var den än visas,            registrerade varumärken som tillhör Empower                 ートを使用する際は、転倒によるけ                                    量调节的参考，请检查在正常      Lab Gruppen、 Lake、 Tannoy、 Turbosound、 TC
+               uppmärksammar dig på viktiga               Tribe Commercial FZE                                        がを防ぐため、本機との組み合わせ                                    说话时，您是否仍能听到自己      Electronic、 TC Helicon、 Behringer、 Bugera、
+               drift- och underhållsinstruktioner.                                                                    を移動する際に十分注意してく                             的声音。                        Aston Microphones 和 Coolaudio 均为 Empower
+                                                          © 2026 Empower Tribe Commercial FZE Alla
+               Läs hela manualen.                         rättigheter förbehållna. Ingen del av detta                 ださい。                                       1.   请阅读， 保存， 遵守所有的说明， 注意
+                                                                                                                                                                                             Tribe Commercial FZE 的商标或注册商标。
+Varning                                                   dokument får reproduceras, överföras eller             7.   動作温度範囲：                                         所有的警示。                 © 2026 Empower Tribe Commercial FZE 保留所
+                För att förhindra möjliga                 användas i någon form eller på något sätt utan              5 °C ～ 45 °C（41 °F ～ 113 °F）               2.   请勿在靠近水的地方使用本产品。请
+                                                                                                                                                                                             有权利。 未经 Empower Tribe 事先书面许可,
+                hörselskador ska du inte lyssna på        föregående skriftligt tillstånd från Empower Tribe.                                                         用干布清洁本产品。
+                                                                                                                                                                                             不得以任何形式或任何方式复制、传输或
+                                                                                                                                                                                             使用本文件的任何部分。
+                höga volymnivåer under långa                                                                                                                     3.   请勿堵塞通风孔， 安装本产品时请遵
+                perioder. Som vägledning för                                                                     法的放棄                                                 照厂家的说明， 通风孔不要覆盖诸如
+volyminställning, kontrollera att du fortfarande          BEGRÄNSAD GARANTI                                                                                           报纸， 桌布和窗帘等物品而妨碍通风。
+kan höra din egen röst när du talar normalt                                                                      本クイックスタートガイドおよび付属の                                                          保修条款
+medan du lyssnar med hörlurarna.                          För de villkor, begränsningar och omfattning           マニュアルに記載されている情報は、                               4.   请勿将本产品安装在热源附近， 如暖
+                                                          som gäller för din produkt, inklusive täckning,        あくまで一般的な参考情報として提供                                    气片， 炉子或其它产生热量的设备 (包    有关您的产品适用的条款、条件和限制,
+1. Läs och spara dessa instruktioner. Följ alla                                                                  されています。発行時点で内容の正確                                    括功放器)。 产品上不要放置裸露的火     包括保修范围、 排除项和有限保修期限,
+     varningar och instruktioner.                         undantag och garantiperiodens längd, hänvisas
+                                                          till Empower Tribes fullständiga garanti policy,       性と信頼性を確保するために最大限の                                    焰源， 如点燃的蜡烛。            请参阅 Empower Tribe 的完整有限保修政
+2. Använd inte denna apparat nära vatten                  tillgänglig online på: community.musictribe.           努力を払っておりますが、Empower Tribe                       5.   请只使用厂家指定的附属设备和
+                                                                                                                                                                                             策, 可在线访问: community.musictribe.com/
+     (om tillämpligt). Rengör endast med                  com/support                                            Commercial FZE ("Empower Tribe") は、本書                配件。
+                                                                                                                                                                                             support
+     torr trasa.                                                                                                 に記載されている情報、説明、図解、技                                                          请妥善保管您的购买凭证, 因其可能在保
+                                                          Spara ditt inköpsbevis, eftersom det kan behövas       術仕様の完全性、正確性、または適合性                              6.           请只使用厂家指定
+3. Blockera inte ventilationsöppningar                    för garantiservice.                                                                                                                修服务时需要提供。
+     (om tillämpligt). Installera inte i trånga                                                                  について、明示的または黙示的な保証を                                           的或随货销售的手
+     utrymmen. Installera endast enligt                                                                          一切行いません。                                                     推车， 架子， 三角
+                                                                                                                                                                              架， 支架和桌子等。
+     tillverkarens instruktioner.                                                                                Empower Tribe は、本書の情報を信頼した                                   若使用手推车来搬
+4. Installera inte nära värmekällor såsom                 (JP) 安全上のご注意                                           ことによるデータの損失、収益の損失、                                           运设备， 请注意安
+     element, värmeutsläpp, spisar eller andra                                                                   利益の損失、または事業機会の喪失を含                                           全放置设备， 以避
+     apparater (inklusive förstärkare) som                本書の安全に関する注意事項をよくお読                                     むがこれに限定されない、いかなる直接                                   免手推车和设备倾倒而受伤。
+     alstrar värme. Placera inga öppna lågor,             みいただき、製品に表示されているすべ                                     的、間接的、付随的、または結果的な損
+                                                          ての警告シンボルおよび関連する安全情                                     害についても責任を負いません。製品の                              7.   本产品仅适合用于海拔 2000 米以下
+     såsom tända ljus, på apparaten.
+                                                          報に十分注意してください。                                          使用は、使用者自身の責任となります。                                   和非热带气候条件下的地区。
+5. Använd endast tillbehör som
+                                                                                                                 製品の機能、デザイン、仕様、およびビ
+     rekommenderas av tillverkaren.                       警告
+                                                                                                                 ジュアル表現は、継続的な製品改良のた
+6.                              Använd endast                           このシンボルは、表示され                             め、予告なく更新または変更される場
+                                vagnar, stativ, tripod,                 ている箇所において重要な                             合があります。
+                                fästen eller bord som                   操作および保守に関する指
+                                specificerats av                        示があることを示してい                              本ガイドに記載されているすべての第三
+                                tillverkaren eller som    ます。                                                    者商標は、それぞれの所有者に帰属しま
+                                säljs tillsammans                                                                す。Midas､ Klark Teknik､ Lab Gruppen､ Lake､
+                                                          必ず取扱説明書をすべてお読みくだ                                       Tannoy､ Turbosound､ TC Electronic､TC Helicon､
+                                med apparaten (om         さい。
+     tillämpligt). Var försiktig när du flyttar                                                                  Behringer､ Bugera､ Aston Microphones､ およ
+     kombinationen vagn/apparat för att                                                                          び Coolaudio は、Empower Tribe Commercial
+                                                          警告                                                     FZE の商標または登録商標です。
+     undvika skador på grund av vältning.
+                                                               聴覚への損傷を防ぐため、
+                                                                                                                 © 2026 Empower Tribe Commercial FZE
+7. Driftstemperaturområde:                                     長時間にわたって高音量で
+                                                                                                                 無断転載禁止。本書のいかなる部
+     5 °C till 45 °C (41 °F till 113 °F).                      使用しないでください。音
+                                                                                                                 分も、Empower Tribe の事前の書面による
+                                                               量設定の目安として、ヘッ
+                                                                                                                 許可なく、複製、送信、または使用する
+                                                          ドホンを使用しながら通常の声量で話し
+                                                                                                                 ことはできません。
+                                                          た際に、自分の声が聞こえることを確認
+FRISKRIVNINGSKLAUSUL                                      してください。
+Informationen i denna Snabbstartsguide och                1.   本書を読み、保管してください。す
+                                                               べての警告に従い、すべての指示を                                  限定保証
+den medföljande manualen tillhandahålls
+endast som allmän vägledning. Trots att alla                   守ってください。                                          お使いの製品に適用される保証の条件、
+ansträngningar har gjorts för att säkerställa             2.   水の近くで本機を使用しないでくだ                                  範囲、制限事項（補償内容、除外事項、
+innehållets noggrannhet och tillförlitlighet                   さい（該当する場合）。清掃は乾い                                  保証期間を含む）については、Empower
+vid publiceringstillfället, gör Empower Tribe                  た布のみで行ってください。                                     Tribe の完全な限定保証ポリシーをご参
+Commercial FZE ("Empower Tribe") inga                                                                            照ください。オンラインで以下のサイ
+utfästelser eller garantier, vare sig uttryckliga         3.   通気口をふさがないでください（該
+8   173 QUAD GATE/MULTIPLES                                                                                              Quick Start Guide       9
+
+
+173 QUAD GATE/MULTIPLES Controls
+                                    (EN) Controls         (1)   GATE OUT – Send the gate signal to another module via 3.5 mm TS cable.
+                                                          (2)   GATE IN – Connect an incoming signal via 3.5 mm TS cable.
+                                                          (3)   GATE CV – Connect a control voltage signal from other modules to control gate
+                                                                operation, non-inverting (active high) and inverting (active low) inputs.
+                                                          (4)   MULTIPLES – Connect a signal to the A jack that will be sent to multiple
+                                                                designations via the B, C and D jacks in the same row.
+
+
+
+
+                              (1)
+                              (2)   (ES) Controles        (1)   GATE OUT – Envíe la señal de la puerta a otro módulo mediante un cable
+                                                                TS de 3,5 mm.
+                              (3)                         (2)   GATE IN – Conecte una señal entrante mediante un cable TS de 3,5 mm.
+                                                          (3)   GATE CV – Conecte una señal de voltaje de control de otros módulos para
+                                                                controlar el funcionamiento de la puerta, entradas no inversoras (activa alta)
+                                                                e inversora (activa baja).
+                                                          (4)   MULTIPLES – Conecte una señal a la toma A que se enviará a varias designaciones
+                              (4)                               a través de las tomas B, C y D de la misma fila.
+
+
+
+
+                                    (FR) Réglages         (1)   GATE OUT – Envoyer le signal de porte à un autre module via un câble TS 3,5 mm.
+                                                          (2)   GATE IN – Connectez un signal entrant via un câble TS de 3,5 mm.
+                                                          (3)   GATE CV – Connectez un signal de tension de commande d’autres modules pour
+                                                                contrôler le fonctionnement de la porte, entrées non inverseuses (actif haut)
+                                                                et inverseur (actif bas).
+                                                          (4)   MULTIPLES – Connectez un signal à la prise A qui sera envoyé à plusieurs
+                                                                désignations via les prises B, C et D de la même rangée.
+
+
+
+
+                                    (DE) Bedienelemente   (1)   GATE OUT – Senden Sie das Gate-Signal über ein 3,5-mm-TS-Kabel an ein
+                                                                anderes Modul.
+                                                          (2)   GATE IN – Schließen Sie ein eingehendes Signal über ein 3,5 mm TS-Kabel an.
+                                                          (3)   GATE CV – Schließen Sie ein Steuerspannungssignal von anderen Modulen an,
+                                                                um den Gate-Betrieb, die nicht invertierenden (aktiv hoch) und die invertierenden
+                                                                (aktiv niedrig) Eingänge zu steuern.
+                                                          (4)   MULTIPLES – Schließen Sie ein Signal an die A-Buchse an, das über die B-, C- und
+                                                                D-Buchsen in derselben Reihe an mehrere Bezeichnungen gesendet wird.
+10   173 QUAD GATE/MULTIPLES                                                                                                                                                                         Quick Start Guide     11
+
+
+173 QUAD GATE/MULTIPLES Controls
+(PT) Controles                 (1)   GATE OUT – Envie o sinal do portão para outro módulo via cabo TS de 3,5 mm.       (PL) Sterowanica   (1)   GATE OUT – Wyślij sygnał bramki do innego modułu kablem TS 3,5 mm.
+                               (2)   GATE IN – Conecte um sinal de entrada via cabo TS de 3,5 mm.                                         (2)   GATE IN – Podłącz przychodzący sygnał kablem TS 3,5 mm.
+                               (3)   GATE CV – Conecte um sinal de tensão de controle de outros módulos para                              (3)   GATE CV – Podłącz sygnał napięcia sterującego z innych modułów, aby sterować
+                                     controlar a operação da porta, entradas não inversoras (alto ativo) e inversor                             pracą bramki, wejściami nieodwracającymi (aktywny stan wysoki)
+                                     (baixo ativo).                                                                                             i odwracającymi (aktywny niski).
+                               (4)   MULTIPLES – Conecte um sinal ao conector A que será enviado para várias                              (4)   MULTIPLES – Podłącz sygnał do gniazda A, który zostanie wysłany do wielu
+                                     designações por meio dos conectores B, C e D na mesma linha.                                               oznaczeń przez gniazda B, C i D w tym samym rzędzie.
+
+
+
+
+(IT) Controlli                 (1)   GATE OUT – Inviare il segnale del cancello a un altro modulo tramite cavo         (JP) コントロール        (1)   GATE OUT – 3.5 mm TS ケーブルを介してゲート信号を別のモジュールに
+                                     TS da 3,5 mm.                                                                                              送信します。
+
+                               (2)   GATE IN – Collegare un segnale in ingresso tramite cavo TS da 3,5 mm.                                (2)   GATE IN – 3.5 mm TS ケーブルを介して着信信号を接続します。
+                               (3)   GATE CV – Collegare un segnale di tensione di controllo da altri moduli per                          (3)   GATE CV – 他のモジュールからの制御電圧信号を接続して、ゲート動
+                                     controllare il funzionamento del gate, ingressi non invertenti (attivo alto)                               作、非反転 (アクティブハイ) および反転 (アクティブロー) 入力を制
+                                     e invertenti (attivo basso).                                                                               御します。
+                               (4)   MULTIPLES – Collegare un segnale al jack A che verrà inviato a più designazioni                      (4)   MULTIPLES – 同じ行の B、C、および D ジャックを介して複数の指定に
+                                     tramite i jack B, C e D nella stessa riga.                                                                 送信される信号を A ジャックに接続します。
+
+
+
+
+(NL) Bediening                 (1)   GATE OUT – Stuur het poortsignaal naar een andere module via 3,5 mm TS-kabel.
+                                                                                                                       (CN) 控制            (1)   GATE OUT – 通过 3.5 mm TS 电缆将门信号发送到另一个模块。
+                               (2)   GATE IN – Sluit een inkomend signaal aan via een 3,5 mm TS-kabel.                                    (2)   GATE IN – 通过 3.5 mm TS 电缆连接输入信号。
+                               (3)   GATE CV – Sluit een stuurspanningssignaal van andere modules aan om de
+                                     poortwerking, niet-inverterende (actief hoog) en inverterende (actief laag)                          (3)   GATE CV – 将来自其他模块的控制电压信号连接到控制栅极操作， 同相
+                                     ingangen te besturen.                                                                                      (高电平有效) 和反相 (低电平有效) 输入。
+                               (4)   MULTIPLES – Sluit een signaal aan op de A-aansluiting dat naar meerdere                              (4)   MULTIPLES – 将信号连接到 A 插孔， 该信号将通过同一行中的 B ， C 和 D
+                                     aanduidingen wordt gestuurd via de B-, C- en D-aansluitingen in dezelfde rij.                              插孔发送到多个名称。
+
+
+
+
+(SE) Kontroller                (1)   GATE OUT – Skicka grindsignalen till en annan modul via 3,5 mm TS-kabel.
+                               (2)   GATE IN – Anslut en inkommande signal via 3,5 mm TS-kabel.
+                               (3)   GATE CV – Anslut en styrspänningssignal från andra moduler till ingångarna för
+                                     styrgrind, icke-inverterande (aktiv hög) och inverterande (aktiv låg).
+                               (4)   MULTIPLES – Anslut en signal till A-uttaget som kommer att skickas till flera
+                                     beteckningar via B-, C- och D-uttagen i samma rad.
+12        173 QUAD GATE/MULTIPLES                                                                                                                                                                                                                                             Quick Start Guide          13
+
+Power Connection                                                                                                                                     Conexión Eléctrica
+     P1                                                          P2                                                                                       P1                                                          P2
+ 2        1          Red Stripe                              1        2                                                                               2        1          Red Stripe                              1        2
+
+
+10        9                                                                        HOT USED                                                          10        9                                                                        HOT USED
+
+                                                            15        16           + 12V             + 12V                                                                                                       15        16           + 12V              + 12V
+                                  200 mm ± 10                                                                                                                                          200 mm ± 10
+                                                                                   GROUND            GROUND                                                                                                                             GROUND             GROUND
+
+                                                                                   - 12V             - 12V                                                                                                                              - 12V              - 12V
+
+
+
+
+     Connect end P1 to the module socket                                                                                                                  Connect end P1 to the module socket
+     Connect end P2 to the power supply                                                                                                                   Connect end P2 to the power supply
+
+
+The module comes with the required power cable for connecting to a standard Eurorack power supply system. Follow these steps to                      El módulo viene con el cable de alimentación necesario para conectarse a un sistema de suministro de energía Eurorack estándar. Siga
+connect power to the module. It is easier to make these connections before the module has been mounted into a rack case.                             estos pasos para conectar la alimentación al módulo. Es más fácil realizar estas conexiones antes de que el módulo se haya montado en
+                                                                                                                                                     una caja de rack.
+1.            Turn the power supply or rack case power off and disconnect the power cable.
+                                                                                                                                                     1.            Apague la fuente de alimentación o la caja del bastidor y desconecte el cable de alimentación.
+2.            Insert the 16-pin connector on the power cable into the socket on the power supply or rack case. The connector has a tab that will
+              align with the gap in the socket, so it cannot be inserted incorrectly. If the power supply does not have a keyed socket, be sure to   2.            Inserte el conector de 16 clavijas del cable de alimentación en la toma de la fuente de alimentación o en la caja del bastidor. El
+              orient pin 1 (-12 V) with the red stripe on the cable.                                                                                               conector tiene una pestaña que se alineará con el espacio en el zócalo, por lo que no se puede insertar incorrectamente. Si la fuente
+                                                                                                                                                                   de alimentación no tiene un enchufe con llave, asegúrese de orientar el pin 1 (-12 V) con la raya roja en el cable.
+3.            Insert the 10-pin connector into the socket on the back of the module. The connector has a tab that will align with the socket for
+              correct orientation.                                                                                                                   3.            Inserte el conector de 10 pines en el zócalo en la parte posterior del módulo. El conector tiene una pestaña que se alineará con el
+                                                                                                                                                                   enchufe para una orientación correcta.
+4.            After both ends of the power cable have been securely attached, you may mount the module in a case and turn on the power
+              supply.                                                                                                                                4.            Una vez que ambos extremos del cable de alimentación se hayan conectado de forma segura, puede montar el módulo en una caja
+                                                                                                                                                                   y encender la fuente de alimentación.
+Installation
+                                                                                                                                                     Instalación
+The necessary screws are included with the module for mounting in a Eurorack case. Connect the power cable before mounting.
+                                                                                                                                                     Los tornillos necesarios se incluyen con el módulo para el montaje en una caja Eurorack. Conecte el cable de alimentación antes
+Depending on the rack case, there may be a series of fixed holes spaced 2 HP apart along the length of the case, or a track that allows
+                                                                                                                                                     del montaje.
+individual threaded plates to slide along the length of the case. The free-moving threaded plates allow precise positioning of the module,
+but each plate should be positioned in the approximate relation to the mounting holes in your module before attaching the screws.                    Dependiendo de la caja del bastidor, puede haber una serie de orificios fijos separados 2 HP a lo largo de la caja, o una pista que permita
+                                                                                                                                                     que las placas roscadas individuales se deslicen a lo largo de la caja. Las placas roscadas de movimiento libre permiten un posicionamiento
+Hold the module against the Eurorack rails so that each of the mounting holes are aligned with a threaded rail or threaded plate. Attach
+                                                                                                                                                     preciso del módulo, pero cada placa debe colocarse en una relación aproximada con los orificios de montaje en su módulo antes de colocar
+the screws part way to start, which will allow small adjustments to the positioning while you get them all aligned. After the final position
+                                                                                                                                                     los tornillos.
+has been established, tighten the screws down.
+                                                                                                                                                     Sostenga el módulo contra los rieles Eurorack de modo que cada uno de los orificios de montaje esté alineado con un riel o placa roscada.
+                                                                                                                                                     Coloque los tornillos parcialmente para comenzar, lo que permitirá pequeños ajustes en la posición mientras los alinea todos. Una vez
+                                                                                                                                                     establecida la posición final, apriete los tornillos.
+14        173 QUAD GATE/MULTIPLES                                                                                                                                                                                                                                          Quick Start Guide        15
+
+Connexion Électrique                                                                                                                                 Netzanschluss
+     P1                                                          P2                                                                                       P1                                                         P2
+ 2        1          Red Stripe                              1        2                                                                               2        1          Red Stripe                             1        2
+
+
+10        9                                                                        HOT USED                                                          10        9                                                                      HOT USED
+
+                                                            15        16           + 12V              + 12V                                                                                                    15         16          + 12V              + 12V
+                                  200 mm ± 10                                                                                                                                          200 mm ± 10
+                                                                                   GROUND             GROUND                                                                                                                          GROUND             GROUND
+
+                                                                                   - 12V              - 12V                                                                                                                           - 12V              - 12V
+
+
+
+
+     Connect end P1 to the module socket                                                                                                                  Connect end P1 to the module socket
+     Connect end P2 to the power supply                                                                                                                   Connect end P2 to the power supply
+
+
+Le module est livré avec le câble d’alimentation requis pour la connexion à un système d’alimentation standard Eurorack. Suivez ces                  Das Modul wird mit dem erforderlichen Stromkabel für den Anschluss an ein Standard-Eurorack-Stromversorgungssystem geliefert.
+étapes pour connecter l’alimentation au module. Il est plus facile d’effectuer ces connexions avant que le module n’ait été monté dans un            Befolgen Sie diese Schritte, um das Modul mit Strom zu versorgen. Es ist einfacher, diese Verbindungen herzustellen, bevor das Modul in
+boîtier de rack.                                                                                                                                     ein Rackgehäuse eingebaut wurde.
+1.            Mettez le bloc d'alimentation ou le boîtier de rack hors tension et débranchez le câble d'alimentation.                                1.            Schalten Sie das Netzteil oder das Rackgehäuse aus und ziehen Sie das Netzkabel ab.
+2.            Insérez le connecteur à 16 broches du câble d'alimentation dans la prise du bloc d'alimentation ou du boîtier du rack. Le connecteur   2.            Stecken Sie den 16-poligen Stecker am Netzkabel in die Buchse am Netzteil oder im Rack-Gehäuse. Der Anschluss verfügt über eine
+              a une languette qui s'alignera avec l'espace dans la prise, de sorte qu'il ne peut pas être inséré de manière incorrecte. Si le bloc                 Lasche, die an der Lücke in der Buchse ausgerichtet ist, sodass sie nicht falsch eingesetzt werden kann. Wenn das Netzteil keine
+              d'alimentation n'a pas de prise à clé, veillez à orienter la broche 1 (-12 V) avec la bande rouge sur le câble.                                      Schlüsselbuchse hat, achten Sie darauf, Pin 1 (-12 V) mit dem roten Streifen am Kabel auszurichten.
+3.            Insérez le connecteur à 10 broches dans la prise à l'arrière du module. Le connecteur a une languette qui s'alignera avec la prise     3.            Stecken Sie den 10-poligen Stecker in die Buchse auf der Rückseite des Moduls. Der Anschluss verfügt über eine Lasche, die zur
+              pour une orientation correcte.                                                                                                                       korrekten Ausrichtung an der Buchse ausgerichtet wird.
+4.            Une fois que les deux extrémités du câble d'alimentation ont été solidement fixées, vous pouvez monter le module dans un boîtier       4.            Nachdem beide Enden des Netzkabels fest angeschlossen wurden, können Sie das Modul in einem Gehäuse montieren und die
+              et allumer l'alimentation.                                                                                                                           Stromversorgung einschalten.
+
+
+Installation                                                                                                                                         Installation
+Les vis nécessaires sont incluses avec le module pour le montage dans un boîtier Eurorack. Connectez le câble d'alimentation avant le                Die erforderlichen Schrauben sind im Lieferumfang des Moduls für die Montage in einem Eurorack-Gehäuse enthalten. Schließen Sie das
+montage.                                                                                                                                             Netzkabel vor der Montage an.
+Selon le cas de rack, il peut y avoir une série de trous fixes espacés de 2 HP sur la longueur du cas, ou une piste qui permet aux plaques           Abhängig vom Rack-Gehäuse kann es eine Reihe von festen Löchern geben, die entlang der Länge des Gehäuses 2 PS voneinander
+filetées individuelles de glisser le long de la longueur du cas. Les plaques filetées à déplacement libre permettent un positionnement               entfernt sind, oder eine Schiene, mit der einzelne Gewindeplatten entlang der Länge des Gehäuses gleiten können. Die frei beweglichen
+précis du module, mais chaque plaque doit être positionnée approximativement par rapport aux trous de montage de votre module avant                  Gewindeplatten ermöglichen eine präzise Positionierung des Moduls. Jede Platte sollte jedoch in der ungefähren Beziehung zu den
+de fixer les vis.                                                                                                                                    Befestigungslöchern in Ihrem Modul positioniert werden, bevor Sie die Schrauben anbringen.
+Maintenez le module contre les rails Eurorack de sorte que chacun des trous de montage soit aligné avec un rail fileté ou une plaque                 Halten Sie das Modul so gegen die Eurorack-Schienen, dass jedes der Befestigungslöcher mit einer Gewindeschiene oder einer
+filetée. Fixez les vis partiellement pour commencer, ce qui permettra de petits ajustements au positionnement pendant que vous les                   Gewindeplatte ausgerichtet ist. Bringen Sie die Schrauben teilweise an, um zu beginnen. Dadurch können Sie die Position geringfügig
+alignerez tous. Une fois la position finale établie, serrez les vis vers le bas.                                                                     anpassen, während Sie alle ausrichten. Ziehen Sie die Schrauben fest, nachdem die endgültige Position festgelegt wurde.
+16        173 QUAD GATE/MULTIPLES                                                                                                                                                                                                                                            Quick Start Guide          17
+
+Conexão de Força                                                                                                                                  Connessione di Alimentazione
+     P1                                                         P2                                                                                     P1                                                           P2
+ 2        1          Red Stripe                             1        2                                                                             2        1           Red Stripe                              1        2
+
+
+10        9                                                                      HOT USED                                                         10        9                                                                         HOT USED
+
+                                                          15         16          + 12V             + 12V                                                                                                       15        16           + 12V              + 12V
+                                  200 mm ± 10                                                                                                                                        200 mm ± 10
+                                                                                 GROUND            GROUND                                                                                                                             GROUND             GROUND
+
+                                                                                 - 12V             - 12V                                                                                                                              - 12V              - 12V
+
+
+
+
+     Connect end P1 to the module socket                                                                                                               Connect end P1 to the module socket
+     Connect end P2 to the power supply                                                                                                                Connect end P2 to the power supply
+
+
+O módulo vem com o cabo de alimentação necessário para conectar a um sistema de fonte de alimentação Eurorack padrão. Siga estas                  Il modulo viene fornito con il cavo di alimentazione necessario per il collegamento a un sistema di alimentazione Eurorack standard.
+etapas para conectar a alimentação ao módulo. É mais fácil fazer essas conexões antes que o módulo seja montado em um gabinete                    Seguire questi passaggi per collegare l’alimentazione al modulo. È più facile effettuare questi collegamenti prima che il modulo sia stato
+de rack.                                                                                                                                          montato in un case rack.
+1.            Desligue a fonte de alimentação ou o gabinete do rack e desconecte o cabo de alimentação.                                           1.            Spegnere l'alimentatore o il case del rack e scollegare il cavo di alimentazione.
+2.            Insira o conector de 16 pinos do cabo de alimentação no soquete da fonte de alimentação ou no gabinete do rack. O conector possui   2.            Inserire il connettore a 16 pin del cavo di alimentazione nella presa sull'alimentatore o sul case del rack. Il connettore ha una
+              uma aba que se alinhará com a lacuna no soquete, portanto, não pode ser inserido incorretamente. Se a fonte de alimentação não                    linguetta che si allineerà con lo spazio nella presa, quindi non può essere inserito in modo errato. Se l'alimentatore non dispone di
+              tiver um soquete chaveado, certifique-se de orientar o pino 1 (-12 V) com a faixa vermelha no cabo.                                               una presa con chiave, assicurarsi di orientare il pin 1 (-12 V) con la striscia rossa sul cavo.
+3.            Insira o conector de 10 pinos no soquete na parte traseira do módulo. O conector possui uma guia que se alinha ao soquete para      3.            Inserire il connettore a 10 pin nella presa sul retro del modulo. Il connettore ha una linguetta che si allineerà con la presa per un
+              orientação correta.                                                                                                                               corretto orientamento.
+4.            Depois que ambas as extremidades do cabo de alimentação forem conectadas com segurança, você pode montar o módulo em                4.            Dopo che entrambe le estremità del cavo di alimentazione sono state fissate saldamente, è possibile montare il modulo in una
+              uma caixa e ligar a fonte de alimentação.                                                                                                         custodia e accendere l'alimentatore.
+
+
+Instalação                                                                                                                                        Installazione
+Os parafusos necessários estão incluídos com o módulo para montagem em uma caixa Eurorack. Conecte o cabo de alimentação antes da                 Le viti necessarie sono incluse con il modulo per il montaggio in una custodia Eurorack. Collegare il cavo di alimentazione prima del
+montagem.                                                                                                                                         montaggio.
+Dependendo da caixa do rack, pode haver uma série de orifícios fixos espaçados de 2 HP ao longo do comprimento da caixa, ou um                    A seconda del case del rack, potrebbero esserci una serie di fori fissi distanziati di 2 HP l'uno dall'altro lungo la lunghezza del case, o
+trilho que permite que placas roscadas individuais deslizem ao longo do comprimento da caixa. As placas roscadas de movimento livre               un binario che consente alle singole piastre filettate di scorrere lungo la lunghezza del case. Le piastre filettate a movimento libero
+permitem o posicionamento preciso do módulo, mas cada placa deve ser posicionada em uma relação aproximada com os orifícios de                    consentono un posizionamento preciso del modulo, ma ciascuna piastra deve essere posizionata in relazione approssimativa con i fori di
+montagem em seu módulo antes de prender os parafusos.                                                                                             montaggio nel modulo prima di fissare le viti.
+Segure o módulo contra os trilhos Eurorack de forma que cada um dos orifícios de montagem fiquem alinhados com um trilho ou placa                 Tenere il modulo contro le guide Eurorack in modo che ciascuno dei fori di montaggio sia allineato con una guida filettata o una piastra
+rosqueada. Prenda os parafusos parcialmente para começar, o que permitirá pequenos ajustes no posicionamento enquanto você os                     filettata. Attaccare le viti in parte per iniziare, il che consentirà piccoli aggiustamenti al posizionamento mentre le si allineano tutte. Dopo
+alinha. Depois de estabelecida a posição final, aperte os parafusos.                                                                              aver stabilito la posizione finale, serrare le viti.
+18        173 QUAD GATE/MULTIPLES                                                                                                                                                                                                                                         Quick Start Guide      19
+
+Stroomaansluiting                                                                                                                                Strömanslutning
+     P1                                                         P2                                                                                    P1                                                          P2
+ 2        1          Red Stripe                             1        2                                                                            2        1          Red Stripe                              1        2
+
+
+10        9                                                                      HOT USED                                                        10        9                                                                        HOT USED
+
+                                                          15         16          + 12V             + 12V                                                                                                    15         16           + 12V             + 12V
+                                  200 mm ± 10                                                                                                                                      200 mm ± 10
+                                                                                 GROUND            GROUND                                                                                                                           GROUND            GROUND
+
+                                                                                 - 12V             - 12V                                                                                                                            - 12V             - 12V
+
+
+
+
+     Connect end P1 to the module socket                                                                                                              Connect end P1 to the module socket
+     Connect end P2 to the power supply                                                                                                               Connect end P2 to the power supply
+
+
+De module wordt geleverd met de benodigde voedingskabel voor aansluiting op een standaard Eurorack-voedingssysteem. Volg                         Modulen levereras med den nödvändiga strömkabeln för anslutning till ett vanligt Eurorack-nätaggregat. Följ dessa steg för att ansluta
+deze stappen om de module van stroom te voorzien. Het is gemakkelijker om deze verbindingen te maken voordat de module in een                    ström till modulen. Det är lättare att göra dessa anslutningar innan modulen har monterats i ett rackfodral.
+rekbehuizing is gemonteerd.
+                                                                                                                                                 1.            Stäng av strömmen eller rackhöljet och koppla bort strömkabeln.
+1.            Schakel de voeding of de rekbehuizing uit en koppel de voedingskabel los.
+                                                                                                                                                 2.            Sätt i den 16-poliga kontakten på strömkabeln i uttaget på strömförsörjningen eller rackfodralet. Kontaktdonet har en flik som
+2.            Steek de 16-pins connector van de voedingskabel in de aansluiting op de voedingseenheid of rekbehuizing. De connector heeft                      kommer i linje med springan i uttaget, så att den inte kan sättas in på fel sätt. Om strömförsörjningen inte har ett nyckeluttag, se
+              een lipje dat wordt uitgelijnd met de opening in de socket, zodat deze niet verkeerd kan worden geplaatst. Als de voeding geen                   till att orientera stift 1 (-12 V) med den röda remsan på kabeln.
+              contactdoos met sleutel heeft, zorg er dan voor dat pin 1 (-12 V) met de rode streep op de kabel wordt georiënteerd.
+                                                                                                                                                 3.            Sätt i 10-polig kontakt i uttaget på modulens baksida. Kontaktdonet har en flik som kommer i linje med uttaget för korrekt
+3.            Steek de 10-pins connector in de aansluiting aan de achterkant van de module. De connector heeft een lipje dat uitgelijnd is met                 orientering.
+              de aansluiting voor de juiste oriëntatie.
+                                                                                                                                                 4.            När båda ändarna av strömkabeln har anslutits ordentligt kan du montera modulen i ett fodral och slå på strömförsörjningen.
+4.            Nadat beide uiteinden van de voedingskabel stevig zijn bevestigd, kunt u de module in een hoesje monteren en de voeding
+              inschakelen.
+                                                                                                                                                 Installation
+Installatie                                                                                                                                      De nödvändiga skruvarna ingår i modulen för montering i ett Eurorack-fodral. Anslut strömkabeln före montering.
+                                                                                                                                                 Beroende på stativhöljet kan det finnas en serie fasta hål som är åtskilda 2 hk längs höljets längd eller ett spår som gör att enskilda
+De benodigde schroeven worden bij de module geleverd voor montage in een Eurorack-koffer. Sluit de voedingskabel aan voor montage.
+                                                                                                                                                 gängade plattor kan glida längs höljets längd. De fritt rörliga gängade plattorna möjliggör exakt positionering av modulen, men varje
+Afhankelijk van de rackbehuizing kan er een reeks vaste gaten zijn die 2 HP uit elkaar liggen over de lengte van de behuizing, of een            platta bör placeras i ungefärlig relation till monteringshålen i din modul innan skruvarna fästs.
+rail waarmee afzonderlijke platen met schroefdraad langs de lengte van de behuizing kunnen schuiven. De vrij bewegende plaatjes
+                                                                                                                                                 Håll modulen mot Eurorack-skenorna så att var och en av monteringshålen är inriktade mot en gängad skena eller gängad platta. Fäst
+met schroefdraad maken een nauwkeurige positionering van de module mogelijk, maar elke plaat moet ongeveer in verhouding tot de
+                                                                                                                                                 skruvarna delvis för att börja, vilket möjliggör små justeringar av positioneringen medan du justerar dem alla. När den slutliga positionen
+montagegaten in uw module worden geplaatst voordat u de schroeven bevestigt.
+                                                                                                                                                 har fastställts drar du åt skruvarna.
+Houd de module tegen de Eurorack-rails zodat elk van de montagegaten is uitgelijnd met een rail met schroefdraad of een plaat met
+schroefdraad. Bevestig de schroeven halverwege om te beginnen, waardoor kleine aanpassingen aan de positionering mogelijk zijn
+terwijl u ze allemaal op één lijn krijgt. Nadat de definitieve positie is bepaald, draait u de schroeven vast.
+20        173 QUAD GATE/MULTIPLES                                                                                                                                                                                             Quick Start Guide   21
+
+Podłączenie Zasilania                                                                                                                        電源接続
+     P1                                                         P2                                                                                P1                                            P2
+ 2        1          Red Stripe                             1        2                                                                        2        1        Red Stripe                  1        2
+
+
+10        9                                                                    HOT USED                                                      10        9                                                  HOT USED
+
+                                                           15        16        + 12V             + 12V                                                                                     15        16   + 12V      + 12V
+                                  200 mm ± 10                                                                                                                                200 mm ± 10
+                                                                               GROUND            GROUND                                                                                                   GROUND     GROUND
+
+                                                                               - 12V             - 12V                                                                                                    - 12V      - 12V
+
+
+
+
+     Connect end P1 to the module socket                                                                                                          Connect end P1 to the module socket
+     Connect end P2 to the power supply                                                                                                           Connect end P2 to the power supply
+
+
+Do modułu dołączony jest wymagany kabel zasilający do podłączenia do standardowego systemu zasilania Eurorack. Wykonaj poniższe              モジュールには、標準の Eurorack 電源システムに接続するために必要な電源ケーブルが付属しています。次の手順に
+czynności, aby podłączyć zasilanie do modułu. Łatwiej jest wykonać te połączenia przed zamontowaniem modułu w obudowie rack.                 従って、モジュールに電源を接続します。モジュールをラックケースに取り付ける前に、これらの接続を行う方が簡
+                                                                                                                                             単です。
+1.            Wyłącz zasilacz lub obudowę szafy i odłącz kabel zasilający.
+                                                                                                                                             1.            電源装置またはラックケースの電源を切り、電源ケーブルを外します。
+2.            Włóż 16-stykowe złącze przewodu zasilającego do gniazda w zasilaczu lub w szafie typu Rack. Złącze ma wypustkę, która będzie
+              wyrównana ze szczeliną w gnieździe, więc nie można jej nieprawidłowo włożyć. Jeśli zasilacz nie ma gniazda z kluczem, należy   2.            電源ケーブルの 16 ピンコネクタを電源装置またはラックケースのソケットに挿入します。コネクタにはソケッ
+              zorientować styk 1 (-12 V) z czerwonym paskiem na kablu.                                                                                     トの隙間に合うタブが付いているので、間違って挿入することはできません。電源装置にキー付きソケットが
+                                                                                                                                                           ない場合は、必ずピン 1(-12 V) をケーブルの赤いストライプに向けてください。
+3.            Włóż 10-pinowe złącze do gniazda z tyłu modułu. Złącze ma wypustkę, która będzie wyrównana z gniazdem, aby zapewnić
+              prawidłową orientację.                                                                                                         3.            モジュールの背面にあるソケットに 10 ピンコネクタを挿入します。コネクタには、正しい方向に向けてソケット
+                                                                                                                                                           と位置合わせするタブがあります。
+4.            Po solidnym zamocowaniu obu końców kabla zasilającego można zamontować moduł w obudowie i włączyć zasilacz.
+                                                                                                                                             4.            電源ケーブルの両端をしっかりと取り付けたら、モジュールをケースに取り付けて電源を入
+                                                                                                                                                           れます。
+Instalacja
+Do modułu dołączone są niezbędne śruby do montażu w skrzynce Eurorack. Podłącz kabel zasilający przed montażem.                              インストール
+W zależności od obudowy szafy może występować szereg stałych otworów rozmieszczonych w odstępach 2 HP na całej długości
+                                                                                                                                             必要なネジは、ユーロラックケースに取り付けるためのモジュールに含まれています。取り付ける前に電源ケーブル
+obudowy lub prowadnica, która umożliwia przesuwanie pojedynczych gwintowanych płyt wzdłuż całej obudowy. Swobodnie
+                                                                                                                                             を接続してください。
+poruszające się gwintowane płytki umożliwiają precyzyjne ustawienie modułu, ale każda płyta powinna być ustawiona w przybliżeniu w
+stosunku do otworów montażowych w module przed przykręceniem śrub.                                                                           ラックケースによっては、ケースの長さに沿って 2 HP 間隔で配置された一連の固定穴、または個々のネジ付きプレー
+                                                                                                                                             トをケースの長さに沿ってスライドできるトラックが存在する場合があります。自由に動くネジ付きプレートにより、
+Przytrzymaj moduł na szynach Eurorack, tak aby każdy z otworów montażowych był wyrównany z szyną gwintowaną lub płytą
+                                                                                                                                             モジュールを正確に配置できますが、ネジを取り付ける前に、各プレートをモジュールの取り付け穴とほぼ同じ位置
+gwintowaną. Wkręć śruby częściowo, aby rozpocząć, co pozwoli na drobne korekty położenia, gdy wszystkie zostaną wyrównane. Po
+                                                                                                                                             に配置する必要があります。
+ustaleniu ostatecznego położenia dokręcić śruby.
+                                                                                                                                             モジュールをユーロラックレールに押し付けて、各取り付け穴がネジ付きレールまたはネジ付きプレートと揃うよう
+                                                                                                                                             にします。開始の途中でネジを取り付けます。これにより、すべてのネジを揃えながら、位置を微調整できます。最
+                                                                                                                                             終位置が決まったら、ネジを締めます。
+22        173 QUAD GATE/MULTIPLES                                                                                                         Quick Start Guide   23
+
+电源连接                                                                             Specifications
+     P1                                            P2
+ 2        1        Red Stripe                  1        2                         Signal Input
+                                                                                     Type                   3.5 mm jack, DC coupled
+10        9                                                  HOT USED
+                                                                                     Impedance              160 kΩ, unbalanced
+                                              15        16   + 12V      + 12V
+                                200 mm ± 10
+                                                             GROUND     GROUND       Maximum input level    +17 dBu
+                                                             - 12V      - 12V
+                                                                                  Signal Output
+                                                                                     Type                   3.5 mm jack, DC coupled
+     Connect end P1 to the module socket
+     Connect end P2 to the power supply                                              Impedance              1 kΩ, unbalanced
+                                                                                     Maximum output level   +17 dBu
+该模块随附所需的电源线， 用于连接到标准 Eurorack 电源系统。 请按照以下步骤将电源连接到模块。 在将模块安装到
+机架盒中之前， 进行这些连接会更容易。                                                                  Frequency response     DC to 20 kHz
+                                                                                     Output noise           < -90 dBu, 22 Hz - 22 kHz
+1.            关闭电源或机架式机箱的电源， 然后断开电源线的连接。
+2.            将电源线上的 16 针连接器插入电源或机架盒上的插座。 该连接器具有一个卡舌， 该卡舌将与插槽中的间隙对                Gate Control
+              齐， 因此不会被错误地插入。 如果电源没有键控插座， 请确保将插针 1(-12 V) 的方向与电缆上的红色条纹对准。                                    2 x 3.5 mm jacks,
+3.            将 10 针连接器插入模块背面的插槽中。 连接器具有一个卡舌， 该卡舌将与插座对齐以正确定向。                        Type                   non-inverting and
+                                                                                                            inverting
+4.            在牢固连接电源线的两端之后， 您可以将模块安装在盒中并打开电源。
+                                                                                     Impedance              > 50 kΩ, unbalanced
+                                                                                                            Non inverting > +3 V,
+安装                                                                                   Switching threshold    inverting < +1.5 V
+                                                                                     Maximum input level    10 V p-p
+模块随附了必要的螺钉， 用于将其安装在 Eurorack 箱中。 安装前， 请先连接电源线。
+根据机架机箱的不同， 可能会有一系列沿机箱长度方向相距 2 HP 的固定孔， 或者是一条允许单个螺纹板沿机箱长度                          Multiples
+方向滑动的导轨。 可以自由移动的螺纹板可以精确定位模块， 但是在安装螺钉之前， 应将每个板的位置与模块上的安                                                      24 x 3.5 mm TS mono
+                                                                                     Type
+装孔大致成一定关系。                                                                                                  jacks, unbalanced
+将模块靠在 Eurorack 导轨上， 以使每个安装孔都与螺纹导轨或螺纹板对齐。 从头开始固定螺丝， 在对齐时可以对位置                                                6 sets of 4 parallel jacks,
+                                                                                     Arrangement
+进行细微调整。 确定最终位置后， 拧紧螺钉。                                                                                      passive
+                                                                                     Compatibility          CV and audio signals
+                                                                                  Power
+                                                                                     Power supply           Eurorack
+                                                                                                            40 mA (+12 V),
+                                                                                     Current draw           40 mA (-12 V)
+                                                                                  Physical
+                                                                                                            28 x 81 x 129 mm
+                                                                                     Dimensions             (1.1 x 3.2 x 5.1")
+                                                                                     Rack units             16 HP
+                                                                                     Weight                 0.18 kg (0.4 lbs)
+24   173 QUAD GATE/MULTIPLES                        Quick Start Guide   25
+
+技术参数
+
+ 信号输入
+
+     类型                        3.5 mm 插孔，
+                               直流耦合
+     阻抗                        160 kΩ, 不平衡
+     最大输入电平                    +17 dBu
+ 信号输出
+
+     类型                        3.5 mm 插孔，
+                               直流耦合
+     阻抗                        1 kΩ, 不平衡
+     最大输出水平                    +17 dBu
+     频率响应                      直流至 20 kHz
+
+     输出噪音                      < -90 dBu,
+                               22 Hz - 22 kHz
+ 门控
+
+     类型                        2 个 3.5 mm 插孔，
+                               同相和反相
+     阻抗                        > 50 kΩ, 不平衡
+     切换阈值                      同相 > +3 V,
+                               反相 < +1.5 V
+     最大输入电平                    10 V p-p
+ 倍数
+
+     类型                        24 x 3.5 mm TS 单声
+                               道插孔， 不平衡
+
+     安排                        6 组 4 个并行插孔，
+                               无源
+     兼容性                       简历和音频信号
+ 力量
+     电源供应                      欧陆架
+
+     电流消耗                      40 mA (+12 V),
+                               40 mA (-12 V)
+ 身体的
+
+     方面                        28 x 81 x 129 mm
+                               (1.1 x 3.2 x 5.1")
+     机架单位                      16 HP
+     重量                        0.18 kg (0.4 lbs)
+Safety Instruction                                                                                                                                                                                                                                                                    Safety Instruction
+
+
+Other important information
+                                                  Use of incorrect fuses may create a fire          3. Reparaciones y                                 2. Technischer Support und                                                                             Avant de connecter votre unité à une source
+          Important information                   or safety hazard and will invalidate all          Modificaciones No Autorizadas                     Fehlfunktionen                                                Informations importantes                 d’alimentation, assurez-vous que la tension
+                                                  warranty protection.                              Para mantener la cobertura de garantía,           Sollten Sie eine Fehlfunktion feststellen oder                                                         d’entrée correspond à celle indiquée sur
+1. Product Registration                           4. Proper Use and                                 no abra, desmonte ni intente reparar el           Unterstützung benötigen und in Ihrer Region        1. Enregistrement du Produit                        votre produit. Une tension incorrecte peut
+To ensure optimal service and support, we         Environment                                       producto por su cuenta. Las reparaciones          kein autorisierter Empower Tribe-Händler           Pour garantir un service et un support              causer des dommages permanents et annuler
+encourage you to register your Empower            Ensure that your Empower Tribe product            o modificaciones realizadas por personas          verfügbar sein, konsultieren Sie bitte die Liste   optimaux, nous vous encourageons à                  la garantie.
+Tribe product immediately after purchase          is used in accordance with the product            no autorizadas o centros de servicio no           der autorisierten Servicezentren im Bereich        enregistrer votre produit Empower Tribe             Si le fusible doit être remplacé, utilisez
+at musictribe.com. Registration allows us to      manual and within the recommended                 autorizados anularán la garantía y pueden         "Support" auf musictribe.com.                      immédiatement après l'achat sur musictribe.         uniquement des fusibles du même type et
+provide faster and more efficient assistance      operating conditions. Exposure to excessive       comprometer la seguridad o el rendimiento         Falls Ihr Land nicht aufgeführt ist, empfehlen     com. L'enregistrement nous permet de fournir        de la même valeur nominale. L'utilisation
+in the event of a service request or warranty     moisture, dust, heat, or impact may result in     del producto.                                     wir die Nutzung unserer Online-Support-            une assistance plus rapide et plus efficace en      de fusibles inappropriés peut créer un risque
+claim. It also ensures that you receive           malfunction and void the warranty.                Antes de conectar su unidad a una fuente de       Ressourcen als ersten Schritt, da dies Ihr         cas de demande de service ou de réclamation         d'incendie ou de sécurité et annulera toute
+important product updates, safety notices,                                                          alimentación, asegúrese de que el voltaje         Problem möglicherweise ohne Rücksendung            de garantie. Il garantit également que              protection de garantie.
+and documentation relevant to your product.                                                         de entrada coincida con el indicado en su         lösen kann. Bei Garantiefragen stellen             vous receviez des mises à jour importantes
+                                                            Aspectos importantes                                                                                                                         sur le produit, des avis de sécurité et de la       4. Utilisation Appropriée et
+During registration, you will also have                                                             producto. Un voltaje incorrecto puede causar      Sie bitte sicher, dass Sie einen Online-
+access to the full terms and conditions of our                                                      daños permanentes y anular la garantía.           Garantieantrag einreichen, bevor Sie das           documentation pertinente.                           Environnement
+                                                  1. Registro del Producto                                                                                                                                                                                   Assurez-vous que votre produit Empower
+Limited Warranty.                                                                                   Si el fusible necesita ser reemplazado,           Produkt zurücksenden. Nicht autorisierte           Lors de l'enregistrement, vous aurez
+                                                  Para garantizar un servicio y soporte óptimos,                                                                                                                                                             Tribe est utilisé conformément au manuel du
+Please note that warranty coverage and                                                              utilice únicamente fusibles del mismo tipo        Rücksendungen oder nicht registrierte              également accès aux conditions générales
+                                                  le recomendamos registrar su producto                                                                                                                                                                      produit et dans les conditions d’exploitation
+consumer rights may vary by country or                                                              y clasificación. El uso de fusibles incorrectos   Ansprüche können zu Verzögerungen oder             complètes de notre Garantie Limitée.
+                                                  Empower Tribe inmediatamente después                                                                                                                                                                       recommandées. Une exposition excessive à
+jurisdiction. Refer to the terms applicable in    de la compra en musictribe.com. El registro       puede generar riesgos de incendio o               Ablehnung der Garantieleistung führen.             Veuillez noter que la couverture de la garantie
+                                                                                                                                                                                                                                                             l’humidité, à la poussière, à la chaleur ou aux
+your region at the time of registration or via    nos permite brindar asistencia más rápida y       seguridad y anulará toda la protección                                                               et les droits des consommateurs peuvent
+                                                                                                                                                      3. Nicht autorisierte                                                                                  chocs peut entraîner un dysfonctionnement et
+our support portal.                               eficiente en caso de una solicitud de servicio    de garantía.                                                                                         varier selon le pays ou la juridiction. Consultez
+                                                                                                                                                      Reparaturen und                                                                                        annuler la garantie.
+                                                  o reclamación de garantía. También asegura                                                                                                             les conditions applicables dans votre région
+2. Technical Support and                                                                            4. Uso Adecuado y                                 Modifikationen
+                                                  que reciba actualizaciones importantes                                                                                                                 au moment de l'enregistrement ou via notre
+Malfunctions                                                                                        Medio Ambiente                                    Um die Garantieabdeckung zu erhalten,                                                                             Informazioni importanti
+                                                  del producto, avisos de seguridad y                                                                                                                    portail d'assistance.
+If you experience a malfunction or require                                                          Asegúrese de que su producto Empower Tribe        öffnen, zerlegen oder reparieren Sie das
+                                                  documentación relevante para su producto.                                                           Produkt nicht selbst. Reparaturen oder                                                                 1. Registrazione del Prodotto
+assistance, and a Empower Tribe Authorized                                                          se use de acuerdo con el manual del producto                                                         2. Support Technique
+Reseller is not available in your area, please    Durante el registro, también tendrá acceso        y dentro de las condiciones operativas            Modifikationen durch nicht autorisierte            et Pannes                                           Per garantire un servizio e un supporto
+refer to the list of Authorized Fulfillers        a los términos y condiciones completos de         recomendadas. La exposición a humedad             Personen oder Servicezentren führen                Si vous rencontrez une panne ou avez besoin         ottimali, ti invitiamo a registrare il tuo
+available under the “Support” section at          nuestra Garantía Limitada.                        excesiva, polvo, calor o impactos puede           zum Erlöschen der Garantie und                     d'assistance et qu'aucun Revendeur Agréé            prodotto Empower Tribe immediatamente
+musictribe.com.                                   Tenga en cuenta que la cobertura de la            provocar fallos y anular la garantía              können die Sicherheit oder Leistung des            Empower Tribe n'est disponible dans votre           dopo l'acquisto su musictribe.com.
+                                                  garantía y los derechos del consumidor                                                              Produkts beeinträchtigen.                          région, veuillez consulter la liste des Centres     La registrazione ci consente di fornire
+If your country is not listed, we recommend
+using our Online Support resources as a first     pueden variar según el país o la jurisdicción.               Weitere wichtige                       Bevor Sie Ihr Gerät an eine Stromquelle            Autorisés disponible dans la section "Support"      assistenza più rapida ed efficiente in caso di
+step, which may help resolve your issue           Consulte los términos aplicables en su región                Informationen                          anschließen, stellen Sie sicher, dass              sur musictribe.com.                                 richiesta di servizio o reclamo in garanzia.
+without the need for a return. For warranty-      en el momento del registro o a través de                                                            die Eingangsspannung der auf dem                   Si votre pays ne figure pas dans la liste, nous     Garantisce inoltre che tu riceva aggiornamenti
+                                                                                                    1. Produktregistrierung                                                                                                                                  importanti sul prodotto, avvisi di sicurezza e
+related matters, please ensure you submit an      nuestro portal de soporte.                        Um optimalen Service und Support zu               Produkt angegebenen entspricht. Eine               vous recommandons d'utiliser nos ressources
+online warranty claim before returning the                                                                                                            falsche Spannung kann dauerhafte                   de Support en Ligne en premier recours, ce          documentazione pertinente.
+                                                  2. Soporte Técnico y Fallos                       gewährleisten, empfehlen wir Ihnen, Ihr
+product. Unauthorized returns or unregistered                                                       Empower Tribe-Produkt direkt nach dem             Schäden verursachen und die Garantie               qui pourrait résoudre votre problème sans           Durante la registrazione, avrai anche accesso
+                                                  Si experimenta una falla o necesita asistencia                                                      erlöschen lassen.                                                                                      ai termini e condizioni completi della nostra
+claims may result in processing delays or                                                           Kauf unter musictribe.com zu registrieren.                                                           nécessiter un retour. Pour les questions de
+                                                  y no hay r Autorizado de Empower Tribe en su                                                                                                                                                               Garanzia Limitata.
+denial of warranty coverage.                                                                        Die Registrierung ermöglicht es uns, im Falle     Falls die Sicherung ersetzt werden muss,           garantie, veuillez soumettre une réclamation
+                                                  área, consulte la lista de Centros Autorizados
+                                                                                                    einer Serviceanfrage oder Garantieanspruchs       verwenden Sie nur Sicherungen desselben            de garantie en ligne avant de retourner le          Si prega di notare che la copertura della
+3. Unauthorized Repairs and                       disponible en la sección "Soporte" en
+                                                                                                    schneller und effizienter zu helfen. Sie          Typs und derselben Nennwerte. Die                  produit. Les retours non autorisés ou les           garanzia e i diritti dei consumatori
+Modifications                                     musictribe.com.
+                                                                                                    stellt außerdem sicher, dass Sie wichtige         Verwendung ungeeigneter Sicherungen kann           réclamations non enregistrées peuvent               possono variare a seconda del paese o
+To preserve warranty coverage, do not open,       Si su país no está en la lista, le recomendamos                                                     zu Brand- oder Sicherheitsrisiken führen und       entraîner des retards de traitement ou un
+                                                                                                    Produktaktualisierungen, Sicherheitshinweise                                                                                                             della giurisdizione. Consulta i termini
+disassemble, or attempt to repair the product     utilizar nuestros recursos de Soporte en Línea                                                      hebt den Garantieanspruch auf.                     refus de couverture de garantie.
+                                                                                                    und relevante Dokumentationen erhalten.                                                                                                                  applicabili nella tua regione al momento
+yourself. Repairs or modifications performed      como primer paso, lo que podría ayudarle
+                                                                                                    Während der Registrierung haben Sie auch                                                                                                                 della registrazione o tramite il nostro portale
+by unauthorized persons or service centers        a resolver su problema sin necesidad de                                                             4. Richtige Verwendung                             3. Réparations et
+                                                                                                    Zugriff auf die vollständigen Bedingungen                                                                                                                di supporto.
+will void the warranty and may compromise         una devolución. Para asuntos relacionados                                                           und Umgebung                                       Modifications Non Autorisées
+product safety or performance.                    con la garantía, asegúrese de enviar una          unserer beschränkten Garantie.                    Stellen Sie sicher, dass Ihr Empower Tribe-        Pour préserver la couverture de garantie, ne        2. Supporto Tecnico e
+Before connecting your unit to a power            reclamación de garantía en línea antes            Bitte beachten Sie, dass der Garantieumfang       Produkt gemäß dem Produkthandbuch                  démontez pas et ne tentez pas de réparer            Malfunzionamenti
+source, ensure that the input voltage matches     de devolver el producto. Las devoluciones         und die Verbraucherrechte je nach Land            und innerhalb der empfohlenen                      le produit vous-même. Les réparations               Se riscontri un malfunzionamento o hai
+the rating indicated on your product. Incorrect   no autorizadas o reclamaciones no                 oder Rechtsraum variieren können.                 Betriebsbedingungen verwendet wird. Eine           ou modifications effectuées par des                 bisogno di assistenza e non è disponibile
+voltage may cause permanent damage and            registradas pueden resultar en demoras en         Bitte konsultieren Sie die für Ihre Region        übermäßige Einwirkung von Feuchtigkeit,            personnes ou des centres de service non             un Rivenditore Autorizzato Empower Tribe
+void the warranty.                                el procesamiento o en la denegación de la         geltenden Bedingungen zum Zeitpunkt der           Staub, Hitze oder Stößen kann zu                   autorisés annuleront la garantie et peuvent         nella tua zona, consulta l'elenco dei Centri
+                                                  cobertura de garantía.                            Registrierung oder über unser Support-Portal.     Fehlfunktionen führen und die Garantie             compromettre la sécurité ou les performances        Autorizzati nella sezione "Supporto" su
+If the fuse requires replacement, only                                                                                                                                                                   du produit.
+                                                                                                                                                      erlöschen lassen.                                                                                      musictribe.com.
+use fuses of the same type and rating.
+Safety Instruction                                                                                                                                                                                                                                                       Safety Instruction
+
+
+Other important information
+Se il tuo paese non è elencato, ti consigliamo       Houd er rekening mee dat                         aan overmatige vochtigheid, stof, hitte of       Przed podłączeniem urządzenia do źródła            returnera produkten. För garantiärenden,          に適用される条件を確認してくだ
+di utilizzare le nostre risorse di Supporto          garantievoorwaarden en                           schokken kan storingen veroorzaken en de         zasilania upewnij się, że napięcie wejściowe       se till att skicka in ett online-garantianspråk   さい。
+Online come primo passo, poiché potrebbero           consumentenrechten per land of                   garantie ongeldig maken.                         odpowiada wartości podanej na produkcie.           innan du returnerar produkten. Obehöriga
+aiutarti a risolvere il problema senza la            rechtsgebied kunnen verschillen. Raadpleeg                                                        Nieprawidłowe napięcie może spowodować             returer eller icke-registrerade anspråk           2. 技術サポートと不具合
+necessità di un reso. Per questioni relative alla    de toepasselijke voorwaarden in uw regio                                                          trwałe uszkodzenie i unieważnienie                 kan leda till förseningar eller avslag            製品の不具合が発生したりサポー
+garanzia, assicurati di inviare una richiesta        op het moment van registratie of via                       Ważna informacja                       gwarancji.                                         på garantitäckning.                               トが必要な場合、お住まいの地域
+di garanzia online prima di restituire il            ons supportportaal.                                                                                                                                                                                    に Empower Tribe 認定販売店がない
+                                                                                                      1. Rejestracja Produktu                          Jeśli konieczna jest wymiana bezpiecznika,         3. Obehöriga Reparationer                         場合は、musictribe.com の「サポー
+prodotto. I resi non autorizzati o le richieste                                                                                                        używaj wyłącznie bezpieczników o tym
+non registrate possono causare ritardi               2. Technische Ondersteuning                      Aby zapewnić optymalną obsługę i wsparcie,                                                          och Modifieringar                                 ト」セクションに記載されている
+                                                     en Storingen                                     zalecamy rejestrację produktu Empower Tribe      samym typie i parametrach. Użycie                  För att behålla garantin ska du inte öppna,       認定サービス提供者のリストをご
+nell'elaborazione o il rifiuto della copertura                                                                                                         nieprawidłowych bezpieczników może
+della garanzia.                                      Als u een storing ervaart of hulp nodig          zaraz po zakupie na stronie musictribe.com.                                                         demontera eller försöka reparera produkten        確認ください。
+                                                     heeft en er geen geautoriseerde Empower          Rejestracja umożliwia nam szybszą i bardziej     powodować zagrożenie pożarowe lub                  själv. Reparationer eller modifieringar
+                                                                                                                                                       bezpieczeństwa i spowoduje utratę ochrony                                                            お住まいの国がリストにない場
+3. Riparazioni e Modifiche                           Tribe-verkoper in uw regio beschikbaar is,       efektywną pomoc w przypadku zgłoszenia                                                              som utförs av obehöriga personer eller            合、まずはオンラインサポートの
+Non Autorizzate                                      raadpleeg dan de lijst met geautoriseerde        serwisowego lub roszczenia gwarancyjnego.        gwarancyjnej.                                      servicecenter gör garantin ogiltig och kan        利用をお勧めします。これによ
+Per mantenere la copertura della garanzia,           servicecentra in de sectie "Support" op          Gwarantuje również otrzymywanie ważnych          4. Prawidłowe Użytkowanie i                        påverka produktens säkerhet eller prestanda.      り、返品せずに問題を解決できる
+non aprire, smontare o tentare di riparare il        musictribe.com.                                  aktualizacji produktu, powiadomień o             Środowisko                                         Innan du ansluter enheten till en strömkälla,     可能性があります。保証に関する
+prodotto da solo. Le riparazioni o modifiche         Als uw land niet is vermeld, raden we aan om     bezpieczeństwie i istotnej dokumentacji.         Upewnij się, że produkt Empower Tribe              se till att ingångsspänningen matchar             問題については、製品を返送する
+effettuate da persone o centri di assistenza         eerst onze online ondersteuningsbronnen          Podczas rejestracji uzyskasz również             jest używany zgodnie z instrukcją obsługi          den som anges på produkten. Felaktig              前に必ずオンライン保証請求を提
+non autorizzati annulleranno la garanzia e           te gebruiken, omdat deze mogelijk uw             dostęp do pełnych warunków naszej                i w zalecanych warunkach eksploatacji.             spänning kan orsaka permanent skada och           出してください。未承認の返品や
+potrebbero compromettere la sicurezza o le           probleem kunnen oplossen zonder dat een          Ograniczonej Gwarancji.                          Narażenie na nadmierną wilgoć, kurz, ciepło        ogiltigförklara garantin.                         未登録の請求は、処理の遅延や保
+prestazioni del prodotto.                            retourzending nodig is. Voor garantiekwesties                                                     lub uderzenia może prowadzić do awarii i                                                             証の拒否につながる可能性があり
+                                                                                                      Należy pamiętać, że zakres gwarancji i prawa                                                        Om säkringen behöver bytas ut,
+Prima di collegare l'unità a una fonte di            dient u een online garantieclaim in te                                                            unieważnienia gwarancji.                           använd endast säkringar av samma                  ます。
+                                                                                                      konsumenckie mogą się różnić w zależności
+alimentazione, assicurati che la tensione di         dienen voordat u het product retourneert.        od kraju lub jurysdykcji. Sprawdź warunki                                                           typ och klassificering. Användning av
+ingresso corrisponda a quella indicata sul           Niet-geautoriseerde retourzendingen of niet-                                                                                                                                                           3. 非認可の修理および改造
+                                                                                                      obowiązujące w Twoim regionie w momencie                    Viktig information                      felaktiga säkringar kan orsaka brand-             保証を維持するために、製品を開
+prodotto. Una tensione errata può causare            geregistreerde claims kunnen vertragingen        rejestracji lub poprzez nasz portal wsparcia.                                                       eller säkerhetsrisker och upphäver
+danni permanenti e annullare la garanzia.            veroorzaken of de garantie ongeldig maken.                                                                                                                                                             封、分解、または自分で修理しな
+                                                                                                                                                       1. Produktregistrering                             all garantitäckning.                              いでください。非認可の人物やサ
+Se è necessario sostituire il fusibile, utilizzare                                                    2. Wsparcie Techniczne
+                                                     3. Niet-geautoriseerde                                                                            För att säkerställa optimal service                4. Rätt Användning och Miljö                      ービスセンターによって行われた
+solo fusibili dello stesso tipo e valore                                                              i Awarie
+                                                     Reparaties en Wijzigingen                                                                         och support rekommenderar vi att du                Se till att din Empower Tribe-produkt             修理や改造は、保証を無効にし、
+nominale. L'uso di fusibili errati può creare                                                         Jeśli doświadczasz awarii lub potrzebujesz
+                                                     Om de garantie te behouden, mag u het                                                             registrerar din Empower Tribe-produkt              används enligt produktmanualen och inom           製品の安全性や性能に影響を及ぼ
+un rischio di incendio o sicurezza e invaliderà                                                       pomocy, a autoryzowany sprzedawca
+                                                     product niet openen, demonteren of                                                                omedelbart efter köpet på musictribe.com.          de rekommenderade driftsförhållandena.            す可能性があります。
+tutta la protezione della garanzia.                                                                   Empower Tribe nie jest dostępny w Twoim
+                                                     zelf proberen te repareren. Reparaties           regionie, zapoznaj się z listą autoryzowanych    Registreringen gör det möjligt för oss att         Exponering för överdriven fukt, damm,             電源に接続する前に、入力電圧が
+4. Uso Adeguato e Ambiente                           of wijzigingen uitgevoerd door niet-             serwisów w sekcji „Wsparcie” na stronie          ge snabbare och effektivare support vid            värme eller stötar kan leda till fel och göra     製品に記載されている定格と一
+Assicurati che il tuo prodotto Empower               geautoriseerde personen of servicecentra         musictribe.com.                                  serviceförfrågningar eller garantianspråk.         garantin ogiltig.                                 致していることを確認してくださ
+Tribe venga utilizzato in conformità con il          zullen de garantie ongeldig maken en kunnen                                                       Du får även viktiga produktuppdateringar,                                                            い。不適切な電圧は、製品の損傷
+                                                     de veiligheid of prestaties van het product in   Jeśli Twojego kraju nie ma na liście, zalecamy   säkerhetsmeddelanden och relevant
+manuale del prodotto e nelle condizioni                                                                                                                                                                                                                     や保証の無効化につながる可能性
+                                                     gevaar brengen.                                  w pierwszej kolejności skorzystanie z naszych    dokumentation.                                                その他の重要な情報
+operative consigliate. L'esposizione a umidità                                                                                                                                                                                                              があります。
+                                                                                                      zasobów wsparcia online, które mogą pomóc
+eccessiva, polvere, calore o urti può causare        Controleer vóór het aansluiten op een            w rozwiązaniu problemu bez konieczności          Vid registreringen får du också tillgång                                                             ヒューズを交換する必要がある場
+malfunzionamenti e annullare la garanzia.            stroombron of de ingangsspanning                                                                  till de fullständiga villkoren för vår             1. 製品登録                                           合は、必ず同じ種類と定格のヒュ
+                                                                                                      zwrotu produktu. W przypadku kwestii
+                                                     overeenkomt met de waarde die op uw                                                               Begränsade Garanti.                                最適なサービスとサポートを確保                                   ーズを使用してください。不適切
+                                                                                                      gwarancyjnych należy złożyć internetowe
+                                                     product is aangegeven. Een verkeerde                                                              Observera att garantitäckning och                  するため、購入後すぐに musictribe.                           なヒューズの使用は、火災や安全
+            Belangrijke informatie                                                                    zgłoszenie gwarancyjne przed odesłaniem
+                                                     spanning kan permanente schade                                                                    konsumenträttigheter kan variera beroende          com で Empower Tribe 製品を登録する                       上のリスクを引き起こし、すべて
+                                                                                                      produktu. Nieautoryzowane zwroty lub
+                                                     veroorzaken en de garantie ongeldig maken.                                                        på land eller jurisdiktion. Se de villkor som      ことをお勧めします。登録するこ                                   の保証が無効になります。
+1. Productregistratie                                                                                 niezgłoszone roszczenia mogą powodować
+                                                     Als de zekering vervangen moet worden,                                                            gäller i din region vid registreringen eller via   とで、サービスリクエストや保証
+Om optimale service en ondersteuning                                                                  opóźnienia w procesie lub odrzucenie
+                                                     gebruik dan alleen zekeringen van hetzelfde                                                       vår supportportal.                                 請求の際に迅速かつ効率的なサポ                                   4. 適切な使用と環境
+te garanderen, raden we u aan om uw                                                                   gwarancji.
+                                                     type en dezelfde specificatie. Het gebruik                                                                                                           ートを受けることができます。ま                                   Empower Tribe 製品は、取扱説明書に
+Empower Tribe-product direct na aankoop                                                               3. Nieautoryzowane Naprawy                       2. Teknisk Support och Fel                         た、重要な製品アップデート、安                                   従い、推奨される動作条件内で使
+te registreren op musictribe.com. Registratie        van onjuiste zekeringen kan brand- of
+                                                     veiligheidsrisico’s veroorzaken en zal de        i Modyfikacje                                    Om du upplever ett fel eller behöver hjälp och     全通知、および関連するドキュメ                                   用してください。過度の湿気、ほ
+stelt ons in staat om sneller en efficiënter                                                          Aby zachować gwarancję, nie otwieraj,            en auktoriserad Empower Tribe-återförsäljare       ントも受け取ることができます。                                   こり、熱、衝撃への暴露は故障の
+hulp te bieden bij een serviceverzoek of             garantie laten vervallen.
+                                                                                                      nie demontuj ani nie próbuj samodzielnie         inte är tillgänglig i ditt område, vänligen se     登録時には、限定保証の全条件に                                   原因となり、保証が無効になる可
+garantieclaim. U ontvangt ook belangrijke            4. Juiste Gebruik en                             naprawiać produktu. Naprawy lub                  listan över auktoriserade servicecenter under                                                        能性があります。
+productupdates, veiligheidswaarschuwingen                                                                                                                                                                 もアクセスできます。
+                                                     Omgeving                                         modyfikacje przeprowadzane przez                 avsnittet "Support" på musictribe.com.
+en relevante documentatie.                                                                                                                                                                                保証の適用範囲や消費者の権利
+                                                     Zorg ervoor dat uw Empower Tribe-                nieautoryzowane osoby lub serwisy                Om ditt land inte finns med på listan
+Tijdens de registratie krijgt u ook toegang                                                                                                                                                               は、国や地域によって異なる場合
+                                                     product wordt gebruikt volgens de                unieważnią gwarancję i mogą wpłynąć na           rekommenderar vi att du först använder våra
+tot de volledige voorwaarden van onze                                                                                                                                                                     があります。登録時またはサポ
+                                                     handleiding en binnen de aanbevolen              bezpieczeństwo lub wydajność produktu.           online-supportresurser, eftersom de kan
+Beperkte Garantie.                                                                                                                                                                                        ートポータルで、お住まいの地域
+                                                     bedrijfsomstandigheden. Blootstelling                                                             hjälpa dig att lösa problemet utan att behöva
+Safety Instruction                                            Safety Instruction
+
+
+Other important information
+                                    3. 未授权维修与修改
+         其他的重要信息                    为了保持保修有效, 请勿自行拆
+                                    卸、 分解或维修产品。 未经授权
+1. 产品注册                             的人员或服务中心进行的维修或
+为了确保最佳的服务和支持,                       修改将导致保修失效, 并可能影
+我们建议您在购买后立即在                        响产品的安全性或性能。
+musictribe.com 注册您的 Empower Tribe   在连接电源之前, 请确保输入电
+产品。 注册后, 我们可以更快、                    压与产品上标注的额定电压匹
+更高效地协助您处理服务请求                       配。 不正确的电压可能会导致永
+或保修索赔。 此外, 您还可以收                    久性损坏并使保修失效。
+到重要的产品更新、 安全通知和
+                                    如果需要更换保险丝, 请仅使
+相关文档。
+                                    用相同类型和额定值的保险丝。
+在注册过程中, 您还可以访问完                     使用不正确的保险丝可能会导
+整的有限保修条款和条件。                        致火灾或安全隐患, 并使所有保
+请注意, 保修范围和消费者权                      修无效。
+益可能因国家或地区而有所不
+                                    4. 正确使用与环境
+同。 请在注册时或通过我们的支
+                                    请确保您的 Empower Tribe 产品按
+持门户查询适用于您所在地区
+                                    照产品手册使用, 并在推荐的操
+的条款。
+                                    作条件下运行。 暴露于过度潮
+2. 技术支持与故障处理                        湿、 灰尘、 高温或冲击可能会导
+如果您的设备发生故障或需要帮                      致故障并使保修失效。
+助, 并且您所在地区没有 Empower
+Tribe 授权经销商, 请在 musictribe.
+com 的 “支持” 部分查阅授权服
+务提供商列表。
+如果您的国家不在列表中, 我们
+建议您首先使用在线支持资源,
+这可能有助于在无需退货的情况
+下解决问题。 对于保修相关事宜,
+请在退回产品之前确保提交在线
+保修索赔。未经授权的退货或未
+注册的索赔可能导致处理延误或
+保修无效。
+Safety Instruction                                                                                                                          Safety Instruction
+
+FEDERAL COMMUNICATIONS
+COMMISSION COMPLIANCE
+INFORMATION                                                           Hereby, Empower Tribe declares that this product is in compliance
+                                                                      with General Product Safety Regulation (EU) 2023/988, Directive
+                                                                      2014/30/EU, Directive 2011/65/EU and Amendment 2015/863/
+  Behringer                                                           EU, Directive 2012/19/EU, Regulation 519/2012 REACH SVHC and
+                                                                      Directive 1907/2006/EC.
+  173 QUAD GATE/MULTIPLES
+                                                                      Full text of EU DoC is available at https://community.
+                                                                      musictribe.com/
+Responsible Party Name:        Empower Tribe                          EU Representative: Empower Tribe Innovations DE GmbH
+                               Innovations US Inc.                    Address: Otto-Brenner-Strasse 4a, 47877 Willich, Germany
+Address:                       901 Grier Dr. Las Vegas,               UK Representative: Empower Tribe Innovations UK Ltd.
+                               NV, 89119, USA                         Address: 5 Brindley Road Old Trafford, Manchester, United
+Email Address:                 governance@empowertribe.com            Kingdom, M16 9UN
+
+173 QUAD GATE/MULTIPLES                                                                           Correct disposal of this product: This
+                                                                                               symbol indicates that this product must
+This equipment has been tested and found to comply with the
+                                                                                               not be disposed of with household waste,
+limits for a Class B digital device, pursuant to part 15 of the FCC
+                                                                                               according to the WEEE Directive (2012/19/
+Rules. These limits are designed to provide reasonable protection
+                                                                                               EU) and your national law. This product
+against harmful interference in a residential installation. This
+                                                                                               should be taken to a collection center
+equipment generates, uses and can radiate radio frequency
+                                                                                               licensed for the recycling of waste
+energy and, if not installed and used in accordance with
+                                                                      electrical and electronic equipment (EEE). The mishandling of this
+the instructions, may cause harmful interference to radio
+                                                                      type of waste could have a possible negative impact on the
+communications. However, there is no guarantee that interference
+                                                                      environment and human health due to potentially hazardous
+will not occur in a particular installation. If this equipment does
+                                                                      substances that are generally associated with EEE. At the same
+cause harmful interference to radio or television reception, which
+                                                                      time, your cooperation in the correct disposal of this product will
+can be determined by turning the equipment off and on, the user
+                                                                      contribute to the efficient use of natural resources. For more
+is encouraged to try to correct the interference by one or more of
+                                                                      information about where you can take your waste equipment for
+the following measures:
+                                                                      recycling, please contact your local city office, or your household
+• Reorient or relocate the receiving antenna.                         waste collection service.
+• Increase the separation between the equipment and receiver.
+• Connect the equipment into an outlet on a circuit different
+   from that to which the receiver is connected.
+• Consult the dealer or an experienced radio/TV
+   technician for help.
+
+This equipment complies with Part 15 of the FCC rules. Operation
+is subject to the following two conditions:
+(1) this device may not cause harmful interference, and
+(2) this device must accept any interference received, including
+interference that may cause undesired operation.
+Important information:
+Changes or modifications to the equipment not expressly
+approved by Empower Tribe can void the user’s authority to use
+the equipment.
+We Hear You
+

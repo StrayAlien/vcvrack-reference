@@ -1,0 +1,109 @@
+Quick Start Guide
+140 DUAL ENVELOPE/ LFO                                                (8)     FREQ RANGE – Sets the oscillating frequency range of the
+                                                                              LFO in 3 steps.
+
+Legendary Analog Dual Envelope/LFO                                    (9)     FREQ – Manually sets the oscillating frequency of the LFO.
+Module for Eurorack                                                   (10)    DELAY – Sets the time from when a trigger signal is
+                                                                              received until the LFO begins operating again.
+Controls                                                              (11)    FREQ CV IN – Accepts voltage for controlling the LFO
+                                                                              frequency with an external source.
+                    (3) (4) (5) (6)                                   (12)    TRIGGER - Connect a trigger signal to turn the LFO
+                                                                              off until the end of the trigger cycle. This works along
+                                                                              with the Delay slider, and the LFO recovery takes about
+                                                                              20 seconds. The rear panel features a jumper that can be
+                                                                              removed if you don’t want the LFO to be re-triggered.
+(1)                                                                   (13)    OUTPUT LEVEL – Selects between standard or 1/10th
+                                                               (7)            output level for the LFO OUT jacks.
+(2)                                                                   (14)    WAVEFORM – Select between sine, triangle,
+                                                                              pulse, sawtooth or reverse sawtooth for the LFO
+                                                                              waveform output.
+                                                                      (15)    LFO OUT – Sends the LFO output to other modules.
+                                                                              The upper jack is non-inverting and the lower jacks
+                                                                              is inverting.
+
+
+(11)                                                           (14)   Power Connection
+(12)                                                           (15)
+(8)
+
+
+                     (9) (10)         (13)                            The 140 comes with the required power cable for connecting
+                                                                      to a standard Eurorack power supply system. Follow these
+(1)    MANUAL GATE – Press and hold to start the                      steps to connect power to the module. It is easier to make
+       envelope cycle.                                                these connections before the module has been mounted into
+(2)    EXT GATE – Connect a gate signal to control the                a rack case.
+       envelope cycle.                                                1.     Turn the power supply or rack case power off and
+(3)    ATTACK TIME – Adjusts the rate at which the envelope                  disconnect the power cable.
+       reaches its peak voltage.                                      2.     Insert the 16-pin connector on the power cable into the
+(4)    DECAY TIME – Adjusts the rate at which the envelope                   socket on the power supply or rack case. The connector has
+       decays from its peak level to its designated sustain level.           a tab that will align with the gap in the socket, so it cannot
+                                                                             be inserted incorrectly. If the power supply does not have
+(5)    SUSTAIN LEVEL – Controls the level at which the                       a keyed socket, be sure to orient pin 1 (-12 V) with the red
+       envelope remains after its peak but before release,                   stripe on the cable.
+       sustaining as long as the input signal is present or the
+       manual gate switch is held down.                               3.     Insert the 10-pin connector into the socket on the back of
+                                                                             the module. The connector has a tab that will align with the
+(6)    RELEASE TIME – Controls how quickly the envelope                      socket for correct orientation.
+       falls after the input signal stops or the manual gate
+       switch is released.                                            4.     After both ends of the power cable have been securely
+                                                                             attached, you may mount the module in a case and turn on
+(7)    ENV OUTPUTS – Send up to 2 positive waveforms                         the power supply.
+       and a negative waveform to other modules via these
+       output connectors.
+Installation                                                              Frequency                              LFO frequency,
+                                                                                                                 0.05 Hz - 30 Hz
+The necessary screws are included with the module for mounting
+in a Eurorack case. Connect the power cable before mounting.              Delay                                  LFO operation delay, 0 - 7 s
+Depending on the rack case, there may be a series of fixed holes          Waveform rotary switch                 Sine, triangle, pulse,
+spaced 2 HP apart along the length of the case, or a track that                                                  sawtooth, rev sawtooth
+allows individual threaded plates to slide along the length               Output level switch                    1 V pk-pk, 10 V pk-pk
+of the case. The free-moving threaded plates allow precise
+positioning of the module, but each plate should be positioned in       Power
+the approximate relation to the mounting holes in your module            Power supply                            Eurorack
+before attaching the screws.
+                                                                          Current draw                           40 mA (+12 V),
+Hold the module against the Eurorack rails so that each of the                                                   40 mA (-12 V)
+mounting holes are aligned with a threaded rail or threaded
+plate. Attach the screws part way to start, which will allow            Physical
+small adjustments to the positioning while you get them all              Dimensions                              44 x 81 x 129 mm
+aligned. After the final position has been established, tighten the                                              (1.7 x 3.2 x 5.1")
+screws down.                                                              Rack units                             16 HP
+                                                                          Weight                                 0.18 kg (0.4 lbs)
+Specifications
+  Inputs
+                                                                      LEGAL DISCLAIMER
+    Ext gate                         3.5 mm jack, DC coupled
+                                                                      Music Tribe accepts no liability for any loss which may be suffered by any
+       Impedance                     50 kΩ                            person who relies either wholly or in part upon any description, photograph,
+                                                                      or statement contained herein. Technical specifications, appearances and
+       Min input level               +3 V                             other information are subject to change without notice. All trademarks are the
+       Max input level               +10 V                            property of their respective owners. Midas, Klark Teknik, Lab Gruppen, Lake,
+                                                                      Tannoy, Turbosound, TC Electronic, TC Helicon, Behringer, Bugera, Auratone
+   Frequency CV input                3.5 mm jack, DC coupled          and Coolaudio are trademarks or registered trademarks of Music Tribe
+       Impedance                     100 kΩ                           Global Brands Ltd. © Music Tribe Global Brands Ltd. 2019 All rights reserved.
+
+       Max input level               +/-10 V
+       CV scaling                    1 V / octave                     LIMITED WARRANTY
+   Ext LFO trigger                   3.5 mm jack, DC coupled          For the applicable warranty terms and conditions and additional information
+                                                                      regarding Music Tribe’s Limited Warranty, please see complete details online
+       Impedance                     50 kΩ                            at musictribe.com/warranty.
+       Max input level               +10 V
+  Outputs
+                                                                      Zhongshan Eurotec Electronics Limited
+   Envelope 1/2 out                  3.5 mm jack, DC coupled
+                                                                      No. 10 Wanmei Road, South China Modern Chinese Medicine Park,
+       Impedance                     1 kΩ                             Nanlang Town, 528451, Zhongshan City, Guangdong Province, China
+       Max output level              +/-10 V
+   LFO output                        3.5 mm jack, DC coupled
+       Impedance                     1 kΩ
+       Max output level              10 V pk-pk
+  Controls
+   Attack                            1.5 ms - 7.5 s
+   Decay                             4 ms - 15 s
+   Sustain                           +/-10 V
+   Release                           4 ms - 15 s
+   Manual gate switch                Envelope cycle start
+   Frequency range switch            LFO low 0.05 - 1.8 Hz,
+                                     mid 0.2 - 9 Hz,
+                                     high 0.5 - 30 Hz
+

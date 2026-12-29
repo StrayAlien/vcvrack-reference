@@ -1,0 +1,110 @@
+Quick Start Guide
+SYSTEM 100                                                          (7)     RESONANCE – Adjusts the amount of signal that is fed
+                                                                            back through the effect.
+172 PHASE SHIFTER/                                                  (8)     DELAY TIME – Adjusts the time of the delay effect.
+DELAY/LFO                                                           (9)     FREQUENCY – Controls the LFO output frequency.
+                                                                    (10)    LFO OUT – Sends the LFO signal as a triangle and inverted
+Legendary Analog Phase Shifter/                                             triangle wave.
+Delay/LFO Module for Eurorack                                       (11)    THRESHOLD – Controls the input voltage level required to
+                                                                            trigger the gate.
+Controls                                                            (12)    GATE IN – Accepts an incoming gate signal via 3.5 mm
+                                                                            TS cable.
+                       (3)        (4) (5) (6)                       (13)    GATE OUT – Send the gate delay signal via 3.5 mm
+                                                                            TS cable.
+                                                                    (14)    GATE TIME – Controls the gate length.
+(1)
+                                                                    Power Connection
+(2)                                                          (7)
+
+
+(8)
+
+(9)                                                          (12)   The module comes with the required power cable for connecting
+                                                             (13)   to a standard Eurorack power supply system. Follow these
+(10)                                                                steps to connect power to the module. It is easier to make
+(11)                                                         (14)   these connections before the module has been mounted into
+                                                                    a rack case.
+                                                                    1.     Turn the power supply or rack case power off and
+                                                                           disconnect the power cable.
+                                                                    2.     Insert the 16-pin connector on the power cable into the
+                                                                           socket on the power supply or rack case. The connector has
+                                                                           a tab that will align with the gap in the socket, so it cannot
+(1)    CV IN – Accepts voltage from an external source to
+                                                                           be inserted incorrectly. If the power supply does not have
+       control or modulate the phase shifter frequency or audio
+                                                                           a keyed socket, be sure to orient pin 1 (-12 V) with the red
+       delay time. If no jack is inserted the LFO can be used to
+                                                                           stripe on the cable.
+       modulate the effect.
+                                                                    3.     Insert the 10-pin connector into the socket on the back of
+(2)    MOD INTENSITY – Controls how much the effect is
+                                                                           the module. The connector has a tab that will align with the
+       modulated by the LFO or external CV input.
+                                                                           socket for correct orientation.
+(3)    EFFECT ON/OFF – Engages or disengages the
+                                                                    4.     After both ends of the power cable have been securely
+       effect section.
+                                                                           attached, you may mount the module in a case and turn on
+(4)    SHIFT FREQ – Adjusts the frequency of the phase shifter.            the power supply.
+(5)    SIG IN – Accepts an incoming signal via 3.5 mm TS cable.
+(6)    SIG OUT – Sends the signal from the effect section.
+Installation                                                              Audio delay signal output
+                                                                              Type                             3.5 mm TS jack, DC coupled
+The necessary screws are included with the module for mounting
+                                                                              Impedance                        1 kΩ, unbalanced
+in a Eurorack case. Connect the power cable before mounting.
+                                                                              Max output level                 +16 dBu
+Depending on the rack case, there may be a series of fixed holes
+                                                                          LFO output
+spaced 2 HP apart along the length of the case, or a track that
+allows individual threaded plates to slide along the length                   Type                             2 x 3.5 mm TS jacks, DC coupled
+of the case. The free-moving threaded plates allow precise                    Impedance                        1.2 kΩ
+positioning of the module, but each plate should be positioned in             Max output level                 10 V p-p
+the approximate relation to the mounting holes in your module
+before attaching the screws.                                              Gate output
+                                                                              Type                             3.5 mm TS jack, DC coupled
+Hold the module against the Eurorack rails so that each of the
+mounting holes are aligned with a threaded rail or threaded                   Impedance                        500 Ω
+plate. Attach the screws part way to start, which will allow                  Max output level                 +5 V
+small adjustments to the positioning while you get them all             Controls
+aligned. After the final position has been established, tighten the
+screws down.                                                              Phase shifter effect switch          Off / on
+                                                                          Phase shifter mod intensity          -∞ to unity gain
+Specifications                                                            Phase Shift frequency                200 Hz to 8 kHz
+                                                                          Phase shifter resonance              Off to maximum resonance
+  Inputs                                                                  Audio delay effect switch            Off / on
+   Phase shifter signal input                                             Audio delay mod intesity             -∞ to unity gain
+       Type                         3.5 mm TS jack, AC coupled            Audio delay time                     1 ms to 7 ms
+       Impedance                    70 kΩ, unbalanced                     Audio delay resonance                Off to maximum resonance
+       Max input level              +16 dBu                               LFO frequency                        0.02 Hz to 10 Hz
+   Phase shifter CV input                                                 Gate Threshold                       0.3 V to 5 V
+       Type                         3.5 mm TS jack, DC coupled            Gate delay time                      0.3 ms to 6 s
+       Impedance                    >50 kΩ, unbalanced                    Gate time                            0.3 ms to 6 s
+       Max input level              +10 V                               Power
+       CV range                     0 V to +10 V                          Power supply                         Eurorack
+   Audio delay signal input                                               Current draw                         60 mA (+12 V), 60 mA (-12 V)
+       Type                         3.5 mm TS jack, AC coupled          Physical
+       Impedance                    15 kΩ, unbalanced                     Dimensions                           44 x 81 x 129 mm
+       Max input level              +20 dBu                                                                    (1.7 x 3.2 x 5.1")
+   Audio delay CV input                                                   Rack units                           16 HP
+       Type                         3.5 mm TS jack, DC coupled            Weight                               0.19 kg (0.42 lbs)
+       Impedance                    >70 kΩ, unbalanced
+       Max input level              +10 V                             LEGAL DISCLAIMER
+       CV range                     0 V to +10 V                      Music Tribe accepts no liability for any loss which may be suffered by any
+                                                                      person who relies either wholly or in part upon any description, photograph,
+   Gate input                                                         or statement contained herein. Technical specifications, appearances and
+       Type                         3.5 mm TS jack, DC coupled        other information are subject to change without notice. All trademarks are the
+                                                                      property of their respective owners. Midas, Klark Teknik, Lab Gruppen, Lake,
+       Impedance                    47 kΩ, unbalanced
+                                                                      Tannoy, Turbosound, TC Electronic, TC Helicon, Behringer, Bugera, Auratone
+       Max input level              +10 V                             and Coolaudio are trademarks or registered trademarks of Music Tribe
+       CV range                     0 V to +10 V                      Global Brands Ltd. © Music Tribe Global Brands Ltd. 2020 All rights reserved.
+  Outputs
+   Phase shifter signal output
+                                                                      LIMITED WARRANTY
+       Type                         3.5 mm TS jack, DC coupled
+                                                                      For the applicable warranty terms and conditions and additional information
+       Impedance                    1 kΩ, unbalanced
+                                                                      regarding Music Tribe’s Limited Warranty, please see complete details online
+       Max output level             +18 dBu                           at musictribe.com/warranty.
+
